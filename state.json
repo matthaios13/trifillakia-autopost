@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25382,
+  "last": 25386,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15692,6 +15692,12 @@
    },
    "tries": 1
   },
+  "news:25383": {
+   "at": 1795897329.7335377,
+   "claim": "46185864028",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -17964,6 +17970,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54810",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/932530892_2633803083749380_5799719497742782899_n.jpg",
+    "imported": 1795897229.0790663,
     "link": "https://www.pao1908.com/nea/synexizoun-xoris-itta-ta-trifyllakia/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα παραμένει αήττητη και μόνη πρώτη στη βαθμολογία, μία αγωνιστική πριν από το τέλος της διοργάνωσης στο Αίγιο.",
@@ -17984,6 +17991,7 @@
     "feature": true,
     "guid": "bala24.gr:92006",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92006.jpg",
+    "imported": 1795897229.0790663,
     "link": "https://bala24.gr/endiaferetai-gia-ton-gkabri-martinez-o-panathinaikos/",
     "source": "bala24.gr",
     "subtitle": "Για τον Ισπανό ενδιαφέρονται οι «Πράσινοι»",
@@ -18001,6 +18009,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54808",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/936532239_29966309306286504_5953204535887454367_n.jpg",
+    "imported": 1795897229.0790663,
     "link": "https://www.pao1908.com/nea/protathlitis-elladas-sto-aerovolo-pistoli-andron-o-panathinaikos-asimenio-metallio-stis-gynaikes/",
     "source": "pao1908.com",
     "subtitle": "Η ανδρική ομάδα σκοποβολής ηγήθηκε με 1.686 βαθμούς, ενώ η γυναικεία τριάδα έφτασε στη δεύτερη θέση με 1.645.",
@@ -18021,6 +18030,7 @@
     "feature": true,
     "guid": "bala24.gr:92003",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92003.jpg",
+    "imported": 1795897229.0790663,
     "link": "https://bala24.gr/thelei-ton-petter-nosa-ntal-o-panathinaikos-sto-kolpo-kai-i-frozinone/",
     "source": "bala24.gr",
     "subtitle": "Για τον Νορβηγό ενδιαφέρονται οι «Πράσινοι»",
