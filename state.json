@@ -1743,6 +1743,50 @@
    "since": 1792700832.7257392,
    "team": "basketball"
   },
+  "tb:CWxGflGM": {
+   "ev": {
+    "away": "Εθνικός Πειραιώς",
+    "away_id": "8Y8V85CM",
+    "away_score": 2,
+    "comp": "Α1",
+    "comp_full": "ΕΛΛΑΔΑ: Α1",
+    "comp_logo": "https://static.flashscore.com/res/image/data/E18keuRp-OvnhoGhE.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "8WFCnEH1",
+    "home_score": 18,
+    "id": "CWxGflGM",
+    "info": "",
+    "periods": [
+     [
+      3,
+      1
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "round": "",
+    "stage": "1",
+    "stage_id": "bTA0nNto",
+    "start": 1795892400,
+    "status": "3",
+    "tour_id": "hfdcqrn4",
+    "tour_path": "/water-polo/greece/a1/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 10",
+   "round": "10η Αγωνιστική",
+   "since": 1795896321.2120094,
+   "team": "waterpolo"
+  },
   "tb:CncRmqpm": {
    "ev": {
     "away": "Παναθηναϊκός",
