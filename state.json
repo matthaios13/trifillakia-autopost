@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25381,
+  "last": 25382,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15628,6 +15628,12 @@
    },
    "tries": 1
   },
+  "news:25382": {
+   "at": 1795885918.4417694,
+   "claim": "46169039040",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -17891,6 +17897,7 @@
     "feature": true,
     "guid": "bala24.gr:91989",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-91989.jpg",
+    "imported": 1795885825.1496685,
     "link": "https://bala24.gr/i-apostoli-tou-panathinaikou-gia-to-mats-me-ton-atromito/",
     "source": "bala24.gr",
     "subtitle": "Οι επιλογές του Νίστρουπ",
