@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/936532239_29966309306286504_5953204535887454367_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25385,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/936532239_29966309306286504_5953204535887454367_n.jpg?itok=QP7JeC82",
+    "title": "Χρυσός στο αεροβόλο πιστόλι ανδρών και ασημένιος στις γυναίκες ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25385/hrysos-sto-aerovolo-pistoli-andron-kai-asimenios-stis-gynaikes-o"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92006.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25384,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91692.jpg?itok=dOaJDPub",
     "title": "Νίστρουπ: «Είμαστε ενωμένοι χάνουμε όλοι μαζί και κοιτάμε το επόμενο ματς»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25342/nistroyp-eimaste-enomenoi-hanoyme-oloi-mazi-kai-koitame-to-epomeno-mats"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5455018-scaled.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25340,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5455018-scaled.jpg?itok=XFXCdp5B",
-    "title": "Ο Νίλσεν MVP της 5ης αγωνιστικής στη Volley League",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25340/o-nilsen-mvp-tis-5is-agonistikis-sti-volley-league"
    }
   ],
   "rss_floor": 25103,
@@ -15721,6 +15721,12 @@
     "vb": "6307560719641001642"
    },
    "tries": 1
+  },
+  "news:25386": {
+   "at": 1795897444.3460705,
+   "claim": "46185864028",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
