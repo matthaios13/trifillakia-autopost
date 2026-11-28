@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25379,
+  "last": 25381,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15608,6 +15608,12 @@
    },
    "tries": 1
   },
+  "news:25380": {
+   "at": 1795879082.9804008,
+   "claim": "46158888462",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -17870,6 +17876,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54786",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/933122816_2634542180342137_1607799505312873457_n.jpg",
+    "imported": 1795878926.5066752,
     "link": "https://www.pao1908.com/nea/nea-niki-gia-ton-panathinaiko-monos-stin-koryfi/",
     "source": "pao1908.com",
     "subtitle": "Οι νίκες των Γκαβαρδίνα, Οικονομόπουλου και Νικητάκη και η ισοπαλία του Ανδρουλάκη χάρισαν στα «τριφυλλάκια» τη διαφορά απέναντι στους Κρητικούς.",
@@ -17890,6 +17897,7 @@
     "feature": true,
     "guid": "bala24.gr:91975",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-91975.jpg",
+    "imported": 1795878926.5066752,
     "link": "https://bala24.gr/thelei-ton-fan-brenteronte-o-panathinaikos/",
     "source": "bala24.gr",
     "subtitle": "Τον Ολλανδό εξτρέμ έχει στο στόχαστρό του το «Τριφύλλι»",
