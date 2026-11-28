@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25389,
+  "last": 25391,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15762,6 +15762,12 @@
    },
    "tries": 1
   },
+  "news:25390": {
+   "at": 1795908413.8277261,
+   "claim": "46201507674",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18034,6 +18040,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54838",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/TSV_100Jahre_Handball_1800x1500-1080x900-1.jpg",
+    "imported": 1795908321.7408297,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-tsv-1892-heiligenrode-germanias/",
     "source": "pao1908.com",
     "subtitle": "Ο γερμανικός σύλλογος ιδρύθηκε το 1892 ως σωματείο γυμναστικής και στίβου και σήμερα περιλαμβάνει πολλά αθλήματα.",
@@ -18052,6 +18059,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:17275",
     "image": "https://www.pao1908.com/wp-content/uploads/2023/11/29/11502-6166b7a9ea1138bceecc05e40a4ed99c_XL.jpg",
+    "imported": 1795908321.7408297,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1965-oi-prasinoi-protathlites-tis-arsis-varon/",
     "source": "pao1908.com",
     "subtitle": "Αρβανιτόπουλος, Τσούκας, Ιακώβου και Φλασκής κατέκτησαν το χρυσό μετάλλιο στις κατηγορίες των 82,5, 90, 75 και 60 κιλών αντίστοιχα.",
