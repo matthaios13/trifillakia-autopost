@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/3a9bde6a-bbb6-466b-b2da-c75a69bec99d.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25388,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/3a9bde6a-bbb6-466b-b2da-c75a69bec99d.jpg?itok=xOEkH7DP",
+    "title": "Επτά χρυσά μετάλλια για τον Παναθηναϊκό ΑμεΑ στην ξιφασκία με αμαξίδιο",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25388/epta-hrysa-metallia-gia-ton-panathinaiko-amea-stin-xifaskia-me-amaxidio"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5470224-1.jpg",
     "label": "ΠΟΛΟ",
     "nid": 25387,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-11-27-retro.jpg?itok=Nom9pkWI",
     "title": "Σαν σήμερα, 27 Νοεμβρίου: Παναθηναϊκός – Στουρμ Γκρατς 2-1 (2025)",
     "url": "https://www.trifillakia.gr/san-simera/article/25345/san-simera-27-noemvrioy-panathinaikos-stoyrm-gkrats-2-1-2025"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-91596_0.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25344,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91596_0.jpg?itok=-RKxlPLQ",
-    "title": "Νόρτζελαντ – Παναθηναϊκός (3-2): Από τον παράδεισο στην «κόλαση» – Ολική ανατροπή & νίκη των Δανών (vids)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25344/nortzelant-panathinaikos-3-2-apo-ton-paradeiso-stin-kolasi-oliki-anatropi"
    }
   ],
   "rss_floor": 25103,
@@ -15751,6 +15751,12 @@
     "vb": "6307588066385353110"
    },
    "tries": 1
+  },
+  "news:25389": {
+   "at": 1795903963.6724875,
+   "claim": "46195284772",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
