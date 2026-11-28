@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/932530892_2633803083749380_5799719497742782899_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25383,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/932530892_2633803083749380_5799719497742782899_n.jpg?itok=Ba1nQOR4",
+    "title": "Ισοπαλία 3-3 με την Καβάλα για την ακαδημία σκακιού του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25383/isopalia-3-3-me-tin-kavala-gia-tin-akadimia-skakioy-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-91989.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25382,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/917345996_1839930037050364_1185038604968146042_n.jpg?itok=RuGlTvRx",
     "title": "Ο Γκιώνης προκρίθηκε στους τέσσερις του απλού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25339/o-gkionis-prokrithike-stoys-tesseris-toy-aploy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-54740.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25338,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-54740.jpg?itok=z4GGEWxt",
-    "title": "Νίκη με 4-2 επί του Νέου Ψυχικού για το σκάκι του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25338/niki-me-4-2-epi-toy-neoy-psyhikoy-gia-to-skaki-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -15701,6 +15701,12 @@
     "vb": "6307560423305911977"
    },
    "tries": 1
+  },
+  "news:25384": {
+   "at": 1795897373.5346794,
+   "claim": "46185864028",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
