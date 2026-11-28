@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tsv_100jahre_handball_1800x1500-1080x900-1.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25390,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tsv_100jahre_handball_1800x1500-1080x900-1.jpg?itok=jeD-F_nY",
+    "title": "Η ιστορία της TSV 1892 Heiligenrode από τη Γερμανία",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25390/i-istoria-tis-tsv-1892-heiligenrode-apo-ti-germania"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/kthjvpzgg0fz2uihuzwqq0_t3.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25389,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pool-a-site-copy.jpg?itok=BrS_rAu3",
     "title": "Με Λιουμπλιάνα, Μπερλίν και Γαλατάσαραϊ στο CEV Champions League ο Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/volei-andron/article/25347/me-lioympliana-mperlin-kai-galatasarai-sto-cev-champions-league-o"
-   },
-   {
-    "image": "",
-    "label": "BLOG",
-    "nid": 25346,
-    "thumb": "",
-    "title": "Η διδακτική ήττα από την Νόρτζελαντ έδειξε τις μεταγραφικές ανάγκες του Γενάρη!",
-    "url": "https://www.trifillakia.gr/blogs/mat/25346/i-didaktiki-itta-apo-tin-nortzelant-edeixe-tis-metagrafikes-anagkes-toy-genari"
    }
   ],
   "rss_floor": 25103,
@@ -15771,6 +15771,12 @@
     "vb": "6307606923199384168"
    },
    "tries": 1
+  },
+  "news:25391": {
+   "at": 1795908459.75396,
+   "claim": "46201507674",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
