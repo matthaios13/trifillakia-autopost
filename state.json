@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25386,
+  "last": 25387,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15732,6 +15732,12 @@
    },
    "tries": 1
   },
+  "news:25387": {
+   "at": 1795900321.5634181,
+   "claim": "46190188383",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18004,6 +18010,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:54818",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/5470224-1.jpg",
+    "imported": 1795900227.0394695,
     "link": "https://www.pao1908.com/nea/anetos-kontra-ston-ethniko-kai-tora-ferentsvaros/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι δέχθηκε μόλις δύο γκολ και στρέφει την προσοχή του στη Φερεντσβάρος για την πέμπτη αγωνιστική του Champions League.",
