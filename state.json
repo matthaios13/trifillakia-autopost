@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/933122816_2634542180342137_1607799505312873457_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25380,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/933122816_2634542180342137_1607799505312873457_n.jpg?itok=_HIbt6zF",
+    "title": "Ο Παναθηναϊκός νίκησε τον ΟΦΗ με 3.5-2.5 και προηγείται μόνος",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25380/o-panathinaikos-nikise-ton-ofi-me-35-25-kai-proigeitai-monos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/kolokythas-me-foynta-meta-apo-aek-600x319-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25379,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/photo_2026-11-26_21-04-03.jpg?itok=68ehObTd",
     "title": "Παναθηναϊκός: Οι φίλοι του “τριφυλλιού” δίνουν πράσινο χρώμα στο Right to Dream Park (vid)",
     "url": "https://www.trifillakia.gr/podosfairo/article/25336/panathinaikos-oi-filoi-toy-trifyllioy-dinoyn-prasino-hroma-sto-right-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-91590.jpg",
-    "label": "ΓΗΠΕΔΙΚΟ",
-    "nid": 25335,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91590.jpg?itok=SomfaI0G",
-    "title": "Εγκρίθηκε η χρησιμοποίηση του ΟΑΚΑ από τον Ολυμπιακό για την επόμενη σεζόν",
-    "url": "https://www.trifillakia.gr/gipediko/article/25335/egkrithike-i-hrisimopoiisi-toy-oaka-apo-ton-olympiako-gia-tin-epomeni-sezon"
    }
   ],
   "rss_floor": 25103,
@@ -15617,6 +15617,12 @@
     "vb": "6307483866158906898"
    },
    "tries": 1
+  },
+  "news:25381": {
+   "at": 1795879119.9014177,
+   "claim": "46158888462",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
