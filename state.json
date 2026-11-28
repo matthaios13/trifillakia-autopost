@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25387,
+  "last": 25389,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15742,6 +15742,12 @@
    },
    "tries": 1
   },
+  "news:25388": {
+   "at": 1795903923.5650418,
+   "claim": "46195284772",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18014,6 +18020,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54823",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/3a9bde6a-bbb6-466b-b2da-c75a69bec99d.jpg",
+    "imported": 1795903829.29328,
     "link": "https://www.pao1908.com/nea/protathlitis-stin-ksifaskia-me-amaksidio/",
     "source": "pao1908.com",
     "subtitle": "Με οκτώ αθλητές και αθλήτριες, το τριφύλλι ολοκλήρωσε τη διοργάνωση στο Ολυμπιακό Μουσείο της Αθήνας με 7 χρυσά, 6 ασημένια και 2 χάλκινα μετάλλια.",
@@ -18033,6 +18040,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54822",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/28/kThJvPzgg0Fz2uihuzWqQ0_t3.jpg",
+    "imported": 1795903829.29328,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-werderaner-fc-viktoria-1920-germanias/",
     "source": "pao1908.com",
     "subtitle": "Ο σύλλογος ιδρύθηκε το 1920, πέρασε από την Ανατολική Γερμανία και από το 2011 αγωνίζεται στην Brandenburgliga, στην 6η κατηγορία.",
