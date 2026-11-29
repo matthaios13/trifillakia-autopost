@@ -33,6 +33,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25410,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418.jpg?itok=3QPLBT2t",
+    "title": "Πετρίδης: «Πρόβλημα η απουσία Μήτογλου για τον Παναθηναϊκό»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25410/petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/7stars_2-1-1.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25408,
@@ -343,14 +351,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5468204-1.jpg?itok=_LGyDGCP",
     "title": "Άνετο διπλό με 0-3 επί του Μίλωνα για τον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/volei-andron/article/25367/aneto-diplo-me-0-3-epi-toy-milona-gia-ton-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bartzo.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25366,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bartzo.jpg?itok=IlrvVWwH",
-    "title": "Διπλή καταγγελία στον ΕΣΑΚΕ – Στο στόχαστρο Ολυμπιακός και Μπαρτζώκας",
-    "url": "https://www.trifillakia.gr/mpasket/article/25366/dipli-kataggelia-ston-esake-sto-stohastro-olympiakos-kai-mpartzokas"
    }
   ],
   "rss_floor": 25103,
@@ -16085,6 +16085,12 @@
     "vb": "6307846407438269103"
    },
    "tries": 1
+  },
+  "news:25411": {
+   "at": 1795965557.4224896,
+   "claim": "46277360505",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
