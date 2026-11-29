@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathi-20261129-0852.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25396,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathi-20261129-0852.jpg?itok=f2Wk2-gT",
+    "title": "Ντατόμε για Ομπράντοβιτς: «Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25396/ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92051.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25395,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_7.jpg?itok=nhV9MS_S",
     "title": "ELABET: 0% γκανιότα και Ενισχυμένο» Bet Builder αντίδρασης για την Τσέλσι στο Νότιγχαμ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25353/elabet-0-gkaniota-kai-enishymeno-bet-builder-antidrasis-gia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-psg_fc-ed907a.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25352,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-psg_fc-ed907a.jpg?itok=VD9fSGLS",
-    "title": "ELABET: Μπρεστ – Παρί FC με «Ενισχύσεις» απόδρασης",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25352/elabet-mprest-pari-fc-me-enishyseis-apodrasis"
    }
   ],
   "rss_floor": 25103,
@@ -17069,6 +17069,12 @@
    },
    "tries": 1
   },
+  "yt:Q43E0_a7p9c": {
+   "at": 1795943915.3421829,
+   "claim": "46246482421",
+   "nets": {},
+   "tries": 0
+  },
   "yt:TzIwykAFI8k": {
    "at": 1794643402.996653,
    "nets": {
@@ -18828,6 +18834,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "Q43E0_a7p9c",
+    "image": "https://i.ytimg.com/vi/Q43E0_a7p9c/maxresdefault.jpg",
+    "show": "PITCH TALK",
+    "start": 1795944900,
+    "topic": "Mε απουσίες στο Περιστέρι -Ενίσχυση ζητά η ομάδα του Νίστρουπ -Ανεβαίνει ο 7στερος!",
+    "url": "https://www.youtube.com/watch?v=Q43E0_a7p9c"
+   }
+  ]
  }
 }
