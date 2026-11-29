@@ -17433,7 +17433,8 @@
    "tries": 1
   },
   "yt:MxeUpgrZb7g": {
-   "at": 1795975648.0111842,
+   "at": 1795975931.8146818,
+   "claim": "46293683505",
    "nets": {
     "fb": "349363601832677_1773533611440070",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'A0sLY9xlhTVfoLF0951K4fD'}",
@@ -19227,7 +19228,7 @@
     "id": "MxeUpgrZb7g",
     "image": "https://i.ytimg.com/vi/MxeUpgrZb7g/maxresdefault.jpg",
     "show": "PAO INSIDE",
-    "start": 1795976100,
+    "start": 1795976400,
     "topic": "Σάρωσε ο ΠΑΝΑΘΗΝΑΪΚΟΣ τον Ατρόμητο - Έβγαλε αντίδραση και παραμένει ΠΡΩΤΟΣ!",
     "url": "https://www.youtube.com/watch?v=MxeUpgrZb7g"
    }
