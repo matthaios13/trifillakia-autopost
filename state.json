@@ -2573,6 +2573,50 @@
    "since": 1793218838.1621473,
    "team": "basketball_w"
   },
+  "tb:bPIWfObB": {
+   "ev": {
+    "away": "ΠΑΣ Γιάννινα",
+    "away_id": "Yebby77c",
+    "away_score": 84,
+    "comp": "WBL1 Γυναίκες",
+    "comp_full": "ΕΛΛΑΔΑ: WBL1 Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/SlpLdpW1-2Nr2qbEt.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "plqPE4do",
+    "home_score": 100,
+    "id": "bPIWfObB",
+    "info": "",
+    "periods": [
+     [
+      29,
+      20
+     ],
+     [
+      22,
+      24
+     ],
+     [
+      30,
+      18
+     ],
+     [
+      19,
+      22
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "h4wjf39b",
+    "start": 1795957200,
+    "status": "3",
+    "tour_id": "dMKU41qj",
+    "tour_path": "/basketball/greece/wbl1-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 8",
+   "round": "8η Αγωνιστική",
+   "since": 1795964720.1872532,
+   "team": "basketball_w"
+  },
   "tb:bkb2eN56": {
    "ev": {
     "away": "Παναθηναϊκός",
