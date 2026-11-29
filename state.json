@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25391,
+  "last": 25392,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15782,6 +15782,12 @@
    },
    "tries": 1
   },
+  "news:25392": {
+   "at": 1795929133.4746447,
+   "claim": "46227963218",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18055,6 +18061,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-11-29",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-11-29-retro.jpg",
+    "imported": 1795929031.2151625,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-11-29/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 29 Νοεμβρίου 2006 οι «πράσινοι» πήραν το διπλό με 73-65 κόντρα στην Παρτιζάν, για την EuroLeague, 6η αγωνιστική.",
