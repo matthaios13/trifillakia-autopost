@@ -33,6 +33,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/931654915_1843890280211967_8295738493588396938_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25404,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/931654915_1843890280211967_8295738493588396938_n.jpg?itok=d2SB-_JJ",
+    "title": "Στο τρίτο σκαλί του βάθρου οι Μιχελάκη και Κανιούρης στο Αεροβόλο Πιστόλι Mixed",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25404/sto-trito-skali-toy-vathroy-oi-mihelaki-kai-kanioyris-sto-aerovolo-pistoli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92108.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25402,
@@ -343,14 +351,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dpgkataggelia.jpg?itok=AS6ypexP",
     "title": "Καταγγελία στην EuroLeague κατά του Ολυμπιακού για πανό και υβριστικά συνθήματα στα Λιόσια",
     "url": "https://www.trifillakia.gr/mpasket/article/25359/kataggelia-stin-euroleague-kata-toy-olympiakoy-gia-pano-kai-yvristika"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-chess.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25358,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-chess.jpg?itok=4Ecbb5Qu",
-    "title": "Νίκη με 5-1 επί του ΑΣΟ Αιγιαλείας για τους μικρούς σκακιστές του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25358/niki-me-5-1-epi-toy-aso-aigialeias-gia-toys-mikroys-skakistes-toy"
    }
   ],
   "rss_floor": 25103,
@@ -15913,6 +15913,12 @@
     "vb": "6307817066768652694"
    },
    "tries": 1
+  },
+  "news:25405": {
+   "at": 1795958561.69978,
+   "claim": "46266913159",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
