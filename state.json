@@ -1230,6 +1230,54 @@
    "since": 1793554517.915577,
    "team": "basketball"
   },
+  "tb:6DfgAuDc": {
+   "ev": {
+    "away": "Πανιώνιος",
+    "away_id": "tbELRd3O",
+    "away_score": 2,
+    "comp": "Βόλεϊ Λιγκ Γυναίκες",
+    "comp_full": "ΕΛΛΑΔΑ: Βόλεϊ Λιγκ Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/EZDtu9kD-0MW90Vjr.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "QN7ZELZa",
+    "home_score": 3,
+    "id": "6DfgAuDc",
+    "info": "",
+    "periods": [
+     [
+      19,
+      25
+     ],
+     [
+      25,
+      17
+     ],
+     [
+      25,
+      17
+     ],
+     [
+      18,
+      25
+     ],
+     [
+      15,
+      13
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "jTxgo5Qi",
+    "start": 1795950000,
+    "status": "3",
+    "tour_id": "29oD32v5",
+    "tour_path": "/volleyball/greece/volley-league-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 8",
+   "round": "8η Αγωνιστική",
+   "since": 1795959635.8157074,
+   "team": "volley_w"
+  },
   "tb:6DlQ2Ied": {
    "ev": {
     "away": "Παναθλητικός",
