@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92099.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25399,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92099.jpg?itok=mOVt99Gq",
+    "title": "Παναθηναϊκός: Ο ειδικός ρόλος του Τερζή και η παρουσία του στην αποστολή",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25399/panathinaikos-o-eidikos-rolos-toy-terzi-kai-i-paroysia-toy-stin-apostoli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos_12.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25398,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gionis-feeder-ii.jpg?itok=mP05n29X",
     "title": "Στην τρίτη θέση του WTT Feeder ΙΙ στο Ντίσελντορφ ο Γκιώνης",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25355/stin-triti-thesi-toy-wtt-feeder-ii-sto-ntiselntorf-o-gkionis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_8.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25354,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_8.jpg?itok=ZWS_2-VH",
-    "title": "ELABET: Βενέτσια – Μπολόνια με δυνατό… Ροσομπλού Bet Builder για το 5×5",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25354/elabet-venetsia-mpolonia-me-dynato-rosomploy-bet-builder-gia"
    }
   ],
   "rss_floor": 25103,
@@ -15871,6 +15871,12 @@
     "vb": "6307788119430662859"
    },
    "tries": 1
+  },
+  "news:25400": {
+   "at": 1795951660.5567873,
+   "claim": "46257143957",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
