@@ -374,7 +374,7 @@
    "25293": 1795607719.914257,
    "25346": 1795770630.9841566,
    "25403": 1795961731.3246772,
-   "25418": 1795973437.1701965
+   "25418": 1795973721.6625772
   }
  },
  "pending": {
@@ -16191,7 +16191,8 @@
    "tries": 3
   },
   "news:25419": {
-   "at": 1795973555.9186401,
+   "at": 1795973823.5403128,
+   "claim": "46290424462",
    "nets": {
     "fb": "349363601832677_1773509244775840",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'ADf6UK4vBSA-6OInyAIl6Fi'}",
