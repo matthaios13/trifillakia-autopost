@@ -17152,6 +17152,17 @@
  "shows": {
   "items": [
    {
+    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/Q43E0_a7p9c\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Mε απουσίες στο Περιστέρι, ενίσχυση ζητά η ομάδα του Νίστρουπ -Ανεβαίνει ο 7στερος!</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=Q43E0_a7p9c\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
+    "category": "PODCAST",
+    "format": "fa-play-circle-o",
+    "guid": "yt-show:Q43E0_a7p9c",
+    "image": "https://i.ytimg.com/vi/Q43E0_a7p9c/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=Q43E0_a7p9c",
+    "source": "YouTube",
+    "title": "PITCH TALK | Mε απουσίες στο Περιστέρι, ενίσχυση ζητά η ομάδα του Νίστρουπ -Ανεβαίνει ο 7στερος!",
+    "ts": 1795943705.0
+   },
+   {
     "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/Umqf6RnWZ8c\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Έχασε δικό του ματς στη Δανία &amp; φώναξε για ΜΕΤΑΓΡΑΦΕΣ – Ανοικτές Γραμμές</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=Umqf6RnWZ8c\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
     "category": "PODCAST",
     "format": "fa-play-circle-o",
@@ -17305,17 +17316,6 @@
     "source": "YouTube",
     "title": "PAO INSIDE | Ο ΠΑΝΑΘΗΝΑΪΚΟΣ «τελειώνει» την ΑΕΚ και πιάνει ΚΟΡΥΦΗ - Καμπανάκι από ΕΦΕΣ!",
     "ts": 1793556114.0
-   },
-   {
-    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/Yq_uHCdimgU\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Το ντέρμπι κορυφής κόντρα στην ΑΕΚ και ο... μπερδεμένος &quot;επτάστερος&quot;</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=Yq_uHCdimgU\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
-    "category": "PODCAST",
-    "format": "fa-play-circle-o",
-    "guid": "yt-show:Yq_uHCdimgU",
-    "image": "https://i.ytimg.com/vi/Yq_uHCdimgU/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=Yq_uHCdimgU",
-    "source": "YouTube",
-    "title": "PITCH TALK | Το ντέρμπι κορυφής κόντρα στην ΑΕΚ και ο... μπερδεμένος \"επτάστερος\"",
-    "ts": 1793534798.0
    }
   ]
  },
