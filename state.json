@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-vathmologia-super-league-12i.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25428,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-vathmologia-super-league-12i.jpg?itok=0uu-M3NP",
+    "title": "Βαθμολογία: Στο +4 ο Παναθηναϊκός, μείωσε στους πέντε από τον Ολυμπιακό η ΑΕΚ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25428/vathmologia-sto-4-o-panathinaikos-meiose-stoys-pente-apo-ton-olympiako-i"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-71999.jpg",
     "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
     "nid": 25427,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91989.jpg?itok=PmFFZQPT",
     "title": "Η αποστολή του Παναθηναϊκού για το ματς με τον Ατρόμητο",
     "url": "https://www.trifillakia.gr/podosfairo/article/25382/i-apostoli-toy-panathinaikoy-gia-to-mats-me-ton-atromito"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-91975.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25381,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91975.jpg?itok=JRvgPtrr",
-    "title": "Θέλει τον Φαν Μπρεντερόντε ο Παναθηναϊκός",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25381/thelei-ton-fan-mprenteronte-o-panathinaikos"
    }
   ],
   "rss_floor": 25103,
@@ -16269,6 +16269,12 @@
     "vb": "6307940794830078639"
    },
    "tries": 1
+  },
+  "news:25429": {
+   "at": 1795988060.3421757,
+   "claim": "46312511062",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
