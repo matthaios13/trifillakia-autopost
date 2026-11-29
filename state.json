@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92051.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25395,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92051.jpg?itok=qlk0l2JJ",
+    "title": "Πόσα χρόνια έχει να οριστεί Έλληνας διαιτητής στο ντέρμπι Ολυμπιακός – Παναθηναϊκός;",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25395/posa-hronia-ehei-na-oristei-ellinas-diaititis-sto-ntermpi-olympiakos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92049.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25394,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-psg_fc-ed907a.jpg?itok=VD9fSGLS",
     "title": "ELABET: Μπρεστ – Παρί FC με «Ενισχύσεις» απόδρασης",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25352/elabet-mprest-pari-fc-me-enishyseis-apodrasis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-werderfc-12f469.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25351,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-werderfc-12f469.jpg?itok=w0_8N6sk",
-    "title": "ELABET: Bet Builder με το βλέμμα στην τετράδα η Βέρντερ κόντρα στην Γκλάντμπαχ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25351/elabet-bet-builder-me-to-vlemma-stin-tetrada-i-vernter-kontra"
    }
   ],
   "rss_floor": 25103,
@@ -15841,6 +15841,12 @@
     "vb": "6307755514034781700"
    },
    "tries": 1
+  },
+  "news:25396": {
+   "at": 1795943885.8929548,
+   "claim": "46246482421",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
