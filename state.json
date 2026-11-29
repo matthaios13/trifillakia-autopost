@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92049.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25394,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92049.jpg?itok=iq7v8ByJ",
+    "title": "O Φωτιάς στο ντέρμπι Ολυμπιακός – Παναθηναϊκός του Superbet Κυπέλλου Ελλάδας",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25394/o-fotias-sto-ntermpi-olympiakos-panathinaikos-toy-superbet-kypelloy-elladas"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-11-29-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25392,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-werderfc-12f469.jpg?itok=w0_8N6sk",
     "title": "ELABET: Bet Builder με το βλέμμα στην τετράδα η Βέρντερ κόντρα στην Γκλάντμπαχ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25351/elabet-bet-builder-me-to-vlemma-stin-tetrada-i-vernter-kontra"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/128066234_4740583852650688_9027725961396300204_n.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25349,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/128066234_4740583852650688_9027725961396300204_n.jpg?itok=ymXSIDER",
-    "title": "Θυμόμαστε την τραγωδία με τους οπαδούς του Παναθηναϊκού το 1966",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25349/thymomaste-tin-tragodia-me-toys-opadoys-toy-panathinaikoy-to-1966"
    }
   ],
   "rss_floor": 25103,
@@ -15831,6 +15831,12 @@
     "vb": "6307755407674056401"
    },
    "tries": 1
+  },
+  "news:25395": {
+   "at": 1795943860.6688974,
+   "claim": "46246482421",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
