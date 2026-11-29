@@ -5,6 +5,7 @@
 και μετατρέπουμε τα emoji: η βάση του trifillakia (utf8, όχι utf8mb4) αρνείται χαρακτήρες 4 byte.
 """
 import html
+import json
 import os
 import re
 import time
@@ -15,6 +16,9 @@ from .cards import ROOT
 from .flashscore import UA
 
 FEED = os.path.join(ROOT, "docs", "elabet-feed.xml")
+# Πότε είδαμε πρώτη φορά κάθε guid: ένα άρθρο με παλιά ημερομηνία (π.χ. ανέβηκε στις 16:36 με ώρα 11:30, 29/11)
+# παίρνει 6 ώρες από τότε που μπήκε στη ροή, όχι από την ημερομηνία του, για να προλάβει το Feeds.
+SEEN = os.path.join(ROOT, "docs", "elabet-seen.json")
 # Άρθρα που έσβησε ο χρήστης στο trifillakia: βγαίνουν από τη ροή, αλλιώς το Feeds τα ξαναφέρνει (20/11).
 BLOCKED = {"elabet-47b964e828b0d7aed2e2e2353d620394"}  # Γιώτης Τσαλουχίδης στο Fox Prime (25134)
 SITE_FEED = "https://www.trifillakia.gr/taxonomy/term/302/feed"
@@ -75,11 +79,20 @@ def update(log=print):
     except requests.RequestException:
         pass
     now = time.time()
+    try:
+        with open(SEEN, encoding="utf-8") as fh:
+            seen = json.load(fh)
+    except (OSError, ValueError):
+        seen = {}
+    for it in items:
+        seen.setdefault(guid(it), int(now))
+    live = {guid(i) for i in items}
+    seen = {g: t for g, t in seen.items() if g in live or now - t < 30 * 86400}
 
     def keep(it):
         if guid(it) in BLOCKED:
             return False
-        if on_site is not None and now - pub(it) > 6 * 3600:
+        if on_site is not None and now - max(pub(it), seen.get(guid(it), 0)) > 6 * 3600:
             t = re.search(r"<title>(.*?)</title>", it, re.S)
             return bool(t) and plain(_bmp(t.group(1), plain=True)) in on_site
         return True
@@ -92,6 +105,9 @@ def update(log=print):
         + "".join(_clean_item(i) for i in items[:30])
         + "</channel></rss>\n"
     )
+    os.makedirs(os.path.dirname(SEEN), exist_ok=True)
+    with open(SEEN, "w", encoding="utf-8") as fh:
+        json.dump(seen, fh, sort_keys=True)
     try:
         with open(FEED, encoding="utf-8") as fh:
             if fh.read() == xml:
