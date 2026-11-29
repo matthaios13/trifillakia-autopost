@@ -32,6 +32,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92090.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25400,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92090.jpg?itok=PV0CKC2f",
+    "title": "Νίστρουπ: «Περιμένω ένα κλειστό και δύσκολο παιχνίδι – Μέρος του ποδοσφαίρου οι τραυματισμοί»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25400/nistroyp-perimeno-ena-kleisto-kai-dyskolo-paihnidi-meros-toy-podosfairoy-oi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92099.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25399,
@@ -342,14 +350,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91777.jpg?itok=BVx4ZbnD",
     "title": "Νόρντζελαντ-Παναθηναϊκός 3-2: Οι αντιδράσεις του Δανέζικου Τύπου στην επιστροφή του Νίστρουπ στη χώρα του",
     "url": "https://www.trifillakia.gr/podosfairo/article/25356/norntzelant-panathinaikos-3-2-oi-antidraseis-toy-danezikoy-typoy-stin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gionis-feeder-ii.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25355,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gionis-feeder-ii.jpg?itok=mP05n29X",
-    "title": "Στην τρίτη θέση του WTT Feeder ΙΙ στο Ντίσελντορφ ο Γκιώνης",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25355/stin-triti-thesi-toy-wtt-feeder-ii-sto-ntiselntorf-o-gkionis"
    }
   ],
   "rss_floor": 25103,
@@ -15881,6 +15881,12 @@
     "vb": "6307788246637054039"
    },
    "tries": 1
+  },
+  "news:25401": {
+   "at": 1795951690.543912,
+   "claim": "46257143957",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
