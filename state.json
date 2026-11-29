@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/isak-bjerkebo-sirius-panathinaikos.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25424,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/isak-bjerkebo-sirius-panathinaikos.jpg?itok=f7I9Eokc",
+    "title": "Μπιέρκεμπο: Πρωταθλητής Σουηδίας και «ναι» στον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25424/mpierkempo-protathlitis-soyidias-kai-nai-ston-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao4goals.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25423,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/kolokythas-me-foynta-meta-apo-aek-600x319-1.jpg?itok=fzO4PiKM",
     "title": "Θυμόμαστε τον Γιώργο Φούντα, τον ηθοποιό με το πράσινο πάθος",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25379/thymomaste-ton-giorgo-foynta-ton-ithopoio-me-to-prasino-pathos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-91939.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25378,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91939.jpg?itok=CBEztkfp",
-    "title": "Παναθηναϊκός: Τι ζήτησαν οι φίλαθλοι από τους παίκτες μετά το ματς στη Δανία",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25378/panathinaikos-ti-zitisan-oi-filathloi-apo-toys-paiktes-meta-to-mats-sti"
    }
   ],
   "rss_floor": 25103,
@@ -16239,6 +16239,12 @@
     "vb": "6307906190858279599"
    },
    "tries": 1
+  },
+  "news:25426": {
+   "at": 1795979810.9802237,
+   "claim": "46299843405",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
