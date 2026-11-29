@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25398,
+  "last": 25401,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15862,6 +15862,12 @@
    },
    "tries": 1
   },
+  "news:25399": {
+   "at": 1795951624.363115,
+   "claim": "46257143957",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18151,6 +18157,7 @@
     "feature": true,
     "guid": "bala24.gr:92099",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92099.jpg",
+    "imported": 1795951526.6971436,
     "link": "https://bala24.gr/panathinaikos-o-eidikos-rolos-tou-terzi-kai-i-parousia-tou-stin-apostoli/",
     "source": "bala24.gr",
     "subtitle": "Ο Σωτήρης Τερζής συμπεριλήφθηκε στην αποστολή του Παναθηναϊκού για την αποψινή αναμέτρηση στο Περιστέρι, με την παρουσία του να αποκτά ακόμη μεγαλύτερη σημασία ενόψει του αγώνα Κυπέλλου με τον Ολυμπιακό.",
@@ -18169,6 +18176,7 @@
     "feature": true,
     "guid": "bala24.gr:92090",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92090.jpg",
+    "imported": 1795951526.6971436,
     "link": "https://bala24.gr/nistroup-perimeno-ena-kleisto-kai-dyskolo-paichnidi-meros-tou-podosfairou-oi-travmatismoi/",
     "source": "bala24.gr",
     "subtitle": "Ο Δανός προπονητής του Παναθηναϊκού υποστήριξε ότι η ήττα από τη Νόρτζελαντ δεν επηρεάζει την ψυχολογία της ομάδας, ενόψει της σημερινής αναμέτρησης με τον Ατρόμητο στο Περιστέρι.",
@@ -18187,6 +18195,7 @@
     "feature": false,
     "guid": "bala24.gr:92079",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92079.jpg",
+    "imported": 1795951526.6971436,
     "link": "https://bala24.gr/telos-epochis-gia-ton-korona-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Η ΠΑΕ Παναθηναϊκός ανακοίνωσε την ολοκλήρωση της συνεργασίας της με τον Μιγκέλ Άνχελ Κορόνα, με τις δύο πλευρές να ακολουθούν πλέον χωριστούς δρόμους.",
