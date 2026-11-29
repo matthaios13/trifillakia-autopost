@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25406,
+  "last": 25412,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16056,6 +16056,12 @@
    },
    "tries": 1
   },
+  "news:25407": {
+   "at": 1795965443.086726,
+   "claim": "46277360505",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18345,6 +18351,7 @@
     "feature": true,
     "guid": "totalbasket.gr:71942",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/7stars_2-1-1.jpg",
+    "imported": 1795965327.3295958,
     "link": "https://totalbasket.gr/panathinaikos-den-epitrepoume-allo-ti-stochopoiisi-tis-dikaiosynis-i-apantisi-ston-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Οι πράσινοι υποστηρίζουν ότι οι ερυθρόλευκοι μηνύουν εδώ και χρόνια τον Δημήτρη Γιαννακόπουλο και την ομάδα, ξεκαθαρίζοντας ότι δεν θα ανεχθούν άλλο τη στάση τους.",
@@ -18363,6 +18370,7 @@
     "feature": false,
     "guid": "bala24.gr:92174",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92174.jpg",
+    "imported": 1795965327.3295958,
     "link": "https://bala24.gr/atromitos-i-endekada-apenanti-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Δείτε την ενδεκάδα του Ατρόμητου για το παιχνίδι απέναντι στον Παναθηναϊκό στο Περιστέρι (29/11, 17:00) για την 12η αγωνιστική της Stoiximan Super League.",
@@ -18382,6 +18390,7 @@
     "feature": true,
     "guid": "totalbasket.gr:71931",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418.jpg",
+    "imported": 1795965327.3295958,
     "link": "https://totalbasket.gr/petridis-provlima-i-apousia-mitoglou-gia-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Μήτογλου θα μείνει εκτός για δύο εβδομάδες, με στόχο τα δύο συνεχόμενα ντέρμπι με ΠΑΟΚ και Ολυμπιακό.",
@@ -18402,6 +18411,7 @@
     "feature": true,
     "guid": "bala24.gr:92150",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92150.jpg",
+    "imported": 1795965327.3295958,
     "link": "https://bala24.gr/panathinaikos-me-ola-ta-opla-tou-sto-peristeri-i-endekada-tou-nistroup/",
     "source": "bala24.gr",
     "subtitle": "Η ενδεκάδα του Παναθηναϊκού για την εκτός έδρας αναμέτρηση με τον Ατρόμητο στο Περιστέρι. Οι επιλογές του Τζέικομπ Νίστρουπ.",
@@ -18421,6 +18431,7 @@
     "feature": false,
     "guid": "bala24.gr:92145",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92145.jpg",
+    "imported": 1795965327.3295958,
     "link": "https://bala24.gr/atromitos-panathinaikos-kalos-o-agonistikos-choros-sto-peristeri-anoichti-i-anavoli-logo-ischyron-anemon/",
     "source": "bala24.gr",
     "subtitle": "Η κατάσταση του αγωνιστικού χώρου δεν προκαλεί ανησυχία, ωστόσο οι ιδιαίτερα ισχυροί άνεμοι και η πρόβλεψη για περαιτέρω επιδείνωση δημιουργούν ερωτηματικά σχετικά με την ασφαλή διεξαγωγή της αναμέτρησης.",
