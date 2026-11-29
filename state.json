@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25412,
+  "last": 25414,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16106,6 +16106,12 @@
    },
    "tries": 1
   },
+  "news:25414": {
+   "at": 1795969024.1129553,
+   "claim": "46282957033",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18404,6 +18410,7 @@
     "category": "Φούτσαλ Ανδρών",
     "guid": "pao1908.com:54871",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/29/7cf8ebf7-d303-46e6-96d0-ae547bbdefc2.jpg",
+    "imported": 1795968928.0156136,
     "link": "https://www.pao1908.com/nea/diplo-ston-korydallo-gia-to-futsal-andron/",
     "source": "pao1908.com",
     "subtitle": "Με γκολ των Λίτση, Κολέντζου και Νέρες το τμήμα futsal ανδρών πέτυχε τη δεύτερη νίκη του στο πρωτάθλημα, μετά το διπλό επί του Μινώταυρου.",
@@ -18423,6 +18430,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:54869",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/29/5470876-scaled.jpg",
+    "imported": 1795968928.0156136,
     "link": "https://www.pao1908.com/nea/etrexe-me-100-sto-ntempouto-kovalefski/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα μπάσκετ γυναικών επέστρεψε στις επιτυχίες στο πρωτάθλημα, με την Κέιβ να σκοράρει 26 πόντους και τον Κοβαλέφσκι να ζητά καλύτερη άμυνα.",
