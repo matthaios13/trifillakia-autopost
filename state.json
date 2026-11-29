@@ -33,6 +33,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_20-apodosh_1200x1200_-5e16d3.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25407,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_20-apodosh_1200x1200_-5e16d3.jpg?itok=7_BFQ0ON",
+    "title": "ELABET με ΑΠΙΣΤΕΥΤΗ Απόδοση στο σημερινό Ντέρμπι ΑΕΚ – ΠΑΟΚ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25407/elabet-me-apisteyti-apodosi-sto-simerino-ntermpi-aek-paok"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5470566-1.jpg",
     "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
     "nid": 25406,
@@ -343,14 +351,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91821.jpg?itok=NhqW_Maf",
     "title": "Παναθηναϊκός: Απαγόρευση οργανωμένης μετακίνησης για το ματς με τον Ατρόμητο",
     "url": "https://www.trifillakia.gr/podosfairo/article/25365/panathinaikos-apagoreysi-organomenis-metakinisis-gia-to-mats-me-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/vlacho_2.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25363,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/vlacho_2.jpg?itok=CGmZWSOz",
-    "title": "Βλαχοδήμος: Η Σεβίλλη τον χάνει το καλοκαίρι και ο Παναθηναϊκός ετοιμάζεται να επανέλθει!",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25363/vlahodimos-i-sevilli-ton-hanei-to-kalokairi-kai-o-panathinaikos-etoimazetai"
    }
   ],
   "rss_floor": 25103,
@@ -16065,6 +16065,12 @@
     "vb": "6307846123270986224"
    },
    "tries": 1
+  },
+  "news:25408": {
+   "at": 1795965489.769811,
+   "claim": "46277360505",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
