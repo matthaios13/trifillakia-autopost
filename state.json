@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25392,
+  "last": 25396,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -15822,6 +15822,12 @@
    },
    "tries": 1
   },
+  "news:25394": {
+   "at": 1795943828.3033671,
+   "claim": "46246482421",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -17284,9 +17290,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:68853",
-   "totalbasket.gr:68862",
-   "bala24.gr:86008",
    "bala24.gr:86014",
    "pao1908.com:53958",
    "pao1908.com:53963",
@@ -17683,7 +17686,10 @@
    "pao1908.com:17275",
    "pao1908.com:54838",
    "panathinaikanea.gr:san-simera-2026-11-29",
-   "totalbasket.gr:71873"
+   "totalbasket.gr:71873",
+   "bala24.gr:92053",
+   "bala24.gr:92049",
+   "bala24.gr:92051"
   ],
   "done_titles": [
    "Εύκολο 3-0 επί του ΠΑΟΚ για το βόλεϊ γυναικών του Παναθηναϊκού",
@@ -18095,6 +18101,7 @@
     "feature": false,
     "guid": "bala24.gr:92053",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92053.jpg",
+    "imported": 1795943728.9319127,
     "link": "https://bala24.gr/kakokairia-stin-attiki-ti-ischyei-gia-ta-aek-paok-kai-atromitos-panathinaikos/",
     "source": "bala24.gr",
     "subtitle": "Η έντονη κακοκαιρία που πλήττει την Αττική δημιουργεί αβεβαιότητα σχετικά με τη διεξαγωγή των αναμετρήσεων ΑΕΚ – ΠΑΟΚ και Ατρόμητος – Παναθηναϊκός για τη 12η αγωνιστική της Stoiximan Super League.",
@@ -18112,6 +18119,7 @@
     "feature": true,
     "guid": "bala24.gr:92049",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92049.jpg",
+    "imported": 1795943728.9319127,
     "link": "https://bala24.gr/o-fotias-sto-nterbi-olybiakos-panathinaikos-tou-superbet-kypellou-elladas/",
     "source": "bala24.gr",
     "subtitle": "Όπως ήταν αναμενόμενο Έλληνα διαιτητή όρισε η ΚΕΔ για το «αιώνιο ντέρμπι» της πέμπτης αγωνιστικής της League Phase του Superbet Κυπέλλου Ελλάδας.",
@@ -18132,6 +18140,7 @@
     "feature": false,
     "guid": "bala24.gr:92051",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92051.jpg",
+    "imported": 1795943728.9319127,
     "link": "https://bala24.gr/posa-chronia-echei-na-oristei-ellinas-diaititis-sto-nterbi-olybiakos-panathinaikos/",
     "source": "bala24.gr",
     "subtitle": "Με αφορμή τον ορισμό του Βασίλη Φωτιά στο ντέρμπι Ολυμπιακός – Παναθηναϊκός, το ενδιαφέρον στρέφεται στην τελευταία φορά που Έλληνας διαιτητής είχε διευθύνει αναμέτρηση ανάμεσα στους δύο «αιώνιους».",
@@ -18150,6 +18159,7 @@
     "feature": true,
     "guid": "totalbasket.gr:71873",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathi-20261129-0852.jpg",
+    "imported": 1795943728.9319127,
     "link": "https://totalbasket.gr/ntatome-gia-obrantovits-megalosa-vlepontas-ton-ston-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ντατόμε αποκάλυψε ότι κάλεσε τον Ομπράντοβιτς στη Ρώμη για σεμινάριο προπονητικής της ιταλικής ομοσπονδίας.",
