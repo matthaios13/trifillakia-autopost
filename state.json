@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25419,
+  "last": 25423,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -374,7 +374,7 @@
    "25293": 1795607719.914257,
    "25346": 1795770630.9841566,
    "25403": 1795961731.3246772,
-   "25418": 1795975521.72955
+   "25418": 1795976128.056401
   }
  },
  "pending": {
@@ -16200,6 +16200,12 @@
    },
    "tries": 3
   },
+  "news:25422": {
+   "at": 1795976225.9087968,
+   "claim": "46294167809",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18515,6 +18521,7 @@
     "feature": false,
     "guid": "bala24.gr:92228",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92228.jpg",
+    "imported": 1795976128.056401,
     "link": "https://bala24.gr/kerkez-to-deftero-gkol-allaxe-to-paichnidi/",
     "source": "bala24.gr",
     "subtitle": "Στη διαφορετική εικόνα του Ατρομήτου στα δύο ημίχρονα στάθηκε ο Ντούσαν Κέρκεζ, μετά την ήττα με 4-0 από τον Παναθηναϊκό στο Περιστέρι.",
@@ -18534,6 +18541,7 @@
     "feature": false,
     "guid": "totalbasket.gr:71959",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-olympiakos-kata-giannakopoyloy-den-eimaste-idioi-20261129-1719.jpg",
+    "imported": 1795976128.056401,
     "link": "https://totalbasket.gr/olybiakos-kata-giannakopoulou-den-eimaste-idioi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ολυμπιακός μετρά 124 μήνες απαγόρευσης εισόδου στα γήπεδα για τον ιδιοκτήτη του Παναθηναϊκού από το 2013.",
@@ -18553,6 +18561,7 @@
     "feature": true,
     "guid": "bala24.gr:92221",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92221.jpg",
+    "imported": 1795976128.056401,
     "link": "https://bala24.gr/nistroup-den-katarrefsame-sti-dania-sygcharitiria-stous-paiktes-mou/",
     "source": "bala24.gr",
     "subtitle": "Ο Τζέικομπ Νίστρουπ εξέφρασε την ικανοποίησή του για την εμφάνιση του Παναθηναϊκού απέναντι στον Ατρόμητο, ενώ αναφέρθηκε και στην ήττα από τη Νόρτζελαντ.",
