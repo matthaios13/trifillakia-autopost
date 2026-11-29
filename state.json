@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25423,
+  "last": 25426,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16230,6 +16230,12 @@
    },
    "tries": 3
   },
+  "news:25424": {
+   "at": 1795979777.6529815,
+   "claim": "46299843405",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18555,6 +18561,7 @@
     "feature": true,
     "guid": "bala24.gr:92252",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92252.jpg",
+    "imported": 1795979736.0494463,
     "link": "https://bala24.gr/bierkebo-protathlitis-souidias-kai-thetikos-sto-endechomeno-metagrafis-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Ίσακ Μπιέρκεμπο κατέκτησε το πρωτάθλημα Σουηδίας με τη Σίριους και μίλησε με ιδιαίτερα θετικά λόγια για τον Παναθηναϊκό, επιβεβαιώνοντας ουσιαστικά το ενδιαφέρον των «πράσινων».",
