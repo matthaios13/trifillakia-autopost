@@ -17184,6 +17184,12 @@
     "seed": "ok"
    }
   },
+  "tb:pvKsRxsT": {
+   "at": 1795979341.6827586,
+   "claim": "46297921616",
+   "nets": {},
+   "tries": 0
+  },
   "tb:pvv7YnDa": {
    "at": 1791985793.189812,
    "nets": {
@@ -17734,7 +17740,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:86191",
    "bala24.gr:86194",
    "pao1908.com:40554",
    "pao1908.com:54005",
@@ -18133,7 +18138,8 @@
    "pao1908.com:54871",
    "bala24.gr:92221",
    "totalbasket.gr:71959",
-   "bala24.gr:92228"
+   "bala24.gr:92228",
+   "bala24.gr:92252"
   ],
   "done_titles": [
    "Bondi Shamrocks, η γυναικεία ομάδα AFL από το Σίδνεϊ",
