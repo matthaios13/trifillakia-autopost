@@ -58,6 +58,14 @@
     "url": "https://www.trifillakia.gr/podosfairo/article/25419/prasino-parti-kai-stis-exedres-toy-peristerioy-video"
    },
    {
+    "image": "",
+    "label": "BLOG",
+    "nid": 25418,
+    "thumb": "",
+    "title": "Παναθηναϊκό διάταγμα τίτλου στο Περιστέρι με 4άρα!",
+    "url": "https://www.trifillakia.gr/blogs/mat/25418/panathinaiko-diatagma-titloy-sto-peristeri-me-4ara"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/nistroup-atromitos-panathinaikos-dilwseis.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25417,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-91939.jpg?itok=CBEztkfp",
     "title": "Παναθηναϊκός: Τι ζήτησαν οι φίλαθλοι από τους παίκτες μετά το ματς στη Δανία",
     "url": "https://www.trifillakia.gr/podosfairo/article/25378/panathinaikos-ti-zitisan-oi-filathloi-apo-toys-paiktes-meta-to-mats-sti"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1200x1200-2-978d19_0.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25376,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1200x1200-2-978d19_0.jpg?itok=AunVxGmn",
-    "title": "ELABET: Η Super League επιστρέφει με “Ενισχύσεις” σε Βόλο, Θεσσαλονίκη και Λεωφόρο!",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25376/elabet-i-super-league-epistrefei-me-enishyseis-se-volo"
    }
   ],
   "rss_floor": 25103,
@@ -16221,7 +16221,8 @@
    "tries": 1
   },
   "news:25423": {
-   "at": 1795976539.9579847,
+   "at": 1795977120.9380336,
+   "claim": "46295614594",
    "nets": {
     "fb": "349363601832677_1773546008105497",
     "ig": "17996784234064922",
