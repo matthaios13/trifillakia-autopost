@@ -17864,8 +17864,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:86329",
-   "pao1908.com:54019",
    "totalbasket.gr:69053",
    "pao1908.com:54023",
    "pao1908.com:54027",
@@ -18263,7 +18261,9 @@
    "panathinaikanea.gr:san-simera-2026-11-30",
    "bala24.gr:92304",
    "bala24.gr:92340",
-   "totalbasket.gr:72107"
+   "totalbasket.gr:72107",
+   "bala24.gr:92312",
+   "bala24.gr:92164"
   ],
   "done_titles": [
    "Ανατροπή του Παναθηναϊκού στο kw5 και κούπα για τους «πράσινους",
@@ -18696,6 +18696,7 @@
     "feature": false,
     "guid": "bala24.gr:92340",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92340.jpg",
+    "imported": 1796034028.8188925,
     "link": "https://bala24.gr/zone-14-scout-favori-gia-tin-kataktisi-tou-titlou-o-panathinaikos-pic/",
     "source": "bala24.gr",
     "subtitle": "Με την ολοκλήρωση της 13ης αγωνιστικής του πρωταθλήματος το «τριφύλλι» συγκεντρώνει το 74% του συνόλου και εμφανίζεται αδιαφιλονίκητο φαβορί για την κατάκτηση του τίτλου.",
