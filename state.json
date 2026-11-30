@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25465,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg?itok=uh3xXupK",
+    "title": "Παναθηναϊκός: Πίσω στη δουλειά για τη Μπεσίκτας, «παρών» ο Σλούκας",
+    "url": "https://www.trifillakia.gr/mpasket/article/25465/panathinaikos-piso-sti-doyleia-gia-ti-mpesiktas-paron-o-sloykas"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/sloukas-panathinaikos-proetoimasia-besiktas.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25464,
@@ -344,14 +352,6 @@
     "thumb": "",
     "title": "Παναθηναϊκό διάταγμα τίτλου στο Περιστέρι με 4άρα!",
     "url": "https://www.trifillakia.gr/blogs/mat/25418/panathinaiko-diatagma-titloy-sto-peristeri-me-4ara"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/nistroup-atromitos-panathinaikos-dilwseis.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25417,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/nistroup-atromitos-panathinaikos-dilwseis.jpg?itok=4gOAxTGl",
-    "title": "Νίστρουπ μετά το 0-4: «Δεν καταρρεύσαμε στη Δανία»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25417/nistroyp-meta-to-0-4-den-katarreysame-sti-dania"
    }
   ],
   "rss_floor": 25103,
@@ -16589,6 +16589,12 @@
     "vb": "6308300334609283822"
    },
    "tries": 1
+  },
+  "news:25466": {
+   "at": 1796073781.760103,
+   "claim": "46515662672",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
