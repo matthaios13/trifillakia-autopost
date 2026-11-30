@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-milanfc-9eb74b.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25452,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-milanfc-9eb74b.jpg?itok=XHhURH3o",
+    "title": "ELABET: Κάλιαρι – Μίλαν: Bet Builder με… ροσονέρο φόρα στα γκολ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25452/elabet-kaliari-milan-bet-builder-me-rosonero-fora-sta-gkol"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1200x1200-3-978d19.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25451,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5470566-1.jpg?itok=AGa34iY5",
     "title": "Ο Παναθηναϊκός νίκησε με 3-2 τον Πανιώνιο και έμεινε μόνος πρώτος",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25406/o-panathinaikos-nikise-me-3-2-ton-panionio-kai-emeine-monos-protos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/932530892_2633803083749380_5799719497742782899_n_0.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25405,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/932530892_2633803083749380_5799719497742782899_n_0.jpg?itok=QYs1lDa7",
-    "title": "Πρωταθλήτρια Παίδων – Κορασίδων η ομάδα σκάκι του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25405/protathlitria-paidon-korasidon-i-omada-skaki-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -16489,6 +16489,12 @@
     "vb": "6308210049271761677"
    },
    "tries": 1
+  },
+  "news:25454": {
+   "at": 1796052257.743082,
+   "claim": "46449145472",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
