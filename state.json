@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1200x1200-3-978d19.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25451,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1200x1200-3-978d19.jpg?itok=-k8FE6VL",
+    "title": "ELABET: Η ανανεωμένη Προσφορά* Γνωριμίας της Elabet κάνει την εμπειρία στο Στοίχημα ακόμα πιο ισχυρή!",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25451/elabet-i-ananeomeni-prosfora-gnorimias-tis-elabet-kanei-tin"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-leccefc-5c3177.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25450,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/932530892_2633803083749380_5799719497742782899_n_0.jpg?itok=QYs1lDa7",
     "title": "Πρωταθλήτρια Παίδων – Κορασίδων η ομάδα σκάκι του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25405/protathlitria-paidon-korasidon-i-omada-skaki-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/931654915_1843890280211967_8295738493588396938_n.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25404,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/931654915_1843890280211967_8295738493588396938_n.jpg?itok=d2SB-_JJ",
-    "title": "Στο τρίτο σκαλί του βάθρου οι Μιχελάκη και Κανιούρης στο Αεροβόλο Πιστόλι Mixed",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25404/sto-trito-skali-toy-vathroy-oi-mihelaki-kai-kanioyris-sto-aerovolo-pistoli"
    }
   ],
   "rss_floor": 25103,
@@ -16479,6 +16479,12 @@
     "vb": "6308209927519535954"
    },
    "tries": 1
+  },
+  "news:25452": {
+   "at": 1796052226.8710704,
+   "claim": "46449145472",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
