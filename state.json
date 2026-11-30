@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-forgoal-27-gkol-epithetikoi.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25435,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-forgoal-27-gkol-epithetikoi.jpg?itok=kvKJP-gW",
+    "title": "27 γκολ από τους τέσσερις φορ – Ήδη κοντά στο περσινό τους σύνολο",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25435/27-gkol-apo-toys-tesseris-idi-konta-sto-persino-toys-synolo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92304.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25434,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/3a9bde6a-bbb6-466b-b2da-c75a69bec99d.jpg?itok=xOEkH7DP",
     "title": "Επτά χρυσά μετάλλια για τον Παναθηναϊκό ΑμεΑ στην ξιφασκία με αμαξίδιο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25388/epta-hrysa-metallia-gia-ton-panathinaiko-amea-stin-xifaskia-me-amaxidio"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5470224-1.jpg",
-    "label": "ΠΟΛΟ",
-    "nid": 25387,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5470224-1.jpg?itok=nl8PlAZr",
-    "title": "Πόλο: Εύκολη νίκη του Παναθηναϊκού επί του Εθνικού με 18-2",
-    "url": "https://www.trifillakia.gr/polo/article/25387/polo-eykoli-niki-toy-panathinaikoy-epi-toy-ethnikoy-me-18-2"
    }
   ],
   "rss_floor": 25103,
@@ -16329,6 +16329,12 @@
     "vb": "6308132982088329199"
    },
    "tries": 1
+  },
+  "news:25436": {
+   "at": 1796033881.4649615,
+   "claim": "46398252577",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
