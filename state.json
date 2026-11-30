@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/1600x720_volleyball_0.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 25445,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/1600x720_volleyball_0.jpg?itok=XeQ_sDuT",
+    "title": "Θυμόμαστε τον Γιάννη Παπαδάτο",
+    "url": "https://www.trifillakia.gr/volei-andron/article/25445/thymomaste-ton-gianni-papadato"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/1_herren_24_25-scaled.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25444,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92099.jpg?itok=mOVt99Gq",
     "title": "Παναθηναϊκός: Ο ειδικός ρόλος του Τερζή και η παρουσία του στην αποστολή",
     "url": "https://www.trifillakia.gr/podosfairo/article/25399/panathinaikos-o-eidikos-rolos-toy-terzi-kai-i-paroysia-toy-stin-apostoli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos_12.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25398,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos_12.jpg?itok=a8dm5sOk",
-    "title": "Παναθηναϊκός: Βαρύ πρόστιμο από την UEFA για την αναμέτρηση με την Μπόρατς",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25398/panathinaikos-vary-prostimo-apo-tin-uefa-gia-tin-anametrisi-me-tin-mporats"
    }
   ],
   "rss_floor": 25103,
@@ -16419,6 +16419,12 @@
     "vb": "6308194715993885022"
    },
    "tries": 1
+  },
+  "news:25446": {
+   "at": 1796048600.1461208,
+   "claim": "46437832362",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
