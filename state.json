@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-3e63c221b4a5900b.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25442,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-3e63c221b4a5900b.jpg?itok=adDccv9a",
+    "title": "Ντέρμπι με τον Ολυμπιακό: Άνοιξε η προπώληση για τους «πράσινους»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25442/ntermpi-me-ton-olympiako-anoixe-i-propolisi-gia-toys-prasinoys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/paopingpong.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25441,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92051.jpg?itok=qlk0l2JJ",
     "title": "Πόσα χρόνια έχει να οριστεί Έλληνας διαιτητής στο ντέρμπι Ολυμπιακός – Παναθηναϊκός;",
     "url": "https://www.trifillakia.gr/podosfairo/article/25395/posa-hronia-ehei-na-oristei-ellinas-diaititis-sto-ntermpi-olympiakos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92049.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25394,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92049.jpg?itok=iq7v8ByJ",
-    "title": "O Φωτιάς στο ντέρμπι Ολυμπιακός – Παναθηναϊκός του Superbet Κυπέλλου Ελλάδας",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25394/o-fotias-sto-ntermpi-olympiakos-panathinaikos-toy-superbet-kypelloy-elladas"
    }
   ],
   "rss_floor": 25103,
