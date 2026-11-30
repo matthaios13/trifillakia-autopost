@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy-20261130-2020.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25466,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy-20261130-2020.jpg?itok=cHNj9JG9",
+    "title": "Στον Αθλητικό Δικαστή το «μέτωπο» Παναθηναϊκού – Ολυμπιακού",
+    "url": "https://www.trifillakia.gr/mpasket/article/25466/ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25465,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/paoperisterifans.jpg?itok=jLglx75L",
     "title": "Πράσινο πάρτι και στις εξέδρες του Περιστερίου (video)",
     "url": "https://www.trifillakia.gr/podosfairo/article/25419/prasino-parti-kai-stis-exedres-toy-peristerioy-video"
-   },
-   {
-    "image": "",
-    "label": "BLOG",
-    "nid": 25418,
-    "thumb": "",
-    "title": "Παναθηναϊκό διάταγμα τίτλου στο Περιστέρι με 4άρα!",
-    "url": "https://www.trifillakia.gr/blogs/mat/25418/panathinaiko-diatagma-titloy-sto-peristeri-me-4ara"
    }
   ],
   "rss_floor": 25103,
@@ -16599,6 +16599,12 @@
     "vb": "6308300488419115950"
    },
    "tries": 1
+  },
+  "news:25467": {
+   "at": 1796073818.4498413,
+   "claim": "46515662672",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
