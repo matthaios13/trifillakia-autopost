@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25433,
+  "last": 25434,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16310,6 +16310,12 @@
    },
    "tries": 1
   },
+  "news:25434": {
+   "at": 1796026624.9777339,
+   "claim": "46380104780",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18635,6 +18641,7 @@
     "feature": false,
     "guid": "bala24.gr:92304",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92304.jpg",
+    "imported": 1796026528.0772085,
     "link": "https://bala24.gr/football-meets-data-nea-dedomena-sti-machi-tou-titlou-paramenei-protos-o-panathinaikos-pic/",
     "source": "bala24.gr",
     "subtitle": "Δείτε τις πιθανότητες κατάκτησης του τίτλου της Stoiximan Super League μετά την ολοκλήρωση της 12ης αγωνιστικής της Stoiximan Super League.",
