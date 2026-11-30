@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/1_herren_24_25-scaled.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25444,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/1_herren_24_25-scaled.jpg?itok=YlxGHbjO",
+    "title": "Η ιστορία της TuS Kleefeld, του συλλόγου από το Ανόβερο",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25444/i-istoria-tis-tus-kleefeld-toy-syllogoy-apo-to-anovero"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pygmaxia_1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25443,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos_12.jpg?itok=a8dm5sOk",
     "title": "Παναθηναϊκός: Βαρύ πρόστιμο από την UEFA για την αναμέτρηση με την Μπόρατς",
     "url": "https://www.trifillakia.gr/podosfairo/article/25398/panathinaikos-vary-prostimo-apo-tin-uefa-gia-tin-anametrisi-me-tin-mporats"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathi-20261129-0852.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25396,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathi-20261129-0852.jpg?itok=f2Wk2-gT",
-    "title": "Ντατόμε για Ομπράντοβιτς: «Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25396/ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -16409,6 +16409,12 @@
     "vb": "6308194567807382056"
    },
    "tries": 1
+  },
+  "news:25445": {
+   "at": 1796048567.8309805,
+   "claim": "46437832362",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
