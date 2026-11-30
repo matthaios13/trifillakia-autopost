@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25464,
+  "last": 25467,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16580,6 +16580,12 @@
    },
    "tries": 1
   },
+  "news:25465": {
+   "at": 1796073740.2301977,
+   "claim": "46515662672",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18905,6 +18911,7 @@
     "feature": true,
     "guid": "totalbasket.gr:72239",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg",
+    "imported": 1796073627.391791,
     "link": "https://totalbasket.gr/panathinaikos-piso-sti-douleia-gia-ti-besiktas-paron-o-sloukas/",
     "source": "totalbasket.gr",
     "subtitle": "Μετά από τετραήμερο ρεπό οι «πράσινοι» επέστρεψαν στο παρκέ με τον αρχηγό τους διαθέσιμο, ενώ ο Ντίνος Μήτογλου μένει εκτός για περίπου 20 ημέρες.",
@@ -18925,6 +18932,7 @@
     "feature": true,
     "guid": "totalbasket.gr:72228",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy-20261130-2020.jpg",
+    "imported": 1796073627.391791,
     "link": "https://totalbasket.gr/ston-athlitiko-dikasti-to-metopo-panathinaikou-olybiakou/",
     "source": "totalbasket.gr",
     "subtitle": "Η υπόθεση αφορά τις αντιδράσεις μετά τις δικαστικές αποφάσεις για τα γεγονότα των περσινών τελικών.",
@@ -18945,6 +18953,7 @@
     "feature": false,
     "guid": "totalbasket.gr:72225",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418.jpg",
+    "imported": 1796073627.391791,
     "link": "https://totalbasket.gr/ektos-2-3-evdomades-o-mitoglou-chanei-to-nterbi-me-ton-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Ο τραυματισμός έγινε με την Εθνική και η πιθανή επιστροφή στοχεύει στο παιχνίδι με τον ΠΑΟΚ στις 27 Δεκεμβρίου.",
