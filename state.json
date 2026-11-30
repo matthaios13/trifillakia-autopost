@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/paopingpong.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25441,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/paopingpong.jpg?itok=zD9gQnPY",
+    "title": "Τα 61 επίσημα ομαδικά τρόπαια του Παναθηναϊκού στην επιτραπέζια αντισφαίριση",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25441/ta-61-episima-omadika-tropaia-toy-panathinaikoy-stin-epitrapezia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92312.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25439,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92049.jpg?itok=iq7v8ByJ",
     "title": "O Φωτιάς στο ντέρμπι Ολυμπιακός – Παναθηναϊκός του Superbet Κυπέλλου Ελλάδας",
     "url": "https://www.trifillakia.gr/podosfairo/article/25394/o-fotias-sto-ntermpi-olympiakos-panathinaikos-toy-superbet-kypelloy-elladas"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-11-29-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25392,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-11-29-retro.jpg?itok=YxmB5LM7",
-    "title": "Σαν σήμερα, 29 Νοεμβρίου: Παρτιζάν – Παναθηναϊκός 65-73 (2006)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25392/san-simera-29-noemvrioy-partizan-panathinaikos-65-73-2006"
    }
   ],
   "rss_floor": 25103,
@@ -16379,6 +16379,12 @@
     "vb": "6308164331721587402"
    },
    "tries": 1
+  },
+  "news:25442": {
+   "at": 1796041355.732279,
+   "claim": "46417657948",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
