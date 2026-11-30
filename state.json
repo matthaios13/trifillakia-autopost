@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gionis-panagiotis.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25459,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gionis-panagiotis.jpg?itok=UtKQPBR2",
+    "title": "Στο Νο 142 του κόσμου ανέβηκε ο Γκιώνης",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25459/sto-no-142-toy-kosmoy-anevike-o-gkionis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/euroleague-epektasi-24-omades-2027.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25457,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92150.jpg?itok=Eh6ByFIX",
     "title": "Παναθηναϊκός: Με όλα τα “όπλα” του στο Περιστέρι – Η ενδεκάδα του Νίστρουπ",
     "url": "https://www.trifillakia.gr/podosfairo/article/25411/panathinaikos-me-ola-ta-opla-toy-sto-peristeri-i-endekada-toy-nistroyp"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25410,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418.jpg?itok=3QPLBT2t",
-    "title": "Πετρίδης: «Πρόβλημα η απουσία Μήτογλου για τον Παναθηναϊκό»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25410/petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -16529,6 +16529,12 @@
     "vb": "6308254940269241566"
    },
    "tries": 1
+  },
+  "news:25460": {
+   "at": 1796062959.3781052,
+   "claim": "46483172955",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
