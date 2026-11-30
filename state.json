@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25439,
+  "last": 25442,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16370,6 +16370,12 @@
    },
    "tries": 1
   },
+  "news:25441": {
+   "at": 1796041319.988319,
+   "claim": "46417657948",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18694,6 +18700,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54882",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/30/paoPingPong.jpg",
+    "imported": 1796041228.0586903,
     "link": "https://www.pao1908.com/deltia-typoy/oi-titloi-tou-panathinaikou-sto-pingk-pongk/",
     "source": "pao1908.com",
     "subtitle": "Το τμήμα πινγκ πονγκ, με έτος ίδρυσης το 1939, καταγράφει σε ανδρικές, γυναικείες και μικρότερες κατηγορίες 61 επίσημους ομαδικούς τίτλους.",
@@ -18713,6 +18720,7 @@
     "feature": false,
     "guid": "totalbasket.gr:72143",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/el-news-3e63c221b4a5900b.jpg",
+    "imported": 1796041228.0586903,
     "link": "https://totalbasket.gr/nterbi-me-ton-olybiako-anoixe-i-propolisi-gia-tous-prasinous/",
     "source": "totalbasket.gr",
     "subtitle": "Ένα εισιτήριο ανά ΑΜΚΑ ή αριθμό ταυτότητας, με κωδικό πρόσβασης στην πλατφόρμα more.com",
