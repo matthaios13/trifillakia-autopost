@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25442,
+  "last": 25443,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16390,6 +16390,12 @@
    },
    "tries": 1
   },
+  "news:25443": {
+   "at": 1796044912.4988124,
+   "claim": "46427378216",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18714,6 +18720,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54885",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/30/pygmaxia.jpg",
+    "imported": 1796044829.3432245,
     "link": "https://www.pao1908.com/deltia-typoy/oi-titloi-tou-panathinaikou-stin-pygmaxia/",
     "source": "pao1908.com",
     "subtitle": "Από το 1926 έως σήμερα: 8 πρωτιές στην Ετήσια Γενική Βαθμολογία Σωματείων και τίτλοι σε όλες τις κατηγορίες ανδρών, γυναικών και παίδων.",
