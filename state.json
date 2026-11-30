@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25460,
+  "last": 25462,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16540,6 +16540,12 @@
    },
    "tries": 1
   },
+  "news:25461": {
+   "at": 1796066530.9735656,
+   "claim": "46494105720",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18865,6 +18871,7 @@
     "feature": true,
     "guid": "bala24.gr:92506",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92506.jpg",
+    "imported": 1796066431.4223309,
     "link": "https://bala24.gr/panathinaikos-ta-panigyria-ton-prasinon-sti-vrochi-kai-to-protathlima-tha-paroume-olous-tha-tous-trelanoume-tou-tettei-vid/",
     "source": "bala24.gr",
     "subtitle": "Η ΠΑΕ Παναθηναίκός δημοσίευσε το VIDEO της παρακάμερας της νίκης με 4-0 απέναντι στον Ατρόμητο στο βροχερό Περιστέρι, με πρωταγωνιστή τον Τεττέη, που έδωσε το σύνθημά για τον τίτλο.",
@@ -18883,6 +18890,7 @@
     "feature": false,
     "guid": "totalbasket.gr:72211",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/el-news-ecb5e7431e95cad7.jpg",
+    "imported": 1796066431.4223309,
     "link": "https://totalbasket.gr/gia-triti-fora-pateras-o-lesor/",
     "source": "totalbasket.gr",
     "subtitle": "Η «πράσινη» ΚΑΕ ανακοίνωσε το χαρμόσυνο γεγονός με ανάρτηση στα social media.",
