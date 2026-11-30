@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25443,
+  "last": 25448,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16400,6 +16400,12 @@
    },
    "tries": 1
   },
+  "news:25444": {
+   "at": 1796048527.2439916,
+   "claim": "46437832362",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18724,6 +18730,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54896",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/30/1_Herren_24_25-scaled.jpg",
+    "imported": 1796048430.7066681,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-tus-kleefeld-germanias/",
     "source": "pao1908.com",
     "subtitle": "Ο γερμανικός σύλλογος γεννήθηκε το 1888 ως γυμναστικός και σήμερα δραστηριοποιείται στο ερασιτεχνικό ποδόσφαιρο, στο δάσος Eilenriede.",
@@ -18742,6 +18749,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:1495",
     "image": "https://www.pao1908.com/wp-content/uploads/2020/11/30/1600x720_Volleyball_0.jpg",
+    "imported": 1796048430.7066681,
     "link": "https://www.pao1908.com/deltia-typoy/60330_o-axehastos-giannis-papadatos/",
     "source": "pao1908.com",
     "subtitle": "Ο άνθρωπος του βόλεϊ που στήριξε με πολλούς τρόπους τον Παναθηναϊκό και υπηρέτησε σε καίριες θέσεις τον Ερασιτέχνη.",
@@ -18760,6 +18768,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:54892",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/05/08/Ticketmaster-Tickets-800-X-538px.jpg",
+    "imported": 1796048430.7066681,
     "link": "https://www.pao1908.com/nea/ta-eisitiria-tou-agona-me-tin-castors-braine/",
     "source": "pao1908.com",
     "subtitle": "Η αναμέτρηση στο κλειστό του Χολαργού ξεκινά στις 18:30, με τα εισιτήρια να διατίθενται μέσω Ticketmaster.",
@@ -18779,6 +18788,7 @@
     "feature": true,
     "guid": "bala24.gr:92413",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92413.jpg",
+    "imported": 1796048430.7066681,
     "link": "https://bala24.gr/panathinaikos-xekinise-tin-proetoimasia-tou-gia-to-nterbi-me-ton-olybiako/",
     "source": "bala24.gr",
     "subtitle": "Με προπόνηση σε δύο γκρουπ ξεκίνησε ο Παναθηναϊκός την προετοιμασία του για την αναμέτρηση της Τετάρτης (2/12) με τον Ολυμπιακό, στο πλαίσιο του Κυπέλλου Ελλάδας.",
@@ -18796,6 +18806,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:54890",
     "image": "https://www.pao1908.com/wp-content/uploads/2020/07/29/Generic_Anakoinoseis_1600x720.jpg",
+    "imported": 1796048430.7066681,
     "link": "https://www.pao1908.com/deltia-typoy/diapisteyseis-dimosiografon-fotografon-16/",
     "source": "pao1908.com",
     "subtitle": "Οι ενδιαφερόμενοι δημοσιογράφοι και φωτογράφοι πρέπει να δηλώσουν συμμετοχή μέχρι την Τετάρτη 2/12 στις 4μ.μ.",
