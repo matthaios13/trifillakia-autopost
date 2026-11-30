@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_4720.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 25438,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_4720.jpg?itok=xBJClwJT",
+    "title": "Το πρόγραμμα του Παναθηναϊκού στον όμιλο του CEV Champions League",
+    "url": "https://www.trifillakia.gr/volei-andron/article/25438/to-programma-toy-panathinaikoy-ston-omilo-toy-cev-champions-league"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92340.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25437,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/11502-6166b7a9ea1138bceecc05e40a4ed99c_xl.jpg?itok=j6KdKKuc",
     "title": "Θυμόμαστε το 1965 και τους πρωταθλητές της άρσης βαρών",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25391/thymomaste-to-1965-kai-toys-protathlites-tis-arsis-varon"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tsv_100jahre_handball_1800x1500-1080x900-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25390,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tsv_100jahre_handball_1800x1500-1080x900-1.jpg?itok=jeD-F_nY",
-    "title": "Η ιστορία της TSV 1892 Heiligenrode από τη Γερμανία",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25390/i-istoria-tis-tsv-1892-heiligenrode-apo-ti-germania"
    }
   ],
   "rss_floor": 25103,
@@ -16359,6 +16359,12 @@
     "vb": "6308149295270493024"
    },
    "tries": 1
+  },
+  "news:25439": {
+   "at": 1796037771.3617108,
+   "claim": "46408381159",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
