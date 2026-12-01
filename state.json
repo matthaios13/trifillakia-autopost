@@ -17973,6 +17973,12 @@
    },
    "tries": 1
   },
+  "yt:LvpB5vb3rno": {
+   "at": 1796133449.7334454,
+   "claim": "46661516491",
+   "nets": {},
+   "tries": 0
+  },
   "yt:M3VKWMbQ9QU": {
    "at": 1795337884.9380279,
    "nets": {
@@ -18254,7 +18260,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:54080",
    "pao1908.com:54082",
    "pao1908.com:54085",
    "pao1908.com:54088",
@@ -18653,7 +18658,8 @@
    "bala24.gr:92577",
    "bala24.gr:92587",
    "bala24.gr:92592",
-   "bala24.gr:92600"
+   "bala24.gr:92600",
+   "bala24.gr:92626"
   ],
   "done_titles": [
    "Άνετη επικράτηση για το futsal γυναικών του Παναθηναϊκού",
@@ -19796,6 +19802,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "LvpB5vb3rno",
+    "image": "https://i.ytimg.com/vi/LvpB5vb3rno/maxresdefault.jpg",
+    "show": "ROI MAT SHOW",
+    "start": 1796139000,
+    "topic": "Η 4αρα που ΤΡΟΜΑΞΕ, το περίεργο ΝΤΕΡΜΠΙ κυπέλλου & ο ΑΡΗΣ – Ανοικτές Γραμμές",
+    "url": "https://www.youtube.com/watch?v=LvpB5vb3rno"
+   }
+  ]
  }
 }
