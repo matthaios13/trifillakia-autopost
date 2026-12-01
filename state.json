@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25467,
+  "last": 25468,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16610,6 +16610,12 @@
    },
    "tries": 1
   },
+  "news:25468": {
+   "at": 1796084486.2573626,
+   "claim": "46544359466",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18935,6 +18941,7 @@
     "feature": false,
     "guid": "totalbasket.gr:72252",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-72252.jpg",
+    "imported": 1796084440.9919796,
     "link": "https://totalbasket.gr/o-fransisko-skorpise-32-pontous-kai-odigise-ti-gallia-se-thriler-trion-parataseon/",
     "source": "totalbasket.gr",
     "subtitle": "Η Γαλλία έχει κερδίσει και τα 13 ματς προκριματικών Μουντιάλ στα οποία έχει παίξει ο Φρανσίσκο.",
