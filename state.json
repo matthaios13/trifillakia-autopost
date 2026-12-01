@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92577.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25476,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92577.jpg?itok=OW5KTxLJ",
+    "title": "Παναθηναϊκός: Καταγγελία Αλαφούζου κατά Καραπαπά στον ποδοσφαιρικό εισαγγελέα",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25476/panathinaikos-kataggelia-alafoyzoy-kata-karapapa-ston-podosfairiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92587.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25475,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/zone14-scout-pithanotites-titlou-super-league-panathinaikos.jpg?itok=_Kfw5zNB",
     "title": "Zone 14 Scout: Στο 74% οι πιθανότητες του Παναθηναϊκού για τον τίτλο",
     "url": "https://www.trifillakia.gr/podosfairo/article/25433/zone-14-scout-sto-74-oi-pithanotites-toy-panathinaikoy-gia-ton-titlo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-11-30-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25432,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-11-30-retro.jpg?itok=HWRaWAh5",
-    "title": "Σαν σήμερα, 30 Νοεμβρίου: Παναθηναϊκός – ΠΑΟΚ 3-0 (2003)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25432/san-simera-30-noemvrioy-panathinaikos-paok-3-0-2003"
    }
   ],
   "rss_floor": 25103,
@@ -16709,6 +16709,12 @@
     "vb": "6308496845563425373"
    },
    "tries": 1
+  },
+  "news:25477": {
+   "at": 1796120633.6517746,
+   "claim": "46625545856",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
