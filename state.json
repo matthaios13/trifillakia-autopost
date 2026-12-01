@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25477,
+  "last": 25478,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16720,6 +16720,12 @@
    },
    "tries": 1
   },
+  "news:25478": {
+   "at": 1796124193.1523619,
+   "claim": "46635444601",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18234,7 +18240,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:86972",
    "pao1908.com:54075",
    "pao1908.com:54080",
    "pao1908.com:54082",
@@ -18633,7 +18638,8 @@
    "pao1908.com:54912",
    "pao1908.com:54915",
    "bala24.gr:92577",
-   "bala24.gr:92587"
+   "bala24.gr:92587",
+   "bala24.gr:92592"
   ],
   "done_titles": [
    "Εκτός έδρας με τη Δάφνη Παλαιού Φαλήρου το futsal γυναικών μετά τη νέα νίκη",
@@ -19045,6 +19051,7 @@
     "feature": true,
     "guid": "bala24.gr:92592",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92592.jpg",
+    "imported": 1796124028.7181535,
     "link": "https://bala24.gr/panathinaikos-me-24-podosfairistes-i-apostoli-gia-to-nterbi-me-ton-olybiako/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός ολοκλήρωσε την προετοιμασία του για την αναμέτρηση με τον Ολυμπιακό (2/12) στο «Γ. Καραϊσκάκης», με τον Τζέικομπ Νίστρουπ να συμπεριλαμβάνει 24 ποδοσφαιριστές στην αποστολή.",
