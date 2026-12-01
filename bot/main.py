@@ -564,13 +564,18 @@ def write_live(shows):
     except (OSError, ValueError):
         old = {}
     pick = lambda v: {"id": v["id"], "title": v["title"], "show": v["show"], "topic": v["topic"], "start": v["start"]}
-    live = [pick(v) for v in youtube.LAST["live"]]
+    olds = {v["id"]: v for v in old.get("live", [])}
+    live = []
+    for v in youtube.LAST["live"]:
+        d = pick(v)
+        d["since"] = (olds.get(v["id"]) or {}).get("since") or int(now)  # πότε το είδαμε πρώτη φορά live
+        live.append(d)
     nxt = [pick(v) for v in shows]
     unknown = set(youtube.LAST["unknown"])
     seen = {v["id"] for v in live + nxt}
     for key, lst in (("live", live), ("next", nxt)):
         for v in old.get(key, []):
-            if v["id"] in unknown and v["id"] not in seen and (v.get("start") or now) > now - 3 * 3600:
+            if v["id"] in unknown and v["id"] not in seen and (v.get("since") or v.get("start") or 0) > now - 4 * 3600:
                 lst.append(v)
                 seen.add(v["id"])
     data = {"live": live, "next": sorted(nxt, key=lambda v: v.get("start") or 0)}
