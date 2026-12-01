@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/alafouzos-katagelia-karapapa-eisaggeleas.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25474,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/alafouzos-katagelia-karapapa-eisaggeleas.jpg?itok=1i1sCY4g",
+    "title": "Ο Αλαφούζος πήγε στον εισαγγελέα τον Καραπαπά για τις «διαρκείς προσβολές» κατά του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25474/o-alafoyzos-pige-ston-eisaggelea-ton-karapapa-gia-tis-diarkeis-prosvoles"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/nick4-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25473,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-54876.jpg?itok=49mDy5j4",
     "title": "Οι αγώνες του Παναθηναϊκού από 30 Νοεμβρίου έως 6 Δεκεμβρίου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25431/oi-agones-toy-panathinaikoy-apo-30-noemvrioy-eos-6-dekemvrioy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-volei-gynaikon-vathmologia-panionios.jpg",
-    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
-    "nid": 25429,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-volei-gynaikon-vathmologia-panionios.jpg?itok=tTaqyvSL",
-    "title": "Μόνος πρώτος και αήττητος ο Παναθηναϊκός στο βόλεϊ γυναικών",
-    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25429/monos-protos-kai-aittitos-o-panathinaikos-sto-volei-gynaikon"
    }
   ],
   "rss_floor": 25103,
