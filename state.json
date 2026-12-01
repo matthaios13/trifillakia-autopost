@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dgr.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25487,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dgr.jpg?itok=pd0xYwxA",
+    "title": "Στίβος Παναθηναϊκού: 118 τίτλοι στον ανοιχτό, 13 στον κλειστό και 209 στον ανώμαλο δρόμο",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25487/stivos-panathinaikoy-118-titloi-ston-anoihto-13-ston-kleisto-kai-209-ston"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5456387-1.jpg",
     "label": "ΠΟΛΟ",
     "nid": 25486,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92312.jpg?itok=ASo0vqEe",
     "title": "Η λεπτομέρεια που είχε προβλέψει ο Νίστρουπ πριν από το παιχνίδι με τον Ατρόμητο",
     "url": "https://www.trifillakia.gr/podosfairo/article/25439/i-leptomereia-poy-eihe-provlepsei-o-nistroyp-prin-apo-to-paihnidi-me-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_4720.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 25438,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_4720.jpg?itok=xBJClwJT",
-    "title": "Το πρόγραμμα του Παναθηναϊκού στον όμιλο του CEV Champions League",
-    "url": "https://www.trifillakia.gr/volei-andron/article/25438/to-programma-toy-panathinaikoy-ston-omilo-toy-cev-champions-league"
    }
   ],
   "rss_floor": 25103,
@@ -16823,6 +16823,12 @@
     "vb": "6308664091574115238"
    },
    "tries": 1
+  },
+  "news:25488": {
+   "at": 1796160509.1651907,
+   "claim": "46748615755",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
