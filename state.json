@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25470,
+  "last": 25473,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16650,6 +16650,12 @@
    },
    "tries": 1
   },
+  "news:25471": {
+   "at": 1796116996.3729706,
+   "claim": "46615445011",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18974,6 +18980,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54912",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/01/hytg.jpg",
+    "imported": 1796116828.4265637,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-vfr-schleswig-germanias/",
     "source": "pao1908.com",
     "subtitle": "Ιδρύθηκε το 1919 στο Σλέσβιχ, αγωνίζεται στην Kreisklasse A και έχει ως κορυφαία στιγμή την άνοδο στη Verbandsliga το 2001/2002.",
@@ -18993,6 +19000,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:54908",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/01/5455059-1.jpg",
+    "imported": 1796116828.4265637,
     "link": "https://www.pao1908.com/nea/ta-eisitiria-me-panionio-gia-ti-novibet-volley-league/",
     "source": "pao1908.com",
     "subtitle": "Το παιχνίδι της έβδομης αγωνιστικής διεξάγεται το Σάββατο 5 Δεκεμβρίου στις 19:00 στο κλειστό του Μετς.",
@@ -19011,6 +19019,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:29428",
     "image": "https://www.pao1908.com/wp-content/uploads/2024/12/30/nick4-1.jpg",
+    "imported": 1796116828.4265637,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1993-dielyse-tin-protathlitria-eyropis/",
     "source": "pao1908.com",
     "subtitle": "Με 30 πόντους του Νίκου Γκάλη και 14 του Στόγιαν Βράνκοβιτς, το «τριφύλλι» επικράτησε των Ισπανών του Ζέλιμιρ Ομπράντοβιτς, που αργότερα αναδείχθηκαν πρωταθλητές Ευρώπης.",
@@ -19617,6 +19626,7 @@
    "κανγκο",
    "κανταλ",
    "καουνα",
+   "καραπα",
    "καρατζ",
    "καρολ",
    "καταρ",
