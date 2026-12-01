@@ -18102,6 +18102,17 @@
  "shows": {
   "items": [
    {
+    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/LvpB5vb3rno\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Η 4αρα που ΤΡΟΜΑΞΕ, το περίεργο ΝΤΕΡΜΠΙ κυπέλλου &amp; ο ΑΡΗΣ – Ανοικτές Γραμμές</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=LvpB5vb3rno\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
+    "category": "PODCAST",
+    "format": "fa-play-circle-o",
+    "guid": "yt-show:LvpB5vb3rno",
+    "image": "https://i.ytimg.com/vi/LvpB5vb3rno/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=LvpB5vb3rno",
+    "source": "YouTube",
+    "title": "ROI MAT SHOW | Η 4αρα που ΤΡΟΜΑΞΕ, το περίεργο ΝΤΕΡΜΠΙ κυπέλλου & ο ΑΡΗΣ | Ανοικτές Γραμμές",
+    "ts": 1796133369.0
+   },
+   {
     "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/MxeUpgrZb7g\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Σάρωσε ο ΠΑΝΑΘΗΝΑΪΚΟΣ τον Ατρόμητο - Έβγαλε αντίδραση και παραμένει ΠΡΩΤΟΣ!</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=MxeUpgrZb7g\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
     "category": "PODCAST",
     "format": "fa-play-circle-o",
@@ -18255,17 +18266,6 @@
     "source": "YouTube",
     "title": "ROI MAT SHOW | Νέο ΣΦΥΡΟΚΟΠΗΜΑ στην ΤΣΣΚΑ – Μεγάλο διπλό στην Μαδρίτη | Ανοικτές Γραμμές",
     "ts": 1794044695.0
-   },
-   {
-    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/cAvUFQNTHXw\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Ποδοσφαιρική αιχμαλωσία της ΑΕΚ απ την ομαδάρα του Νίστρουπ – Ανοικτές Γραμμές</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=cAvUFQNTHXw\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
-    "category": "PODCAST",
-    "format": "fa-play-circle-o",
-    "guid": "yt-show:cAvUFQNTHXw",
-    "image": "https://i.ytimg.com/vi/cAvUFQNTHXw/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=cAvUFQNTHXw",
-    "source": "YouTube",
-    "title": "ROI MAT SHOW | Ποδοσφαιρική αιχμαλωσία της ΑΕΚ απ την ομαδάρα του Νίστρουπ | Ανοικτές Γραμμές",
-    "ts": 1793709711.0
    }
   ]
  },
