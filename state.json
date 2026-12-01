@@ -1923,6 +1923,50 @@
    "since": 1795628120.1610188,
    "team": "volley_w"
   },
+  "tb:IPRYXSzP": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "8WFCnEH1",
+    "away_score": 15,
+    "comp": "Τσάμπιονς Λιγκ - Πρώτη φάση",
+    "comp_full": "ΕΥΡΩΠΗ: Τσάμπιονς Λιγκ - Πρώτη φάση",
+    "comp_logo": "https://static.flashscore.com/res/image/data/0x99bqjD-Mi5WpOqn.png",
+    "home": "Φερεντσβάροσι",
+    "home_id": "SpKLEOWl",
+    "home_score": 16,
+    "id": "IPRYXSzP",
+    "info": "",
+    "periods": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xIlQWGM8",
+    "start": 1796153400,
+    "status": "3",
+    "tour_id": "CfXS22Jj",
+    "tour_path": "/water-polo/europe/champions-league/"
+   },
+   "raw_round": "Πρώτη φάση - Αγωνιστική ημέρα: 5",
+   "round": "5η Αγωνιστική",
+   "since": 1796159204.055615,
+   "team": "waterpolo"
+  },
   "tb:IVUplIRb": {
    "ev": {
     "away": "ΑΕΚ",
@@ -17021,6 +17065,12 @@
    "nets": {
     "seed": "ok"
    }
+  },
+  "tb:IPRYXSzP": {
+   "at": 1796159340.6322029,
+   "claim": "46744927746",
+   "nets": {},
+   "tries": 0
   },
   "tb:IRXlhDOH": {
    "at": 1791985793.189812,
