@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25468,
+  "last": 25469,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16620,6 +16620,12 @@
    },
    "tries": 1
   },
+  "news:25469": {
+   "at": 1796102519.5151184,
+   "claim": "46582205227",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18945,6 +18951,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-01",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-01-retro.jpg",
+    "imported": 1796102427.6506686,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-01/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 5-0 για τον Παναθηναϊκό απέναντι στον ΠΑΟΚ εντός έδρας, στις 1 Δεκεμβρίου 1996 (Α΄ Εθνική).",
