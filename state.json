@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25488,
+  "last": 25490,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16834,6 +16834,12 @@
    },
    "tries": 1
   },
+  "news:25490": {
+   "at": 1796167634.855316,
+   "claim": "46769567017",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19194,6 +19200,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:54947",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/01/DSC_8671.jpg",
+    "imported": 1796167523.8400452,
     "link": "https://www.pao1908.com/nea/adikithikame-eimai-perifanos-gia-tous-paiktes-mou/",
     "source": "pao1908.com",
     "subtitle": "Ο Δημήτρης Μάζης δήλωσε περήφανος για τους παίκτες και υποστήριξε ότι το τριφύλλι αδικήθηκε και άξιζε τη νίκη.",
