@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/nick4-1.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25473,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/nick4-1.jpg?itok=whLUPNeE",
+    "title": "Σαν σήμερα το 1993: Μεγάλη νίκη του Παναθηναϊκού επί της Μπανταλόνα στη Γλυφάδα",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25473/san-simera-to-1993-megali-niki-toy-panathinaikoy-epi-tis-mpantalona-sti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5455059-1.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 25472,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-volei-gynaikon-vathmologia-panionios.jpg?itok=tTaqyvSL",
     "title": "Μόνος πρώτος και αήττητος ο Παναθηναϊκός στο βόλεϊ γυναικών",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25429/monos-protos-kai-aittitos-o-panathinaikos-sto-volei-gynaikon"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-vathmologia-super-league-12i.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25428,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-vathmologia-super-league-12i.jpg?itok=0uu-M3NP",
-    "title": "Βαθμολογία: Στο +4 ο Παναθηναϊκός, μείωσε στους πέντε από τον Ολυμπιακό η ΑΕΚ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25428/vathmologia-sto-4-o-panathinaikos-meiose-stoys-pente-apo-ton-olympiako-i"
    }
   ],
   "rss_floor": 25103,
