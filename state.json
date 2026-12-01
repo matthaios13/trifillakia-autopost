@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92587.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25475,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92587.jpg?itok=D4ifrxGF",
+    "title": "Καραπαπάς για την καταγγελία του Παναθηναϊκού: «Ετοιμαστείτε για λουτρό ιστορίας»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25475/karapapas-gia-tin-kataggelia-toy-panathinaikoy-etoimasteite-gia-loytro"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/alafouzos-katagelia-karapapa-eisaggeleas.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25474,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-11-30-retro.jpg?itok=HWRaWAh5",
     "title": "Σαν σήμερα, 30 Νοεμβρίου: Παναθηναϊκός – ΠΑΟΚ 3-0 (2003)",
     "url": "https://www.trifillakia.gr/san-simera/article/25432/san-simera-30-noemvrioy-panathinaikos-paok-3-0-2003"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-54876.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25431,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-54876.jpg?itok=49mDy5j4",
-    "title": "Οι αγώνες του Παναθηναϊκού από 30 Νοεμβρίου έως 6 Δεκεμβρίου",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25431/oi-agones-toy-panathinaikoy-apo-30-noemvrioy-eos-6-dekemvrioy"
    }
   ],
   "rss_floor": 25103,
@@ -16699,6 +16699,12 @@
     "vb": "6308496679330794524"
    },
    "tries": 1
+  },
+  "news:25476": {
+   "at": 1796120593.9421,
+   "claim": "46625545856",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
