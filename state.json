@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25483,
+  "last": 25488,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16804,6 +16804,12 @@
    },
    "tries": 1
   },
+  "news:25486": {
+   "at": 1796160431.0439634,
+   "claim": "46748615755",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19164,6 +19170,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:54944",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/01/5456387-1.jpg",
+    "imported": 1796160324.4477088,
     "link": "https://www.pao1908.com/nea/ton-anagkasan-se-itta-alla-synexizei-stin-eyropi/",
     "source": "pao1908.com",
     "subtitle": "Οι «πράσινοι» διεκδίκησαν τη νίκη μέχρι το τέλος και θα κλείσουν τον τέταρτο όμιλο του EuroCup στο Βουκουρέστι με τη Στεάουα στις 16 Δεκεμβρίου.",
@@ -19183,6 +19190,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54941",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/01/dgr.jpg",
+    "imported": 1796160324.4477088,
     "link": "https://www.pao1908.com/deltia-typoy/oi-titloi-tou-panathinaikou-ston-stivo/",
     "source": "pao1908.com",
     "subtitle": "Ο πλήρης κατάλογος των επίσημων ομαδικών τίτλων του τμήματος στίβου, που ιδρύθηκε το 1919, ανά διοργάνωση και κατηγορία.",
@@ -19203,6 +19211,7 @@
     "feature": true,
     "guid": "bala24.gr:92715",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92715.jpg",
+    "imported": 1796160324.4477088,
     "link": "https://bala24.gr/panathinaikos-sto-stochastro-o-sertzi-ntomingketh-vid/",
     "source": "bala24.gr",
     "subtitle": "Δημοσιεύματα από την Κροατία διατυπώνουν το αυξημένο ενδιαφέρον του Παναθηναϊκού για την απόκτηση του 22χρονου ποδοσφαιριστή της Ντίναμο Ζάγκρεμπ.",
