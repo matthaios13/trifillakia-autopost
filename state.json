@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25480,
+  "last": 25483,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16740,6 +16740,12 @@
    },
    "tries": 1
   },
+  "news:25483": {
+   "at": 1796142125.7690868,
+   "claim": "46689929323",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19091,6 +19097,7 @@
     "feature": true,
     "guid": "bala24.gr:92656",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92656.jpg",
+    "imported": 1796142028.4959111,
     "link": "https://bala24.gr/panathinaikos-exasfalise-epipleon-eisitiria-gia-to-megalo-mats-me-ti-fraibourgk-sti-germania/",
     "source": "bala24.gr",
     "subtitle": "Επιπλέον εισιτήρια εξασφάλισε η ΠΑΕ Παναθηναϊκός για την αναμέτρηση απέναντι στη Φράιμπουργκ στη Γερμανία (10/12, 19:45) για το Conference League.",
