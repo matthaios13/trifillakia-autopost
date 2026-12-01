@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/karapapas-peitharhiki-dioxi-olympiakos.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25470,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/karapapas-peitharhiki-dioxi-olympiakos.jpg?itok=sMblR-rH",
+    "title": "Πειθαρχική δίωξη στον Καραπαπά μετά την καταγγελία του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25470/peitharhiki-dioxi-ston-karapapa-meta-tin-kataggelia-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-01-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25469,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92252.jpg?itok=DcMnqQft",
     "title": "Μπιέρκεμπο: Πρωταθλητής Σουηδίας και θετικός στο ενδεχόμενο μεταγραφής στον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/podosfairo/article/25426/mpierkempo-protathlitis-soyidias-kai-thetikos-sto-endehomeno-metagrafis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/isak-bjerkebo-sirius-panathinaikos.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25424,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/isak-bjerkebo-sirius-panathinaikos.jpg?itok=f7I9Eokc",
-    "title": "Μπιέρκεμπο: Πρωταθλητής Σουηδίας και «ναι» στον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25424/mpierkempo-protathlitis-soyidias-kai-nai-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
