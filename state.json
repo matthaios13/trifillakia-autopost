@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25474,
+  "last": 25477,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16690,6 +16690,12 @@
    },
    "tries": 1
   },
+  "news:25475": {
+   "at": 1796120552.6523,
+   "claim": "46625545856",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18204,7 +18210,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:54072",
    "bala24.gr:86972",
    "pao1908.com:54075",
    "pao1908.com:54080",
@@ -18603,7 +18608,8 @@
    "pao1908.com:54908",
    "pao1908.com:54912",
    "pao1908.com:54915",
-   "bala24.gr:92577"
+   "bala24.gr:92577",
+   "bala24.gr:92587"
   ],
   "done_titles": [
    "Στο παρκέ η Σταμολάμπρου με την Εθνική γυναικών",
@@ -19015,6 +19021,7 @@
     "feature": true,
     "guid": "bala24.gr:92587",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92587.jpg",
+    "imported": 1796120427.1275277,
     "link": "https://bala24.gr/karapapas-gia-tin-katangelia-tou-panathinaikou-etoimasteite-gia-loutro-istorias/",
     "source": "bala24.gr",
     "subtitle": "Τη δική του απάντηση στην καταγγελία της ΠΑΕ Παναθηναϊκός και την πειθαρχική δίωξη που ασκήθηκε εις βάρος του έδωσε ο Κώστας Καραπαπάς μέσω των social media.",
@@ -19033,6 +19040,7 @@
     "feature": true,
     "guid": "bala24.gr:92577",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92577.jpg",
+    "imported": 1796120427.1275277,
     "link": "https://bala24.gr/panathinaikos-katangelia-alafouzou-kata-karapapa-ston-podosfairiko-eisangelea/",
     "source": "bala24.gr",
     "subtitle": "Ο Γιάννης Αλαφούζος προχώρησε σε καταγγελία κατά του Κώστα Καραπαπά στον ποδοσφαιρικό εισαγγελέα, με αφορμή σειρά δηλώσεων του αντιπροέδρου της ΠΑΕ Ολυμπιακός.",
@@ -19110,6 +19118,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54915",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/01/trophy.jpg",
+    "imported": 1796120427.1275277,
     "link": "https://www.pao1908.com/nea/me-epityxia-kai-polla-rekor-to-10o-epeteiako-tropaio-kolymvisis-tou-panathinaikou/",
     "source": "pao1908.com",
     "subtitle": "Η επετειακή διοργάνωση, πρώτο μεγάλο ραντεβού της σεζόν στην 50άρα πισίνα, ξεκίνησε με πανελλήνια ρεκόρ ήδη από την πρώτη μέρα.",
