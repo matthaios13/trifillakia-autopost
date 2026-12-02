@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hy_0.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25530,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hy_0.jpg?itok=zsLiM81f",
+    "title": "Η ιστορία της Viktoria 08 Arnoldsweiler από το Düren",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25530/i-istoria-tis-viktoria-08-arnoldsweiler-apo-to-duren"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92962.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25529,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92626.jpg?itok=CxAuFmKJ",
     "title": "Παναθηναϊκός: Διαψεύδει κατηγορηματικά τα σενάρια για Πινέδα",
     "url": "https://www.trifillakia.gr/podosfairo/article/25480/panathinaikos-diapseydei-katigorimatika-ta-senaria-gia-pineda"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92592.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25478,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92592.jpg?itok=uZsb_y62",
-    "title": "Παναθηναϊκός: Με 24 ποδοσφαιριστές η αποστολή για το ντέρμπι με τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25478/panathinaikos-me-24-podosfairistes-i-apostoli-gia-to-ntermpi-me-ton"
    }
   ],
   "rss_floor": 25103,
