@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25519,
+  "last": 25520,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17270,6 +17270,12 @@
    },
    "tries": 1
   },
+  "news:25520": {
+   "at": 1796239629.5421789,
+   "claim": "46951623550",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19631,6 +19637,7 @@
     "feature": true,
     "guid": "bala24.gr:92911",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92911.jpg",
+    "imported": 1796239529.8680768,
     "link": "https://bala24.gr/olybiakos-panathinaikos-3-0-erythrolefki-niki-me-ypografi-giaremtsouk-vids/",
     "source": "bala24.gr",
     "subtitle": "Ο Ολυμπιακός επικράτησε με 3-0 του Παναθηναϊκού, έχοντας απόλυτο πρωταγωνιστή τον Ρόμαν Γιάρεμτσουκ, ο οποίος πέτυχε και τα δύο γκολ της αναμέτρησης, και τον Ζότα Σίλβα να πετυχαίνει το τρίτο.",
