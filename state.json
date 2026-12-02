@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92776.jpg",
+    "label": "ΓΗΠΕΔΙΚΟ",
+    "nid": 25496,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92776.jpg?itok=kY-PqRS8",
+    "title": "Παναθηναϊκός: Ξεκίνησε η συναρμολόγηση του στεγάστρου στο νέο γήπεδο (vid)",
+    "url": "https://www.trifillakia.gr/gipediko/article/25496/panathinaikos-xekinise-i-synarmologisi-toy-stegastroy-sto-neo-gipedo-vid"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/398475.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25495,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ticketmaster-tickets-800-x-538px_6.jpg?itok=asb8qu9I",
     "title": "Στις 3 Δεκεμβρίου ο αγώνας με την Castors Braine στον Χολαργό",
     "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/25446/stis-3-dekemvrioy-o-agonas-me-tin-castors-braine-ston-holargo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/1600x720_volleyball_0.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 25445,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/1600x720_volleyball_0.jpg?itok=XeQ_sDuT",
-    "title": "Θυμόμαστε τον Γιάννη Παπαδάτο",
-    "url": "https://www.trifillakia.gr/volei-andron/article/25445/thymomaste-ton-gianni-papadato"
    }
   ],
   "rss_floor": 25103,
@@ -16913,6 +16913,12 @@
     "vb": "6308860323916569547"
    },
    "tries": 1
+  },
+  "news:25497": {
+   "at": 1796207294.4405599,
+   "claim": "46860961448",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
