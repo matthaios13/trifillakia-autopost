@@ -1885,6 +1885,38 @@
    "since": 1794953725.0835786,
    "team": "basketball"
   },
+  "tb:Cv3aS8Tr": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "SENMmweG",
+    "away_score": 0,
+    "comp": "Superbet Κύπελλο Ελλάδας",
+    "comp_full": "ΕΛΛΑΔΑ: Superbet Κύπελλο Ελλάδας",
+    "comp_logo": "https://static.flashscore.com/res/image/data/buTVc0md-Y7lJE6YQ.png",
+    "home": "Ολυμπιακός",
+    "home_id": "hnzvnHPS",
+    "home_score": 3,
+    "id": "Cv3aS8Tr",
+    "info": "",
+    "periods": [
+     [
+      2,
+      0
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "QVA4ECc4",
+    "start": 1796230800,
+    "status": "3",
+    "tour_id": "lxsVKym6",
+    "tour_path": "/football/greece/greek-cup/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 5",
+   "round": "5η Αγωνιστική",
+   "since": 1796238335.6533628,
+   "team": "football"
+  },
   "tb:IJdfnsIr": {
    "ev": {
     "away": "Μπρασόφ",
