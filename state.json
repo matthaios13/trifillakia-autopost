@@ -2385,6 +2385,54 @@
    "since": 1792253935.0748196,
    "team": "volley_w"
   },
+  "tb:Qq02pLne": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "QN7ZELZa",
+    "away_score": 3,
+    "comp": "Τσάλεντζ Καπ Γυναίκες",
+    "comp_full": "ΕΥΡΩΠΗ: Τσάλεντζ Καπ Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/MB51Sdmd-hQADRwd3.png",
+    "home": "Μπρασόφ",
+    "home_id": "nsxPnl27",
+    "home_score": 2,
+    "id": "Qq02pLne",
+    "info": "Παναθηναϊκός κερδίζει τη σειρά των αγώνων με 2-0.",
+    "periods": [
+     [
+      25,
+      23
+     ],
+     [
+      11,
+      25
+     ],
+     [
+      22,
+      25
+     ],
+     [
+      25,
+      21
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "02pvxVBE",
+    "start": 1796230800,
+    "status": "3",
+    "tour_id": "lGALDDtR",
+    "tour_path": "/volleyball/europe/challenge-cup-women/"
+   },
+   "raw_round": "1/16-Τελικά",
+   "round": "1/16-Τελικά",
+   "since": 1796239230.8041544,
+   "team": "volley_w"
+  },
   "tb:SxM3CbwA": {
    "ev": {
     "away": "Μπόρατς Μπάνια Λούκα",
