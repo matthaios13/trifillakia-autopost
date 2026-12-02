@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_4375-2-1.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 25516,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_4375-2-1.jpg?itok=kFBfPh23",
+    "title": "Παναθηναϊκός – Ολυμπιακός: Οι ημερομηνίες των τελικών του Novibet League Cup",
+    "url": "https://www.trifillakia.gr/volei-andron/article/25516/panathinaikos-olympiakos-oi-imerominies-ton-telikon-toy-novibet-league"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5475655-1_0.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 25515,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy-20261130-2020.jpg?itok=cHNj9JG9",
     "title": "Στον Αθλητικό Δικαστή το «μέτωπο» Παναθηναϊκού – Ολυμπιακού",
     "url": "https://www.trifillakia.gr/mpasket/article/25466/ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25465,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg?itok=uh3xXupK",
-    "title": "Παναθηναϊκός: Πίσω στη δουλειά για τη Μπεσίκτας, «παρών» ο Σλούκας",
-    "url": "https://www.trifillakia.gr/mpasket/article/25465/panathinaikos-piso-sti-doyleia-gia-ti-mpesiktas-paron-o-sloykas"
    }
   ],
   "rss_floor": 25103,
@@ -17139,6 +17139,12 @@
     "vb": "6308965909665425402"
    },
    "tries": 1
+  },
+  "news:25517": {
+   "at": 1796232467.7245317,
+   "claim": "46933215153",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
