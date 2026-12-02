@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/398475.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25495,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/398475.jpg?itok=sIwfsF8g",
+    "title": "Σαν σήμερα το 1995: Το γκολ του Καπουράνη στην έδρα του Ολυμπιακού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25495/san-simera-to-1995-to-gkol-toy-kapoyrani-stin-edra-toy-olympiakoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/960x540.jpeg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25494,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/1600x720_volleyball_0.jpg?itok=XeQ_sDuT",
     "title": "Θυμόμαστε τον Γιάννη Παπαδάτο",
     "url": "https://www.trifillakia.gr/volei-andron/article/25445/thymomaste-ton-gianni-papadato"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/1_herren_24_25-scaled.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25444,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/1_herren_24_25-scaled.jpg?itok=YlxGHbjO",
-    "title": "Η ιστορία της TuS Kleefeld, του συλλόγου από το Ανόβερο",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25444/i-istoria-tis-tus-kleefeld-toy-syllogoy-apo-to-anovero"
    }
   ],
   "rss_floor": 25103,
