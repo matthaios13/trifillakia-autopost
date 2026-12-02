@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25499,
+  "last": 25500,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16944,6 +16944,12 @@
    },
    "tries": 1
   },
+  "news:25500": {
+   "at": 1796210824.9949036,
+   "claim": "46871007229",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19304,6 +19310,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54961",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/Futsal-academies.jpg",
+    "imported": 1796210721.345836,
     "link": "https://www.pao1908.com/nea/ta-apotelesmata-ton-akadimion-futsal-2/",
     "source": "pao1908.com",
     "subtitle": "Οι Έφηβοι επικράτησαν της ΑΕΚ Κεφαλλονιάς με 5-3, ενώ η ομάδα Κ12 ηττήθηκε με 2-0 από τον Πανιώνιο.",
