@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25515,
+  "last": 25517,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17130,6 +17130,12 @@
    },
    "tries": 1
   },
+  "news:25516": {
+   "at": 1796232423.3508613,
+   "claim": "46933215153",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19490,6 +19496,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:54985",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/DSC_4375-2-1.jpg",
+    "imported": 1796232325.528353,
     "link": "https://www.pao1908.com/nea/oi-meres-kai-oi-ores-tou-diplou-telikou-sto-novibet-league-cup/",
     "source": "pao1908.com",
     "subtitle": "Ο πρώτος τελικός θα διεξαχθεί στις 16 Δεκεμβρίου στο κλειστό του Μετς και ο επαναληπτικός στις 23 Δεκεμβρίου στο κλειστό του Ρέντη.",
@@ -19510,6 +19517,7 @@
     "feature": true,
     "guid": "bala24.gr:92869",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92869.jpg",
+    "imported": 1796232325.528353,
     "link": "https://bala24.gr/panathinaikos-me-kristiansen-sta-chaf-kai-rastonter-stin-koryfi-tis-epithesis-i-endekada-apenanti-ston-olybiako/",
     "source": "bala24.gr",
     "subtitle": "Δείτε την ενδεκάδα με την οποία θα παραταχθεί ο Παναθηναϊκός απέναντι στον Ολυμπιακό στο «Γ. Καραϊσκάκης» (2/12, 19:30), στο μεγάλο ντέρμπι της 5ης αγωνιστικής στη League Phase του Κυπέλλου Ελλάδας Superbet.",
