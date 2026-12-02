@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25490,
+  "last": 25491,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16844,6 +16844,12 @@
    },
    "tries": 1
   },
+  "news:25491": {
+   "at": 1796185630.2608123,
+   "claim": "46809708063",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19205,6 +19211,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-02",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-02-retro.jpg",
+    "imported": 1796185521.985905,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-02/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 2 Δεκεμβρίου 2022 οι «πράσινοι» πήραν το διπλό με 81-67 κόντρα στη Ζάλγκιρις, για την EuroLeague, 11η αγωνιστική.",
