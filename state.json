@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92834.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25510,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92834.jpg?itok=7SrhItBt",
+    "title": "Ολυμπιακός-Παναθηναϊκός: Η προϊστορία των «αιωνίων» στο Κύπελλο Ελλάδας",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25510/olympiakos-panathinaikos-i-proistoria-ton-aionion-sto-kypello-elladas"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/modern-pentathlon_0.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25509,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/manos-papadopoulos-ekloges-eok.jpg?itok=3pcqHQ1P",
     "title": "Εκλογές στην ΕΟΚ: Υποψήφιος και ο Μάνος Παπαδόπουλος, τρεις πλέον οι μονομάχοι",
     "url": "https://www.trifillakia.gr/mpasket/article/25463/ekloges-stin-eok-ypopsifios-kai-o-manos-papadopoylos-treis-pleon-oi-monomahoi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-ecb5e7431e95cad7.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25462,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-ecb5e7431e95cad7.jpg?itok=M7P4eNC_",
-    "title": "Για τρίτη φορά πατέρας ο Λεσόρ!",
-    "url": "https://www.trifillakia.gr/mpasket/article/25462/gia-triti-fora-pateras-o-lesor"
    }
   ],
   "rss_floor": 25103,
