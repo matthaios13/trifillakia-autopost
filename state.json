@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92854.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25513,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92854.jpg?itok=u6EK5PEE",
+    "title": "Παναθηναϊκός: «Έκαναν φτερά» σε δέκα λεπτά τα επιπλέον εισιτήρια με Φράιμπουργκ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25513/panathinaikos-ekanan-ftera-se-deka-lepta-ta-epipleon-eisitiria-me"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92834.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25510,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/sloukas-panathinaikos-proetoimasia-besiktas.jpg?itok=iodAyivS",
     "title": "Επιστροφή στο παρκέ για τον Παναθηναϊκό με τον Σλούκα, στόχος η Μπεσίκτας",
     "url": "https://www.trifillakia.gr/mpasket/article/25464/epistrofi-sto-parke-gia-ton-panathinaiko-me-ton-sloyka-stohos-i-mpesiktas"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/manos-papadopoulos-ekloges-eok.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25463,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/manos-papadopoulos-ekloges-eok.jpg?itok=3pcqHQ1P",
-    "title": "Εκλογές στην ΕΟΚ: Υποψήφιος και ο Μάνος Παπαδόπουλος, τρεις πλέον οι μονομάχοι",
-    "url": "https://www.trifillakia.gr/mpasket/article/25463/ekloges-stin-eok-ypopsifios-kai-o-manos-papadopoylos-treis-pleon-oi-monomahoi"
    }
   ],
   "rss_floor": 25103,
@@ -17119,6 +17119,12 @@
     "vb": "6308950782153074443"
    },
    "tries": 1
+  },
+  "news:25515": {
+   "at": 1796228861.196597,
+   "claim": "46925344447",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
