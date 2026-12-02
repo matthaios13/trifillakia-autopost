@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25517,
+  "last": 25519,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17150,6 +17150,12 @@
    },
    "tries": 1
   },
+  "news:25518": {
+   "at": 1796236055.8271828,
+   "claim": "46939823172",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -18700,7 +18706,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:69723",
    "bala24.gr:87583",
    "totalbasket.gr:69739",
    "totalbasket.gr:69737",
@@ -19099,7 +19104,8 @@
    "pao1908.com:54978",
    "bala24.gr:92869",
    "pao1908.com:54985",
-   "bala24.gr:92905"
+   "bala24.gr:92905",
+   "totalbasket.gr:72652"
   ],
   "done_titles": [
    "Παναθηναϊκός: Sold-out τα εισιτήρια με Φράιμπουργκ και Νόρτζελαντ",
@@ -19511,6 +19517,7 @@
     "feature": false,
     "guid": "totalbasket.gr:72652",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olym-20261202-1821.jpg",
+    "imported": 1796235925.6065776,
     "link": "https://totalbasket.gr/oute-eisitirio-gia-to-nterbi-sold-out-to-panathinaikos-olybiakos/",
     "source": "totalbasket.gr",
     "subtitle": "Είναι η πρώτη φορά φέτος που το «T-Center» θα γεμίσει μέχρι την τελευταία θέση.",
@@ -19530,6 +19537,7 @@
     "feature": false,
     "guid": "bala24.gr:92905",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92905.jpg",
+    "imported": 1796235925.6065776,
     "link": "https://bala24.gr/me-giaremtsouk-proigeitai-o-olybiakos-epi-tou-panathinaikou-sto-faliro/",
     "source": "bala24.gr",
     "subtitle": "Πριν τη συμπλήρωση δέκα λεπτών οι «ερυθρόλευκοι» κατάφεραν να προηγηθούν στην αναμέτρηση της τελευταίας αγωνιστικής της League Phase του Superbet Κυπέλλου Ελλάδας.",
