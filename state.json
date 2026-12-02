@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olym-20261202-1821.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25518,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olym-20261202-1821.jpg?itok=zaF0kmrJ",
+    "title": "Ούτε εισιτήριο για το ντέρμπι: Sold out το Παναθηναϊκός-Ολυμπιακός",
+    "url": "https://www.trifillakia.gr/mpasket/article/25518/oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olympiakos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92869.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25517,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-72252.jpg?itok=iR3eg9XO",
     "title": "Ο Φρανσίσκο «σκόρπισε» 32 πόντους και οδήγησε τη Γαλλία σε θρίλερ τριών παρατάσεων",
     "url": "https://www.trifillakia.gr/mpasket/article/25468/o-fransisko-skorpise-32-pontoys-kai-odigise-ti-gallia-se-thriler-trion"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25467,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko-20261129-1418_0.jpg?itok=Hw91clej",
-    "title": "Εκτός 2-3 εβδομάδες ο Μήτογλου, χάνει το ντέρμπι με τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/mpasket/article/25467/ektos-2-3-evdomades-o-mitogloy-hanei-to-ntermpi-me-ton-olympiako"
    }
   ],
   "rss_floor": 25103,
@@ -17159,6 +17159,12 @@
     "vb": "6308981159845927799"
    },
    "tries": 1
+  },
+  "news:25519": {
+   "at": 1796236103.987559,
+   "claim": "46939823172",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
