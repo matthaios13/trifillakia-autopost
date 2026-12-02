@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_9.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25503,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_9.jpg?itok=3zoyLvyF",
+    "title": "ELABET: Κύπελλο με 0% γκανιότα στο Ντέρμπι «Αιωνίων» και «Ενισχύσεις» για ΑΕΚ, ΠΑΟΚ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25503/elabet-kypello-me-0-gkaniota-sto-ntermpi-aionion-kai"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/snapinsta.to_935355550_18113631704350073_5297885320808988443_n-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25502,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/627792335_1354420616487778_6426595683859315868_n.jpg?itok=gGLt43yj",
     "title": "Ξιφασκία Παναθηναϊκού: 93 επίσημοι ομαδικοί τίτλοι από το 1926",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25454/xifaskia-panathinaikoy-93-episimoi-omadikoi-titloi-apo-to-1926"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-milanfc-9eb74b.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25452,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-milanfc-9eb74b.jpg?itok=XHhURH3o",
-    "title": "ELABET: Κάλιαρι – Μίλαν: Bet Builder με… ροσονέρο φόρα στα γκολ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25452/elabet-kaliari-milan-bet-builder-me-rosonero-fora-sta-gkol"
    }
   ],
   "rss_floor": 25103,
@@ -16985,6 +16985,12 @@
     "vb": "6308905615168383044"
    },
    "tries": 1
+  },
+  "news:25504": {
+   "at": 1796218091.6813755,
+   "claim": "46891258228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
