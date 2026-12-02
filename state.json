@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92818.jpg",
+    "label": "ΓΗΠΕΔΙΚΟ",
+    "nid": 25507,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92818.jpg?itok=D5ryyykb",
+    "title": "Παναθηναϊκός: Στο Εθνικό Πρόγραμμα Ανάπτυξης τα συνοδά έργα στον Βοτανικό ύψους 52 εκατ. ευρώ",
+    "url": "https://www.trifillakia.gr/gipediko/article/25507/panathinaikos-sto-ethniko-programma-anaptyxis-ta-synoda-erga-ston-votaniko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92820.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25506,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92489.jpg?itok=xI5axVHy",
     "title": "Νίστρουπ: «Θέλω να κάνω το καλύτερο δυνατό για αυτόν τον φανταστικό σύλλογο»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25460/nistroyp-thelo-na-kano-to-kalytero-dynato-gia-ayton-ton-fantastiko-syllogo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gionis-panagiotis.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25459,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gionis-panagiotis.jpg?itok=UtKQPBR2",
-    "title": "Στο Νο 142 του κόσμου ανέβηκε ο Γκιώνης",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25459/sto-no-142-toy-kosmoy-anevike-o-gkionis"
    }
   ],
   "rss_floor": 25103,
@@ -17025,6 +17025,12 @@
     "vb": "6308906084626623616"
    },
    "tries": 1
+  },
+  "news:25508": {
+   "at": 1796218204.3268301,
+   "claim": "46891258228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
