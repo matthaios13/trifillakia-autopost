@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25491,
+  "last": 25495,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16884,6 +16884,12 @@
    },
    "tries": 1
   },
+  "news:25494": {
+   "at": 1796203650.6573048,
+   "claim": "46850788164",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19245,6 +19251,7 @@
     "feature": false,
     "guid": "totalbasket.gr:72518",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-72518.jpg",
+    "imported": 1796203525.0710268,
     "link": "https://totalbasket.gr/livadeitis-o-panathinaikos-einai-mia-souper-dynami-tou-evropaikou-basket/",
     "source": "totalbasket.gr",
     "subtitle": "Ο assistant coach της ομάδας γυναικών της βέλγικης Castors Braine, Φοίβος Λιβαδείτης, «φιλοξενήθηκε» στην εκπομπή «Άμεσο Ριπλέι» του ΕΟΚ WebRadio.",
@@ -19261,6 +19268,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54952",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/960x540.jpeg",
+    "imported": 1796203525.0710268,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-vfr-voxtrup/",
     "source": "pao1908.com",
     "subtitle": "Από τη γειτονιά του Όσναμπρικ το 1927 μέχρι έναν πολυαθλητικό οργανισμό με πάνω από 1.250 μέλη και τρεις αθλητικές εγκαταστάσεις.",
@@ -19280,6 +19288,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:41382",
     "image": "https://www.pao1908.com/wp-content/uploads/2025/12/02/398475.jpg",
+    "imported": 1796203525.0710268,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1995-i-vradia-tou-kapourani/",
     "source": "pao1908.com",
     "subtitle": "Ο Παναθηναϊκός του Χουάν Ραμόν Ρότσα επικράτησε 2-1 με τέρμα στην εκπνοή και το όνομα του Καπουράνη έγινε τραγούδι στις εξέδρες.",
