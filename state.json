@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_6062.jpg",
+    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
+    "nid": 25525,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_6062.jpg?itok=OLa8-tFi",
+    "title": "Ο Παναθηναϊκός επικράτησε της Μπρασόφ με 2-3 στα σετ και προκρίθηκε στους 16",
+    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25525/o-panathinaikos-epikratise-tis-mprasof-me-2-3-sta-set-kai-prokrithike"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92999.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25524,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/alafouzos-katagelia-karapapa-eisaggeleas.jpg?itok=1i1sCY4g",
     "title": "Ο Αλαφούζος πήγε στον εισαγγελέα τον Καραπαπά για τις «διαρκείς προσβολές» κατά του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/podosfairo/article/25474/o-alafoyzos-pige-ston-eisaggelea-ton-karapapa-gia-tis-diarkeis-prosvoles"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/nick4-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25473,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/nick4-1.jpg?itok=whLUPNeE",
-    "title": "Σαν σήμερα το 1993: Μεγάλη νίκη του Παναθηναϊκού επί της Μπανταλόνα στη Γλυφάδα",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25473/san-simera-to-1993-megali-niki-toy-panathinaikoy-epi-tis-mpantalona-sti"
    }
   ],
   "rss_floor": 25103,
@@ -17321,6 +17321,12 @@
     "vb": "6309011304391634414"
    },
    "tries": 1
+  },
+  "news:25526": {
+   "at": 1796243289.9473639,
+   "claim": "46963087643",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
