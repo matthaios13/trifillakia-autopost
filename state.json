@@ -43,6 +43,14 @@
     "url": "https://www.trifillakia.gr/erasitehnis/article/25502/treis-nikes-gia-ta-koritsia-kai-itta-gia-ta-agoria-stis-akadimies-mpasket"
    },
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-newcastlefc-2f1fdd.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25501,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-newcastlefc-2f1fdd.jpg?itok=lHB_byS1",
+    "title": "ELABET: Bet Builder στο Νιούκαστλ που βυθίζει τη Μαν. Γιουνάιτεντ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25501/elabet-bet-builder-sto-nioykastl-poy-vythizei-ti-man"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/futsal-academies_0.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25500,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-milanfc-9eb74b.jpg?itok=XHhURH3o",
     "title": "ELABET: Κάλιαρι – Μίλαν: Bet Builder με… ροσονέρο φόρα στα γκολ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25452/elabet-kaliari-milan-bet-builder-me-rosonero-fora-sta-gkol"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1200x1200-3-978d19.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25451,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1200x1200-3-978d19.jpg?itok=-k8FE6VL",
-    "title": "ELABET: Η ανανεωμένη Προσφορά* Γνωριμίας της Elabet κάνει την εμπειρία στο Στοίχημα ακόμα πιο ισχυρή!",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25451/elabet-i-ananeomeni-prosfora-gnorimias-tis-elabet-kanei-tin"
    }
   ],
   "rss_floor": 25103,
@@ -16975,6 +16975,12 @@
     "vb": "6308890370221475498"
    },
    "tries": 1
+  },
+  "news:25503": {
+   "at": 1796218066.577302,
+   "claim": "46891258228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
