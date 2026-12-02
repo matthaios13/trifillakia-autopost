@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25495,
+  "last": 25497,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16904,6 +16904,12 @@
    },
    "tries": 1
   },
+  "news:25496": {
+   "at": 1796207245.887446,
+   "claim": "46860961448",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19265,6 +19271,7 @@
     "feature": true,
     "guid": "bala24.gr:92776",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92776.jpg",
+    "imported": 1796207122.668954,
     "link": "https://bala24.gr/panathinaikos-xekinise-i-synarmologisi-tou-stegastrou-sto-neo-gipedo-vid/",
     "source": "bala24.gr",
     "subtitle": "Σε νέα φάση περνούν οι εργασίες κατασκευής του γηπέδου του Παναθηναϊκού στον Βοτανικό, καθώς ξεκίνησε η συναρμολόγηση του πρώτου τμήματος του στεγάστρου.",
@@ -19282,6 +19289,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:54957",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/pao-volley-scaled.jpg",
+    "imported": 1796207122.668954,
     "link": "https://www.pao1908.com/nea/dipli-prokrisi-gia-tis-akadimies-volei/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα Κ20 προκρίθηκε στο Α' γκρουπ για τις θέσεις 1-9, ενώ οι Νεανίδες θα διεκδικήσουν τις θέσεις 1-24.",
