@@ -18434,7 +18434,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:54106",
    "bala24.gr:87116",
    "bala24.gr:87122",
    "pao1908.com:54108",
@@ -18833,7 +18832,8 @@
    "pao1908.com:54941",
    "pao1908.com:54944",
    "pao1908.com:54947",
-   "panathinaikanea.gr:san-simera-2026-12-02"
+   "panathinaikanea.gr:san-simera-2026-12-02",
+   "bala24.gr:92762"
   ],
   "done_titles": [
    "Στην καλύτερη ομάδα της 3ης αγωνιστικής ο Βουλκίδης",
@@ -19245,6 +19245,7 @@
     "feature": false,
     "guid": "bala24.gr:92762",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92762.jpg",
+    "imported": 1796199921.3985536,
     "link": "https://bala24.gr/stoiximan-super-league-vergetis-sto-panathinaikos-aris-me-germanida-sto-var/",
     "source": "bala24.gr",
     "subtitle": "Η ΚΕΔ ανακοίνωσε τους ορισμούς των διαιτητών για τη 13η αγωνιστική της Stoiximan Super League, με τον Χρήστο Βεργέτη να αναλαμβάνει την αναμέτρηση του Παναθηναϊκού με τον Άρη.",
