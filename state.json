@@ -35,6 +35,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_10.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25504,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_10.jpg?itok=jQof9SzT",
+    "title": "ELABET: «Ενισχυμένη» με γκολ η ματσάρα Μπάρτσα-Ατλέτικο",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25504/elabet-enishymeni-me-gkol-i-matsara-mpartsa-atletiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_9.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25503,
@@ -345,14 +353,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_9.jpg?itok=3zoyLvyF",
     "title": "ELABET – Black Friday Campaign PAUSE",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25456/elabet-black-friday-campaign-pause"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/627792335_1354420616487778_6426595683859315868_n.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25454,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/627792335_1354420616487778_6426595683859315868_n.jpg?itok=gGLt43yj",
-    "title": "Ξιφασκία Παναθηναϊκού: 93 επίσημοι ομαδικοί τίτλοι από το 1926",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25454/xifaskia-panathinaikoy-93-episimoi-omadikoi-titloi-apo-to-1926"
    }
   ],
   "rss_floor": 25103,
@@ -16995,6 +16995,12 @@
     "vb": "6308905715976375821"
    },
    "tries": 1
+  },
+  "news:25505": {
+   "at": 1796218116.225009,
+   "claim": "46891258228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
