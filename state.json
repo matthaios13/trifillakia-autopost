@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25523,
+  "last": 25529,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -378,7 +378,7 @@
    "25403": 1795961731.3246772,
    "25418": 1795976426.5015733,
    "25501": 1796217631.175935,
-   "25521": 1796242841.946318
+   "25521": 1796243123.114916
   }
  },
  "pending": {
@@ -17302,6 +17302,12 @@
    },
    "tries": 1
   },
+  "news:25524": {
+   "at": 1796243211.3911705,
+   "claim": "46963087643",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19663,6 +19669,7 @@
     "feature": true,
     "guid": "bala24.gr:92999",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92999.jpg",
+    "imported": 1796243123.114916,
     "link": "https://bala24.gr/nistroup-ntropiastiko-na-chaneis-me-afton-ton-tropo/",
     "source": "bala24.gr",
     "subtitle": "Αναλυτικά όσα δήλωσε ο Τζέικομπ Νίστρουπ μετά την ήττα του Παναθηναϊκού στην αναμέτρηση της πέμπτης αγωνιστικής του Superbet Κυπέλλου Ελλάδας.",
@@ -19680,6 +19687,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:54993",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/DSC_6062.jpg",
+    "imported": 1796243123.114916,
     "link": "https://www.pao1908.com/nea/niki-sti-roumania-kai-prokrisi-stous-16/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα βόλεϊ γυναικών πήρε τη νίκη στο τάι μπρέικ στη Ρουμανία και θα αντιμετωπίσει στη συνέχεια την ελβετική Πφέφινγκεν.",
@@ -19700,6 +19708,7 @@
     "feature": false,
     "guid": "bala24.gr:92996",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92996.jpg",
+    "imported": 1796243123.114916,
     "link": "https://bala24.gr/nte-frai-mia-poly-kaki-nychta-na-mathoume-apo-tin-itta/",
     "source": "bala24.gr",
     "subtitle": "Ο Στέφαν Ντε Φράι μίλησε για τη βαριά ήττα του Παναθηναϊκού από τον Ολυμπιακό, τα λάθη που επαναλήφθηκαν και τα σκληρά λόγια στα αποδυτήρια.",
@@ -19718,6 +19727,7 @@
     "category": "Φούτσαλ Ανδρών",
     "guid": "pao1908.com:54988",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/91c057b3-2895-4597-803a-6badcc3ca77a.jpg",
+    "imported": 1796243123.114916,
     "link": "https://www.pao1908.com/nea/stin-oktada-tou-kypellou-to-futsal-andron/",
     "source": "pao1908.com",
     "subtitle": "Μετά το 2-2 στην κανονική διάρκεια στον Πύργο και το ίδιο σκορ στην παράταση, το τριφύλλι πέρασε στη διαδικασία των πέναλτι με τον Λάμπουτς να πιάνει τρεις εκτελέσεις.",
@@ -19738,6 +19748,7 @@
     "feature": true,
     "guid": "bala24.gr:92978",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92978.jpg",
+    "imported": 1796243123.114916,
     "link": "https://bala24.gr/olybiakos-panathinaikos-3-0-ta-gkol-kai-oi-kalyteres-faseis-tou-nterbi-vid/",
     "source": "bala24.gr",
     "subtitle": "Ο Ολυμπιακός νίκησε 3-0 τον Παναθηναϊκό και ολοκλήρωσε με 4/4 τη League Phase του Κυπέλλου. Δείτε τα γκολ και τις καλύτερες φάσεις του ντέρμπι.",
@@ -19758,6 +19769,7 @@
     "feature": false,
     "guid": "bala24.gr:92962",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92962.jpg",
+    "imported": 1796243123.114916,
     "link": "https://bala24.gr/kypello-elladas-ta-zevgaria-ton-playoffs-oi-diastavroseis-mechri-ton-teliko-kai-o-dromos-tou-panathinaikou/",
     "source": "bala24.gr",
     "subtitle": "Τα ζευγάρια των playoffs και οι διασταυρώσεις του Κυπέλλου Ελλάδας μέχρι τον τελικό της 22ας Μαΐου 2027 στο ΟΑΚΑ. Ο δρόμος του Παναθηναϊκού.",
