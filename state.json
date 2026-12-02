@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25502,
+  "last": 25508,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -16956,6 +16956,12 @@
    },
    "tries": 1
   },
+  "news:25501": {
+   "at": 1796218034.5500278,
+   "claim": "46891258228",
+   "nets": {},
+   "tries": 0
+  },
   "news:25502": {
    "at": 1796214453.9343834,
    "nets": {
@@ -19327,6 +19333,7 @@
     "feature": true,
     "guid": "bala24.gr:92820",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92820.jpg",
+    "imported": 1796217922.7111304,
     "link": "https://bala24.gr/panathinaikos-sto-stochastro-o-17chronos-skafar-zouzits/",
     "source": "bala24.gr",
     "subtitle": "Την περίπτωση του Νικ Σκάφαρ Ζούζιτς φέρεται να εξετάζει ο Παναθηναϊκός, με την ισπανική Αλαβές να ενδιαφέρεται επίσης για τον ταλαντούχο Κροάτη εξτρέμ.",
@@ -19344,6 +19351,7 @@
     "feature": true,
     "guid": "bala24.gr:92818",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-92818.jpg",
+    "imported": 1796217922.7111304,
     "link": "https://bala24.gr/panathinaikos-sto-ethniko-programma-anaptyxis-ta-synoda-erga-ston-votaniko-ypsous-52-ekat-evro/",
     "source": "bala24.gr",
     "subtitle": "Νέα σημαντική εξέλιξη στο έργο της Διπλής Ανάπλασης, καθώς τα συνοδά έργα του νέου γηπέδου του Παναθηναϊκού στον Βοτανικό εντάχθηκαν στο Εθνικό Πρόγραμμα Ανάπτυξης.",
@@ -19359,6 +19367,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:54968",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/02/pao-31.jpg",
+    "imported": 1796217922.7111304,
     "link": "https://www.pao1908.com/deltia-typoy/oi-titloi-sto-gynaikeio-tmima-mpasket/",
     "source": "pao1908.com",
     "subtitle": "Το τμήμα, που ιδρύθηκε το 1937, μετρά συνολικά 39 επίσημους ομαδικούς τίτλους στις γυναίκες και στις μικρότερες ηλικίες.",
