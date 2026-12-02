@@ -34,6 +34,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/960x540.jpeg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25494,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/960x540.jpeg?itok=5ly0zNxk",
+    "title": "Το προφίλ της VfR Voxtrup, του γερμανικού συλλόγου από το Όσναμπρικ",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25494/to-profil-tis-vfr-voxtrup-toy-germanikoy-syllogoy-apo-to-osnamprik"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-02-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25491,
@@ -344,14 +352,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/1_herren_24_25-scaled.jpg?itok=YlxGHbjO",
     "title": "Η ιστορία της TuS Kleefeld, του συλλόγου από το Ανόβερο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25444/i-istoria-tis-tus-kleefeld-toy-syllogoy-apo-to-anovero"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pygmaxia_1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25443,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pygmaxia_1.jpg?itok=fWZ-bc7F",
-    "title": "Το τμήμα πυγμαχίας του Παναθηναϊκού μετρά 98 επίσημους ομαδικούς τίτλους",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25443/to-tmima-pygmahias-toy-panathinaikoy-metra-98-episimoys-omadikoys-titloys"
    }
   ],
   "rss_floor": 25103,
@@ -16893,6 +16893,12 @@
     "vb": "6308845182076476189"
    },
    "tries": 1
+  },
+  "news:25495": {
+   "at": 1796203684.910081,
+   "claim": "46850788164",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
