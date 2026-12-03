@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25536,
+  "last": 25539,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17432,6 +17432,12 @@
    },
    "tries": 1
   },
+  "news:25537": {
+   "at": 1796297500.342687,
+   "claim": "47096599622",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19803,6 +19809,7 @@
     "feature": true,
     "guid": "bala24.gr:93106",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93106.jpg",
+    "imported": 1796297451.3236246,
     "link": "https://bala24.gr/panathinaikos-o-kotsolis-milise-se-entono-yfos-stous-paiktes-tou-trifylliou-meta-ti-varia-itta-apo-ton-olybiako/",
     "source": "bala24.gr",
     "subtitle": "Ο Στέφανος Κοτσόλης μίλησε σε «σκληρό ύφος» στους παίκτες του Παναθηναϊκού στα αποδυτήρια του «Γ. Καραϊσκάκης», αμέσως μετά τη λήξη του ματς με τον Ολυμπιακό.",
@@ -19820,6 +19827,7 @@
     "feature": true,
     "guid": "totalbasket.gr:72791",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/paoliolios.jpg",
+    "imported": 1796297451.3236246,
     "link": "https://totalbasket.gr/nea-dikastiki-niki-gia-ton-panathinaiko-epistrefoun-sto-trifylli-peripou-250-000e-apo-tin-eok/",
     "source": "totalbasket.gr",
     "subtitle": "Το ΑΣΕΑΔ δικαίωσε τον Παναθηναϊκό για τα παράβολα της ΕΟΚ σε ομάδες με 7-8 ξένους. Περίπου 250.000 ευρώ επιστρέφουν στην πράσινη ΚΑΕ.",
