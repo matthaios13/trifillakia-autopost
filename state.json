@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25540,
+  "last": 25541,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17474,6 +17474,12 @@
    },
    "tries": 1
   },
+  "news:25541": {
+   "at": 1796304749.0857167,
+   "claim": "47116421209",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19844,6 +19850,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55005",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/03/91fcfd643e67a1eddb67482be2ed0545.jpg",
+    "imported": 1796304642.891823,
     "link": "https://www.pao1908.com/nea/oi-imerominies-kai-oi-ores-ton-agonon-me-tin-pfeffingen/",
     "source": "pao1908.com",
     "subtitle": "Η CEV όρισε ημερομηνίες και ώρες για τα δύο παιχνίδια που θα κρίνουν την πρόκριση στους προημιτελικούς της διοργάνωσης.",
