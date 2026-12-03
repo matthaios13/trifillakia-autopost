@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-hapoelbc-42d65a.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25534,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-hapoelbc-42d65a.jpg?itok=iakvfnK_",
+    "title": "ELABET: Χάποελ Τελ Αβίβ – Αρμάνι Μιλάνο με Bet Builder σε πάντους",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25534/elabet-hapoel-tel-aviv-armani-milano-me-bet-builder-se-pantoys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-juvefc-c5d6f6.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25533,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dgr.jpg?itok=pd0xYwxA",
     "title": "Στίβος Παναθηναϊκού: 118 τίτλοι στον ανοιχτό, 13 στον κλειστό και 209 στον ανώμαλο δρόμο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25487/stivos-panathinaikoy-118-titloi-ston-anoihto-13-ston-kleisto-kai-209-ston"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5456387-1.jpg",
-    "label": "ΠΟΛΟ",
-    "nid": 25486,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5456387-1.jpg?itok=snqq53Jg",
-    "title": "Ήττα με 16-15 από τη Φερεντσβάρος για το πόλο του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/polo/article/25486/itta-me-16-15-apo-ti-ferentsvaros-gia-to-polo-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -17411,6 +17411,12 @@
     "vb": "6309224025766995145"
    },
    "tries": 1
+  },
+  "news:25535": {
+   "at": 1796294006.610817,
+   "claim": "47086724529",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
