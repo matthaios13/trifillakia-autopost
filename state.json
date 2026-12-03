@@ -3584,6 +3584,50 @@
    "since": 1795556427.6641562,
    "team": "basketball"
   },
+  "tb:lS2iQyf2": {
+   "ev": {
+    "away": "Κάστορς Μπρέιν",
+    "away_id": "654u3tOA",
+    "away_score": 63,
+    "comp": "ΓιούροΚαπ Γυναικών",
+    "comp_full": "ΕΥΡΩΠΗ: ΓιούροΚαπ Γυναικών",
+    "comp_logo": "https://static.flashscore.com/res/image/data/nNGrhrld-dljyQRdr.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "plqPE4do",
+    "home_score": 74,
+    "id": "lS2iQyf2",
+    "info": "",
+    "periods": [
+     [
+      21,
+      19
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      25,
+      6
+     ],
+     [
+      12,
+      19
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "nJngW0jD",
+    "start": 1796315400,
+    "status": "3",
+    "tour_id": "CzuvKU4J",
+    "tour_path": "/basketball/europe/eurocup-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 6",
+   "round": "6η Αγωνιστική",
+   "since": 1796322031.356901,
+   "team": "basketball_w"
+  },
   "tb:lYBdkX6c": {
    "ev": {
     "away": "Αστέρας Τρίπολης",
