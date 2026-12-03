@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5478455-1.jpg",
+    "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
+    "nid": 25547,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5478455-1.jpg?itok=g6PSOJHW",
+    "title": "Αήττητος στη φάση των ομίλων ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/25547/aittitos-sti-fasi-ton-omilon-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkrant-den-yparchei-pagida-prin-apo-ti-mpesiktas-20261203-1620.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25544,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-newcastlefc-2f1fdd.jpg?itok=lHB_byS1",
     "title": "ELABET: Bet Builder στο Νιούκαστλ που βυθίζει τη Μαν. Γιουνάιτεντ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25501/elabet-bet-builder-sto-nioykastl-poy-vythizei-ti-man"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/futsal-academies_0.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25500,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/futsal-academies_0.jpg?itok=Cj5w9k1P",
-    "title": "Νίκη για τους Εφήβους και ήττα για τα Κ12 στο futsal",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25500/niki-gia-toys-efivoys-kai-itta-gia-ta-k12-sto-futsal"
    }
   ],
   "rss_floor": 25103,
@@ -17577,6 +17577,12 @@
     "vb": "6309344653870066366"
    },
    "tries": 1
+  },
+  "news:25548": {
+   "at": 1796322767.460479,
+   "claim": "47174576106",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
