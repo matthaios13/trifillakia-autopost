@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25548,
+  "last": 25550,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17588,6 +17588,12 @@
    },
    "tries": 1
   },
+  "news:25549": {
+   "at": 1796326344.7099266,
+   "claim": "47185763031",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19959,6 +19965,7 @@
     "feature": true,
     "guid": "totalbasket.gr:72909",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-20261203-1919.jpg",
+    "imported": 1796326239.8014266,
     "link": "https://totalbasket.gr/alibigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-panathinaikos/",
     "source": "totalbasket.gr",
     "subtitle": "Οι φίλοι του Παναθηναϊκού έχουν ήδη εξαντλήσει τα εισιτήρια που τους αναλογούσαν στην Κωνσταντινούπολη.",
@@ -19977,6 +19984,7 @@
     "feature": true,
     "guid": "bala24.gr:93219",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93219.jpg",
+    "imported": 1796326239.8014266,
     "link": "https://bala24.gr/panathinaikos-vary-diastremma-o-kontouris-exetaseis-gia-ton-ioannou/",
     "source": "bala24.gr",
     "subtitle": "Βαρύ διάστρεμμα υπέστη ο Σωτήρης Κοντούρης, ενώ ο Σταύρος Ιωάννου θα υποβληθεί σε συμπληρωματικές εξετάσεις για τον τραυματισμό του.",
