@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-20261203-1919.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25549,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-20261203-1919.jpg?itok=LtoLeKLI",
+    "title": "Αλιμπίγιεβιτς: «Ένα από τα μεγαλύτερα φαβορί της EuroLeague ο Παναθηναϊκός»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25549/alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93183.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25548,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_9.jpg?itok=3zoyLvyF",
     "title": "ELABET: Κύπελλο με 0% γκανιότα στο Ντέρμπι «Αιωνίων» και «Ενισχύσεις» για ΑΕΚ, ΠΑΟΚ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25503/elabet-kypello-me-0-gkaniota-sto-ntermpi-aionion-kai"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/snapinsta.to_935355550_18113631704350073_5297885320808988443_n-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25502,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/snapinsta.to_935355550_18113631704350073_5297885320808988443_n-1.jpg?itok=ZEAe40fQ",
-    "title": "Τρεις νίκες για τα κορίτσια και ήττα για τα αγόρια στις ακαδημίες μπάσκετ",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25502/treis-nikes-gia-ta-koritsia-kai-itta-gia-ta-agoria-stis-akadimies-mpasket"
    }
   ],
   "rss_floor": 25103,
@@ -17597,6 +17597,12 @@
     "vb": "6309359826737034813"
    },
    "tries": 1
+  },
+  "news:25550": {
+   "at": 1796326384.7920904,
+   "claim": "47185763031",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
