@@ -26,8 +26,8 @@ def write(log=print, force=False):
     if not rows:
         log("radio.json: κενό πρόγραμμα, κρατάω το παλιό")
         return
-    data = {"updated": int(time.time()), "stream": "https://s32.radiolize.com:8010/radio.mp3",
-            "status": "https://s32.radiolize.com:8010/status-json.xsl", "rows": rows}
+    data = {"updated": int(time.time()), "stream": "",  # 03/12/2026: no music stream (no GEA/EDEM licences)
+            "status": "", "rows": rows}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False)

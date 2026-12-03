@@ -61,7 +61,7 @@ h1{margin:8px 0 4px;text-align:center;font:800 22px/1.25 Manrope,Arial,sans-seri
 </div>
 <script>
 (function(){
-var STREAM='https://s32.radiolize.com:8010/radio.mp3',STATUS='https://s32.radiolize.com:8010/status-json.xsl',TZ='Europe/Athens';
+var STREAM='',STATUS='',TZ='Europe/Athens'; /* 03/12/2026: χωρίς μουσική (ξένο stream χωρίς άδειες) — μόνο οι εκπομπές */
 var PLAY='<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>';
 var $=function(i){return document.getElementById(i)},a=new Audio(),rows=[],song='';
 a.preload='none';a.volume=.8;
@@ -70,7 +70,7 @@ function hm(t){return new Date(t*1000).toLocaleTimeString('el-GR',{hour:'2-digit
 function dk(t){return new Date(t*1000).toLocaleDateString('en-CA',{timeZone:TZ})}
 function day(t){var n=Date.now()/1000;return dk(t)===dk(n)?'σήμερα':dk(t)===dk(n+86400)?'αύριο':new Date(t*1000).toLocaleDateString('el-GR',{weekday:'long',timeZone:TZ})}
 function ui(){var on=!a.paused;document.body.classList.toggle('on',on);$('play').innerHTML=on?PAUSE:PLAY;$('play').setAttribute('aria-label',on?'Παύση':'Αναπαραγωγή');if('mediaSession' in navigator)navigator.mediaSession.playbackState=on?'playing':'paused'}
-function play(){stopVid();a.src=STREAM+'?t='+Date.now();a.play().then(ui).catch(function(){$('song').textContent='Δεν ξεκίνησε η αναπαραγωγή, πάτα ξανά ▶︎';ui()})}
+function play(){if(!STREAM){var c=cur(),x=c&&c[4]!=='music'&&c[5]?c:nxt();if(x&&x[5]){var st=x===c&&c[4]==='rerun'?Math.max(0,Math.floor(Date.now()/1000-c[0])):0;$('vid').hidden=false;$('vid').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+e(x[5])+'?autoplay=1&rel=0&playsinline=1&start='+st+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';$('song').textContent=x===c?'':'Παίζει η επόμενη εκπομπή: '+x[2]}else{$('song').textContent='Σε λίγο η επόμενη εκπομπή'}return}stopVid();a.src=STREAM+'?t='+Date.now();a.play().then(ui).catch(function(){$('song').textContent='Δεν ξεκίνησε η αναπαραγωγή, πάτα ξανά ▶︎';ui()})}
 function pause(){a.pause();a.removeAttribute('src');a.load();ui()}
 $('play').addEventListener('click',function(){a.paused?play():pause()});
 $('vol').addEventListener('input',function(){a.volume=this.value/100});
@@ -87,11 +87,11 @@ function prog(){var c=cur(),x=nxt(),s=$('show');
  else s.hidden=true;
  var nx=$('next');if(x){nx.hidden=false;nx.innerHTML='<small>ΑΚΟΛΟΥΘΕΙ · '+e(day(x[0]))+' '+hm(x[0])+'</small>'+e(x[2])+(x[3]?' – '+e(x[3]):'')}else nx.hidden=true;
  $('now').textContent=c&&c[4]!=='music'?c[2]:'PAO Radio'}
-function status(){fetch(STATUS,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var s=j&&j.icestats&&j.icestats.source;if(s&&s.length)s=s[0];var t=s?(s.yp_currently_playing||[s.artist,s.title].filter(Boolean).join(' – ')):'';if(t&&t!==song){song=t;meta()}if(song)$('song').textContent='♫ '+song}).catch(function(){})}
+function status(){if(!STATUS)return;fetch(STATUS,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var s=j&&j.icestats&&j.icestats.source;if(s&&s.length)s=s[0];var t=s?(s.yp_currently_playing||[s.artist,s.title].filter(Boolean).join(' – ')):'';if(t&&t!==song){song=t;meta()}if(song)$('song').textContent='♫ '+song}).catch(function(){})}
 function load(){fetch('radio.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){rows=d.rows||[];if(d.stream)STREAM=d.stream;prog()}).catch(function(){})}
 ui();meta();load();status();setInterval(status,20000);setInterval(prog,30000);setInterval(load,600000);
 /* από το κουμπί του site: ξεκινάει μόνο του (το κλικ του χρήστη το επιτρέπει στους περισσότερους browsers) */
-if(/[?&]autoplay=1/.test(location.search))play();
+if(/[?&]autoplay=1/.test(location.search))setTimeout(play,1500); /* περιμένει το πρόγραμμα */
 })();
 </script>
 </body>
