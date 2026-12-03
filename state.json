@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25531,
+  "last": 25532,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17372,6 +17372,12 @@
    },
    "tries": 1
   },
+  "news:25532": {
+   "at": 1796272343.839508,
+   "claim": "47035760863",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19743,6 +19749,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-03",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-03-retro.jpg",
+    "imported": 1796272240.9485538,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-03/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 3 Δεκεμβρίου 2024 ο Παναθηναϊκός νίκησε την Μπαρτσελόνα με 90-89 εντός έδρας, για την EuroLeague, 13η αγωνιστική.",
