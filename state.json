@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25543,
+  "last": 25544,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17504,6 +17504,12 @@
    },
    "tries": 1
   },
+  "news:25544": {
+   "at": 1796315536.6530225,
+   "claim": "47151390473",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19875,6 +19881,7 @@
     "feature": true,
     "guid": "totalbasket.gr:72869",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-gkrant-den-yparchei-pagida-prin-apo-ti-mpesiktas-20261203-1620.jpg",
+    "imported": 1796315443.0002246,
     "link": "https://totalbasket.gr/gkrant-den-yparchei-pagida-prin-apo-ti-besiktas/",
     "source": "totalbasket.gr",
     "subtitle": "Η Μπεσίκτας έχει ήδη νικήσει τη Ρεάλ Μαδρίτης στη φετινή EuroLeague, όπως θύμισε ο Γκραντ.",
@@ -19894,6 +19901,7 @@
     "feature": false,
     "guid": "bala24.gr:93163",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93163.jpg",
+    "imported": 1796315443.0002246,
     "link": "https://bala24.gr/aris-epestrepsan-stin-proponisi-chongkla-kai-brouma-ektos-me-panathinaiko-o-fantigka/",
     "source": "bala24.gr",
     "subtitle": "Ο Άρης ξεκίνησε προετοιμασία για το ματς με τον Παναθηναϊκό, με τους Χόνγκλα και Μπρούμα να επιστρέφουν στις προπονήσεις, ενώ ο Φαντιγκά δε θα είναι διαθέσιμος.",
