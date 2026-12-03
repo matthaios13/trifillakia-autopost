@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/paoliolios.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25538,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/paoliolios.jpg?itok=8o-ZANer",
+    "title": "Νέα δικαστική νίκη για τον Παναθηναϊκό: Επιστρέφουν στο «τριφύλλι» περίπου 250.000€ από την ΕΟΚ!",
+    "url": "https://www.trifillakia.gr/mpasket/article/25538/nea-dikastiki-niki-gia-ton-panathinaiko-epistrefoyn-sto-trifylli-peripoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93106.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25537,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/960x540.jpeg?itok=5ly0zNxk",
     "title": "Το προφίλ της VfR Voxtrup, του γερμανικού συλλόγου από το Όσναμπρικ",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25494/to-profil-tis-vfr-voxtrup-toy-germanikoy-syllogoy-apo-to-osnamprik"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-02-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25491,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-02-retro.jpg?itok=4zQJrkWT",
-    "title": "Σαν σήμερα, 2 Δεκεμβρίου: Ζάλγκιρις – Παναθηναϊκός 67-81 (2022)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25491/san-simera-2-dekemvrioy-zalgkiris-panathinaikos-67-81-2022"
    }
   ],
   "rss_floor": 25103,
@@ -17451,6 +17451,12 @@
     "vb": "6309239006641712878"
    },
    "tries": 1
+  },
+  "news:25539": {
+   "at": 1796297579.1764708,
+   "claim": "47096599622",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
