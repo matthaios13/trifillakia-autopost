@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/generic_anakoinoseis_1600x720_7.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25543,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_7.jpg?itok=QL0OtUAk",
+    "title": "Φόρος τιμής του Παναθηναϊκού στην Καλή Λαδοπούλου",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25543/foros-timis-toy-panathinaikoy-stin-kali-ladopoyloy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaik-20261203-1519.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25542,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/domipaoo_0.png?itok=8mJc95uc",
     "title": "Ο Παναθηναϊκός έκανε την πρώτη επαφή για Ντομίνγκες – Η οικονομική πίεση στη Ντινάμο μπορεί να μειώσει τις απαιτήσεις της",
     "url": "https://www.trifillakia.gr/podosfairo/article/25499/o-panathinaikos-ekane-tin-proti-epafi-gia-ntomingkes-i-oikonomiki-piesi-sti"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/domipaoo.png",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25498,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/domipaoo.png?itok=0vo_fU3M",
-    "title": "Ο Παναθηναϊκός έκανε την πρώτη επαφή για Ντομίνγκες – Η οικονομική πίεση στη Ντινάμο μπορεί να μειώσει τις απαιτήσεις της",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25498/o-panathinaikos-ekane-tin-proti-epafi-gia-ntomingkes-i-oikonomiki-piesi-sti"
    }
   ],
   "rss_floor": 25103,
