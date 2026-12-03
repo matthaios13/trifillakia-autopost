@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25551,
+  "last": 25553,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17618,6 +17618,12 @@
    },
    "tries": 1
   },
+  "news:25552": {
+   "at": 1796337126.8595397,
+   "claim": "47218077345",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19999,6 +20005,7 @@
     "feature": true,
     "guid": "totalbasket.gr:72950",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-eurocup-tselie-gia-ton-panathinaiko-venetsia-gia-ton-olympia-20261203-2221.jpg",
+    "imported": 1796337050.6501966,
     "link": "https://totalbasket.gr/eurocup-tselie-gia-ton-panathinaiko-venetsia-gia-ton-olybiako-kai-pithanos-emfylios-stin-8ada/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ολυμπιακός θα παίξει τον πρώτο αγώνα εκτός έδρας με τη Βενέτσια, με επαναληπτικό στις 14 Ιανουαρίου.",
@@ -20018,6 +20025,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:55027",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/03/5478442-1.jpg",
+    "imported": 1796337050.6501966,
     "link": "https://www.pao1908.com/nea/i-antipalos-tou-panathinaikou-stous-32-tou-eurocup/",
     "source": "pao1908.com",
     "subtitle": "Το πρώτο παιχνίδι της αναμέτρησης θα διεξαχθεί στη Σλοβενία την Πέμπτη 7 Ιανουαρίου και η ρεβάνς στην Αθήνα μία εβδομάδα αργότερα.",
