@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-juvefc-c5d6f6.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25533,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-juvefc-c5d6f6.jpg?itok=n6SFu2-d",
+    "title": "ELABET: «Ενισχύσεις» στα γκολ στο Γιουβέντους – Σασουόλο",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25533/elabet-enishyseis-sta-gkol-sto-gioyventoys-sasoyolo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-03-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25532,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5456387-1.jpg?itok=snqq53Jg",
     "title": "Ήττα με 16-15 από τη Φερεντσβάρος για το πόλο του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/polo/article/25486/itta-me-16-15-apo-ti-ferentsvaros-gia-to-polo-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92656.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25483,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92656.jpg?itok=USsBkK37",
-    "title": "Παναθηναϊκός: Εξασφάλισε επιπλέον εισιτήρια για το μεγάλο ματς με τη Φράιμπουργκ στη Γερμανία",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25483/panathinaikos-exasfalise-epipleon-eisitiria-gia-to-megalo-mats-me-ti"
    }
   ],
   "rss_floor": 25103,
@@ -17401,6 +17401,12 @@
     "vb": "6309223890861565666"
    },
    "tries": 1
+  },
+  "news:25534": {
+   "at": 1796293974.4236114,
+   "claim": "47086724529",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
