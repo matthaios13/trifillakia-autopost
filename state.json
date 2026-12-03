@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "",
+    "label": "BLOG",
+    "nid": 25540,
+    "thumb": "",
+    "title": "Όχι μπαλώματα, ο Παναθηναϊκός θέλει τουλάχιστον τέσσερις μεταγραφές από το πάνω ράφι για πρωτάθλημα!",
+    "url": "https://www.trifillakia.gr/blogs/mat/25540/ohi-mpalomata-o-panathinaikos-thelei-toylahiston-tesseris-metagrafes-apo-to-pano"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/kotsolis-apodytiria-karaiskaki.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25539,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92776.jpg?itok=kY-PqRS8",
     "title": "Παναθηναϊκός: Ξεκίνησε η συναρμολόγηση του στεγάστρου στο νέο γήπεδο (vid)",
     "url": "https://www.trifillakia.gr/gipediko/article/25496/panathinaikos-xekinise-i-synarmologisi-toy-stegastroy-sto-neo-gipedo-vid"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/398475.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25495,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/398475.jpg?itok=sIwfsF8g",
-    "title": "Σαν σήμερα το 1995: Το γκολ του Καπουράνη στην έδρα του Ολυμπιακού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25495/san-simera-to-1995-to-gkol-toy-kapoyrani-stin-edra-toy-olympiakoy"
    }
   ],
   "rss_floor": 25103,
