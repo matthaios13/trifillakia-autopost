@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93106.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25537,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93106.jpg?itok=jr1uS_qf",
+    "title": "Παναθηναϊκός: Ο Κοτσόλης μίλησε σε έντονο ύφος στους παίκτες του «τριφυλλιού» μετά τη βαριά ήττα από τον Ολυμπιακό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25537/panathinaikos-o-kotsolis-milise-se-entono-yfos-stoys-paiktes-toy-trifyllioy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_11.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25536,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-02-retro.jpg?itok=4zQJrkWT",
     "title": "Σαν σήμερα, 2 Δεκεμβρίου: Ζάλγκιρις – Παναθηναϊκός 67-81 (2022)",
     "url": "https://www.trifillakia.gr/san-simera/article/25491/san-simera-2-dekemvrioy-zalgkiris-panathinaikos-67-81-2022"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_8671_0.jpg",
-    "label": "ΠΟΛΟ",
-    "nid": 25490,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_8671_0.jpg?itok=AOyPfgsq",
-    "title": "Στο EuroCup συνεχίζει ο Παναθηναϊκός στο πόλο μετά την ήττα 16-15",
-    "url": "https://www.trifillakia.gr/polo/article/25490/sto-eurocup-synehizei-o-panathinaikos-sto-polo-meta-tin-itta-16-15"
    }
   ],
   "rss_floor": 25103,
@@ -17441,6 +17441,12 @@
     "vb": "6309238839342480296"
    },
    "tries": 1
+  },
+  "news:25538": {
+   "at": 1796297539.1915772,
+   "claim": "47096599622",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
