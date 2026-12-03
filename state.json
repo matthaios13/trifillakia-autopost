@@ -36,6 +36,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-efesbc-b2078e.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25535,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-efesbc-b2078e.jpg?itok=S58ymMFA",
+    "title": "ELABET: Περνάει «Ενισχυμένη» από την Εφές η Βαλένθια",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25535/elabet-pernaei-enishymeni-apo-tin-efes-i-valenthia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-hapoelbc-42d65a.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25534,
@@ -346,14 +354,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92715_0.jpg?itok=riPope2f",
     "title": "Παναθηναϊκός: Στο «στόχαστρο» ο Σέρτζι Ντομίνγκεθ (vid)",
     "url": "https://www.trifillakia.gr/podosfairo/article/25488/panathinaikos-sto-stohastro-o-sertzi-ntomingketh-vid"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dgr.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25487,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dgr.jpg?itok=pd0xYwxA",
-    "title": "Στίβος Παναθηναϊκού: 118 τίτλοι στον ανοιχτό, 13 στον κλειστό και 209 στον ανώμαλο δρόμο",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25487/stivos-panathinaikoy-118-titloi-ston-anoihto-13-ston-kleisto-kai-209-ston"
    }
   ],
   "rss_floor": 25103,
@@ -17421,6 +17421,12 @@
     "vb": "6309224137010920212"
    },
    "tries": 1
+  },
+  "news:25536": {
+   "at": 1796294033.228135,
+   "claim": "47086724529",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
