@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25544,
+  "last": 25548,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17568,6 +17568,12 @@
    },
    "tries": 1
   },
+  "news:25547": {
+   "at": 1796322734.9807975,
+   "claim": "47174576106",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19938,6 +19944,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:55015",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/03/5478455-1.jpg",
+    "imported": 1796322641.7931387,
     "link": "https://www.pao1908.com/nea/oloklirose-aittitos-ton-omilo/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι έφτασε το 74-63 απέναντι στην ομάδα του Βελγίου και στρέφεται πλέον στο πρωτάθλημα και στα ευρωπαϊκά νοκ άουτ.",
@@ -19958,6 +19965,7 @@
     "feature": true,
     "guid": "bala24.gr:93183",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93183.jpg",
+    "imported": 1796322641.7931387,
     "link": "https://bala24.gr/anavlithike-i-ekdikasi-tis-katangelias-tou-panathinaikou-kata-karapapa/",
     "source": "bala24.gr",
     "subtitle": "Αναβλήθηκε κατόπιν αιτήματος του Παναθηναϊκού λόγω κωλύματος του Γιάννη Αλαφούζου η εκδίκαση της υπόθεσης του Κώστα Καραπαπά μετά τις καταγγελίες της «πράσινης» ΠΑΕ.",
