@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25584,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg?itok=E3QY5nWD",
+    "title": "Χολ: «Ροκ παιχνίδι» το ντέρμπι με τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/mpasket/article/25584/hol-rok-paihnidi-to-ntermpi-me-ton-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93523.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25583,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaik-20261203-1519.jpg?itok=m6mbVDmR",
     "title": "Με Καλαϊτζάκη και Σλούκα στην Κωνσταντινούπολη ο Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/mpasket/article/25542/me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/91fcfd643e67a1eddb67482be2ed0545.jpg",
-    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
-    "nid": 25541,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/91fcfd643e67a1eddb67482be2ed0545.jpg?itok=otAiun0V",
-    "title": "Βόλεϊ Γυναικών: Τα ραντεβού του Παναθηναϊκού με την Pfeffingen",
-    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25541/volei-gynaikon-ta-rantevoy-toy-panathinaikoy-me-tin-pfeffingen"
    }
   ],
   "rss_floor": 25103,
@@ -18053,6 +18053,12 @@
     "vb": "6309768635551520908"
    },
    "tries": 1
+  },
+  "news:25585": {
+   "at": 1796423852.8427522,
+   "claim": "47439463892",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
