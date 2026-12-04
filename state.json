@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93361.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25563,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93361.jpg?itok=0SWyt1Oa",
+    "title": "Παναθηναϊκός: Θύμα διάρρηξης ο Λούζα την ώρα του ντέρμπι με τον Ολυμπιακό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25563/panathinaikos-thyma-diarrixis-o-loyza-tin-ora-toy-ntermpi-me-ton-olympiako"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93370.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25562,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92905.jpg?itok=Xc9WNHoq",
     "title": "Με Γιάρεμτσουκ προηγείται ο Ολυμπιακός επί του Παναθηναϊκού στο Φάληρο",
     "url": "https://www.trifillakia.gr/podosfairo/article/25519/me-giaremtsoyk-proigeitai-o-olympiakos-epi-toy-panathinaikoy-sto-faliro"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olym-20261202-1821.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25518,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olym-20261202-1821.jpg?itok=zaF0kmrJ",
-    "title": "Ούτε εισιτήριο για το ντέρμπι: Sold out το Παναθηναϊκός-Ολυμπιακός",
-    "url": "https://www.trifillakia.gr/mpasket/article/25518/oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olympiakos"
    }
   ],
   "rss_floor": 25103,
@@ -17737,6 +17737,12 @@
     "vb": "6309633061493097466"
    },
    "tries": 1
+  },
+  "news:25564": {
+   "at": 1796391530.7699285,
+   "claim": "47345224656",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
