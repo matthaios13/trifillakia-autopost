@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoypoli-20261204-1832.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25575,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoypoli-20261204-1832.jpg?itok=fdAIKQtf",
+    "title": "Ο Ναν έκλεψε, έτρεξε και κάρφωσε στην Κωνσταντινούπολη!",
+    "url": "https://www.trifillakia.gr/mpasket/article/25575/o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoypoli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25574,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-juvefc-c5d6f6.jpg?itok=n6SFu2-d",
     "title": "ELABET: «Ενισχύσεις» στα γκολ στο Γιουβέντους – Σασουόλο",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25533/elabet-enishyseis-sta-gkol-sto-gioyventoys-sasoyolo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-03-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25532,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-03-retro.jpg?itok=-V_nZCTB",
-    "title": "Σαν σήμερα, 3 Δεκεμβρίου: Παναθηναϊκός – Μπαρτσελόνα 90-89 (2024)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25532/san-simera-3-dekemvrioy-panathinaikos-mpartselona-90-89-2024"
    }
   ],
   "rss_floor": 25103,
@@ -17953,6 +17953,12 @@
     "vb": "6309723742565242966"
    },
    "tries": 1
+  },
+  "news:25576": {
+   "at": 1796413148.418664,
+   "claim": "47409833389",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
