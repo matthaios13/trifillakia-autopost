@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25582,
+  "last": 25583,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18034,6 +18034,12 @@
    },
    "tries": 1
   },
+  "news:25583": {
+   "at": 1796420207.1566525,
+   "claim": "47430051131",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20425,6 +20431,7 @@
     "feature": true,
     "guid": "bala24.gr:93523",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93523.jpg",
+    "imported": 1796420121.0202775,
     "link": "https://bala24.gr/tha-ektisei-tin-poini-tou-me-ton-panathinaiko-o-makenta/",
     "source": "bala24.gr",
     "subtitle": "Κόντρα στην πρώην ομάδα του θα εκτίσει την ποινή του ο Ιταλός",
