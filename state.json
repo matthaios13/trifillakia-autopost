@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25556,
+  "last": 25558,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17678,6 +17678,12 @@
    },
    "tries": 1
   },
+  "news:25557": {
+   "at": 1796376844.6290898,
+   "claim": "47307570359",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20058,6 +20064,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55042",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/03/NEW-SIGNINGS-copy.jpg",
+    "imported": 1796376807.5173714,
     "link": "https://www.pao1908.com/nea/oi-prasines-metagrafes-ston-stivo-2/",
     "source": "pao1908.com",
     "subtitle": "Από την Ειρήνη Βασιλείου και την Παναγιώτα Τσινοπούλου μέχρι τον 16χρονο σπρίντερ Θεοφάνη Λυμπερόπουλο, τα εννέα νέα ονόματα του «πράσινου» στίβου.",
@@ -20078,6 +20085,7 @@
     "feature": true,
     "guid": "bala24.gr:93317",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93317.jpg",
+    "imported": 1796376807.5173714,
     "link": "https://bala24.gr/panathinaikos-protathike-o-ntenis-man-tis-aintchofen/",
     "source": "bala24.gr",
     "subtitle": "Ο τραυματισμός του Αντίνο αλλάζει τα μεταγραφικά πλάνα του «τριφυλλιού», που ψάχνει ενίσχυση στα άκρα της επίθεσης τον Ιανουάριο, με την Αϊντχόφεν να ζητά 7-8 εκατ. ευρώ.",
