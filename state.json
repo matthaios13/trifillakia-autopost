@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hgtr.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25555,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hgtr.jpg?itok=ObS-q-jr",
+    "title": "Η SV Kleeblatt Stöcken του Ανοβέρου και η ιστορία της από το 1910",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25555/i-sv-kleeblatt-stocken-toy-anoveroy-kai-i-istoria-tis-apo-to-1910"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-04-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25554,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/modern-pentathlon_0.jpg?itok=GGpw2dTz",
     "title": "Χρυσός ο Χρήστος Κυριάκος στο Πανελλήνιο κ17 μοντέρνου πεντάθλου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25509/hrysos-o-hristos-kyriakos-sto-panellinio-k17-monternoy-pentathloy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-31.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25508,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-31.jpg?itok=BWstKYsl",
-    "title": "Ο απολογισμός των τίτλων του τμήματος μπάσκετ γυναικών",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25508/o-apologismos-ton-titlon-toy-tmimatos-mpasket-gynaikon"
    }
   ],
   "rss_floor": 25103,
@@ -17667,6 +17667,12 @@
     "vb": "6309557328498537791"
    },
    "tries": 1
+  },
+  "news:25556": {
+   "at": 1796373472.513181,
+   "claim": "47298833971",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
