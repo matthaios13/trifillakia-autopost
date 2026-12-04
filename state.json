@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathi-20261204-2019.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25578,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathi-20261204-2019.jpg?itok=1gEtudf6",
+    "title": "Πετροπόλεμος στην Κωνσταντινούπολη μετά το «διπλό» του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/mpasket/article/25578/petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen-20261204-2020.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25577,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_11.jpg?itok=C4yl2MUb",
     "title": "ELABET: EuroLeague με El Clásico στη Μαδρίτη και φουλ «Ενισχυμένες» μάχες σε Κωνσταντινούπολη και Μόναχο",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25536/elabet-euroleague-me-el-clasico-sti-madriti-kai-foyl"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-efesbc-b2078e.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25535,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-efesbc-b2078e.jpg?itok=S58ymMFA",
-    "title": "ELABET: Περνάει «Ενισχυμένη» από την Εφές η Βαλένθια",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25535/elabet-pernaei-enishymeni-apo-tin-efes-i-valenthia"
    }
   ],
   "rss_floor": 25103,
@@ -17993,6 +17993,12 @@
     "vb": "6309738601289595118"
    },
    "tries": 1
+  },
+  "news:25579": {
+   "at": 1796416690.7870357,
+   "claim": "47420077287",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
