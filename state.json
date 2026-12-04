@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-20261204-1919.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25573,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-20261204-1919.jpg?itok=XS8woL4K",
+    "title": "Μήνυμα στήριξης του Παναθηναϊκού στον Μετεσάν Μπιρσέν μετά την πτώση στην Κωνσταντινούπολη",
+    "url": "https://www.trifillakia.gr/mpasket/article/25573/minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-tin-ptosi-stin"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93501.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25572,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hy_0.jpg?itok=zsLiM81f",
     "title": "Η ιστορία της Viktoria 08 Arnoldsweiler από το Düren",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25530/i-istoria-tis-viktoria-08-arnoldsweiler-apo-to-duren"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-92962.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25529,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-92962.jpg?itok=puL2Mcre",
-    "title": "Κύπελλο Ελλάδας: Τα ζευγάρια των playoffs, οι διασταυρώσεις μέχρι τον τελικό και ο δρόμος του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25529/kypello-elladas-ta-zeygaria-ton-playoffs-oi-diastayroseis-mehri-ton-teliko"
    }
   ],
   "rss_floor": 25103,
@@ -17933,6 +17933,12 @@
     "vb": "6309723441782807933"
    },
    "tries": 1
+  },
+  "news:25574": {
+   "at": 1796413076.5568285,
+   "claim": "47409833389",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
