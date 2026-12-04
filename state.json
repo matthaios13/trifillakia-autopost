@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25585,
+  "last": 25587,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18064,6 +18064,12 @@
    },
    "tries": 1
   },
+  "news:25586": {
+   "at": 1796427520.9228303,
+   "claim": "47447924948",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20471,6 +20477,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73214",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-miler-makintair-proechei-to-mats-tis-kyriakis-prin-apo-to-nt-20261204-2319.jpg",
+    "imported": 1796427320.4965053,
     "link": "https://totalbasket.gr/miler-makintair-proechei-to-mats-tis-kyriakis-prin-apo-to-nterbi-me-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο παίκτης του Ολυμπιακού μίλησε για «μεγάλη εβδομάδα» και άφησε το ντέρμπι με τον Παναθηναϊκό για αργότερα.",
@@ -20491,6 +20498,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73212",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen-20261204-2020.jpg",
+    "imported": 1796427320.4965053,
     "link": "https://totalbasket.gr/besiktas-gia-birsen-metaferthike-sto-nosokomeio-se-pliri-diavgeia/",
     "source": "totalbasket.gr",
     "subtitle": "Η Μπεσίκτας υπόσχεται νέα ενημέρωση μόλις ολοκληρωθούν οι εξετάσεις στο νοσοκομείο.",
