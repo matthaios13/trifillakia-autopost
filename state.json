@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25553,
+  "last": 25554,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17638,6 +17638,12 @@
    },
    "tries": 1
   },
+  "news:25554": {
+   "at": 1796358720.4750404,
+   "claim": "47267064499",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20019,6 +20025,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-04",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-04-retro.jpg",
+    "imported": 1796358638.8793871,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-04/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 4 Δεκεμβρίου 2016 οι «πράσινοι» επικράτησαν με 1-0 κόντρα στον ΠΑΟΚ εντός έδρας, για τη Super League.",
