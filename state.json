@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25560,
+  "last": 25564,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17718,6 +17718,12 @@
    },
    "tries": 1
   },
+  "news:25562": {
+   "at": 1796391448.9329271,
+   "claim": "47345224656",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20099,6 +20105,7 @@
     "feature": false,
     "guid": "bala24.gr:93370",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93370.jpg",
+    "imported": 1796391327.1149967,
     "link": "https://bala24.gr/rafa-mir-ektos-apostolis-me-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Μιχάλης Γρηγορίου ενημέρωσε τον Ράφα Μιρ πως θα βρίσκεται εκτός αποστολής για την αναμέτρηση του Άρη απέναντι στον Παναθηναϊκό (6/12, 17:30) στο ΟΑΚΑ.",
@@ -20119,6 +20126,7 @@
     "feature": true,
     "guid": "bala24.gr:93361",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93361.jpg",
+    "imported": 1796391327.1149967,
     "link": "https://bala24.gr/panathinaikos-thyma-diarrixis-o-louza-tin-ora-tou-nterbi-me-ton-olybiako/",
     "source": "bala24.gr",
     "subtitle": "Δύσκολες στιγμές βίωσαν ο Ιμράν Λούζα και η οικογένειά του, καθώς άγνωστοι διέρρηξαν το σπίτι τους το βράδυ της αναμέτρησης του Παναθηναϊκού με τον Ολυμπιακό για το Κύπελλο Ελλάδας.",
