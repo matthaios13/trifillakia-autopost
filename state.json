@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25568,
+  "last": 25570,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17788,6 +17788,12 @@
    },
    "tries": 1
   },
+  "news:25569": {
+   "at": 1796402598.3786447,
+   "claim": "47376714251",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20169,6 +20175,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73084",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ektos-12adas-o-kalaitzakis-stin-konstantinoypoli-20261204-1620.jpg",
+    "imported": 1796401851.666731,
     "link": "https://totalbasket.gr/ektos-12adas-o-kalaitzakis-stin-konstantinoupoli/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Κουζέλογλου ταξιδεύει χωρίς να είναι δηλωμένος στην EuroLeague, ενώ η ομάδα πετά μετά για τη Μύκονο.",
@@ -20189,6 +20196,7 @@
     "feature": true,
     "guid": "bala24.gr:93434",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93434.jpg",
+    "imported": 1796401851.666731,
     "link": "https://bala24.gr/mvp-tou-noemvriou-o-kalabria-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Κορυφαίος του μήνα για τους «Πράσινους» ο Ιταλός",
