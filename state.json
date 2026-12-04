@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25583,
+  "last": 25585,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18044,6 +18044,12 @@
    },
    "tries": 1
   },
+  "news:25584": {
+   "at": 1796423815.4339385,
+   "claim": "47439463892",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20451,6 +20457,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73198",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg",
+    "imported": 1796423723.1783462,
     "link": "https://totalbasket.gr/chol-rok-paichnidi-to-nterbi-me-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο παίκτης των «ερυθρολεύκων» ζήτησε συνέχεια της εικόνας του δεύτερου ημιχρόνου, ξεκινώντας από τη Δόξα Λευκάδας",
@@ -20470,6 +20477,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73190",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-73190.jpg",
+    "imported": 1796423723.1783462,
     "link": "https://totalbasket.gr/i-vathmologia-tis-euroleague-meta-ta-dipla-olybiakou-kai-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Η Βαλένθια ακολουθεί στο 11-4, ενώ η Μπασκόνια έμεινε τελευταία με μόλις τρεις νίκες.",
