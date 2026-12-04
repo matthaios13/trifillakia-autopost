@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25554,
+  "last": 25556,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17658,6 +17658,12 @@
    },
    "tries": 1
   },
+  "news:25555": {
+   "at": 1796373426.534527,
+   "claim": "47298833971",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20038,6 +20044,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55038",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/04/hgtr.jpg",
+    "imported": 1796373324.6994514,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-sv-kleeblatt-stocken-germanias/",
     "source": "pao1908.com",
     "subtitle": "Ο γερμανικός σύλλογος με τα πράσινα και λευκά χρώματα και το τριφύλλι στο έμβλημα ιδρύθηκε επίσημα το 1924 και δίνει έμφαση στις ακαδημίες και την κοινωνική ένταξη.",
@@ -20056,6 +20063,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:29531",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-29531.jpg",
+    "imported": 1796373324.6994514,
     "link": "https://www.pao1908.com/nea/san-simera-to-1993-prasines-grothies-sti-koryfi-2/",
     "source": "pao1908.com",
     "subtitle": "Οι Ντανιήλοφ, Ασκητής, Βασιλικός και Ιωαννίδης ανέβηκαν στο ψηλότερο σκαλί στις κατηγορίες τους και χάρισαν στο τμήμα πυγμαχίας μια ακόμα μεγάλη στιγμή.",
