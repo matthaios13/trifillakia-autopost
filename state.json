@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/sylvain-francisco.jpeg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25579,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/sylvain-francisco.jpeg?itok=qXTGWtLL",
+    "title": "Μπεσίκτας – Παναθηναϊκός 72-84: Η άμυνα έφερε το τρίτο σερί «διπλό»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25579/mpesiktas-panathinaikos-72-84-i-amyna-efere-to-trito-seri-diplo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathi-20261204-2019.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25578,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93106.jpg?itok=jr1uS_qf",
     "title": "Παναθηναϊκός: Ο Κοτσόλης μίλησε σε έντονο ύφος στους παίκτες του «τριφυλλιού» μετά τη βαριά ήττα από τον Ολυμπιακό",
     "url": "https://www.trifillakia.gr/podosfairo/article/25537/panathinaikos-o-kotsolis-milise-se-entono-yfos-stoys-paiktes-toy-trifyllioy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_11.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25536,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_11.jpg?itok=C4yl2MUb",
-    "title": "ELABET: EuroLeague με El Clásico στη Μαδρίτη και φουλ «Ενισχυμένες» μάχες σε Κωνσταντινούπολη και Μόναχο",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25536/elabet-euroleague-me-el-clasico-sti-madriti-kai-foyl"
    }
   ],
   "rss_floor": 25103,
@@ -18003,6 +18003,12 @@
     "vb": "6309738725760491533"
    },
    "tries": 1
+  },
+  "news:25580": {
+   "at": 1796416720.645689,
+   "claim": "47420077287",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
