@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25566,
+  "last": 25568,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17768,6 +17768,12 @@
    },
    "tries": 1
   },
+  "news:25567": {
+   "at": 1796398628.6348305,
+   "claim": "47366456460",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20149,6 +20155,7 @@
     "feature": true,
     "guid": "bala24.gr:93414",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93414.jpg",
+    "imported": 1796398524.4223173,
     "link": "https://bala24.gr/panathinaikos-kalesma-stous-opadous-tou-trifylliou-enopsei-ari-enimerosi-gia-ta-eisitiria-vid/",
     "source": "bala24.gr",
     "subtitle": "Η ΠΑΕ Παναθηναϊκός απηύθυνε κάλεσμα στους οπαδούς της για να δώσουν το παρόν στην αναμέτρηση απέναντι στον Άρη (6/12, 17:30), για τη 13η αγωνιστική της Stoiximan Super League. Ενημέρωση για τα εισιτήρια του αγώνα.",
@@ -20168,6 +20175,7 @@
     "feature": true,
     "guid": "bala24.gr:93409",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93409.jpg",
+    "imported": 1796398524.4223173,
     "link": "https://bala24.gr/panathinaikos-sovaros-travmatismos-gia-ioannou-ektos-drasis-gia-arketous-mines/",
     "source": "bala24.gr",
     "subtitle": "Άσχημα τα νέα για τον Σταύρο Ιωάννου και τον Παναθηναϊκό, αφού ο 18χρονος επιθετικός μέσος υπέστη πολυσυνδεσμική βλάβη κνήμης-περόνης και θα μείνει εκτός δράσης για αρκετούς μήνες.",
