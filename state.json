@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25572,
+  "last": 25576,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -680,6 +680,48 @@
     "tour_path": "/basketball/greece/basket-league/"
    },
    "since": 1795282826.8583703,
+   "team": "basketball"
+  },
+  "mvp:MHMRUOv1": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 84,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Μπεσικτάς",
+    "home_id": "hE4Gkj9l",
+    "home_score": 72,
+    "id": "MHMRUOv1",
+    "info": "",
+    "periods": [
+     [
+      18,
+      20
+     ],
+     [
+      23,
+      15
+     ],
+     [
+      11,
+      23
+     ],
+     [
+      20,
+      26
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1796403600,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "since": 1796412922.8937275,
    "team": "basketball"
   },
   "mvp:OtixFb2s": {
@@ -2171,6 +2213,50 @@
    "raw_round": "Αγωνιστική ημέρα: 8",
    "round": "8η Αγωνιστική",
    "since": 1795282826.8583703,
+   "team": "basketball"
+  },
+  "tb:MHMRUOv1": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 84,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Μπεσικτάς",
+    "home_id": "hE4Gkj9l",
+    "home_score": 72,
+    "id": "MHMRUOv1",
+    "info": "",
+    "periods": [
+     [
+      18,
+      20
+     ],
+     [
+      23,
+      15
+     ],
+     [
+      11,
+      23
+     ],
+     [
+      20,
+      26
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1796403600,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 15",
+   "round": "15η Αγωνιστική",
+   "since": 1796412922.8937275,
    "team": "basketball"
   },
   "tb:MHlidrIj": {
@@ -17838,6 +17924,12 @@
    },
    "tries": 1
   },
+  "news:25573": {
+   "at": 1796413037.395422,
+   "claim": "47409833389",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19810,7 +19902,6 @@
    "totalbasket.gr:73154"
   ],
   "done_titles": [
-   "Βαθμολογία UEFA: Σταθερά στη 10η θέση η Ελλάδα",
    "Ο Παναθηναϊκός λύγισε τη Μπασκόνια με 85-79 χάρη στα καθοριστικά τρίποντα",
    "Μπενίτεθ: «Ενώ ο στόχος στον Παναθηναϊκό ήταν η τετράδα, μετά μας είπαν ότι πρέπει να πάρουμε το πρωτάθλημα»",
    "Εθνική Ελπίδων: Αποχώρησε τραυματίας ο Κάτρης, ανησυχία στο «τριφύλλι»",
@@ -20209,9 +20300,29 @@
    "Injury report Round 15: Η κατάσταση σε Μπεσίκτας, Παναθηναϊκό και Ολυμπιακό",
    "Ο Ναν έκλεψε, έτρεξε και κάρφωσε στην Κωνσταντινούπολη!",
    "Πάνω από 300 οπαδοί του Παναθηναϊκού στην Κωνσταντινούπολη",
-   "Μήνυμα στήριξης του Παναθηναϊκού στον Μετεσάν Μπιρσέν μετά την πτώση στην Κωνσταντινούπολη"
+   "Μήνυμα στήριξης του Παναθηναϊκού στον Μετεσάν Μπιρσέν μετά την πτώση στην Κωνσταντινούπολη",
+   "Αταμάν: Στην κερκίδα για τον Παναθηναϊκό και αποθέωση από τους πράσινους (video)"
   ],
   "items": [
+   {
+    "added": 1796412922.8937275,
+    "body": "\n<p class=\"wp-block-paragraph\">Για ακόμη μια φορά ακούστηκε το όνομα του πρώην προπονητή των πρασίνων, Εργκίν Αταμάν, από τους οπαδούς του Παναθηναϊκού που βρέθηκαν στην Κωνσταντινούπολη για να παρακολουθήσουν από κοντά την ομάδα τους κόντρα στην Μπεσίκταw, στο Basketball Development Center.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ο Αταμάν, που βρισκόταν στην κερκίδα, άκουσε το όνομά του να φωνάζεται ρυθμικά, μόλις τον εντόπισαν οι φίλοι του τριφυλλιού.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Δεν είναι η πρώτη φορά που ο Τούρκος τεχνικός, σήμερα ομοσπονδιακός προπονητής της Τουρκίας, παρακολουθεί από κοντά την πρώην ομάδα του. Κάθε φορά που ο Παναθηναϊκός του Ζέλικο Ομπράντοβιτς ταξιδεύει στην Πόλη, ο Αταμάν δίνει το «παρών» στο γήπεδο, όπως είχε κάνει και στο φετινό ματς με την Αναντολού Εφές.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-rich is-provider-x wp-block-embed-x\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"twitter-tweet\" data-width=\"550\" data-dnt=\"true\"><p lang=\"tr\" dir=\"ltr\">Ergin Ataman, Beşiktaş Fuzul &#8211; Panathinaikos AKTOR mücadelesini takip etmek için yerini aldı. 👀 <a href=\"https://t.co/9Dw5A3fWgT\">pic.twitter.com/9Dw5A3fWgT</a></p>&mdash; EuroLeague Türkiye (@EuroLeagueTUR) <a href=\"https://x.com/EuroLeagueTUR/status/2128895482709889134?ref_src=twsrc%5Etfw\">December 4, 2026</a></blockquote><script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n</div></figure>\n",
+    "category": "Μπασκετ",
+    "feature": true,
+    "guid": "totalbasket.gr:73161",
+    "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-73161.jpg",
+    "link": "https://totalbasket.gr/ataman-stin-kerkida-gia-ton-panathinaiko-kai-apotheosi-apo-tous-prasinous-vid/",
+    "source": "totalbasket.gr",
+    "subtitle": "Ο πρώην προπονητής του τριφυλλιού παρακολουθεί από κοντά κάθε ματς της ομάδας στην Κωνσταντινούπολη, όπως είχε κάνει και κόντρα στην Αναντολού Εφές.",
+    "tags": [
+     "Euroleague",
+     "Video",
+     "Εργκίν Αταμάν",
+     "Παναθηναϊκός"
+    ],
+    "title": "Αταμάν: Στην κερκίδα για τον Παναθηναϊκό και αποθέωση από τους πράσινους (video)",
+    "ts": 1796412899.0
+   },
    {
     "added": 1796412037.6017654,
     "body": "<p class=\"wp-block-paragraph\">Στιγμές ανησυχίας έζησαν στο Αμπντί Ιπεχτσί, όταν ο <strong>Μετεσάν Μπιρσέν</strong> έπεσε άσχημα στο παρκέ και το παιχνίδι σταμάτησε για αρκετά λεπτά.</p>\n<p class=\"wp-block-paragraph\">Η ΚΑΕ Παναθηναϊκός αντέδρασε άμεσα και έστειλε με ανάρτησή της μήνυμα συμπαράστασης προς τον παίκτη της τουρκικής ομάδας.</p>\n<blockquote class=\"wp-block-quote\">\n<p>«Οι σκέψεις μας είναι μαζί σου, Μετεσάν. Ελπίζουμε ειλικρινά ότι όλα θα πάνε καλά!»</p>\n</blockquote>\n<p class=\"wp-block-paragraph\">Το μήνυμα των «πράσινων» συνοδεύτηκε και από το αντίστοιχο κείμενο στα αγγλικά.</p>\n",
@@ -20219,6 +20330,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73154",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-20261204-1919.jpg",
+    "imported": 1796412922.8937275,
     "link": "https://totalbasket.gr/minyma-stirixis-tou-panathinaikou-ston-metesan-birsen-meta-tin-ptosi-stin-konstantinoupoli/",
     "source": "totalbasket.gr",
     "subtitle": "Το παιχνίδι διακόπηκε για αρκετά λεπτά και το μήνυμα του Παναθηναϊκού δόθηκε και στα αγγλικά.",
@@ -20237,6 +20349,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73141",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg",
+    "imported": 1796412922.8937275,
     "link": "https://totalbasket.gr/pano-apo-300-opadoi-tou-panathinaikou-stin-konstantinoupoli/",
     "source": "totalbasket.gr",
     "subtitle": "Στο γήπεδο και ο Εργκίν Αταμάν, που παρακολουθεί το ματς ως θεατής.",
@@ -20257,6 +20370,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73139",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoypoli-20261204-1832.jpg",
+    "imported": 1796412922.8937275,
     "link": "https://totalbasket.gr/o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoupoli/",
     "source": "totalbasket.gr",
     "subtitle": "Η φάση επιλέχτηκε ως «Motorola Magic Moment» από τη EuroLeague και ολοκληρώθηκε με and-one.",
@@ -20276,6 +20390,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73137",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-panathinaikos-proetoimasia-besiktas-sloukas-30-11-2026.jpg",
+    "imported": 1796412922.8937275,
     "link": "https://totalbasket.gr/injury-report-round-15-i-katastasi-se-besiktas-panathinaiko-kai-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Μοντέρο είναι εκτός μετά το χειρουργείο στον μηνίσκο, ενώ ο Ντόρσεϊ δεν παίζει επιλογή του Ολυμπιακού.",
@@ -20769,26 +20884,6 @@
     ],
     "title": "Ολυμπιακός για Παπαδόπουλο: «Ποιος είναι πιο ικανός;» – Η ειρωνική ανακοίνωση",
     "ts": 1796317725.0
-   },
-   {
-    "added": 1796314834.7533371,
-    "body": "<p class=\"wp-block-paragraph\">Με τη σκέψη στο παιχνίδι με τη <strong>Μπεσίκτας</strong> στην Κωνσταντινούπολη, ο <strong>Τζέριαν Γκραντ</strong> του Παναθηναϊκού αναφέρθηκε στη διακοπή των τεσσάρων ημερών και στο πώς την αντιμετώπισε η ομάδα. Την είδε ως ευκαιρία για ένα μικρό reset.</p>\n<p class=\"wp-block-paragraph\">Ο Γκραντ εξήγησε ότι ήταν καλό για όλους να απομακρυνθούν για λίγο, ειδικά αφού η ομάδα προερχόταν από νίκη. Απέρριψε και το ενδεχόμενο να χαθεί ο ρυθμός.</p>\n<blockquote class=\"wp-block-quote\">\n<p>«Όχι, είμαστε επαγγελματίες. Ξέρουμε πώς να διατηρούμαστε σε καλή κατάσταση. Ξέρουμε ότι όταν έρχεται η ώρα του αγώνα, πρέπει να είμαστε έτοιμοι. Οπότε, δεν υπάρχει παγίδα», είπε ο Γκραντ.</p>\n</blockquote>\n<p class=\"wp-block-paragraph\">Για την Μπεσίκτας, ο Γκραντ τόνισε ότι ο Παναθηναϊκός γνωρίζει τι μπορεί να κάνει. Υπενθύμισε ότι οι Τούρκοι νίκησαν τη Ρεάλ Μαδρίτης πριν από μερικά παιχνίδια και ότι, παρά τις ήττες τους, έχουν και μεγάλες νίκες. «Είμαστε προετοιμασμένοι», κατέληξε.</p>\n",
-    "category": "Μπασκετ",
-    "feature": true,
-    "guid": "totalbasket.gr:72869",
-    "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-gkrant-den-yparchei-pagida-prin-apo-ti-mpesiktas-20261203-1620.jpg",
-    "imported": 1796315443.0002246,
-    "link": "https://totalbasket.gr/gkrant-den-yparchei-pagida-prin-apo-ti-besiktas/",
-    "source": "totalbasket.gr",
-    "subtitle": "Η Μπεσίκτας έχει ήδη νικήσει τη Ρεάλ Μαδρίτης στη φετινή EuroLeague, όπως θύμισε ο Γκραντ.",
-    "tags": [
-     "Euroleague",
-     "Μπεσίκτας",
-     "Παναθηναϊκός",
-     "Τζέριαν Γκραντ"
-    ],
-    "title": "Γκραντ: «Δεν υπάρχει παγίδα» πριν από τη Μπεσίκτας",
-    "ts": 1796314825.0
    }
   ],
   "pao_fail": {},
