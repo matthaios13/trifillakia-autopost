@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25576,
+  "last": 25582,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17974,6 +17974,12 @@
    },
    "tries": 1
   },
+  "news:25577": {
+   "at": 1796416623.0537071,
+   "claim": "47420077287",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20365,6 +20371,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73182",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen-20261204-2020.jpg",
+    "imported": 1796416524.2998273,
     "link": "https://totalbasket.gr/o-giatros-tou-panathinaikou-pou-edose-aera-ston-birsen/",
     "source": "totalbasket.gr",
     "subtitle": "Ο ειδικός αεραγωγός που είχε μαζί του ο γιατρός έκανε τη διαφορά σε κρίσιμες στιγμές.",
@@ -20385,6 +20392,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73180",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathi-20261204-2019.jpg",
+    "imported": 1796416524.2998273,
     "link": "https://totalbasket.gr/petropolemos-stin-konstantinoupoli-meta-to-diplo-tou-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Τρία ασθενοφόρα έφτασαν στο ξενοδοχείο· τραυματίες, κατά τις πρώτες πληροφορίες, μόνο Τούρκοι.",
@@ -20404,6 +20412,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73173",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/02/Sylvain-Francisco.jpeg",
+    "imported": 1796416524.2998273,
     "link": "https://totalbasket.gr/besiktas-panathinaikos-72-84-i-amyna-efere-to-trito-seri-diplo/",
     "source": "totalbasket.gr",
     "subtitle": "Οι πράσινοι γύρισαν το -6 του ημιχρόνου με την άμυνα του δεύτερου μέρους, κρατώντας τους Τούρκους στους 31 πόντους, μία εβδομάδα πριν από το ντέρμπι με τον Ολυμπιακό.",
@@ -20422,6 +20431,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73171",
     "image": "https://totalbasket.gr/wp-content/uploads/2025/03/zelikooo.jpg",
+    "imported": 1796416524.2998273,
     "link": "https://totalbasket.gr/obrantovits-itan-paidi-mou-sti-fenerbachtse-ta-logia-gia-ton-birsen/",
     "source": "totalbasket.gr",
     "subtitle": "Ο προπονητής του Παναθηναϊκού είπε ότι η άμυνα του δεύτερου ημιχρόνου έκρινε τον αγώνα και τόνισε ότι πρέπει να προσέχει τα λεπτά του Σλούκα λόγω της υγείας του.",
@@ -20440,6 +20450,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73168",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-73168.jpg",
+    "imported": 1796416524.2998273,
     "link": "https://totalbasket.gr/besiktas-panathinaikos-stigmes-agonias-me-ton-travmatismo-tou-birsen/",
     "source": "totalbasket.gr",
     "subtitle": "Σύμφωνα με τη Fanatik, ο Τούρκος διεθνής της Μπεσίκτας έχασε τις αισθήσεις του στην τέταρτη περίοδο και μεταφέρθηκε για εξετάσεις με αυχενικό κολάρο.",
@@ -20458,6 +20469,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73161",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-73161.jpg",
+    "imported": 1796416524.2998273,
     "link": "https://totalbasket.gr/ataman-stin-kerkida-gia-ton-panathinaiko-kai-apotheosi-apo-tous-prasinous-vid/",
     "source": "totalbasket.gr",
     "subtitle": "Ο πρώην προπονητής του τριφυλλιού παρακολουθεί από κοντά κάθε ματς της ομάδας στην Κωνσταντινούπολη, όπως είχε κάνει και κόντρα στην Αναντολού Εφές.",
