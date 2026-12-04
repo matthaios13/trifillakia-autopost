@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-volos-elabet_1080x1350-c0034f.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25559,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-volos-elabet_1080x1350-c0034f.jpg?itok=fcQcfSbc",
+    "title": "Η ELABET διευρύνει την παρουσία της στον Βόλο με τρεις Νέες Χορηγίες Ονοματοδοσίας!",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25559/i-elabet-dieyrynei-tin-paroysia-tis-ston-volo-me-treis-nees"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93317.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25558,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_4375-2-1.jpg?itok=kFBfPh23",
     "title": "Παναθηναϊκός – Ολυμπιακός: Οι ημερομηνίες των τελικών του Novibet League Cup",
     "url": "https://www.trifillakia.gr/volei-andron/article/25516/panathinaikos-olympiakos-oi-imerominies-ton-telikon-toy-novibet-league"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5475655-1_0.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 25515,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5475655-1_0.jpg?itok=2HNN_kzQ",
-    "title": "Ο Παναθηναϊκός ανέτρεψε τον ΟΦΗ και πέρασε στον τελικό του League Cup",
-    "url": "https://www.trifillakia.gr/volei-andron/article/25515/o-panathinaikos-anetrepse-ton-ofi-kai-perase-ston-teliko-toy-league-cup"
    }
   ],
   "rss_floor": 25103,
@@ -17707,6 +17707,12 @@
     "vb": "6309602616139269058"
    },
    "tries": 1
+  },
+  "news:25560": {
+   "at": 1796384269.2285151,
+   "claim": "47326550517",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
