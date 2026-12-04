@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-73190.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25585,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-73190.jpg?itok=yrYrgA1W",
+    "title": "Η βαθμολογία της EuroLeague μετά τα «διπλά» Ολυμπιακού και Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/mpasket/article/25585/i-vathmologia-tis-euroleague-meta-ta-dipla-olympiakoy-kai-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25584,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_7.jpg?itok=QL0OtUAk",
     "title": "Φόρος τιμής του Παναθηναϊκού στην Καλή Λαδοπούλου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25543/foros-timis-toy-panathinaikoy-stin-kali-ladopoyloy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaik-20261203-1519.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25542,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaik-20261203-1519.jpg?itok=m6mbVDmR",
-    "title": "Με Καλαϊτζάκη και Σλούκα στην Κωνσταντινούπολη ο Παναθηναϊκός",
-    "url": "https://www.trifillakia.gr/mpasket/article/25542/me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaikos"
    }
   ],
   "rss_floor": 25103,
@@ -21236,6 +21236,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "EZuSvBzGYbk",
+    "image": "https://i.ytimg.com/vi/EZuSvBzGYbk/maxresdefault.jpg",
+    "show": "ROI MAT SHOW",
+    "start": 1796456700,
+    "topic": "Η ΑΜΥΝΑ έφερε τη νίκη στην Πόλη & ο «Τελικός» με Άρη – Ανοικτές Γραμμές",
+    "url": "https://www.youtube.com/watch?v=EZuSvBzGYbk"
+   }
+  ]
  }
 }
