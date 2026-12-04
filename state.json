@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25570,
+  "last": 25571,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -17808,6 +17808,12 @@
    },
    "tries": 1
   },
+  "news:25571": {
+   "at": 1796405823.1462836,
+   "claim": "47388582666",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20189,6 +20195,7 @@
     "feature": true,
     "guid": "bala24.gr:93456",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93456.jpg",
+    "imported": 1796405724.251736,
     "link": "https://bala24.gr/louza-pano-apo-50-000-evro-i-leia-ton-draston-apo-ti-diarrixi-tis-katoikias-tou/",
     "source": "bala24.gr",
     "subtitle": "Σε κατάσταση σοκ εξακολουθεί να βρίσκεται ο Ιμράν Λούζα, έπειτα από τη διάρρηξη που σημειώθηκε στην κατοικία του το βράδυ της αναμέτρησης με τον Ολυμπιακό (2/12). Πάνω από 50.000 ευρώ η λεία των δραστών.",
