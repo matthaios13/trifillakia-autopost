@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25574,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg?itok=KDE3_Rxj",
+    "title": "Πάνω από 300 οπαδοί του Παναθηναϊκού στην Κωνσταντινούπολη",
+    "url": "https://www.trifillakia.gr/mpasket/article/25574/pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-20261204-1919.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25573,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-03-retro.jpg?itok=-V_nZCTB",
     "title": "Σαν σήμερα, 3 Δεκεμβρίου: Παναθηναϊκός – Μπαρτσελόνα 90-89 (2024)",
     "url": "https://www.trifillakia.gr/san-simera/article/25532/san-simera-3-dekemvrioy-panathinaikos-mpartselona-90-89-2024"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hy_0.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25530,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hy_0.jpg?itok=zsLiM81f",
-    "title": "Η ιστορία της Viktoria 08 Arnoldsweiler από το Düren",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25530/i-istoria-tis-viktoria-08-arnoldsweiler-apo-to-duren"
    }
   ],
   "rss_floor": 25103,
@@ -17943,6 +17943,12 @@
     "vb": "6309723603075274831"
    },
    "tries": 1
+  },
+  "news:25575": {
+   "at": 1796413114.7394173,
+   "claim": "47409833389",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
