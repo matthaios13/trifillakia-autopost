@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-t-20261205-1620.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25606,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-t-20261205-1620.jpg?itok=yquVIFPW",
+    "title": "Αίσιο τέλος στην Κωνσταντινούπολη: Ελεύθεροι οι δύο οπαδοί του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/mpasket/article/25606/aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5480560-1.jpg",
     "label": "ΠΟΛΟ",
     "nid": 25605,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_9.jpg?itok=3xaRa4gN",
     "title": "Αποχώρησαν πέντε αθλητές από το τμήμα στίβου του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25566/apohorisan-pente-athlites-apo-to-tmima-stivoy-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/generic_anakoinoseis_1600x720_8.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25565,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_8.jpg?itok=iDBqK4rc",
-    "title": "Ανανέωση συνεργασίας με αθλητές και αθλήτριες του στίβου",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25565/ananeosi-synergasias-me-athlites-kai-athlitries-toy-stivoy"
    }
   ],
   "rss_floor": 25103,
@@ -18347,6 +18347,12 @@
     "vb": "6310042829048715410"
    },
    "tries": 1
+  },
+  "news:25607": {
+   "at": 1796489224.8745062,
+   "claim": "47543830982",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
