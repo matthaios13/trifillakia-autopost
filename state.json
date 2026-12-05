@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25590,
+  "last": 25593,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18144,6 +18144,12 @@
    },
    "tries": 1
   },
+  "news:25592": {
+   "at": 1796460129.6095629,
+   "claim": "47500290709",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20551,6 +20557,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73282",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-panathinaikos-astireyti-pigi-5-7-dipla-20261205.jpg",
+    "imported": 1796460026.5117283,
     "link": "https://totalbasket.gr/panathinaikos-kathe-vrady-allos-iroas-to-vathos-piso-apo-ta-5-dipla-sti-euroleague/",
     "source": "totalbasket.gr",
     "subtitle": "Πέντε διπλά σε επτά εκτός έδρας και κάθε φορά άλλος πρωταγωνιστής για την ομάδα του Ομπράντοβιτς πριν από το ντέρμπι με τον Ολυμπιακό.",
