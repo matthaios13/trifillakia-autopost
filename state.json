@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25601,
+  "last": 25602,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -2522,6 +2522,50 @@
    "round": "1/16-Τελικά",
    "since": 1796239230.8041544,
    "team": "volley_w"
+  },
+  "tb:SGhMA06K": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "8WFCnEH1",
+    "away_score": 20,
+    "comp": "Α1",
+    "comp_full": "ΕΛΛΑΔΑ: Α1",
+    "comp_logo": "https://static.flashscore.com/res/image/data/E18keuRp-OvnhoGhE.png",
+    "home": "Βουλιαγμένη",
+    "home_id": "4f7mDjG0",
+    "home_score": 13,
+    "id": "SGhMA06K",
+    "info": "",
+    "periods": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ]
+    ],
+    "round": "",
+    "stage": "1",
+    "stage_id": "bTA0nNto",
+    "start": 1796476500,
+    "status": "3",
+    "tour_id": "hfdcqrn4",
+    "tour_path": "/water-polo/greece/a1/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 11",
+   "round": "11η Αγωνιστική",
+   "since": 1796481857.970389,
+   "team": "waterpolo"
   },
   "tb:SxM3CbwA": {
    "ev": {
@@ -18254,6 +18298,12 @@
    },
    "tries": 1
   },
+  "news:25602": {
+   "at": 1796481996.5085678,
+   "claim": "47531833089",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20661,6 +20711,7 @@
     "feature": false,
     "guid": "bala24.gr:93614",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93614.jpg",
+    "imported": 1796481857.970389,
     "link": "https://bala24.gr/aris-k15-panathinaikos-k15-0-3-efkoli-niki-gia-to-trifylli-sti-thessaloniki/",
     "source": "bala24.gr",
     "subtitle": "Χωρίς να αντιμετωπίσει ιδιαίτερες δυσκολίες, η ομάδα Κ15 του Παναθηναϊκού επικράτησε με 3-0 της αντίστοιχης του Άρη στη Θεσσαλονίκη.",
