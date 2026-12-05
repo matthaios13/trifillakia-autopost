@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25602,
+  "last": 25605,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18308,6 +18308,12 @@
    },
    "tries": 1
   },
+  "news:25603": {
+   "at": 1796485323.9624238,
+   "claim": "47537538551",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20714,6 +20720,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55059",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/05/fvr.jpg",
+    "imported": 1796485227.7346027,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-tus-vorwarts-augustfehn/",
     "source": "pao1908.com",
     "subtitle": "Ο γερμανικός σύλλογος από το Augustfehn ιδρύθηκε το 1897 ως γυμναστικός σύλλογος για τους εργάτες του τοπικού χαλυβουργείου.",
@@ -20732,6 +20739,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:41511",
     "image": "https://www.pao1908.com/wp-content/uploads/2025/12/05/Kristian-Gkolomeev.jpg",
+    "imported": 1796485227.7346027,
     "link": "https://www.pao1908.com/nea/san-simera-to-2023-terastios-gkolomeev-egrapse-istoria-2/",
     "source": "pao1908.com",
     "subtitle": "Ο Κρίστιαν Γκολομέεβ, μαζί με Μπίλα, Χρήστου και Βαζαίο, έγραψε ιστορία στο Ευρωπαϊκό 25άρας πισίνας με νέο πανελλήνιο ρεκόρ (1:23.27).",
@@ -20751,6 +20759,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55055",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/05/5480560-1.jpg",
+    "imported": 1796485227.7346027,
     "link": "https://www.pao1908.com/nea/kyriarxos-sti-vouliagmeni/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι πήρε τον έλεγχο από την αρχή στη Βουλιαγμένη και μετά την εμφάνιση απέναντι στη Φερεντσβάρος πέτυχε νέο θετικό αποτέλεσμα.",
