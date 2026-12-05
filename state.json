@@ -2343,6 +2343,50 @@
    "since": 1792861156.0717747,
    "team": "volley_w"
   },
+  "tb:OYllJzdS": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "QN7ZELZa",
+    "away_score": 3,
+    "comp": "Βόλεϊ Λιγκ Γυναίκες",
+    "comp_full": "ΕΛΛΑΔΑ: Βόλεϊ Λιγκ Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/EZDtu9kD-0MW90Vjr.png",
+    "home": "Ολυμπιακός",
+    "home_id": "KlDPQGIU",
+    "home_score": 1,
+    "id": "OYllJzdS",
+    "info": "",
+    "periods": [
+     [
+      22,
+      25
+     ],
+     [
+      15,
+      25
+     ],
+     [
+      25,
+      21
+     ],
+     [
+      19,
+      25
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "jTxgo5Qi",
+    "start": 1796493600,
+    "status": "3",
+    "tour_id": "29oD32v5",
+    "tour_path": "/volleyball/greece/volley-league-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 9",
+   "round": "9η Αγωνιστική",
+   "since": 1796501425.6181023,
+   "team": "volley_w"
+  },
   "tb:OtixFb2s": {
    "ev": {
     "away": "Περιστέρι",
