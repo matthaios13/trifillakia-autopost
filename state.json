@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-astireyti-pigi-5-7-dipla-20261205.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25592,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-astireyti-pigi-5-7-dipla-20261205.jpg?itok=_YtrxpPu",
+    "title": "Παναθηναϊκός: Κάθε βράδυ άλλος ήρωας – Το βάθος πίσω από τα 5 «διπλά» στη EuroLeague",
+    "url": "https://www.trifillakia.gr/mpasket/article/25592/panathinaikos-kathe-vrady-allos-iroas-to-vathos-piso-apo-ta-5-dipla-sti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/obrantovits-panathinaikos-5-7-dipla-euroleague.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25590,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5478345-1-1.jpg?itok=rvzozfig",
     "title": "Η διεθνής γκαρντ του Παναθηναϊκού για το παιχνίδι με την Κάστορ Μπρεν",
     "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/25551/i-diethnis-gkarnt-toy-panathinaikoy-gia-to-paihnidi-me-tin-kastor"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93219.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25550,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93219.jpg?itok=6ZPaNf9e",
-    "title": "Παναθηναϊκός: Βαρύ διάστρεμμα ο Κοντούρης – Εξετάσεις για τον Ιωάννου",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25550/panathinaikos-vary-diastremma-o-kontoyris-exetaseis-gia-ton-ioannoy"
    }
   ],
   "rss_floor": 25103,
@@ -18153,6 +18153,12 @@
     "vb": "6309920969045165006"
    },
    "tries": 1
+  },
+  "news:25593": {
+   "at": 1796460171.383778,
+   "claim": "47500290709",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
