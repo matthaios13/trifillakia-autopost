@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/fvr.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25603,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/fvr.jpg?itok=CLyGQLNV",
+    "title": "Η ιστορία του TuS Vorwärts Augustfehn, φίλου συλλόγου του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25603/i-istoria-toy-tus-vorwarts-augustfehn-filoy-syllogoy-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93614.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25602,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93361.jpg?itok=0SWyt1Oa",
     "title": "Παναθηναϊκός: Θύμα διάρρηξης ο Λούζα την ώρα του ντέρμπι με τον Ολυμπιακό",
     "url": "https://www.trifillakia.gr/podosfairo/article/25563/panathinaikos-thyma-diarrixis-o-loyza-tin-ora-toy-ntermpi-me-ton-olympiako"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93370.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25562,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93370.jpg?itok=GGDR5943",
-    "title": "Ράφα Μιρ: Εκτός αποστολής με Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25562/rafa-mir-ektos-apostolis-me-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -18317,6 +18317,12 @@
     "vb": "6310026656733676509"
    },
    "tries": 1
+  },
+  "news:25604": {
+   "at": 1796485369.6541572,
+   "claim": "47537538551",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
