@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25596,
+  "last": 25598,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18194,6 +18194,12 @@
    },
    "tries": 1
   },
+  "news:25597": {
+   "at": 1796470918.7065737,
+   "claim": "47515647129",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -19790,7 +19796,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:54266",
    "pao1908.com:54272",
    "pao1908.com:54275",
    "bala24.gr:88728",
@@ -20189,7 +20194,8 @@
    "totalbasket.gr:73282",
    "totalbasket.gr:73296",
    "totalbasket.gr:73305",
-   "totalbasket.gr:73303"
+   "totalbasket.gr:73303",
+   "bala24.gr:93589"
   ],
   "done_titles": [
    "Παναθηναϊκός: Οδηγίες για τους φιλάθλους ενόψει του αγώνα με τον Βόλο στο Πανθεσσαλικό – Στις 15:00 ανοίγουν οι θύρες",
@@ -20618,6 +20624,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73305",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-eleytheroi-kai-oi-exi-syllifthentes-opadoi-tis-mpesiktas-gia-20261205-1119.jpg",
+    "imported": 1796470827.9511893,
     "link": "https://totalbasket.gr/eleftheroi-kai-oi-exi-syllifthentes-opadoi-tis-besiktas-gia-ta-epeisodia-me-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο αριθμός των συλληφθέντων ήταν έξι και κανείς δεν παραμένει υπό κράτηση, σύμφωνα με τη νεότερη ενημέρωση.",
@@ -20637,6 +20644,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73303",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-moraitis-to-minyma-sto-whatsapp-poy-ekleise-tin-porta-tis-et-20261205-1118.jpg",
+    "imported": 1796470827.9511893,
     "link": "https://totalbasket.gr/moraitis-to-minyma-sto-whatsapp-pou-ekleise-tin-porta-tis-ethnikis/",
     "source": "totalbasket.gr",
     "subtitle": "Η Εθνική ειδοποίησε τον Παναθηναϊκό να μην στείλει τον γκαρντ στην προετοιμασία, λέει ο Παπαθεοδώρου.",
@@ -21340,6 +21348,7 @@
    "ρογκαβ",
    "ροκα",
    "σακο",
+   "σαλαχ",
    "σαραντ",
    "σερτζι",
    "σκαφαρ",
