@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-aktor-ypodochi-mykonos.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25596,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-aktor-ypodochi-mykonos.jpg?itok=2QdG6LaA",
+    "title": "Θερμή υποδοχή για τον Παναθηναϊκό AKTOR στη Μύκονο (video)",
+    "url": "https://www.trifillakia.gr/mpasket/article/25596/thermi-ypodohi-gia-ton-panathinaiko-aktor-sti-mykono-video"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/salah-entin-ektos-apostolis-aris.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25595,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hgtr.jpg?itok=ObS-q-jr",
     "title": "Η SV Kleeblatt Stöcken του Ανοβέρου και η ιστορία της από το 1910",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25555/i-sv-kleeblatt-stocken-toy-anoveroy-kai-i-istoria-tis-apo-to-1910"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-04-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25554,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-04-retro.jpg?itok=eYgMCDm7",
-    "title": "Σαν σήμερα, 4 Δεκεμβρίου: Παναθηναϊκός – ΠΑΟΚ 1-0 (2016)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25554/san-simera-4-dekemvrioy-panathinaikos-paok-1-0-2016"
    }
   ],
   "rss_floor": 25103,
