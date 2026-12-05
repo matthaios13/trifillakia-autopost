@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25598,
+  "last": 25599,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18214,6 +18214,12 @@
    },
    "tries": 1
   },
+  "news:25599": {
+   "at": 1796474511.5600827,
+   "claim": "47520894931",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20621,6 +20627,7 @@
     "feature": true,
     "guid": "bala24.gr:93589",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93589.jpg",
+    "imported": 1796474428.1699562,
     "link": "https://bala24.gr/panathinaikos-i-apostoli-gia-to-paichnidi-me-ton-ari/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός ολοκλήρωσε την προετοιμασία του για τον αγώνα με τον Άρη και ο Τζέικομπ Νίστρουπ ανακοίνωσε την αποστολή με 22 ποδοσφαιριστές.",
