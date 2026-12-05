@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25599,
+  "last": 25601,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18224,6 +18224,12 @@
    },
    "tries": 1
   },
+  "news:25600": {
+   "at": 1796478125.7887702,
+   "claim": "47526260037",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20631,6 +20637,7 @@
     "feature": true,
     "guid": "bala24.gr:93602",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93602.jpg",
+    "imported": 1796478030.1602995,
     "link": "https://bala24.gr/ritsarnts-gia-to-paichnidi-me-ton-panathinaiko-echoume-tin-poiotita-gia-na-diekdikisoume-tous-treis-vathmous/",
     "source": "bala24.gr",
     "subtitle": "Δείτε τις δηλώσεις που παραχώρησε στην κάμερα της NOVA ο Ομάρ Ρίτσαρντς, ενόψει της αναμέτρησης του Άρη με τον Παναθηναϊκό (6/12, 17:30).",
@@ -20650,6 +20657,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73311",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-73311.jpg",
+    "imported": 1796478030.1602995,
     "link": "https://totalbasket.gr/birsen-anakoufisi-meta-tis-stigmes-agonias-me-ton-panathinaiko-pire-exitirio/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Τούρκος διεθνής έχασε για λίγο τις αισθήσεις του μετά τη σύγκρουση με τον Φρανσίσκο, όμως η άμεση παρέμβαση του ιατρικού επιτελείου έκανε τη διαφορά.",
