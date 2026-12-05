@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-05-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 25589,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-05-retro.jpg?itok=keJaFFwA",
+    "title": "Σαν σήμερα, 5 Δεκεμβρίου: Παναθηναϊκός – Λοκομοτίβ Μόσχας 2-0 (2007)",
+    "url": "https://www.trifillakia.gr/san-simera/article/25589/san-simera-5-dekemvrioy-panathinaikos-lokomotiv-moshas-2-0-2007"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-alimpigievits-eichan-perissoteri-atomiki-poiotita-20261205-0018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25588,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-20261203-1919.jpg?itok=LtoLeKLI",
     "title": "Αλιμπίγιεβιτς: «Ένα από τα μεγαλύτερα φαβορί της EuroLeague ο Παναθηναϊκός»",
     "url": "https://www.trifillakia.gr/mpasket/article/25549/alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93183.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25548,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93183.jpg?itok=Ps_SNQcm",
-    "title": "Αναβλήθηκε η εκδίκαση της καταγγελίας του Παναθηναϊκού κατά Καραπαπά",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25548/anavlithike-i-ekdikasi-tis-kataggelias-toy-panathinaikoy-kata-karapapa"
    }
   ],
   "rss_floor": 25103,
