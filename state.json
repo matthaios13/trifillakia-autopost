@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/salah-entin-ektos-apostolis-aris.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25595,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/salah-entin-ektos-apostolis-aris.jpg?itok=7SyDTenZ",
+    "title": "Παναθηναϊκός: Εκτός αποστολής ο Σαλάχ-Εντίν για το ματς με τον Άρη",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25595/panathinaikos-ektos-apostolis-o-salah-entin-gia-to-mats-me-ton-ari"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-fransisko-anypomono-gia-to-proto-moy-ntermpi-20261205-1018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25594,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-04-retro.jpg?itok=eYgMCDm7",
     "title": "Σαν σήμερα, 4 Δεκεμβρίου: Παναθηναϊκός – ΠΑΟΚ 1-0 (2016)",
     "url": "https://www.trifillakia.gr/san-simera/article/25554/san-simera-4-dekemvrioy-panathinaikos-paok-1-0-2016"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5478442-1.jpg",
-    "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
-    "nid": 25553,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5478442-1.jpg?itok=-Stsfzty",
-    "title": "Cinkarna Celje θα αντιμετωπίσει ο Παναθηναϊκός στη φάση των 32 του EuroCup",
-    "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/25553/cinkarna-celje-tha-antimetopisei-o-panathinaikos-sti-fasi-ton-32-toy"
    }
   ],
   "rss_floor": 25103,
@@ -18183,6 +18183,12 @@
     "vb": "6309964896497395046"
    },
    "tries": 1
+  },
+  "news:25596": {
+   "at": 1796470644.012049,
+   "claim": "47515225540",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
