@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5481905-1.jpg",
+    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
+    "nid": 25612,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481905-1.jpg?itok=g3awJGvg",
+    "title": "Εννέα στα εννέα για το τριφύλλι με νίκη επί του Ολυμπιακού",
+    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25612/ennea-sta-ennea-gia-to-trifylli-me-niki-epi-toy-olympiakoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5481049-1.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 25611,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93456.jpg?itok=3kTY7ytF",
     "title": "Λούζα: Πάνω από 50.000 ευρώ η λεία των δραστών από τη διάρρηξη της κατοικίας του",
     "url": "https://www.trifillakia.gr/podosfairo/article/25571/loyza-pano-apo-50000-eyro-i-leia-ton-draston-apo-ti-diarrixi-tis-katoikias"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93434.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25570,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93434.jpg?itok=Aj6iqxb7",
-    "title": "MVP του Νοεμβρίου ο Καλάμπρια στον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25570/mvp-toy-noemvrioy-o-kalampria-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
