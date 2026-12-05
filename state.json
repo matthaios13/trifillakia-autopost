@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25587,
+  "last": 25588,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18084,6 +18084,12 @@
    },
    "tries": 1
   },
+  "news:25588": {
+   "at": 1796431042.5803258,
+   "claim": "47455440273",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20491,6 +20497,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73233",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-alimpigievits-eichan-perissoteri-atomiki-poiotita-20261205-0018.jpg",
+    "imported": 1796430923.0999846,
     "link": "https://totalbasket.gr/alibigievits-eichan-perissoteri-atomiki-poiotita/",
     "source": "totalbasket.gr",
     "subtitle": "Ο προπονητής των Τούρκων τόνισε ότι η Μπεσίκτας έλεγξε το ματς για 25 λεπτά και μίλησε για την πρωτόγνωρη εμπειρία της EuroLeague.",
