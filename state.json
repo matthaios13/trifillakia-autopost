@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25593,
+  "last": 25594,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18164,6 +18164,12 @@
    },
    "tries": 1
   },
+  "news:25594": {
+   "at": 1796467631.589941,
+   "claim": "47510977073",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20571,6 +20577,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73296",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-fransisko-anypomono-gia-to-proto-moy-ntermpi-20261205-1018.jpg",
+    "imported": 1796467528.6187603,
     "link": "https://totalbasket.gr/fransisko-anypomono-gia-to-proto-mou-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Το ντέρμπι με τον Ολυμπιακό θα είναι το πρώτο στην καριέρα του στον Παναθηναϊκό.",
