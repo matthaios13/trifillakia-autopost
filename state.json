@@ -2567,6 +2567,54 @@
    "since": 1796481857.970389,
    "team": "waterpolo"
   },
+  "tb:StMnto1e": {
+   "ev": {
+    "away": "Πανιώνιος",
+    "away_id": "OKMYx0en",
+    "away_score": 2,
+    "comp": "Novibet Volley League",
+    "comp_full": "ΕΛΛΑΔΑ: Novibet Volley League",
+    "comp_logo": "https://static.flashscore.com/res/image/data/dUqcElC7-feIEyNib.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "d0FeiWQ6",
+    "home_score": 3,
+    "id": "StMnto1e",
+    "info": "",
+    "periods": [
+     [
+      25,
+      17
+     ],
+     [
+      25,
+      23
+     ],
+     [
+      19,
+      25
+     ],
+     [
+      22,
+      25
+     ],
+     [
+      15,
+      12
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "8zxfYRtn",
+    "start": 1796481900,
+    "status": "3",
+    "tour_id": "8nn94rPb",
+    "tour_path": "/volleyball/greece/volley-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 7",
+   "round": "7η Αγωνιστική",
+   "since": 1796491523.4114547,
+   "team": "volley_m"
+  },
   "tb:SxM3CbwA": {
    "ev": {
     "away": "Μπόρατς Μπάνια Λούκα",
