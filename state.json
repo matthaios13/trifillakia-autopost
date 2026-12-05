@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5480560-1.jpg",
+    "label": "ΠΟΛΟ",
+    "nid": 25605,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5480560-1.jpg?itok=npNUDG36",
+    "title": "Άνετη νίκη του Παναθηναϊκού με 13-20 επί της Βουλιαγμένης",
+    "url": "https://www.trifillakia.gr/polo/article/25605/aneti-niki-toy-panathinaikoy-me-13-20-epi-tis-voyliagmenis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/kristian-gkolomeev.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25604,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_8.jpg?itok=iDBqK4rc",
     "title": "Ανανέωση συνεργασίας με αθλητές και αθλήτριες του στίβου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25565/ananeosi-synergasias-me-athlites-kai-athlitries-toy-stivoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-grande-league_atmatsidis_site-1200-1-6a14f5.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25564,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-grande-league_atmatsidis_site-1200-1-6a14f5.jpg?itok=lzr5BTT_",
-    "title": "Ηλίας Ατματσίδης στο Fox Prime: «Δεν ήταν παράγκα, ήταν βίλες πολυτελείας» | Grande League Interviews",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25564/ilias-atmatsidis-sto-fox-prime-den-itan-paragka-itan-viles"
    }
   ],
   "rss_floor": 25103,
