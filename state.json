@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/modern-pentathlon_1.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25609,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/modern-pentathlon_1.jpg?itok=uZY9Giow",
+    "title": "Διπλή επιτυχία των αδελφών Μιχαήλ στο Πανελλήνιο Πρωτάθλημα Μοντέρνου Πεντάθλου",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25609/dipli-epityhia-ton-adelfon-mihail-sto-panellinio-protathlima-monternoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93640.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25607,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93409.jpg?itok=dVOU22eo",
     "title": "Παναθηναϊκός: Σοβαρός τραυματισμός για Ιωάννου – Εκτός δράσης για αρκετούς μήνες",
     "url": "https://www.trifillakia.gr/podosfairo/article/25568/panathinaikos-sovaros-traymatismos-gia-ioannoy-ektos-drasis-gia-arketoys"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93414.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25567,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93414.jpg?itok=oi9BWZnb",
-    "title": "Παναθηναϊκός: Κάλεσμα στους οπαδούς του «τριφυλλιού» ενόψει Άρη – Ενημέρωση για τα εισιτήρια (vid)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25567/panathinaikos-kalesma-stoys-opadoys-toy-trifyllioy-enopsei-ari-enimerosi"
    }
   ],
   "rss_floor": 25103,
@@ -18425,6 +18425,12 @@
     "vb": "6310056943823831995"
    },
    "tries": 1
+  },
+  "news:25610": {
+   "at": 1796492589.9657135,
+   "claim": "47549184404",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
