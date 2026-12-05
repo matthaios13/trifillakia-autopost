@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25588,
+  "last": 25589,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18094,6 +18094,12 @@
    },
    "tries": 1
   },
+  "news:25589": {
+   "at": 1796445414.16083,
+   "claim": "47479439543",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20501,6 +20507,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-05",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-05-retro.jpg",
+    "imported": 1796445320.3894897,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-05/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 5 Δεκεμβρίου 2007 ο Παναθηναϊκός νίκησε τη Λοκομοτίβ Μόσχας με 2-0 εντός έδρας, για το Κύπελλο UEFA, φάση ομίλων. Τα γκολ των «πρασίνων»: Σαλπιγγίδης 70′, Σαλπιγγίδης 74′.",
