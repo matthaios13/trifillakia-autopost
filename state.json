@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-eleytheroi-kai-oi-exi-syllifthentes-opadoi-tis-mpesiktas-gia-20261205-1119.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25597,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-eleytheroi-kai-oi-exi-syllifthentes-opadoi-tis-mpesiktas-gia-20261205-1119.jpg?itok=vJvRLXUE",
+    "title": "Ελεύθεροι και οι έξι συλληφθέντες οπαδοί της Μπεσίκτας για τα επεισόδια με τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/mpasket/article/25597/eleytheroi-kai-oi-exi-syllifthentes-opadoi-tis-mpesiktas-gia-ta-epeisodia-me"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-aktor-ypodochi-mykonos.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25596,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-29531.jpg?itok=f3xeLH5H",
     "title": "Σαν σήμερα το 1993: Χρυσά μετάλλια για τους πυγμάχους του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25556/san-simera-to-1993-hrysa-metallia-gia-toys-pygmahoys-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hgtr.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25555,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hgtr.jpg?itok=ObS-q-jr",
-    "title": "Η SV Kleeblatt Stöcken του Ανοβέρου και η ιστορία της από το 1910",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25555/i-sv-kleeblatt-stocken-toy-anoveroy-kai-i-istoria-tis-apo-to-1910"
    }
   ],
   "rss_floor": 25103,
@@ -18203,6 +18203,12 @@
     "vb": "6309966193866925483"
    },
    "tries": 1
+  },
+  "news:25598": {
+   "at": 1796470952.9339502,
+   "claim": "47515647129",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
