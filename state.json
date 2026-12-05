@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/kristian-gkolomeev.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25604,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/kristian-gkolomeev.jpg?itok=bOSWCnx2",
+    "title": "Σαν σήμερα το 2023: το πανελλήνιο ρεκόρ της τετράδας με τον Γκολομέεβ στο Οτοπένι",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25604/san-simera-to-2023-to-panellinio-rekor-tis-tetradas-me-ton-gkolomeev-sto"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/fvr.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25603,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-grande-league_atmatsidis_site-1200-1-6a14f5.jpg?itok=lzr5BTT_",
     "title": "Ηλίας Ατματσίδης στο Fox Prime: «Δεν ήταν παράγκα, ήταν βίλες πολυτελείας» | Grande League Interviews",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25564/ilias-atmatsidis-sto-fox-prime-den-itan-paragka-itan-viles"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93361.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25563,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93361.jpg?itok=0SWyt1Oa",
-    "title": "Παναθηναϊκός: Θύμα διάρρηξης ο Λούζα την ώρα του ντέρμπι με τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25563/panathinaikos-thyma-diarrixis-o-loyza-tin-ora-toy-ntermpi-me-ton-olympiako"
    }
   ],
   "rss_floor": 25103,
@@ -18327,6 +18327,12 @@
     "vb": "6310026829090192500"
    },
    "tries": 1
+  },
+  "news:25605": {
+   "at": 1796485410.7056456,
+   "claim": "47537538551",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
