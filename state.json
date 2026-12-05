@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25611,
+  "last": 25612,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18500,6 +18500,12 @@
    },
    "tries": 1
   },
+  "news:25612": {
+   "at": 1796503332.4330564,
+   "claim": "47566758935",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20906,6 +20912,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55075",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/05/5481905-1.jpg",
+    "imported": 1796503224.9381568,
     "link": "https://www.pao1908.com/nea/astamatitos-4/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα βόλεϊ γυναικών του Παναθηναϊκού s επικράτησε με 1-3 σετ και έφτασε τις εννέα νίκες σε εννέα αναμετρήσεις.",
@@ -20926,6 +20933,7 @@
     "feature": false,
     "guid": "bala24.gr:93722",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-aris-xoris-kantevere-panathinaikos.jpg",
+    "imported": 1796503224.9381568,
     "link": "https://bala24.gr/aris-choris-ton-kantevere-sto-mats-me-ton-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο 30χρονος επιθετικός θα εκτίσει την ποινή της τιμωρίας του λόγω καρτών, ενώ αντιμετωπίζει και πρόβλημα τραυματισμού, με τέσσερα γκολ σε 12 παιχνίδια φέτος.",
