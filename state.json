@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93602.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25600,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93602.jpg?itok=KTdgJtOg",
+    "title": "Ρίτσαρντς για το παιχνίδι με τον Παναθηναϊκό: «Έχουμε την ποιότητα για να διεκδικήσουμε τους τρεις βαθμούς»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25600/ritsarnts-gia-to-paihnidi-me-ton-panathinaiko-ehoyme-tin-poiotita-gia-na"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93589.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25599,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-volos-elabet_1080x1350-c0034f.jpg?itok=fcQcfSbc",
     "title": "Η ELABET διευρύνει την παρουσία της στον Βόλο με τρεις Νέες Χορηγίες Ονοματοδοσίας!",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25559/i-elabet-dieyrynei-tin-paroysia-tis-ston-volo-me-treis-nees"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93317.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25558,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93317.jpg?itok=Mym3Yy5N",
-    "title": "Παναθηναϊκός: Προτάθηκε ο Ντένις Μαν της Αϊντχόφεν",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25558/panathinaikos-protathike-o-ntenis-man-tis-ainthofen"
    }
   ],
   "rss_floor": 25103,
@@ -18233,6 +18233,12 @@
     "vb": "6309996457150211445"
    },
    "tries": 1
+  },
+  "news:25601": {
+   "at": 1796478169.497536,
+   "claim": "47526260037",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
