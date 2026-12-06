@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25635,
+  "last": 25638,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18816,6 +18816,12 @@
    },
    "tries": 1
   },
+  "news:25637": {
+   "at": 1796571731.5611334,
+   "claim": "47668339872",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21239,6 +21245,7 @@
     "feature": false,
     "guid": "bala24.gr:93920",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93920.jpg",
+    "imported": 1796571629.9038525,
     "link": "https://bala24.gr/aris-i-endekada-kontra-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Διαβάστε την ενδεκάδα του Άρη για την εκτός έδρας αναμέτρηση κόντρα στον Παναθηναϊκό, για τη 13η αγωνιστική της Stoiximan Super League.",
@@ -21258,6 +21265,7 @@
     "feature": true,
     "guid": "bala24.gr:93915",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93915.jpg",
+    "imported": 1796571629.9038525,
     "link": "https://bala24.gr/panathinaikos-me-pelistri-i-endekada-apenanti-ston-ari/",
     "source": "bala24.gr",
     "subtitle": "Διαβάστε την ενδεκάδα του Παναθηναϊκού για την αναμέτρηση κόντρα στον Άρη, για τη 13η αγωνιστική της Stoiximan Super League.",
@@ -21276,6 +21284,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73555",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-varvaritis-06122026.jpg",
+    "imported": 1796571629.9038525,
     "link": "https://totalbasket.gr/iasonas-varvaritis-o-16chronos-pou-egrapse-ton-proto-tou-ponto-sti-stoiximan-gbl/",
     "source": "totalbasket.gr",
     "subtitle": "Ο 16χρονος του Παναθηναϊκού έγραψε ιστορία στο ντεμπούτο του",
