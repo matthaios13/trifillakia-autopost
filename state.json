@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25624,
+  "last": 25626,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18610,6 +18610,12 @@
    },
    "tries": 1
   },
+  "news:25625": {
+   "at": 1796560914.2656066,
+   "claim": "47650581658",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21033,6 +21039,7 @@
     "feature": true,
     "guid": "bala24.gr:93895",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93895.jpg",
+    "imported": 1796560827.9565756,
     "link": "https://bala24.gr/panathinaikos-oi-odigies-pros-tous-filathlous-enopsei-ari/",
     "source": "bala24.gr",
     "subtitle": "Η ΠΑΕ Παναθηναϊκός εξέδωσε ανακοίνωση με οδηγίες προς τους φιλάθλους που θα βρεθούν στο ΟΑΚΑ για τη σημερινή (6/12, 17:30) αναμέτρηση με τον Άρη.",
@@ -21050,6 +21057,7 @@
     "feature": true,
     "guid": "bala24.gr:93892",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93892.jpg",
+    "imported": 1796560827.9565756,
     "link": "https://bala24.gr/panathinaikos-to-epiko-scholio-ston-oiko-dior-gia-to-prasino-poulover-me-to-trifylli/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός έδωσε τη δική του χιουμοριστική απάντηση στον διάσημο οίκο μόδας Dior, με αφορμή ένα πράσινο πουλόβερ με λευκό τριφύλλι.",
