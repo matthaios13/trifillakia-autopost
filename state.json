@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25638,
+  "last": 25639,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18836,6 +18836,12 @@
    },
    "tries": 1
   },
+  "news:25639": {
+   "at": 1796575320.8576837,
+   "claim": "47674446793",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21279,6 +21285,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73573",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-sloykas-tria-faoyl-se-8-deyterolepta-sti-mykono-20261206-1620.jpg",
+    "imported": 1796575225.698904,
     "link": "https://totalbasket.gr/sloukas-tria-faoul-se-8-defterolepta-sti-mykono/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ομπράντοβιτς τον έβγαλε με 3:35 πριν το τέλος του τρίτου δεκαλέπτου και έβαλε στη θέση του τον Μωραΐτη.",
