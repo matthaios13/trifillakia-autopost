@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_12.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25616,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_12.jpg?itok=4CUf873q",
+    "title": "ELABET: Σούπερ Ενισχύσεις με Πράσινη αντίδραση στο ΟΑΚΑ και 0% γκανιότα στο ντέρμπι του Λονδίνου",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25616/elabet-soyper-enishyseis-me-prasini-antidrasi-sto-oaka-kai-0"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-06-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25615,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg?itok=KDE3_Rxj",
     "title": "Πάνω από 300 οπαδοί του Παναθηναϊκού στην Κωνσταντινούπολη",
     "url": "https://www.trifillakia.gr/mpasket/article/25574/pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-20261204-1919.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25573,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-20261204-1919.jpg?itok=XS8woL4K",
-    "title": "Μήνυμα στήριξης του Παναθηναϊκού στον Μετεσάν Μπιρσέν μετά την πτώση στην Κωνσταντινούπολη",
-    "url": "https://www.trifillakia.gr/mpasket/article/25573/minyma-stirixis-toy-panathinaikoy-ston-metesan-mpirsen-meta-tin-ptosi-stin"
    }
   ],
   "rss_floor": 25103,
@@ -18539,6 +18539,12 @@
     "vb": "6310268154934936492"
    },
    "tries": 1
+  },
+  "news:25617": {
+   "at": 1796542946.4172018,
+   "claim": "47623998763",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
