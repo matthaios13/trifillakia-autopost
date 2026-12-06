@@ -766,6 +766,48 @@
    "since": 1792324220.9558408,
    "team": "basketball"
   },
+  "mvp:OvSdvFVh": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 89,
+    "comp": "Stoiximan GBL",
+    "comp_full": "ΕΛΛΑΔΑ: Stoiximan GBL",
+    "comp_logo": "https://static.flashscore.com/res/image/data/tzy2M4jD-84mWiRGd.png",
+    "home": "Μύκονος",
+    "home_id": "Iqi5attH",
+    "home_score": 72,
+    "id": "OvSdvFVh",
+    "info": "",
+    "periods": [
+     [
+      20,
+      23
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      24,
+      22
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "fkqdIc7M",
+    "start": 1796558400,
+    "status": "3",
+    "tour_id": "xn32I3T4",
+    "tour_path": "/basketball/greece/basket-league/"
+   },
+   "since": 1796565323.9989583,
+   "team": "basketball"
+  },
   "mvp:d84qDxXg": {
    "ev": {
     "away": "Α.Σ. Καρδίτσας",
@@ -2429,6 +2471,50 @@
    "raw_round": "Αγωνιστική ημέρα: 3",
    "round": "3η Αγωνιστική",
    "since": 1792324220.9558408,
+   "team": "basketball"
+  },
+  "tb:OvSdvFVh": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 89,
+    "comp": "Stoiximan GBL",
+    "comp_full": "ΕΛΛΑΔΑ: Stoiximan GBL",
+    "comp_logo": "https://static.flashscore.com/res/image/data/tzy2M4jD-84mWiRGd.png",
+    "home": "Μύκονος",
+    "home_id": "Iqi5attH",
+    "home_score": 72,
+    "id": "OvSdvFVh",
+    "info": "",
+    "periods": [
+     [
+      20,
+      23
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      24,
+      22
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "fkqdIc7M",
+    "start": 1796558400,
+    "status": "3",
+    "tour_id": "xn32I3T4",
+    "tour_path": "/basketball/greece/basket-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 9",
+   "round": "9η Αγωνιστική",
+   "since": 1796565323.9989583,
    "team": "basketball"
   },
   "tb:QBKBDbAd": {
