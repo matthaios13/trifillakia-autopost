@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55115.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25653,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55115.jpg?itok=2rpoggiu",
+    "title": "Οι αγώνες των τμημάτων του Παναθηναϊκού από 7 έως 13 Δεκεμβρίου",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25653/oi-agones-ton-tmimaton-toy-panathinaikoy-apo-7-eos-13-dekemvrioy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/georgiadou_0.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25652,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-t-20261205-1620.jpg?itok=yquVIFPW",
     "title": "Αίσιο τέλος στην Κωνσταντινούπολη: Ελεύθεροι οι δύο οπαδοί του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket/article/25606/aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5480560-1.jpg",
-    "label": "ΠΟΛΟ",
-    "nid": 25605,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5480560-1.jpg?itok=npNUDG36",
-    "title": "Άνετη νίκη του Παναθηναϊκού με 13-20 επί της Βουλιαγμένης",
-    "url": "https://www.trifillakia.gr/polo/article/25605/aneti-niki-toy-panathinaikoy-me-13-20-epi-tis-voyliagmenis"
    }
   ],
   "rss_floor": 25103,
