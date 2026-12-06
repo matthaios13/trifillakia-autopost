@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-xoris-fransisko-chouantso-mykonos.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25624,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-xoris-fransisko-chouantso-mykonos.jpg?itok=iVj13cxL",
+    "title": "Παναθηναϊκός: Χωρίς Φρανσίσκο και Χουάντσο κόντρα στη Μύκονο",
+    "url": "https://www.trifillakia.gr/mpasket/article/25624/panathinaikos-horis-fransisko-kai-hoyantso-kontra-sti-mykono"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-stis-kyklades-o-panathinaikos-me-to-vlemma-kai-sto-ntermpi-20261206-0741.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25620,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathi-20261204-2019.jpg?itok=1gEtudf6",
     "title": "Πετροπόλεμος στην Κωνσταντινούπολη μετά το «διπλό» του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket/article/25578/petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen-20261204-2020.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25577,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen-20261204-2020.jpg?itok=YqqlKLY6",
-    "title": "Ο γιατρός του Παναθηναϊκού που «έδωσε αέρα» στον Μπιρσέν",
-    "url": "https://www.trifillakia.gr/mpasket/article/25577/o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen"
    }
   ],
   "rss_floor": 25103,
