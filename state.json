@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25652,
+  "last": 25653,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19066,6 +19066,12 @@
    },
    "tries": 1
   },
+  "news:25653": {
+   "at": 1796600819.2919252,
+   "claim": "47718079003",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21528,6 +21534,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55115",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-55115.jpg",
+    "imported": 1796600726.5442002,
     "link": "https://www.pao1908.com/deltia-typoy/to-prasino-programma-tis-evdomadas-159/",
     "source": "pao1908.com",
     "subtitle": "Από το CEV Champions League στην Κωνσταντινούπολη μέχρι μπάσκετ, βόλεϊ, ποδόσφαιρο γυναικών, futsal και waterpolo, με πολλά ραντεβού στο «Παύλος Γιαννακόπουλος».",
