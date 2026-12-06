@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/varvaritis-prwto-pontos-pao.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25629,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/varvaritis-prwto-pontos-pao.jpg?itok=aesZkB9z",
+    "title": "Βαρβαρίτης: Ο 16χρονος που αποθεώθηκε με τον πρώτο του πόντο στο ντεμπούτο του στον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/mpasket/article/25629/varvaritis-o-16hronos-poy-apotheothike-me-ton-proto-toy-ponto-sto-ntempoyto"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-omprantobits-chronos-na-skeftoume-nterbi.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25628,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93523.jpg?itok=e7yrmIfR",
     "title": "Θα εκτίσει την ποινή του με τον Παναθηναϊκό ο Μακέντα",
     "url": "https://www.trifillakia.gr/podosfairo/article/25583/tha-ektisei-tin-poini-toy-me-ton-panathinaiko-o-makenta"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-73161.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25582,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-73161.jpg?itok=8Fcy32VO",
-    "title": "Αταμάν: Στην κερκίδα για τον Παναθηναϊκό και αποθέωση από τους πράσινους (video)",
-    "url": "https://www.trifillakia.gr/mpasket/article/25582/ataman-stin-kerkida-gia-ton-panathinaiko-kai-apotheosi-apo-toys-prasinoys"
    }
   ],
   "rss_floor": 25103,
@@ -18755,6 +18755,12 @@
     "vb": "6310373864376824513"
    },
    "tries": 1
+  },
+  "news:25630": {
+   "at": 1796568149.6259289,
+   "claim": "47662226228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
