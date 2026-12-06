@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantobits-nterbi-pente-meres-06122026.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25633,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantobits-nterbi-pente-meres-06122026.jpg?itok=A6O8SfIx",
+    "title": "Ομπράντοβιτς: «Το ντέρμπι είναι σε πέντε μέρες, έχουμε χρόνο να το σκεφτούμε»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25633/omprantovits-to-ntermpi-einai-se-pente-meres-ehoyme-hrono-na-to-skeftoyme"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/7193808.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25632,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen-20261204-2020_0.jpg?itok=hgU5ivBI",
     "title": "Μπεσίκτας για Μπιρσέν: «Μεταφέρθηκε στο νοσοκομείο σε πλήρη διαύγεια»",
     "url": "https://www.trifillakia.gr/mpasket/article/25587/mpesiktas-gia-mpirsen-metaferthike-sto-nosokomeio-se-pliri-diaygeia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-miler-makintair-proechei-to-mats-tis-kyriakis-prin-apo-to-nt-20261204-2319.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25586,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-miler-makintair-proechei-to-mats-tis-kyriakis-prin-apo-to-nt-20261204-2319.jpg?itok=_rohdqdZ",
-    "title": "Μίλερ-ΜακΙντάιρ: «Προέχει το ματς της Κυριακής» πριν από το ντέρμπι με τον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/mpasket/article/25586/miler-makintair-proehei-to-mats-tis-kyriakis-prin-apo-to-ntermpi-me-ton"
    }
   ],
   "rss_floor": 25103,
@@ -18795,6 +18795,12 @@
     "vb": "6310374486535080059"
    },
    "tries": 1
+  },
+  "news:25634": {
+   "at": 1796568298.2316408,
+   "claim": "47662226228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
