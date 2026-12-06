@@ -20034,6 +20034,17 @@
  "shows": {
   "items": [
    {
+    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/XHeexrkqeGI\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Μόνο νίκη κόντρα στον Άρη και reset - Άλωσε την Πόλη και τώρα... Ολυμπιακός</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=XHeexrkqeGI\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
+    "category": "PODCAST",
+    "format": "fa-play-circle-o",
+    "guid": "yt-show:XHeexrkqeGI",
+    "image": "https://i.ytimg.com/vi/XHeexrkqeGI/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=XHeexrkqeGI",
+    "source": "YouTube",
+    "title": "PITCH TALK | Μόνο νίκη κόντρα στον Άρη και reset - Άλωσε την Πόλη και τώρα... Ολυμπιακός",
+    "ts": 1796546646.0
+   },
+   {
     "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/EZuSvBzGYbk\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Η ΑΜΥΝΑ έφερε τη νίκη στην Πόλη &amp; ο «Τελικός» με Άρη – Ανοικτές Γραμμές</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=EZuSvBzGYbk\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
     "category": "PODCAST",
     "format": "fa-play-circle-o",
@@ -20187,17 +20198,6 @@
     "source": "YouTube",
     "title": "PITCH TALK | Ο Παναθηναϊκός του Νίστρουπ τρομάζει, το \"διπλο\" στην Μαδρίτη και το... πεντάρι",
     "ts": 1794179056.0
-   },
-   {
-    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/8_8MP_O5lu8\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Ο ΠΑΝΑΘΗΝΑΪΚΟΣ στην ΚΟΡΥΦΗ, 3/3 στην ΕΥΡΩΠΗ – Ηρακλής, ΑΕΚ και θρίαμβος με ΡΕΑΛ</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=8_8MP_O5lu8\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
-    "category": "PODCAST",
-    "format": "fa-play-circle-o",
-    "guid": "yt-show:8_8MP_O5lu8",
-    "image": "https://i.ytimg.com/vi/8_8MP_O5lu8/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=8_8MP_O5lu8",
-    "source": "YouTube",
-    "title": "PAO INSIDE | Ο ΠΑΝΑΘΗΝΑΪΚΟΣ στην ΚΟΡΥΦΗ, 3/3 στην ΕΥΡΩΠΗ – Ηρακλής, ΑΕΚ και θρίαμβος με ΡΕΑΛ",
-    "ts": 1794153225.0
    }
   ]
  },
