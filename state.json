@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-rogkavopoylos-o-kosmos-thelei-poly-na-nikisoyme-ton-olympiak-20261206-1420.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25631,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-rogkavopoylos-o-kosmos-thelei-poly-na-nikisoyme-ton-olympiak-20261206-1420.jpg?itok=L9U-UG2K",
+    "title": "Ρογκαβόπουλος: «Ο κόσμος θέλει πολύ να νικήσουμε τον Ολυμπιακό»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25631/rogkavopoylos-o-kosmos-thelei-poly-na-nikisoyme-ton-olympiako"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-timi-ston-zeliko-omprantovits-apo-ton-dimarcho-tis-mykonoy-20261206-1421.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25630,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-73190.jpg?itok=yrYrgA1W",
     "title": "Η βαθμολογία της EuroLeague μετά τα «διπλά» Ολυμπιακού και Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket/article/25585/i-vathmologia-tis-euroleague-meta-ta-dipla-olympiakoy-kai-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25584,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg?itok=E3QY5nWD",
-    "title": "Χολ: «Ροκ παιχνίδι» το ντέρμπι με τον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/mpasket/article/25584/hol-rok-paihnidi-to-ntermpi-me-ton-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -18775,6 +18775,12 @@
     "vb": "6310374187569222136"
    },
    "tries": 1
+  },
+  "news:25632": {
+   "at": 1796568226.8974924,
+   "claim": "47662226228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
