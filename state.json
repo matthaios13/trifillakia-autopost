@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25647,
+  "last": 25649,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19016,6 +19016,12 @@
    },
    "tries": 1
   },
+  "news:25648": {
+   "at": 1796590040.1530151,
+   "claim": "47699580133",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21479,6 +21485,7 @@
     "feature": true,
     "guid": "bala24.gr:93992",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93992.jpg",
+    "imported": 1796589927.7640905,
     "link": "https://bala24.gr/panathinaikos-tha-borouse-na-pei-kaneis-oti-oi-maskes-epesan/",
     "source": "bala24.gr",
     "subtitle": "Η ανακοίνωση των «Πρασίνων» ως απάντηση σε Καραπαπά και Άρη",
@@ -21495,6 +21502,7 @@
     "feature": true,
     "guid": "bala24.gr:93985",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93985.jpg",
+    "imported": 1796589927.7640905,
     "link": "https://bala24.gr/grigoriou-den-boresame-na-antidrasoume-elpizo-oti-kapoioi-apo-tous-travmaties-tha-epistrepsoun-mesa-stin-evdomada/",
     "source": "bala24.gr",
     "subtitle": "Διαβάστε τις δηλώσεις του Μιχάλη Γρηγορίου μετά την ήττα του Άρη από τον Παναθηναϊκό.",
@@ -21852,6 +21860,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73502",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/franciscopao3142.jpg",
+    "imported": 1796589927.7640905,
     "link": "https://totalbasket.gr/panathinaikos-ektos-oi-fransisko-kai-chouantso-me-mykono/",
     "source": "totalbasket.gr",
     "subtitle": "Σιλβέν Φρανσίσκο και Χουάντσο Ερνανγκόμεθ έμειναν εκτός 6άδας ξένων από τον Ζέλικο Ομπράντοβιτς για το παιχνίδι του Παναθηναϊκού με τη Μύκονο Betsson.",
