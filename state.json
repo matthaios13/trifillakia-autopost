@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-varvaritis-06122026.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25638,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-varvaritis-06122026.jpg?itok=jIjVCTMr",
+    "title": "Ιάσωνας Βαρβαρίτης: Ο 16χρονος που έγραψε τον πρώτο του πόντο στη Stoiximan GBL",
+    "url": "https://www.trifillakia.gr/mpasket/article/25638/iasonas-varvaritis-o-16hronos-poy-egrapse-ton-proto-toy-ponto-sti-stoiximan"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93915.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25637,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-astireyti-pigi-5-7-dipla-20261205.jpg?itok=_YtrxpPu",
     "title": "Παναθηναϊκός: Κάθε βράδυ άλλος ήρωας – Το βάθος πίσω από τα 5 «διπλά» στη EuroLeague",
     "url": "https://www.trifillakia.gr/mpasket/article/25592/panathinaikos-kathe-vrady-allos-iroas-to-vathos-piso-apo-ta-5-dipla-sti"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/obrantovits-panathinaikos-5-7-dipla-euroleague.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25590,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/obrantovits-panathinaikos-5-7-dipla-euroleague.jpg?itok=o06zYPlW",
-    "title": "Παναθηναϊκός AKTOR: Το «αστείρευτο» ρόστερ του Ομπράντοβιτς και τα 5 διπλά σε 7 εκτός έδρας",
-    "url": "https://www.trifillakia.gr/mpasket/article/25590/panathinaikos-aktor-to-asteireyto-roster-toy-omprantovits-kai-ta-5-dipla-se-7"
    }
   ],
   "rss_floor": 25103,
@@ -19261,6 +19261,12 @@
     "igs": "18414148621084908"
    },
    "tries": 1
+  },
+  "tb:OYllJzdS": {
+   "at": 1796571826.5477033,
+   "claim": "47668339872",
+   "nets": {},
+   "tries": 0
   },
   "tb:OrZ7HKOM": {
    "at": 1791985793.189812,
