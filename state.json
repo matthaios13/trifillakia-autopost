@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25650,
+  "last": 25652,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19046,6 +19046,12 @@
    },
    "tries": 1
   },
+  "news:25651": {
+   "at": 1796597225.5369864,
+   "claim": "47711997871",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21527,6 +21533,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55112",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/06/mod-pedathlon.jpg",
+    "imported": 1796597128.0286922,
     "link": "https://www.pao1908.com/nea/dyo-metallia-sto-panellinio-protathlima-mikton-skytalodromion/",
     "source": "pao1908.com",
     "subtitle": "Η Κυριάκου και ο Τσαβαλιάς στην Κ19 και η Γιαννουλάκη με τον Μιχαήλ στην Κ15 ανέβηκαν στο βάθρο του Πανελληνίου Πρωταθλήματος.",
@@ -21546,6 +21553,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55109",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/06/Georgiadou.jpg",
+    "imported": 1796597128.0286922,
     "link": "https://www.pao1908.com/deltia-typoy/stin-elit-i-georgiadou/",
     "source": "pao1908.com",
     "subtitle": "Η Δέσποινα Γεωργιάδου πέρασε αήττητη από τους ομίλους και κέρδισε στη φάση των 64, αλλά ηττήθηκε από τη Γαλλίδα Σιριέλ Ριού.",
