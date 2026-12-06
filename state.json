@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25618,
+  "last": 25620,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18590,6 +18590,12 @@
    },
    "tries": 1
   },
+  "news:25620": {
+   "at": 1796546519.6728003,
+   "claim": "47629080590",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20997,6 +21003,7 @@
     "feature": false,
     "guid": "bala24.gr:93839",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-93839.jpg",
+    "imported": 1796546428.4188533,
     "link": "https://bala24.gr/aris-me-pente-apousies-sto-nterbi-me-ton-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Με πέντε σημαντικές απουσίες θα παραταχθεί ο Άρης απέναντι στον Παναθηναϊκό στο ΟΑΚΑ (6/12, 17:30), για τη 13η αγωνιστική της Stoiximan Super League.",
@@ -21015,6 +21022,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73462",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-stis-kyklades-o-panathinaikos-me-to-vlemma-kai-sto-ntermpi-20261206-0741.jpg",
+    "imported": 1796546428.4188533,
     "link": "https://totalbasket.gr/stis-kyklades-o-panathinaikos-me-to-vlemma-kai-sto-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ομπράντοβιτς δεν υπολογίζει σε Μήτογλου και Μαντζούκα, ενώ ντεμπούτο ίσως κάνει ο Γουόρντ.",
