@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/mod-pedathlon.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25651,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/mod-pedathlon.jpg?itok=Fvr-7poE",
+    "title": "Ασημένιο και χάλκινο για το μοντέρνο πένταθλο του Παναθηναϊκού στις Μικτές Σκυταλοδρομίες",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25651/asimenio-kai-halkino-gia-to-monterno-pentathlo-toy-panathinaikoy-stis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-06-at-14.29.15.jpeg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25650,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/kristian-gkolomeev.jpg?itok=bOSWCnx2",
     "title": "Σαν σήμερα το 2023: το πανελλήνιο ρεκόρ της τετράδας με τον Γκολομέεβ στο Οτοπένι",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25604/san-simera-to-2023-to-panellinio-rekor-tis-tetradas-me-ton-gkolomeev-sto"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/fvr.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25603,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/fvr.jpg?itok=CLyGQLNV",
-    "title": "Η ιστορία του TuS Vorwärts Augustfehn, φίλου συλλόγου του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25603/i-istoria-toy-tus-vorwarts-augustfehn-filoy-syllogoy-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -19055,6 +19055,12 @@
     "vb": "6310495982775725125"
    },
    "tries": 1
+  },
+  "news:25652": {
+   "at": 1796597265.0745766,
+   "claim": "47711997871",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
