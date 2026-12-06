@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/7193808.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25632,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/7193808.jpg?itok=27oRq3O-",
+    "title": "Χρυσή η Τσινοπούλου και ασημένιος ο Παπαστεργίου στον Πανελλήνιο τίτλο της Στυλίδας",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25632/hrysi-i-tsinopoyloy-kai-asimenios-o-papastergioy-ston-panellinio-titlo-tis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-rogkavopoylos-o-kosmos-thelei-poly-na-nikisoyme-ton-olympiak-20261206-1420.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25631,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-miler-makintair-proechei-to-mats-tis-kyriakis-prin-apo-to-nt-20261204-2319.jpg?itok=_rohdqdZ",
     "title": "Μίλερ-ΜακΙντάιρ: «Προέχει το ματς της Κυριακής» πριν από το ντέρμπι με τον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/mpasket/article/25586/miler-makintair-proehei-to-mats-tis-kyriakis-prin-apo-to-ntermpi-me-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-73190.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25585,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-73190.jpg?itok=yrYrgA1W",
-    "title": "Η βαθμολογία της EuroLeague μετά τα «διπλά» Ολυμπιακού και Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket/article/25585/i-vathmologia-tis-euroleague-meta-ta-dipla-olympiakoy-kai-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -18785,6 +18785,12 @@
     "vb": "6310374321669509494"
    },
    "tries": 1
+  },
+  "news:25633": {
+   "at": 1796568258.7025375,
+   "claim": "47662226228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
