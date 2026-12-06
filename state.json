@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93915.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25637,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93915.jpg?itok=cA2_fOqO",
+    "title": "Παναθηναϊκός: Με Πελίστρι η ενδεκάδα απέναντι στον Άρη",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25637/panathinaikos-me-pelistri-i-endekada-apenanti-ston-ari"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pelistri-kristiansen-aris.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25635,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/obrantovits-panathinaikos-5-7-dipla-euroleague.jpg?itok=o06zYPlW",
     "title": "Παναθηναϊκός AKTOR: Το «αστείρευτο» ρόστερ του Ομπράντοβιτς και τα 5 διπλά σε 7 εκτός έδρας",
     "url": "https://www.trifillakia.gr/mpasket/article/25590/panathinaikos-aktor-to-asteireyto-roster-toy-omprantovits-kai-ta-5-dipla-se-7"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-05-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25589,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-05-retro.jpg?itok=keJaFFwA",
-    "title": "Σαν σήμερα, 5 Δεκεμβρίου: Παναθηναϊκός – Λοκομοτίβ Μόσχας 2-0 (2007)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25589/san-simera-5-dekemvrioy-panathinaikos-lokomotiv-moshas-2-0-2007"
    }
   ],
   "rss_floor": 25103,
@@ -18825,6 +18825,12 @@
     "vb": "6310389053386363360"
    },
    "tries": 1
+  },
+  "news:25638": {
+   "at": 1796571771.189822,
+   "claim": "47668339872",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
