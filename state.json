@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25639,
+  "last": 25640,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -1840,6 +1840,38 @@
    "round": "4η Αγωνιστική",
    "since": 1794949246.489585,
    "team": "waterpolo"
+  },
+  "tb:Aq6KyTfl": {
+   "ev": {
+    "away": "Άρης",
+    "away_id": "SvR5syYq",
+    "away_score": 0,
+    "comp": "Stoiximan Super League",
+    "comp_full": "ΕΛΛΑΔΑ: Stoiximan Super League",
+    "comp_logo": "https://static.flashscore.com/res/image/data/UyLJdoW1-OrtkLuwK.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "SENMmweG",
+    "home_score": 2,
+    "id": "Aq6KyTfl",
+    "info": "",
+    "periods": [
+     [
+      1,
+      0
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "MNJDddac",
+    "start": 1796571000,
+    "status": "3",
+    "tour_id": "d2pwJFHI",
+    "tour_path": "/football/greece/super-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 13",
+   "round": "13η Αγωνιστική",
+   "since": 1796578520.0679886,
+   "team": "football"
   },
   "tb:CGY4C75j": {
    "ev": {
@@ -18913,6 +18945,12 @@
     "vb": "6310404148327742810"
    },
    "tries": 1
+  },
+  "news:25640": {
+   "at": 1796578650.4616761,
+   "claim": "47680001615",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
