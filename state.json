@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-timi-ston-zeliko-omprantovits-apo-ton-dimarcho-tis-mykonoy-20261206-1421.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25630,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-timi-ston-zeliko-omprantovits-apo-ton-dimarcho-tis-mykonoy-20261206-1421.jpg?itok=0WSlKa5Q",
+    "title": "Τιμή στον Ζέλικο Ομπράντοβιτς από τον δήμαρχο της Μυκόνου",
+    "url": "https://www.trifillakia.gr/mpasket/article/25630/timi-ston-zeliko-omprantovits-apo-ton-dimarho-tis-mykonoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/varvaritis-prwto-pontos-pao.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25629,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-chol-rok-paichnidi-to-ntermpi-me-ton-panathinaiko-20261204-2220.jpg?itok=E3QY5nWD",
     "title": "Χολ: «Ροκ παιχνίδι» το ντέρμπι με τον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/mpasket/article/25584/hol-rok-paihnidi-to-ntermpi-me-ton-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93523.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25583,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93523.jpg?itok=e7yrmIfR",
-    "title": "Θα εκτίσει την ποινή του με τον Παναθηναϊκό ο Μακέντα",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25583/tha-ektisei-tin-poini-toy-me-ton-panathinaiko-o-makenta"
    }
   ],
   "rss_floor": 25103,
@@ -18765,6 +18765,12 @@
     "vb": "6310374044216299810"
    },
    "tries": 1
+  },
+  "news:25631": {
+   "at": 1796568192.7229083,
+   "claim": "47662226228",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
