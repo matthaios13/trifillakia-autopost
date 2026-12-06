@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ofi-fc-22e2cd.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25617,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ofi-fc-22e2cd.jpg?itok=p-REvlBd",
+    "title": "ELABET: Μάχη ΟΦΗ – Ηρακλή με «Ενισχυμένα» ημίχρονα",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25617/elabet-mahi-ofi-irakli-me-enishymena-imihrona"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_12.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25616,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoypoli-20261204-1832.jpg?itok=fdAIKQtf",
     "title": "Ο Ναν έκλεψε, έτρεξε και κάρφωσε στην Κωνσταντινούπολη!",
     "url": "https://www.trifillakia.gr/mpasket/article/25575/o-nan-eklepse-etrexe-kai-karfose-stin-konstantinoypoli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25574,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli-20261204-1833.jpg?itok=KDE3_Rxj",
-    "title": "Πάνω από 300 οπαδοί του Παναθηναϊκού στην Κωνσταντινούπολη",
-    "url": "https://www.trifillakia.gr/mpasket/article/25574/pano-apo-300-opadoi-toy-panathinaikoy-stin-konstantinoypoli"
    }
   ],
   "rss_floor": 25103,
@@ -18549,6 +18549,12 @@
     "vb": "6310268326046688664"
    },
    "tries": 1
+  },
+  "news:25618": {
+   "at": 1796542987.193576,
+   "claim": "47623998763",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
