@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25614,
+  "last": 25615,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -18520,6 +18520,12 @@
    },
    "tries": 1
   },
+  "news:25615": {
+   "at": 1796532138.2334387,
+   "claim": "47609340503",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -20927,6 +20933,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-06",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-06-retro.jpg",
+    "imported": 1796532026.9803922,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-06/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 6 Δεκεμβρίου 2019 οι «πράσινοι» επικράτησαν με 99-93 κόντρα στον Ολυμπιακό εντός έδρας, για την EuroLeague, 12η αγωνιστική. Ο αγώνας κρίθηκε στην παράταση.",
