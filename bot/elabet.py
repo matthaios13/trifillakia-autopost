@@ -23,6 +23,7 @@ SEEN = os.path.join(ROOT, "docs", "elabet-seen.json")
 BLOCKED = {
     "elabet-47b964e828b0d7aed2e2e2353d620394",  # Γιώτης Τσαλουχίδης στο Fox Prime (25134)
     "elabet-0eb872181d267c13117248b03612f998",  # «New Campaign Banners DEC26»: ενημερωτικό mail, όχι άρθρο (1/12)
+    "elabet-39fe5c553b05b3342ddbec6033f9d358",  # «New Xmas Offer Dec26 & New Website»: ενημερωτικό mail, όχι άρθρο (7/12)
 }
 SITE_FEED = "https://www.trifillakia.gr/taxonomy/term/302/feed"
 SOURCES = ("https://bala24.gr/?bala_em_feed=1&own=1", "https://totalbasket.gr/?bala_em_feed=1&own=1")
