@@ -38,6 +38,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gionis.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25666,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gionis.jpg?itok=MnP7DeCG",
+    "title": "Στην 147η θέση ο Γκιώνης, στην 285η η Τόλιου στο νέο ranking της ITTF",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25666/stin-147i-thesi-o-gkionis-stin-285i-i-tolioy-sto-neo-ranking-tis-ittf"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/gkelaouzos-wide-copy-e1796649421471.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25665,
@@ -348,14 +356,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93895.jpg?itok=CcY5DAPQ",
     "title": "Παναθηναϊκός: Οι οδηγίες προς τους φιλάθλους ενόψει Άρη",
     "url": "https://www.trifillakia.gr/podosfairo/article/25625/panathinaikos-oi-odigies-pros-toys-filathloys-enopsei-ari"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-xoris-fransisko-chouantso-mykonos.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25624,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-xoris-fransisko-chouantso-mykonos.jpg?itok=iVj13cxL",
-    "title": "Παναθηναϊκός: Χωρίς Φρανσίσκο και Χουάντσο κόντρα στη Μύκονο",
-    "url": "https://www.trifillakia.gr/mpasket/article/25624/panathinaikos-horis-fransisko-kai-hoyantso-kontra-sti-mykono"
    }
   ],
   "rss_floor": 25103,
