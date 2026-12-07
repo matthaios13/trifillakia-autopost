@@ -13,7 +13,7 @@ import sys
 import time
 from datetime import datetime, timedelta
 
-from . import basket, biolinks, blogs, captions, cards, elabet, flashscore as fs, meta, news, shows, standings, trending, ytall, syndicate, wpl, youtube, radio, viber, sansimera, sansimera_cover
+from . import basket, biolinks, blogs, captions, cards, elabet, flashscore as fs, meta, news, shows, standings, trending, ytall, syndicate, wpl, youtube, radio, viber, sansimera, sansimera_cover, paonext
 from .config import (
     COMP_NAMES,
     FULLTIME_MAX_AGE_H,
@@ -408,6 +408,10 @@ def run(dry=False):
         trending.write(log)
     except Exception as e:  # noqa: BLE001
         log("Σφάλμα trending.json", e)
+    try:
+        paonext.write(log)
+    except Exception as e:  # noqa: BLE001
+        log("Σφάλμα pao-next.json", e)
     try:
         radio.write(log)
     except Exception as e:  # noqa: BLE001
