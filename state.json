@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25666,
+  "last": 25667,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19208,6 +19208,12 @@
    },
    "tries": 3
   },
+  "news:25667": {
+   "at": 1796654814.0901392,
+   "claim": "47845644337",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21671,6 +21677,7 @@
     "feature": true,
     "guid": "bala24.gr:94086",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94086.jpg",
+    "imported": 1796654727.1663451,
     "link": "https://bala24.gr/panathinaikos-me-nea-prosopa-i-proponisi-ton-prasinon/",
     "source": "bala24.gr",
     "subtitle": "Λάβδας, Μπινιάρης, Νεμπής και Γείτονας ολοκλήρωσαν τις υποχρεώσεις τους με την Εθνική Παίδων και επέστρεψαν στο πρόγραμμα του Παναθηναϊκού, ενώ ο Μπόκος προπονήθηκε κι αυτός με την πρώτη ομάδα.",
