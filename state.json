@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-aris-2-0-eykolo.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25655,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-aris-2-0-eykolo.jpg?itok=q39ftPfF",
+    "title": "Την αποβολή την έκαναν δεύτερη κίτρινη, αλλά πόνος είναι, θα περάσει.",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25655/tin-apovoli-tin-ekanan-deyteri-kitrini-alla-ponos-einai-tha-perasei"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-07-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25654,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/modern-pentathlon_1.jpg?itok=uZY9Giow",
     "title": "Διπλή επιτυχία των αδελφών Μιχαήλ στο Πανελλήνιο Πρωτάθλημα Μοντέρνου Πεντάθλου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25609/dipli-epityhia-ton-adelfon-mihail-sto-panellinio-protathlima-monternoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-93640.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25607,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93640.jpg?itok=unUgJSPI",
-    "title": "Άρης Κ17 – Παναθηναϊκός Κ17 1-2: Νίκη με ανατροπή για το «τριφύλλι»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25607/aris-k17-panathinaikos-k17-1-2-niki-me-anatropi-gia-to-trifylli"
    }
   ],
   "rss_floor": 25103,
