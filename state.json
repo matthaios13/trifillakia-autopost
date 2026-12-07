@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25655,
+  "last": 25656,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19096,6 +19096,12 @@
    },
    "tries": 1
   },
+  "news:25656": {
+   "at": 1796633231.8111956,
+   "claim": "47783292486",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21558,6 +21564,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55117",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/07/ju.jpg",
+    "imported": 1796633130.2487683,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-svebolle-boldklub-danias/",
     "source": "pao1908.com",
     "subtitle": "Ο σύλλογος της πόλης Svebølle ιδρύθηκε το 1924, έφτασε στη Β' Κατηγορία Δανίας τη σεζόν 2010–2011 και σήμερα δίνει έμφαση στις ακαδημίες.",
