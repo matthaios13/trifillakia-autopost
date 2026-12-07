@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25664,
+  "last": 25666,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19188,6 +19188,12 @@
    },
    "tries": 1
   },
+  "news:25665": {
+   "at": 1796651222.5349495,
+   "claim": "47833997110",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21650,6 +21656,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55135",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/04/GKELAOUZOS-wide-copy-e1796649421471.jpg",
+    "imported": 1796651129.0814555,
     "link": "https://www.pao1908.com/nea/ston-panathinaiko-ksana-o-gkelaouzos/",
     "source": "pao1908.com",
     "subtitle": "Ο πρωταθλητής Ελλάδας στον μαραθώνιο και κάτοχος του πέμπτου ταχύτερου χρόνου Έλληνα όλων των εποχών ξαναφορά τη φανέλα του Παναθηναϊκού.",
@@ -21669,6 +21676,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55131",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/07/Gionis.jpg",
+    "imported": 1796651129.0814555,
     "link": "https://www.pao1908.com/nea/oi-nees-theseis-stin-pagkosmia-katataksi-gia-gkioni-kai-toliou/",
     "source": "pao1908.com",
     "subtitle": "Μετά το WTT Feeder του Γκντανσκ, ο Γκιώνης έχασε πέντε θέσεις με 192 πόντους, ενώ η Τόλιου ανέβηκε 10 θέσεις και έχει 48 βαθμούς.",
