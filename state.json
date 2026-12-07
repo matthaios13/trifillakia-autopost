@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25656,
+  "last": 25658,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19106,6 +19106,12 @@
    },
    "tries": 1
   },
+  "news:25657": {
+   "at": 1796636817.2456024,
+   "claim": "47793173488",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21568,6 +21574,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55122",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/07/5481745_1.jpg",
+    "imported": 1796636726.8897822,
     "link": "https://www.pao1908.com/deltia-typoy/oi-titloi-tou-gynaikeiou-tmimatos-volei/",
     "source": "pao1908.com",
     "subtitle": "Το τμήμα που ιδρύθηκε το 1926 έχει 55 επίσημους ομαδικούς τίτλους, με 28 πρωταθλήματα Ελλάδας στις γυναίκες, το πιο πρόσφατο το 2026.",
@@ -21587,6 +21594,7 @@
     "feature": true,
     "guid": "bala24.gr:94040",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94040.jpg",
+    "imported": 1796636726.8897822,
     "link": "https://bala24.gr/panathinaikos-kalimera-apo-tin-koryfi-tis-vathmologias/",
     "source": "bala24.gr",
     "subtitle": "Με ξεχωριστή διάθεση ξεκίνησε την εβδομάδα η ΠΑΕ Παναθηναϊκός, στέλνοντας το δικό της μήνυμα στους φιλάθλους της ομάδας από την κορυφή της Stoiximan Super League.",
