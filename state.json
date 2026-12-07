@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25670,
+  "last": 25671,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19250,6 +19250,12 @@
    },
    "tries": 1
   },
+  "news:25671": {
+   "at": 1796687210.644445,
+   "claim": "47947387822",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21722,6 +21728,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55170",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/07/69e69306ee51f.image_.jpg",
+    "imported": 1796687125.8864186,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-bufallo-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Από την ίδρυση του πρώτου συλλόγου το 1959 μέχρι το σύγχρονο Buffalo Shamrocks Hockey Club του 2001, με έδρα το Northtown Center στο Άμχερστ.",
