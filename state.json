@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-07-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 25654,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-07-retro.jpg?itok=XdFOnC3l",
+    "title": "Σαν σήμερα, 7 Δεκεμβρίου: Παναθηναϊκός – Αϊντχόφεν 4-1 (2004)",
+    "url": "https://www.trifillakia.gr/san-simera/article/25654/san-simera-7-dekemvrioy-panathinaikos-ainthofen-4-1-2004"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55115.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25653,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-93640.jpg?itok=unUgJSPI",
     "title": "Άρης Κ17 – Παναθηναϊκός Κ17 1-2: Νίκη με ανατροπή για το «τριφύλλι»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25607/aris-k17-panathinaikos-k17-1-2-niki-me-anatropi-gia-to-trifylli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-t-20261205-1620.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25606,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-t-20261205-1620.jpg?itok=yquVIFPW",
-    "title": "Αίσιο τέλος στην Κωνσταντινούπολη: Ελεύθεροι οι δύο οπαδοί του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket/article/25606/aisio-telos-stin-konstantinoypoli-eleytheroi-oi-dyo-opadoi-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
