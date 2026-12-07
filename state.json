@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "",
+    "label": "BLOG",
+    "nid": 25669,
+    "thumb": "",
+    "title": "Επισπεύστε τις μεταγραφές και πάρτε ακόμη περισσότερους από όσους χρειάζεστε!",
+    "url": "https://www.trifillakia.gr/blogs/mat/25669/epispeyste-tis-metagrafes-kai-parte-akomi-perissoteroys-apo-osoys-hreiazeste"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-fan-ntrongelen-thlasi.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25668,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-omprantobits-chronos-na-skeftoume-nterbi.jpg?itok=6N2o2VmB",
     "title": "Ομπράντοβιτς: «Έχουμε πέντε μέρες για να σκεφτούμε το ντέρμπι»",
     "url": "https://www.trifillakia.gr/mpasket/article/25628/omprantovits-ehoyme-pente-meres-gia-na-skeftoyme-to-ntermpi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-perase-aeras-apo-mykono-ginetai-olympiakos.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25627,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-perase-aeras-apo-mykono-ginetai-olympiakos.jpg?itok=4hEfNTxP",
-    "title": "Πέρασε αέρας από τη Μύκονο ο Παναθηναϊκός, τώρα Ολυμπιακός",
-    "url": "https://www.trifillakia.gr/mpasket/article/25627/perase-aeras-apo-ti-mykono-o-panathinaikos-tora-olympiakos"
    }
   ],
   "rss_floor": 25103,
