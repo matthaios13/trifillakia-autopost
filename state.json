@@ -38,6 +38,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gkelaouzos-wide-copy-e1796649421471.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25665,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gkelaouzos-wide-copy-e1796649421471.jpg?itok=lwhNVi_a",
+    "title": "Επιστροφή στο τριφύλλι για τον μαραθωνοδρόμο Κώστα Γκελαούζο",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25665/epistrofi-sto-trifylli-gia-ton-marathonodromo-kosta-gkelaoyzo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-faoyl-petris-kristiansen.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25664,
@@ -348,14 +356,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-xoris-fransisko-chouantso-mykonos.jpg?itok=iVj13cxL",
     "title": "Παναθηναϊκός: Χωρίς Φρανσίσκο και Χουάντσο κόντρα στη Μύκονο",
     "url": "https://www.trifillakia.gr/mpasket/article/25624/panathinaikos-horis-fransisko-kai-hoyantso-kontra-sti-mykono"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-stis-kyklades-o-panathinaikos-me-to-vlemma-kai-sto-ntermpi-20261206-0741.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25620,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-stis-kyklades-o-panathinaikos-me-to-vlemma-kai-sto-ntermpi-20261206-0741.jpg?itok=QHeUZjJF",
-    "title": "Στις Κυκλάδες ο Παναθηναϊκός με το βλέμμα και στο ντέρμπι",
-    "url": "https://www.trifillakia.gr/mpasket/article/25620/stis-kyklades-o-panathinaikos-me-to-vlemma-kai-sto-ntermpi"
    }
   ],
   "rss_floor": 25103,
@@ -19197,6 +19197,12 @@
     "vb": "6310722474282651394"
    },
    "tries": 1
+  },
+  "news:25666": {
+   "at": 1796651265.6293166,
+   "claim": "47833997110",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
