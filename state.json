@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5481745_1.jpg",
+    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
+    "nid": 25657,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481745_1.jpg?itok=KdwukO6m",
+    "title": "Ο απολογισμός των τίτλων του Παναθηναϊκού στο βόλεϊ γυναικών",
+    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25657/o-apologismos-ton-titlon-toy-panathinaikoy-sto-volei-gynaikon"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/ju_0.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25656,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481049-1.jpg?itok=MbApwX9u",
     "title": "Ο Παναθηναϊκός επικράτησε 3-2 του Πανιωνίου στο τάι μπρέικ",
     "url": "https://www.trifillakia.gr/volei-andron/article/25611/o-panathinaikos-epikratise-3-2-toy-panionioy-sto-tai-mpreik"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/skopovoli_8.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25610,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/skopovoli_8.jpg?itok=HMneC-ta",
-    "title": "Λαζαράκος και Λουκόπουλος στους Διασυλλογικούς Αγώνες Αεροβόλων Όπλων",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25610/lazarakos-kai-loykopoylos-stoys-diasyllogikoys-agones-aerovolon-oplon"
    }
   ],
   "rss_floor": 25103,
@@ -19115,6 +19115,12 @@
     "vb": "6310662055621510071"
    },
    "tries": 1
+  },
+  "news:25658": {
+   "at": 1796636860.2070704,
+   "claim": "47793173488",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
