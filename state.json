@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25653,
+  "last": 25654,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19076,6 +19076,12 @@
    },
    "tries": 1
   },
+  "news:25654": {
+   "at": 1796618843.5901957,
+   "claim": "47751477671",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21539,6 +21545,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-07",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-07-retro.jpg",
+    "imported": 1796618729.665167,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-07/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 7 Δεκεμβρίου 2004 ο Παναθηναϊκός νίκησε την Αϊντχόφεν με 4-1 εντός έδρας, για το Champions League, φάση ομίλων. Τα γκολ των «πρασίνων»: Παπαδόπουλος 30′, Μιούνχ 45′ (πέν.), Μιούνχ 57′, Σανμαρτεάν 81′.",
