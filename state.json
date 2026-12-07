@@ -37,6 +37,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ju_0.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25656,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ju_0.jpg?itok=pZHECBFT",
+    "title": "Svebølle BI: ο ιστορικός σύλλογος της Δανίας που επανιδρύθηκε το 2016",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25656/svebolle-bi-o-istorikos-syllogos-tis-danias-poy-epanidrythike-to-2016"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-aris-2-0-eykolo.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25655,
@@ -347,14 +355,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/skopovoli_8.jpg?itok=HMneC-ta",
     "title": "Λαζαράκος και Λουκόπουλος στους Διασυλλογικούς Αγώνες Αεροβόλων Όπλων",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25610/lazarakos-kai-loykopoylos-stoys-diasyllogikoys-agones-aerovolon-oplon"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/modern-pentathlon_1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25609,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/modern-pentathlon_1.jpg?itok=uZY9Giow",
-    "title": "Διπλή επιτυχία των αδελφών Μιχαήλ στο Πανελλήνιο Πρωτάθλημα Μοντέρνου Πεντάθλου",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25609/dipli-epityhia-ton-adelfon-mihail-sto-panellinio-protathlima-monternoy"
    }
   ],
   "rss_floor": 25103,
