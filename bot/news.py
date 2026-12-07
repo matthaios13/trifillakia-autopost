@@ -86,7 +86,28 @@ def feed_items():
             sec = section_of(link_url)
             out[nid] = {"nid": nid, "url": link_url, "title": title, "description": text, "image": image,
                         "thumb": thumb, "section": sec, "label": SECTIONS.get(sec, "")}
+    _blog_images(out)
     return out
+
+
+_blog_img = {}
+
+
+def _blog_images(items):
+    """Το RSS των blog (/blog/feed) δεν περιέχει φωτογραφία, οπότε οι κάρτες IG/FB έβγαιναν χωρίς εικόνα (07/12).
+    Για κάθε blog χωρίς φωτογραφία την παίρνουμε από το og:image της σελίδας (μία φορά ανά blog)."""
+    blogs = sorted((i for i in items.values() if i["section"] == "blogs" and not i["image"]), key=lambda i: -i["nid"])[:3]
+    for it in blogs:   # μόνο τα 3 νεότερα: τα παλιά έχουν ήδη ανέβει και δεν θέλουμε αιτήματα κάθε 5′
+        nid = it["nid"]
+        if nid not in _blog_img:
+            try:
+                r = _s.get(it["url"], timeout=30)
+                _blog_img[nid] = _meta(r.text, "og:image") if r.status_code == 200 else ""
+            except requests.RequestException:
+                _blog_img[nid] = ""
+        if _blog_img[nid]:
+            it["image"] = _blog_img[nid]
+            it["thumb"] = _blog_img[nid]
 
 
 def latest_nid():
