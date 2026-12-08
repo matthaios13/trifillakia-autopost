@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/2000.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25696,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/2000.jpg?itok=UZU1N5-L",
+    "title": "Ήττα με 3-0 από τη Γαλατασαράι για το βόλεϊ του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25696/itta-me-3-0-apo-ti-galatasarai-gia-to-volei-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/tr_6.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25694,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55115.jpg?itok=2rpoggiu",
     "title": "Οι αγώνες των τμημάτων του Παναθηναϊκού από 7 έως 13 Δεκεμβρίου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25653/oi-agones-ton-tmimaton-toy-panathinaikoy-apo-7-eos-13-dekemvrioy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/georgiadou_0.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25652,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/georgiadou_0.jpg?itok=p4VM59Z_",
-    "title": "Στη 18η θέση ολοκλήρωσε η Γεωργιάδου στη φάση των 32",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25652/sti-18i-thesi-oloklirose-i-georgiadoy-sti-fasi-ton-32"
    }
   ],
   "rss_floor": 25103,
