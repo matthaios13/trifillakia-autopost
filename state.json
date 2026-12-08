@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25697,
+  "last": 25698,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19540,6 +19540,12 @@
    },
    "tries": 1
   },
+  "news:25698": {
+   "at": 1796773923.7150588,
+   "claim": "48190464714",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22012,6 +22018,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55193",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/08/gf.jpg",
+    "imported": 1796773827.4854724,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-central-mass-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Ο σύλλογος νεανικού μπάσκετ της Μασαχουσέτης ιδρύθηκε γύρω στο 2012 από τον Matt Knowles και βρίσκεται στη 14η χρονιά λειτουργίας του.",
