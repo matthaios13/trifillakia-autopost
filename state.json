@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25674,
+  "last": 25675,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19300,6 +19300,12 @@
    },
    "tries": 1
   },
+  "news:25675": {
+   "at": 1796723522.2300057,
+   "claim": "48033482375",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21793,6 +21799,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55175",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/07/DSC_5410.jpg",
+    "imported": 1796723425.5946028,
     "link": "https://www.pao1908.com/nea/premiera-sto-champions-league-apenanti-sti-galatasarai/",
     "source": "pao1908.com",
     "subtitle": "Οι νταμπλούχοι Ελλάδος επιστρέφουν στη διοργάνωση μετά από 16 χρόνια και παίζουν στο «Μπουρχάν Φελέκ» στις 19:00.",
