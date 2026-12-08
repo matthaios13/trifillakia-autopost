@@ -2641,6 +2641,46 @@
    "since": 1792253935.0748196,
    "team": "volley_w"
   },
+  "tb:QTZ7WVNp": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "d0FeiWQ6",
+    "away_score": 0,
+    "comp": "Τσάμπιονς Λιγκ",
+    "comp_full": "ΕΥΡΩΠΗ: Τσάμπιονς Λιγκ",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QXJY0oU1-pCk3HgYe.png",
+    "home": "Γαλατασαράι",
+    "home_id": "nLrfnIpa",
+    "home_score": 3,
+    "id": "QTZ7WVNp",
+    "info": "",
+    "periods": [
+     [
+      25,
+      20
+     ],
+     [
+      30,
+      28
+     ],
+     [
+      25,
+      21
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "h8eTd2h5",
+    "start": 1796749200,
+    "status": "3",
+    "tour_id": "6ecm9Xlr",
+    "tour_path": "/volleyball/europe/champions-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 1",
+   "round": "1η Αγωνιστική",
+   "since": 1796755828.9641016,
+   "team": "volley_m"
+  },
   "tb:Qq02pLne": {
    "ev": {
     "away": "Παναθηναϊκός",
