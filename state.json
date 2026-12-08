@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25692,
+  "last": 25693,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19450,6 +19450,12 @@
    },
    "tries": 1
   },
+  "news:25693": {
+   "at": 1796748705.5666337,
+   "claim": "48110878169",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21923,6 +21929,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74035",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-74035.jpg",
+    "imported": 1796748626.0155864,
     "link": "https://totalbasket.gr/panathinaikos-aktor-stis-15-dekemvriou-i-parousiasi-tis-epeteiakis-fanelas-gia-ta-30-chronia-apo-to-parisi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Παναθηναϊκός AKTOR θα παρουσιάσει την επετειακή φανέλα που τιμά τη συμπλήρωση 30 ετών από την κατάκτηση του πρώτου ευρωπαϊκού τίτλου στην ιστορία του συλλόγου.",
