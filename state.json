@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25671,
+  "last": 25672,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19260,6 +19260,12 @@
    },
    "tries": 1
   },
+  "news:25672": {
+   "at": 1796705520.4404306,
+   "claim": "47989586223",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21733,6 +21739,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-08",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-08-retro.jpg",
+    "imported": 1796705429.2187169,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-08/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 4-0 για τον Παναθηναϊκό απέναντι στην Καλλονή εκτός έδρας, στις 8 Δεκεμβρίου 2013 (Super League).",
