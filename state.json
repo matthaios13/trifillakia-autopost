@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25673,
+  "last": 25674,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19290,6 +19290,12 @@
    },
    "tries": 1
   },
+  "news:25674": {
+   "at": 1796719884.6930842,
+   "claim": "48023386141",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21763,6 +21769,7 @@
     "feature": false,
     "guid": "totalbasket.gr:73963",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-total-guests-james-gist-2026-12-08.jpg",
+    "imported": 1796719837.715787,
     "link": "https://totalbasket.gr/james-gist-sto-total-guests-eimai-panta-panathinaikos-i-apokleistiki-synentefxi-tin-pebti-stis-1400/",
     "source": "totalbasket.gr",
     "subtitle": "Αποκλειστικό · Total Guests · Πέμπτη 10/12, 14:00",
