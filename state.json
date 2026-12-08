@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25678,
+  "last": 25681,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19340,6 +19340,12 @@
    },
    "tries": 1
   },
+  "news:25679": {
+   "at": 1796730711.918452,
+   "claim": "48053615850",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21813,6 +21819,7 @@
     "feature": true,
     "guid": "bala24.gr:94245",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94245.jpg",
+    "imported": 1796730627.5075154,
     "link": "https://bala24.gr/fraibourgk-panathinaikos-ollandiki-sfyrichtra-stin-anametrisi-tou-trifylliou-gia-to-conference-league/",
     "source": "bala24.gr",
     "subtitle": "Ο Ολλανδός διαιτητής Τζόι Κούι θα διευθύνει την αναμέτρηση του Παναθηναϊκού με τη Φράιμπουργκ στη Γερμανία (10/12, 19:45).",
@@ -21832,6 +21839,7 @@
     "feature": true,
     "guid": "bala24.gr:94241",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94241.jpg",
+    "imported": 1796730627.5075154,
     "link": "https://bala24.gr/panathinaikos-epitychimeni-i-epemvasi-tou-ioannou-to-diastima-tis-apochis-tou-apo-ti-drasi/",
     "source": "bala24.gr",
     "subtitle": "Επιτυχημένη ήταν η επέμβαση, στην οποία υπεβλήθη ο Σταύρος Ιωάννου για την αντιμετώπιση του τραυματισμού του, όπως ενημέρωσε η ΠΑΕ Παναθηναϊκός.",
