@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tr_0.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25676,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tr_0.jpg?itok=GoGv0lnJ",
+    "title": "Ιστορικό το 92,3% του Παναθηναϊκού στον πρώτο γύρο",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25676/istoriko-to-923-toy-panathinaikoy-ston-proto-gyro"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_5410.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 25675,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pelistri-kristiansen-aris.jpg?itok=zunxkWQk",
     "title": "Ο Νίστρουπ ποντάρει σε Πελίστρι και Κρίστιανσεν στο ματς με τον Άρη",
     "url": "https://www.trifillakia.gr/podosfairo/article/25635/o-nistroyp-pontarei-se-pelistri-kai-kristiansen-sto-mats-me-ton-ari"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mykonos-panathinaikos-72-89-06122026.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25634,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mykonos-panathinaikos-72-89-06122026.jpg?itok=E0dHsb2i",
-    "title": "Περίπατος στη Μύκονο για τον Παναθηναϊκό: 72-89 με «Ρόγκα» και Μπάντιο",
-    "url": "https://www.trifillakia.gr/mpasket/article/25634/peripatos-sti-mykono-gia-ton-panathinaiko-72-89-me-rogka-kai-mpantio"
    }
   ],
   "rss_floor": 25103,
