@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25687,
+  "last": 25691,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19410,6 +19410,12 @@
    },
    "tries": 1
   },
+  "news:25689": {
+   "at": 1796741530.2895024,
+   "claim": "48086165799",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21882,6 +21888,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:55184",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/05/08/Ticketmaster-Tickets-800-X-538px.jpg",
+    "imported": 1796741427.641768,
     "link": "https://www.pao1908.com/nea/ta-eisitiria-gia-ton-agona-me-ton-amynta-gia-tin-allwyn-wbl1/",
     "source": "pao1908.com",
     "subtitle": "Το παιχνίδι της Allwyn WBL1 θα διεξαχθεί την Κυριακή 13 Δεκεμβρίου στις 14:30 στο κλειστό «Παύλος Γιαννακόπουλος».",
@@ -21900,6 +21907,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55182",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/08/DSC_4241.jpg",
+    "imported": 1796741427.641768,
     "link": "https://www.pao1908.com/nea/ta-eisitiria-tou-protou-telikou-tou-novibet-league-cup-kontra-ston-olympiako/",
     "source": "pao1908.com",
     "subtitle": "Ο Παναθηναϊκός υποδέχεται τον Ολυμπιακό στο κλειστό του Μετς την Τετάρτη 16 Δεκεμβρίου, στις 18:00, για το Novibet League Cup.",
@@ -21920,6 +21928,7 @@
     "feature": true,
     "guid": "totalbasket.gr:73991",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-kontos-kata-delimpaltadaki-fysikos-synechistis-tis-proigoyme-20261208-1319.jpg",
+    "imported": 1796741427.641768,
     "link": "https://totalbasket.gr/kontos-kata-delibaltadaki-fysikos-synechistis-tis-proigoumenis-dioikisis/",
     "source": "totalbasket.gr",
     "subtitle": "Η αντίδραση ήρθε μέσω story στο Instagram, με αιχμές για την προηγούμενη διοίκηση της ΕΟΚ.",
