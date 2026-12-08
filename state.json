@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-xmasoffer_1080x1350_2-d4a323.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25679,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-xmasoffer_1080x1350_2-d4a323.jpg?itok=mds1EN8V",
+    "title": "Χριστούγεννα στην ELABET: Ho Ho Ho… 405 Δώρα Χωρίς Κατάθεση!",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25679/hristoygenna-stin-elabet-ho-ho-ho-405-dora-horis-katathesi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/tr_1.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25678,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sloykas-tria-faoyl-se-8-deyterolepta-sti-mykono-20261206-1620.jpg?itok=Oe2WYmpA",
     "title": "Σλούκας: Τρία φάουλ σε 8 δευτερόλεπτα στη Μύκονο!",
     "url": "https://www.trifillakia.gr/mpasket/article/25639/sloykas-tria-faoyl-se-8-deyterolepta-sti-mykono"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-varvaritis-06122026.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25638,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-varvaritis-06122026.jpg?itok=jIjVCTMr",
-    "title": "Ιάσωνας Βαρβαρίτης: Ο 16χρονος που έγραψε τον πρώτο του πόντο στη Stoiximan GBL",
-    "url": "https://www.trifillakia.gr/mpasket/article/25638/iasonas-varvaritis-o-16hronos-poy-egrapse-ton-proto-toy-ponto-sti-stoiximan"
    }
   ],
   "rss_floor": 25103,
@@ -19349,6 +19349,12 @@
     "vb": "6311055881495718313"
    },
    "tries": 1
+  },
+  "news:25680": {
+   "at": 1796730755.05349,
+   "claim": "48053615850",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
