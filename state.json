@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tr_2.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25683,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tr_2.jpg?itok=rpBFfiCd",
+    "title": "Παναθηναϊκός: Πρώτος με 12 διαφορετικούς σκόρερ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25683/panathinaikos-protos-me-12-diaforetikoys-skorer"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94241.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25681,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/928264902_1466678553197141_8592351580843324768_n.jpg?itok=UMzwy60F",
     "title": "Πολλές διακρίσεις για τους Masters του Παναθηναϊκού στη Βουλιαγμένη",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25642/polles-diakriseis-gia-toys-masters-toy-panathinaikoy-sti-voyliagmeni"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-iosi-gia-ton-choyantso-ernangkometh-mploko-sto-paichnidi-me-20261206-1718.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25641,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-iosi-gia-ton-choyantso-ernangkometh-mploko-sto-paichnidi-me-20261206-1718.jpg?itok=m9oU1UBM",
-    "title": "Ίωση για τον Χουάντσο Ερνανγκόμεθ, «μπλόκο» στο παιχνίδι με τη Μύκονο",
-    "url": "https://www.trifillakia.gr/mpasket/article/25641/iosi-gia-ton-hoyantso-ernangkometh-mploko-sto-paihnidi-me-ti-mykono"
    }
   ],
   "rss_floor": 25103,
