@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94245.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25680,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94245.jpg?itok=yFLqWxVg",
+    "title": "Φράιμπουργκ – Παναθηναϊκός: Ολλανδική σφυρίχτρα στην αναμέτρηση του «τριφυλλιού» για το Conference League",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25680/fraimpoyrgk-panathinaikos-ollandiki-sfyrihtra-stin-anametrisi-toy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-xmasoffer_1080x1350_2-d4a323.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25679,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/desserspaooo.jpg?itok=Qrx9oFWD",
     "title": "Παναθηναϊκός – Άρης 2-0: Ντέσερς και Ραστόντερ κράτησαν το «τριφύλλι» στο +7",
     "url": "https://www.trifillakia.gr/podosfairo/article/25640/panathinaikos-aris-2-0-ntesers-kai-rastonter-kratisan-to-trifylli-sto-7"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sloykas-tria-faoyl-se-8-deyterolepta-sti-mykono-20261206-1620.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25639,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sloykas-tria-faoyl-se-8-deyterolepta-sti-mykono-20261206-1620.jpg?itok=Oe2WYmpA",
-    "title": "Σλούκας: Τρία φάουλ σε 8 δευτερόλεπτα στη Μύκονο!",
-    "url": "https://www.trifillakia.gr/mpasket/article/25639/sloykas-tria-faoyl-se-8-deyterolepta-sti-mykono"
    }
   ],
   "rss_floor": 25103,
@@ -19359,6 +19359,12 @@
     "vb": "6311056031463676392"
    },
    "tries": 1
+  },
+  "news:25681": {
+   "at": 1796730790.825244,
+   "claim": "48053615850",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
