@@ -21434,11 +21434,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:66893",
-   "pao1908.com:54476",
-   "pao1908.com:54482",
-   "panathinaikanea.gr:san-simera-2026-11-22",
-   "bala24.gr:90185",
    "totalbasket.gr:71016",
    "pao1908.com:54485",
    "pao1908.com:54488",
@@ -21833,7 +21828,12 @@
    "pao1908.com:55204",
    "pao1908.com:55206",
    "pao1908.com:55210",
-   "totalbasket.gr:74279"
+   "totalbasket.gr:74279",
+   "bala24.gr:94552",
+   "bala24.gr:94256",
+   "bala24.gr:94250",
+   "bala24.gr:94236",
+   "bala24.gr:94196"
   ],
   "done_titles": [
    "Πρωταθλητής Ελλάδας στα Κ17 ο Χρήστος Κυριάκος",
@@ -22777,6 +22777,7 @@
     "feature": true,
     "guid": "bala24.gr:94236",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/panathinaikos-92-3-proto-gyro-stats.jpg",
+    "imported": 1796840131.1935554,
     "link": "https://bala24.gr/istoriko-to-923-tou-panathinaikou-ston-proto-gyro/",
     "source": "bala24.gr",
     "subtitle": "Με 12 νίκες σε 13 αγώνες και 36 βαθμούς στους 39, οι «πράσινοι» έχουν την 7η καλύτερη επίδοση πρώτου γύρου από το 1959-60, πίσω από τρεις του Ολυμπιακού, δύο δικές τους και μία του ΠΑΟΚ.",
