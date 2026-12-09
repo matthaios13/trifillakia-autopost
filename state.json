@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 25699,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg?itok=46UIGjXO",
+    "title": "Σαν σήμερα, 9 Δεκεμβρίου: Ρέιντζερς – Παναθηναϊκός 1-3 (2003)",
+    "url": "https://www.trifillakia.gr/san-simera/article/25699/san-simera-9-dekemvrioy-reintzers-panathinaikos-1-3-2003"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/gf.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25698,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ju_0.jpg?itok=pZHECBFT",
     "title": "Svebølle BI: ο ιστορικός σύλλογος της Δανίας που επανιδρύθηκε το 2016",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25656/svebolle-bi-o-istorikos-syllogos-tis-danias-poy-epanidrythike-to-2016"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-aris-2-0-eykolo.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25655,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-aris-2-0-eykolo.jpg?itok=q39ftPfF",
-    "title": "Την αποβολή την έκαναν δεύτερη κίτρινη, αλλά πόνος είναι, θα περάσει.",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25655/tin-apovoli-tin-ekanan-deyteri-kitrini-alla-ponos-einai-tha-perasei"
    }
   ],
   "rss_floor": 25103,
