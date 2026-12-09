@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-proponisi-fraimpourgk-conference-league.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25725,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-proponisi-fraimpourgk-conference-league.jpg?itok=S2tL5O-U",
+    "title": "Παναθηναϊκός: Η αποστολή των 23 για το ταξίδι στη Φράιμπουργκ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25725/panathinaikos-i-apostoli-ton-23-gia-to-taxidi-sti-fraimpoyrgk"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94635.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25724,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_5410.jpg?itok=09N7T7G-",
     "title": "Στην Κωνσταντινούπολη ο Παναθηναϊκός για το ντεμπούτο στο Champions League με τη Γαλατάσαραϊ",
     "url": "https://www.trifillakia.gr/volei-andron/article/25675/stin-konstantinoypoli-o-panathinaikos-gia-to-ntempoyto-sto-champions"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-total-guests-james-gist-2026-12-08.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25674,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-total-guests-james-gist-2026-12-08.jpg?itok=zkZhPqVA",
-    "title": "James Gist στο Total Guests: «Είμαι πάντα Παναθηναϊκός!» – Η αποκλειστική συνέντευξη την Πέμπτη στις 14:00",
-    "url": "https://www.trifillakia.gr/mpasket/article/25674/james-gist-sto-total-guests-eimai-panta-panathinaikos-i-apokleistiki"
    }
   ],
   "rss_floor": 25103,
@@ -19791,6 +19791,12 @@
     "vb": "6311525437424640815"
    },
    "tries": 1
+  },
+  "news:25726": {
+   "at": 1796842706.2644756,
+   "claim": "48379628829",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
