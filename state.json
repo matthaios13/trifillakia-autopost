@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/952326649_18114268313614476_2135077491982970352_n-scaled.jpg",
+    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
+    "nid": 25703,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/952326649_18114268313614476_2135077491982970352_n-scaled.jpg?itok=KQBiXzq4",
+    "title": "Νίκες για τα τμήματα Κ18, ήττα για την Κ20 στις ακαδημίες βόλεϊ κοριτσιών",
+    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25703/nikes-gia-ta-tmimata-k18-itta-gia-tin-k20-stis-akadimies-volei"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94515.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25702,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kalampria-davidissimo.jpg?itok=5_omG3EJ",
     "title": "Καλάμπρια: «Στο Κορωπί κρέμασα φωτογραφίες με τα τρόπαια, για να θυμόμαστε κάθε μέρα τον στόχο»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25659/kalampria-sto-koropi-kremasa-fotografies-me-ta-tropaia-gia-na-thymomaste"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94040.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25658,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94040.jpg?itok=75YQp1WC",
-    "title": "Παναθηναϊκός: «Καλημέρα από την κορυφή της βαθμολογίας»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25658/panathinaikos-kalimera-apo-tin-koryfi-tis-vathmologias"
    }
   ],
   "rss_floor": 25103,
@@ -19589,6 +19589,12 @@
     "vb": "6311403391817801366"
    },
    "tries": 1
+  },
+  "news:25704": {
+   "at": 1796813608.3287098,
+   "claim": "48285218169",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
