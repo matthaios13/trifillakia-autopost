@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25730,
+  "last": 25732,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19822,6 +19822,12 @@
    },
    "tries": 1
   },
+  "news:25732": {
+   "at": 1796857017.393103,
+   "claim": "48425239185",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22320,6 +22326,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:41678",
     "image": "https://www.pao1908.com/wp-content/uploads/2025/12/10/yree.jpg",
+    "imported": 1796856921.277406,
     "link": "https://www.pao1908.com/nea/san-simera-to-2023-protathlitria-eyropis-i-ntountounaki/",
     "source": "pao1908.com",
     "subtitle": "Η Άννα Ντουντουνάκη μοιράστηκε το χρυσό με την Ολλανδέζα Χιέλε, με χρόνο 25.10, μία ημέρα μετά το χάλκινο στα 100μ. πεταλούδας.",
