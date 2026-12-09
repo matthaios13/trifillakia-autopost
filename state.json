@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25702,
+  "last": 25706,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19580,6 +19580,12 @@
    },
    "tries": 1
   },
+  "news:25703": {
+   "at": 1796813563.8229163,
+   "claim": "48285218169",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22052,6 +22058,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55200",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/09/952326649_18114268313614476_2135077491982970352_n-scaled.jpg",
+    "imported": 1796813431.1403391,
     "link": "https://www.pao1908.com/nea/treis-nikes-kai-mia-itta-gia-tis-akadimies-volei-koritsion/",
     "source": "pao1908.com",
     "subtitle": "Οι ομάδες κοριτσιών της ακαδημίας βόλεϊ του Παναθηναϊκού έπαιξαν στην πρώτη αγωνιστική της Β΄ φάσης, με τρεις νίκες και μία ήττα.",
@@ -22072,6 +22079,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74219",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-episkepsi-maik-tzeims-sto-chioyston-synantisi-me-ntoyrant-ka-20261129-1218.jpg",
+    "imported": 1796813431.1403391,
     "link": "https://totalbasket.gr/braoun-to-karma-gyrnaei-panta-piso-epithesi-se-panathinaiko-kai-armani/",
     "source": "totalbasket.gr",
     "subtitle": "Ο γκαρντ αποκάλυψε ότι σκέφτηκε και την απόσυρση πριν βρει τη Χάποελ Ιερουσαλήμ.",
@@ -22091,6 +22099,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55196",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/09/pao-academies.jpg",
+    "imported": 1796813431.1403391,
     "link": "https://www.pao1908.com/nea/ta-apotelesmata-ton-akadimion-mpasket-9/",
     "source": "pao1908.com",
     "subtitle": "Οι ομάδες WU16A, MU14, MU16B και WU18A της ακαδημίας καλαθοσφαίρισης επικράτησαν των αντιπάλων τους, με την ευρύτερη διαφορά στο 40-77 επί του ΕΦΑΟ Ζωγράφου.",
@@ -22523,6 +22532,7 @@
     "feature": false,
     "guid": "bala24.gr:94098",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94098.jpg",
+    "imported": 1796813431.1403391,
     "link": "https://bala24.gr/aris-gia-matsouka-ston-thavmasto-kosmo-tis-ellinikis-diaitisias-den-symvainei-tipota-tychaia/",
     "source": "bala24.gr",
     "subtitle": "Η ΠΑΕ Άρης επανήλθε στο κομμάτι της διαιτησίας στην αναμέτρηση τον Παναθηναϊκό, στρέφοντας τα πυρά της κατά του τέταρτου βοηθού του αγώνα, Μιχάλη Ματσούκα.",
