@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_14.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25712,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_14.jpg?itok=8c9WX0mv",
+    "title": "ELABET: «Ενισχύσεις» ισορροπίας στο Αϊντχόφεν – Ατλέτικο Μαδρίτης",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25712/elabet-enishyseis-isorropias-sto-ainthofen-atletiko-madritis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-liverpoolfc-854040.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25710,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gkelaouzos-wide-copy-e1796649421471.jpg?itok=lwhNVi_a",
     "title": "Επιστροφή στο τριφύλλι για τον μαραθωνοδρόμο Κώστα Γκελαούζο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25665/epistrofi-sto-trifylli-gia-ton-marathonodromo-kosta-gkelaoyzo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-faoyl-petris-kristiansen.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25664,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-faoyl-petris-kristiansen.jpg?itok=JmRg7jRd",
-    "title": "«Ο παίκτης του Άρη κάνει φάουλ, Χρήστο!»: Τι είπε ο 4ος διαιτητής για τη φάση με τον Κρίστιανσεν",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25664/o-paiktis-toy-ari-kanei-faoyl-hristo-ti-eipe-o-4os-diaititis-gia-ti-fasi-me"
    }
   ],
   "rss_floor": 25103,
@@ -19649,6 +19649,12 @@
     "vb": "6311418590586019000"
    },
    "tries": 1
+  },
+  "news:25713": {
+   "at": 1796817232.4052057,
+   "claim": "48295440515",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
