@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-betisfc-dfcb5e.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25713,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-betisfc-dfcb5e.jpg?itok=xFRQKWiM",
+    "title": "ELABET: Bet Builder έδρας με γκολ στη ματσάρα Μπέτις – Κόμο",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25713/elabet-bet-builder-edras-me-gkol-sti-matsara-mpetis-komo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_14.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25712,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gionis.jpg?itok=MnP7DeCG",
     "title": "Στην 147η θέση ο Γκιώνης, στην 285η η Τόλιου στο νέο ranking της ITTF",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25666/stin-147i-thesi-o-gkionis-stin-285i-i-tolioy-sto-neo-ranking-tis-ittf"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gkelaouzos-wide-copy-e1796649421471.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25665,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gkelaouzos-wide-copy-e1796649421471.jpg?itok=lwhNVi_a",
-    "title": "Επιστροφή στο τριφύλλι για τον μαραθωνοδρόμο Κώστα Γκελαούζο",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25665/epistrofi-sto-trifylli-gia-ton-marathonodromo-kosta-gkelaoyzo"
    }
   ],
   "rss_floor": 25103,
@@ -19659,6 +19659,12 @@
     "vb": "6311418777042902209"
    },
    "tries": 1
+  },
+  "news:25714": {
+   "at": 1796817276.5798044,
+   "claim": "48295440515",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
