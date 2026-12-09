@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/t.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25700,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/t.jpg?itok=fYtW2D00",
+    "title": "Αταμάν: «Παραμένω φίλαθλος του Παναθηναϊκού» – Στην Αθήνα για το ΑΕΚ-Γαλατασαράι",
+    "url": "https://www.trifillakia.gr/mpasket/article/25700/ataman-parameno-filathlos-toy-panathinaikoy-stin-athina-gia-to-aek-galatasarai"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25699,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481745_1.jpg?itok=KdwukO6m",
     "title": "Ο απολογισμός των τίτλων του Παναθηναϊκού στο βόλεϊ γυναικών",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25657/o-apologismos-ton-titlon-toy-panathinaikoy-sto-volei-gynaikon"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ju_0.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25656,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ju_0.jpg?itok=pZHECBFT",
-    "title": "Svebølle BI: ο ιστορικός σύλλογος της Δανίας που επανιδρύθηκε το 2016",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25656/svebolle-bi-o-istorikos-syllogos-tis-danias-poy-epanidrythike-to-2016"
    }
   ],
   "rss_floor": 25103,
