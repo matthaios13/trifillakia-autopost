@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94635.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25724,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94635.jpg?itok=FiGfVEx2",
+    "title": "Νίστρουπ: «Δεν θα παραπονεθώ που παίζουμε ανά 3-4 μέρες, αυτή είναι η ταυτότητα του συλλόγου»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25724/nistroyp-den-tha-paraponetho-poy-paizoyme-ana-3-4-meres-ayti-einai-i"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pellistri-river-plate-2026-12-09_0.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25723,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-total-guests-james-gist-2026-12-08.jpg?itok=zkZhPqVA",
     "title": "James Gist στο Total Guests: «Είμαι πάντα Παναθηναϊκός!» – Η αποκλειστική συνέντευξη την Πέμπτη στις 14:00",
     "url": "https://www.trifillakia.gr/mpasket/article/25674/james-gist-sto-total-guests-eimai-panta-panathinaikos-i-apokleistiki"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-papoutselis-30-hronia.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25673,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-papoutselis-30-hronia.jpg?itok=z-PKw3wK",
-    "title": "Πέναλτι Παπουτσέλη: 30 χρόνια από την «επίσημη πρώτη» της Παράγκας – Το ΠΑΝΑΘΗΝΑΪΚΟΝ θυμάται",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25673/penalti-papoytseli-30-hronia-apo-tin-episimi-proti-tis-paragkas-to"
    }
   ],
   "rss_floor": 25103,
@@ -19781,6 +19781,12 @@
     "vb": "6311525264953696644"
    },
    "tries": 1
+  },
+  "news:25725": {
+   "at": 1796842665.4876642,
+   "claim": "48379628829",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
