@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25698,
+  "last": 25699,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19550,6 +19550,12 @@
    },
    "tries": 1
   },
+  "news:25699": {
+   "at": 1796791911.9583788,
+   "claim": "48231465601",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22023,6 +22029,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-09",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg",
+    "imported": 1796791831.346509,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-09/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 3-1 για τον Παναθηναϊκό απέναντι στη Ρέιντζερς εκτός έδρας, στις 9 Δεκεμβρίου 2003 (Champions League, α΄ φάση ομίλων). Τα γκολ των «πρασίνων»: Ζουτάουτας 32′, Μπασινάς 62′, Κωνσταντίνου 80′. Στις εξέδρες βρέθηκαν 48.588 θεατές.",
