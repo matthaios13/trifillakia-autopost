@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-12-skorer-super-league.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25726,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-12-skorer-super-league.jpg?itok=7_UnWlqe",
+    "title": "Παναθηναϊκός: Πρωτιά με 12 διαφορετικούς σκόρερ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25726/panathinaikos-protia-me-12-diaforetikoys-skorer"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-proponisi-fraimpourgk-conference-league.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25725,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tr_0.jpg?itok=GoGv0lnJ",
     "title": "Ιστορικό το 92,3% του Παναθηναϊκού στον πρώτο γύρο",
     "url": "https://www.trifillakia.gr/podosfairo/article/25676/istoriko-to-923-toy-panathinaikoy-ston-proto-gyro"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_5410.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 25675,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_5410.jpg?itok=09N7T7G-",
-    "title": "Στην Κωνσταντινούπολη ο Παναθηναϊκός για το ντεμπούτο στο Champions League με τη Γαλατάσαραϊ",
-    "url": "https://www.trifillakia.gr/volei-andron/article/25675/stin-konstantinoypoli-o-panathinaikos-gia-to-ntempoyto-sto-champions"
    }
   ],
   "rss_floor": 25103,
@@ -19801,6 +19801,12 @@
     "vb": "6311525609346545079"
    },
    "tries": 1
+  },
+  "news:25727": {
+   "at": 1796842747.5043013,
+   "claim": "48379628829",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
