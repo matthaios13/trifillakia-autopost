@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pellistri-river-plate-2026-12-09_0.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25723,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pellistri-river-plate-2026-12-09_0.jpg?itok=ePLqUNwf",
+    "title": "Παναθηναϊκός: Η Ρίβερ Πλέιτ ρωτά για τον Πελίστρι",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25723/panathinaikos-i-river-pleit-rota-gia-ton-pelistri"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-anoichto-to-tameio-gia-to-panathinaikos-aktor-iraklis-20261209-1621.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25722,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-papoutselis-30-hronia.jpg?itok=z-PKw3wK",
     "title": "Πέναλτι Παπουτσέλη: 30 χρόνια από την «επίσημη πρώτη» της Παράγκας – Το ΠΑΝΑΘΗΝΑΪΚΟΝ θυμάται",
     "url": "https://www.trifillakia.gr/podosfairo/article/25673/penalti-papoytseli-30-hronia-apo-tin-episimi-proti-tis-paragkas-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-08-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25672,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-08-retro.jpg?itok=b0kMMiat",
-    "title": "Σαν σήμερα, 8 Δεκεμβρίου: Καλλονή – Παναθηναϊκός 0-4 (2013)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25672/san-simera-8-dekemvrioy-kalloni-panathinaikos-0-4-2013"
    }
   ],
   "rss_floor": 25103,
@@ -21190,6 +21190,12 @@
    },
    "tries": 1
   },
+  "yt:TVTo0cAYzjA": {
+   "at": 1796840857.1632311,
+   "claim": "48373566099",
+   "nets": {},
+   "tries": 0
+  },
   "yt:TzIwykAFI8k": {
    "at": 1794643402.996653,
    "nets": {
@@ -23084,6 +23090,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "TVTo0cAYzjA",
+    "image": "https://i.ytimg.com/vi/TVTo0cAYzjA/sddefault.jpg",
+    "show": "ROI MAT SHOW",
+    "start": 1796842800,
+    "topic": "ALL IN Αλαφούζου – Έρχονται μεταγραφές για το ΠΡΩΤΑΘΛΗΜΑ!",
+    "url": "https://www.youtube.com/watch?v=TVTo0cAYzjA"
+   }
+  ]
  }
 }
