@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25723,
+  "last": 25727,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19772,6 +19772,12 @@
    },
    "tries": 1
   },
+  "news:25724": {
+   "at": 1796842620.8696454,
+   "claim": "48379628829",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21460,7 +21466,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:71016",
    "pao1908.com:54485",
    "pao1908.com:54488",
    "bala24.gr:90318",
@@ -21859,7 +21864,8 @@
    "bala24.gr:94256",
    "bala24.gr:94250",
    "bala24.gr:94236",
-   "bala24.gr:94196"
+   "bala24.gr:94196",
+   "bala24.gr:94635"
   ],
   "done_titles": [
    "Πρωταθλητής Ελλάδας Κ17 στο Μοντέρνο Πένταθλο ο Χρήστος Κυριάκος",
@@ -22271,6 +22277,7 @@
     "feature": true,
     "guid": "bala24.gr:94635",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94635.jpg",
+    "imported": 1796842523.519211,
     "link": "https://bala24.gr/nistroup-den-tha-paraponetho-pou-paizoume-ana-3-4-meres-afti-einai-i-taftotita-tou-syllogou/",
     "source": "bala24.gr",
     "subtitle": "Οι δηλώσεις του Δανού ενόψει Φράιμπουργκ",
@@ -22409,6 +22416,7 @@
     "feature": true,
     "guid": "bala24.gr:94552",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/panathinaikos-proponisi-fraimpourgk-conference-league.jpg",
+    "imported": 1796842523.519211,
     "link": "https://bala24.gr/panathinaikos-i-apostoli-ton-23-gia-to-taxidi-sti-fraibourgk/",
     "source": "bala24.gr",
     "subtitle": "Ο Τζέικομπ Νίστρουπ ανακοίνωσε την αποστολή μετά την πρωινή προπόνηση της Τετάρτης για την 5η αγωνιστική της League Phase του Conference League.",
@@ -22745,6 +22753,7 @@
     "feature": true,
     "guid": "bala24.gr:94256",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/panathinaikos-12-skorer-super-league.jpg",
+    "imported": 1796842523.519211,
     "link": "https://bala24.gr/panathinaikos-protia-me-12-diaforetikous-skorer/",
     "source": "bala24.gr",
     "subtitle": "Το «Τριφύλλι» ηγείται της Super League με 12 νίκες σε 13 αγωνιστικές, και τα 29 από τα 30 γκολ του έχουν σημειωθεί από 12 διαφορετικούς παίκτες, με δεύτερο τον Ολυμπιακό με 11.",
@@ -22763,6 +22772,7 @@
     "feature": true,
     "guid": "bala24.gr:94250",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94250.jpg",
+    "imported": 1796842523.519211,
     "link": "https://bala24.gr/panathinaikos-kykloforisan-ta-eisitiria-gia-braiton-kai-irakli-diathesimo-to-combo-paketo/",
     "source": "bala24.gr",
     "subtitle": "Στη διάθεση των φίλων του Παναθηναϊκού βρίσκονται τα εισιτήρια για τις αναμετρήσεις με Μπράιτον (17/12, 22:00) και Ηρακλή (20/12, 17:30) για το Conference League και τη Stoiximan Super League αντίστοιχα.",
