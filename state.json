@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94515.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25702,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94515.jpg?itok=Pw6u7Z68",
+    "title": "Παναθηναϊκός: Ενδιαφέρον της Πενιαρόλ για τον Πελίστρι",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25702/panathinaikos-endiaferon-tis-peniarol-gia-ton-pelistri"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/t.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25700,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94040.jpg?itok=75YQp1WC",
     "title": "Παναθηναϊκός: «Καλημέρα από την κορυφή της βαθμολογίας»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25658/panathinaikos-kalimera-apo-tin-koryfi-tis-vathmologias"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5481745_1.jpg",
-    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
-    "nid": 25657,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481745_1.jpg?itok=KdwukO6m",
-    "title": "Ο απολογισμός των τίτλων του Παναθηναϊκού στο βόλεϊ γυναικών",
-    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25657/o-apologismos-ton-titlon-toy-panathinaikoy-sto-volei-gynaikon"
    }
   ],
   "rss_floor": 25103,
