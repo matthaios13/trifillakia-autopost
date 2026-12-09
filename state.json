@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25727,
+  "last": 25730,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19812,6 +19812,12 @@
    },
    "tries": 1
   },
+  "news:25730": {
+   "at": 1796849797.8076622,
+   "claim": "48403145498",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22310,6 +22316,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55214",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/09/464707863_10212221839936700_877601432560575044_n.jpg",
+    "imported": 1796849719.751594,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-connecticut-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Οι «The Rox» κατέκτησαν οκτώ πρωταθλήματα ανδρών στο Κονέκτικατ, ενώ το όνομα Shamrocks συνεχίζει να υπάρχει στο χόκεϊ της πολιτείας.",
