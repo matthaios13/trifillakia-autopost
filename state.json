@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25720,
+  "last": 25722,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19752,6 +19752,12 @@
    },
    "tries": 1
   },
+  "news:25722": {
+   "at": 1796835506.3036587,
+   "claim": "48355101455",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22235,6 +22241,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74279",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-anoichto-to-tameio-gia-to-panathinaikos-aktor-iraklis-20261209-1621.jpg",
+    "imported": 1796835357.257777,
     "link": "https://totalbasket.gr/anoichto-to-tameio-gia-to-panathinaikos-aktor-iraklis/",
     "source": "totalbasket.gr",
     "subtitle": "Έως πέντε εισιτήρια ανά αγώνα, μόνο μέσω more.com και με Membership 2026/27",
