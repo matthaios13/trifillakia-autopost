@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25714,
+  "last": 25718,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19670,6 +19670,12 @@
    },
    "tries": 1
   },
+  "news:25717": {
+   "at": 1796824609.846223,
+   "claim": "48317686395",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22142,6 +22148,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55204",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/09/DSC_0148-1.jpg",
+    "imported": 1796824525.0644546,
     "link": "https://www.pao1908.com/nea/ta-eisitiria-me-ari-gia-ti-volley-league-gynaikon/",
     "source": "pao1908.com",
     "subtitle": "Το παιχνίδι της Volley League γυναικών θα διεξαχθεί την Κυριακή 13 Δεκεμβρίου στις 13:00 στο κλειστό του Μετς.",
@@ -22162,6 +22169,7 @@
     "feature": true,
     "guid": "bala24.gr:94562",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94562.jpg",
+    "imported": 1796824525.0644546,
     "link": "https://bala24.gr/panathinaikos-metra-antistrofa-gia-tin-epistrofi-tou-o-pantelidis/",
     "source": "bala24.gr",
     "subtitle": "Ο Παύλος Παντελίδης βρίσκεται ολοένα και πιο κοντά στην επιστροφή του στην αγωνιστική δράση, εκφράζοντας την ανυπομονησία του μέσω των social media.",
