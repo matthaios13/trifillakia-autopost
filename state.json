@@ -48,6 +48,14 @@
     "url": "https://www.trifillakia.gr/podosfairo/article/25768/nistroyp-dyo-diaforetika-imihrona-pio-apotelesmatiki-i-fraimpoyrgk"
    },
    {
+    "image": "",
+    "label": "BLOG",
+    "nid": 25767,
+    "thumb": "",
+    "title": "Αγκαλιάστε όλοι την ομάδα, το ποτάμι πλέον δεν γυρίζει πίσω!",
+    "url": "https://www.trifillakia.gr/blogs/mat/25767/agkaliaste-oloi-tin-omada-to-potami-pleon-den-gyrizei-piso"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-freiburg-pao-ittes-telikes-2026-12-10.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25766,
@@ -350,14 +358,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-anoichto-to-tameio-gia-to-panathinaikos-aktor-iraklis-20261209-1621.jpg?itok=_rcektUs",
     "title": "Ανοιχτό το ταμείο για το Παναθηναϊκός AKTOR – Ηρακλής",
     "url": "https://www.trifillakia.gr/mpasket/article/25722/anoihto-to-tameio-gia-to-panathinaikos-aktor-iraklis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5458809-1.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
-    "nid": 25720,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5458809-1.jpg?itok=t39QDytp",
-    "title": "Ισόπαλο το παιχνίδι των γυναικών του Παναθηναϊκού με τον Αστέρα Τρίπολης",
-    "url": "https://www.trifillakia.gr/podosfairo-gynaikon/article/25720/isopalo-to-paihnidi-ton-gynaikon-toy-panathinaikoy-me-ton-astera"
    }
   ],
   "rss_floor": 25103,
