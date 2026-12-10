@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25743,
+  "last": 25746,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19952,6 +19952,12 @@
    },
    "tries": 1
   },
+  "news:25745": {
+   "at": 1796903815.5806653,
+   "claim": "48540228561",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22451,6 +22457,7 @@
     "feature": false,
     "guid": "bala24.gr:94824",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94824.jpg",
+    "imported": 1796903720.3607357,
     "link": "https://bala24.gr/paok-anevazei-rythmous-enopsei-tou-nterbi-me-ton-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Συνεχίζεται η προετοιμασία του ΠΑΟΚ για το ντέρμπι με τον Παναθηναϊκό στην Τούμπα, χωρίς να προκύπτουν νέα προβλήματα για τον Αλέσιο Λίσι.",
@@ -22470,6 +22477,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74447",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520.jpg",
+    "imported": 1796903720.3607357,
     "link": "https://totalbasket.gr/o-tairik-tzoouns-einai-etoimos-gia-to-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Αμερικανός είχε ταλαιπωρηθεί από ενοχλήσεις το τελευταίο διάστημα, αλλά τις ξεπέρασε.",
@@ -22490,6 +22498,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74446",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-mpartzokas-prin-to-ntermpi-oi-kataggelies-moy-dinoyn-megalyt-20261210-1118.jpg",
+    "imported": 1796903720.3607357,
     "link": "https://totalbasket.gr/bartzokas-prin-to-nterbi-oi-katangelies-mou-dinoun-megalytero-kinitro/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ολυμπιακός πάει στο T-Center με πέντε σερί νίκες στη EuroLeague και χωρίς Μοντέρο και Ντόρσεϊ.",
