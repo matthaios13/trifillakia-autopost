@@ -4332,6 +4332,38 @@
    "since": 1795300832.5322034,
    "team": "basketball_w"
   },
+  "tb:vLZwBTup": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "SENMmweG",
+    "away_score": 1,
+    "comp": "Conference League - League phase",
+    "comp_full": "ΕΥΡΩΠΗ: Conference League - League phase",
+    "comp_logo": "https://static.flashscore.com/res/image/data/pEK5ZhhD-Obb0yKBr.png",
+    "home": "Φράιμπουργκ",
+    "home_id": "fiEQZ7C7",
+    "home_score": 2,
+    "id": "vLZwBTup",
+    "info": "",
+    "periods": [
+     [
+      2,
+      0
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "8WHkz50k",
+    "start": 1796924700,
+    "status": "3",
+    "tour_id": "GfRbsVWM",
+    "tour_path": "/football/europe/conference-league/"
+   },
+   "raw_round": "League phase - Αγωνιστική ημέρα: 5",
+   "round": "5η Αγωνιστική",
+   "since": 1796932227.752997,
+   "team": "football"
+  },
   "tb:vPF044re": {
    "ev": {
     "away": "Παναθηναϊκός",
@@ -21271,6 +21303,12 @@
    "nets": {
     "seed": "ok"
    }
+  },
+  "tb:vLZwBTup": {
+   "at": 1796932382.710541,
+   "claim": "48632844889",
+   "nets": {},
+   "tries": 0
   },
   "tb:vNOxHjfT": {
    "at": 1791985793.189812,
