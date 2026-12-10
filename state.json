@@ -40,6 +40,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ataman-o-vezenkof-itan-poly-konta-ston-panathinaiko-ton-pira-20261210-2120.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25770,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ataman-o-vezenkof-itan-poly-konta-ston-panathinaiko-ton-pira-20261210-2120.jpg?itok=y3FPYucq",
+    "title": "Αταμάν: «Ο Βεζένκοφ ήταν πολύ κοντά στον Παναθηναϊκό, τον πήρα τηλέφωνο»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25770/ataman-o-vezenkof-itan-poly-konta-ston-panathinaiko-ton-pira-tilefono"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94982.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25768,
@@ -350,14 +358,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pellistri-river-plate-2026-12-09_0.jpg?itok=ePLqUNwf",
     "title": "Παναθηναϊκός: Η Ρίβερ Πλέιτ ρωτά για τον Πελίστρι",
     "url": "https://www.trifillakia.gr/podosfairo/article/25723/panathinaikos-i-river-pleit-rota-gia-ton-pelistri"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-anoichto-to-tameio-gia-to-panathinaikos-aktor-iraklis-20261209-1621.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25722,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-anoichto-to-tameio-gia-to-panathinaikos-aktor-iraklis-20261209-1621.jpg?itok=_rcektUs",
-    "title": "Ανοιχτό το ταμείο για το Παναθηναϊκός AKTOR – Ηρακλής",
-    "url": "https://www.trifillakia.gr/mpasket/article/25722/anoihto-to-tameio-gia-to-panathinaikos-aktor-iraklis"
    }
   ],
   "rss_floor": 25103,
@@ -20225,6 +20225,12 @@
     "vb": "6311934318596455530"
    },
    "tries": 1
+  },
+  "news:25771": {
+   "at": 1796940191.8962023,
+   "claim": "48657681234",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
