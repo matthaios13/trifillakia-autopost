@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/chatzisarantou_0.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25742,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/chatzisarantou_0.jpg?itok=CFCkxba_",
+    "title": "Θεοδωροπούλου και Χατζησαράντου στο Παγκόσμιο Κύπελλο ξιφασκίας της Τασκένδης",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25742/theodoropoyloy-kai-hatzisarantoy-sto-pagkosmio-kypello-xifaskias-tis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-tiagko-palasios-panathinaikos-2026-12-10.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25741,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tr_4.jpg?itok=YYyFzDsJ",
     "title": "Συνάντηση Μάνου Παπαδόπουλου με τον Βρούτση για το μέλλον του μπάσκετ",
     "url": "https://www.trifillakia.gr/mpasket/article/25692/synantisi-manoy-papadopoyloy-me-ton-vroytsi-gia-to-mellon-toy-mpasket"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-kontos-kata-delimpaltadaki-fysikos-synechistis-tis-proigoyme-20261208-1319.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25691,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kontos-kata-delimpaltadaki-fysikos-synechistis-tis-proigoyme-20261208-1319.jpg?itok=TGBoxFBK",
-    "title": "Κοντός κατά Δελημπαλταδάκη: «Φυσικός συνεχιστής της προηγούμενης διοίκησης»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25691/kontos-kata-delimpaltadaki-fysikos-synehistis-tis-proigoymenis-dioikisis"
    }
   ],
   "rss_floor": 25103,
@@ -19941,6 +19941,12 @@
     "vb": "6311768540497147811"
    },
    "tries": 1
+  },
+  "news:25743": {
+   "at": 1796900667.2595634,
+   "claim": "48529158421",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
