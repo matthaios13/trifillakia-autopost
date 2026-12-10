@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-bergetis-ektos-orismon-2026-12-10.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25735,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-bergetis-ektos-orismon-2026-12-10.jpg?itok=M7JaFNB6",
+    "title": "Γιατί ο Βεργέτης έμεινε εκτός ορισμών της 14ης αγωνιστικής",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25735/giati-o-vergetis-emeine-ektos-orismon-tis-14is-agonistikis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-fraimpourgk-panathinaikos-dokimasia-2026-12-10.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25734,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tr_2.jpg?itok=rpBFfiCd",
     "title": "Παναθηναϊκός: Πρώτος με 12 διαφορετικούς σκόρερ",
     "url": "https://www.trifillakia.gr/podosfairo/article/25683/panathinaikos-protos-me-12-diaforetikoys-skorer"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94241.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25681,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94241.jpg?itok=0FFY7u-B",
-    "title": "Παναθηναϊκός: Επιτυχημένη η επέμβαση του Ιωάννου – Το διάστημα της αποχής του από τη δράση",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25681/panathinaikos-epityhimeni-i-epemvasi-toy-ioannoy-to-diastima-tis-apohis-toy"
    }
   ],
   "rss_floor": 25103,
@@ -19861,6 +19861,12 @@
     "vb": "6311721515358580573"
    },
    "tries": 1
+  },
+  "news:25736": {
+   "at": 1796889455.0585978,
+   "claim": "48499819220",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
