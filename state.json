@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-leverkusenfc-67d5d4.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25755,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-leverkusenfc-67d5d4.jpg?itok=4pL8M94F",
+    "title": "ELABET: Λεβερκούζεν – Μπεσίκτας με γερμανικό Bet Builder και γκολ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25755/elabet-leverkoyzen-mpesiktas-me-germaniko-bet-builder-kai-gkol"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5480877-1-1.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 25754,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-academies.jpg?itok=yXRmH9ER",
     "title": "Τέσσερις νίκες για τις ακαδημίες μπάσκετ του Παναθηναϊκού στο ΕΣΚΑ",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25705/tesseris-nikes-gia-tis-akadimies-mpasket-toy-panathinaikoy-sto-eska"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-episkepsi-maik-tzeims-sto-chioyston-synantisi-me-ntoyrant-ka-20261129-1218.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25704,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-episkepsi-maik-tzeims-sto-chioyston-synantisi-me-ntoyrant-ka-20261129-1218.jpg?itok=hmTx8mdq",
-    "title": "Μπράουν: «Το κάρμα γυρνάει πάντα πίσω» – Επίθεση σε Παναθηναϊκό και Αρμάνι",
-    "url": "https://www.trifillakia.gr/mpasket/article/25704/mpraoyn-to-karma-gyrnaei-panta-piso-epithesi-se-panathinaiko-kai-armani"
    }
   ],
   "rss_floor": 25103,
@@ -20061,6 +20061,12 @@
     "vb": "6311812760620697414"
    },
    "tries": 1
+  },
+  "news:25756": {
+   "at": 1796911210.679532,
+   "claim": "48561659331",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
