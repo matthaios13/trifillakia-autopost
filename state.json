@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/945412932_1155562300527697_1239730313383640055_n-1.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25750,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/945412932_1155562300527697_1239730313383640055_n-1.jpg?itok=z8eXeQCk",
+    "title": "Στην 16η και την 32η θέση Σμπόνιας και Παυλόπουλος στη Σπάθη",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25750/stin-16i-kai-tin-32i-thesi-smponias-kai-paylopoylos-sti-spathi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-mitoglou-pao-olympiakos-euroleague-2026-12-10.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25749,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg?itok=46UIGjXO",
     "title": "Σαν σήμερα, 9 Δεκεμβρίου: Ρέιντζερς – Παναθηναϊκός 1-3 (2003)",
     "url": "https://www.trifillakia.gr/san-simera/article/25699/san-simera-9-dekemvrioy-reintzers-panathinaikos-1-3-2003"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gf.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25698,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gf.jpg?itok=YsaFKZNI",
-    "title": "Central Mass Shamrocks: ο αμερικανικός σύλλογος μπάσκετ από το Worcester",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25698/central-mass-shamrocks-o-amerikanikos-syllogos-mpasket-apo-to-worcester"
    }
   ],
   "rss_floor": 25103,
@@ -20011,6 +20011,12 @@
     "vb": "6311797130372769214"
    },
    "tries": 1
+  },
+  "news:25751": {
+   "at": 1796907484.6209633,
+   "claim": "48550612323",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
