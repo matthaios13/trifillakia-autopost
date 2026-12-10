@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5481800-1.jpg",
+    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
+    "nid": 25751,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481800-1.jpg?itok=sqI4eGOR",
+    "title": "Στην καλύτερη πεντάδα της ένατης αγωνιστικής η Γουάιτ του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25751/stin-kalyteri-pentada-tis-enatis-agonistikis-i-goyait-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/945412932_1155562300527697_1239730313383640055_n-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25750,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/t.jpg?itok=fYtW2D00",
     "title": "Αταμάν: «Παραμένω φίλαθλος του Παναθηναϊκού» – Στην Αθήνα για το ΑΕΚ-Γαλατασαράι",
     "url": "https://www.trifillakia.gr/mpasket/article/25700/ataman-parameno-filathlos-toy-panathinaikoy-stin-athina-gia-to-aek-galatasarai"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25699,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-09-retro.jpg?itok=46UIGjXO",
-    "title": "Σαν σήμερα, 9 Δεκεμβρίου: Ρέιντζερς – Παναθηναϊκός 1-3 (2003)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25699/san-simera-9-dekemvrioy-reintzers-panathinaikos-1-3-2003"
    }
   ],
   "rss_floor": 25103,
@@ -20021,6 +20021,12 @@
     "vb": "6311797320280685515"
    },
    "tries": 1
+  },
+  "news:25752": {
+   "at": 1796907528.3751996,
+   "claim": "48550612323",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
