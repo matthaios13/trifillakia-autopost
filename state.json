@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25740,
+  "last": 25743,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19922,6 +19922,12 @@
    },
    "tries": 1
   },
+  "news:25741": {
+   "at": 1796900583.6855605,
+   "claim": "48529158421",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22421,6 +22427,7 @@
     "feature": true,
     "guid": "bala24.gr:94799",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-tiagko-palasios-panathinaikos-2026-12-10.jpg",
+    "imported": 1796899838.0316808,
     "link": "https://bala24.gr/panathinaikos-sto-rantar-o-tiagko-palasios-tis-estoudiantes-gia-ta-akra-tis-epithesis/",
     "source": "bala24.gr",
     "subtitle": "Σύμφωνα με δημοσίευμα της Αργεντινής, ο 25χρονος δεξιός εξτρέμ έχει 9 γκολ και 4 ασίστ φέτος, δεν υπάρχουν ακόμα επαφές και τον παρακολουθεί και η Μπόκα Τζούνιορς.",
@@ -22440,6 +22447,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55219",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/10/Chatzisarantou.jpg",
+    "imported": 1796899838.0316808,
     "link": "https://www.pao1908.com/nea/prasini-parousia-sto-pagkosmio-kypello-tis-taskendis/",
     "source": "pao1908.com",
     "subtitle": "Η Θεοδωροπούλου έφτασε στο ταμπλό των 128 και η εθνική ομάδα γυναικών έμεινε στην 24η θέση, μετά την ήττα από το Χονγκ Κονγκ.",
@@ -22460,6 +22468,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74418",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-choris-ton-ntiara-i-virtoys-mpolonia-kontra-stin-trevizo-thl-20261207-2019.jpg",
+    "imported": 1796899838.0316808,
     "link": "https://totalbasket.gr/symfonia-panathinaikou-me-ntiara-alla-i-virtous-den-to-kounaei/",
     "source": "totalbasket.gr",
     "subtitle": "Η 28η Δεκεμβρίου είναι η καταληκτική ημερομηνία για να αποδεσμευτεί ο Ντιαρά μέσα στη σεζόν.",
