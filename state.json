@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25759,
+  "last": 25761,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20102,6 +20102,12 @@
    },
    "tries": 1
   },
+  "news:25761": {
+   "at": 1796922164.1555917,
+   "claim": "48599876542",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22601,6 +22607,7 @@
     "feature": false,
     "guid": "bala24.gr:94892",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94892.jpg",
+    "imported": 1796922055.3471212,
     "link": "https://bala24.gr/dimatos-olybiakos-kai-panathinaikos-kratoun-tin-tychi-sta-cheria-tous-gia-to-champions-league-poly-simantikes-oi-teleftaies-agonistikes/",
     "source": "bala24.gr",
     "subtitle": "Ο Ανδρέας Δημάτος ανέλυσε, μέσω ανάρτησης, τις πιθανότητες του Ολυμπιακού και του Παναθηναϊκού, αναφορικά με τη συμμετοχή τους στο Champions League της επόμενης σεζόν.",
