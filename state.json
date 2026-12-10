@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25758,
+  "last": 25759,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20092,6 +20092,12 @@
    },
    "tries": 1
   },
+  "news:25759": {
+   "at": 1796918536.6620357,
+   "claim": "48586138442",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22591,6 +22597,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74495",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-74495.jpg",
+    "imported": 1796918351.5204973,
     "link": "https://totalbasket.gr/tzeims-gkist-o-panathinaikos-einai-kommati-mou-kai-eimai-kommati-tou/",
     "source": "totalbasket.gr",
     "subtitle": "Ο πρώην παίκτης των «πράσινων» μίλησε στο TOTAL GUESTS για τα επτά χρόνια του στην Αθήνα, το ΟΑΚΑ, το ντέρμπι με τον Ολυμπιακό και τη νέα του πορεία ως προπονητής.",
