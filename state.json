@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25745,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520.jpg?itok=xsWQeIXs",
+    "title": "Ο Ταϊρίκ Τζόουνς είναι έτοιμος για το ντέρμπι",
+    "url": "https://www.trifillakia.gr/mpasket/article/25745/o-tairik-tzooyns-einai-etoimos-gia-to-ntermpi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/chatzisarantou_0.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25742,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-74035.jpg?itok=D6xHz1z-",
     "title": "Παναθηναϊκός AKTOR: Στις 15 Δεκεμβρίου η παρουσίαση της επετειακής φανέλας για τα 30 χρόνια από το Παρίσι",
     "url": "https://www.trifillakia.gr/mpasket/article/25693/panathinaikos-aktor-stis-15-dekemvrioy-i-paroysiasi-tis-epeteiakis-fanelas-gia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tr_4.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25692,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tr_4.jpg?itok=YYyFzDsJ",
-    "title": "Συνάντηση Μάνου Παπαδόπουλου με τον Βρούτση για το μέλλον του μπάσκετ",
-    "url": "https://www.trifillakia.gr/mpasket/article/25692/synantisi-manoy-papadopoyloy-me-ton-vroytsi-gia-to-mellon-toy-mpasket"
    }
   ],
   "rss_floor": 25103,
@@ -19961,6 +19961,12 @@
     "vb": "6311781892260795363"
    },
    "tries": 1
+  },
+  "news:25746": {
+   "at": 1796903849.6697252,
+   "claim": "48540228561",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
