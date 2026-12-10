@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25749,
+  "last": 25752,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20002,6 +20002,12 @@
    },
    "tries": 1
   },
+  "news:25750": {
+   "at": 1796907436.427147,
+   "claim": "48550612323",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22500,6 +22506,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55252",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/10/945412932_1155562300527697_1239730313383640055_n-1.jpg",
+    "imported": 1796907322.563448,
     "link": "https://www.pao1908.com/nea/kerdisan-empeiries-ta-trifyllakia/",
     "source": "pao1908.com",
     "subtitle": "Οι δύο νεαροί ξιφομάχοι του Παναθηναϊκού είχαν ως προπονητή και συνοδό τον Λεωνίδα Κούκο στη διοργάνωση.",
@@ -22519,6 +22526,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55245",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/10/5481800-1.jpg",
+    "imported": 1796907322.563448,
     "link": "https://www.pao1908.com/deltia-typoy/me-gouait-i-koryfaia-omada-tis-enatis-agonistikis-tis-volley-league-gynaikon/",
     "source": "pao1908.com",
     "subtitle": "Η ακραία της ομάδας βόλεϊ γυναικών ξεχώρισε στη νίκη επί του Ολυμπιακού με 1-3 σετ και μπήκε στην κορυφαία ομάδα της Volley League.",
@@ -22539,6 +22547,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74458",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi-20261210-1220.jpg",
+    "imported": 1796907322.563448,
     "link": "https://totalbasket.gr/papanikolaou-oi-mikres-leptomereies-krinoun-ta-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Παπανικολάου θεωρεί ότι οι ξένοι παίκτες καταλαβαίνουν πλέον πολύ πιο εύκολα τι σημαίνει ένα ντέρμπι.",
