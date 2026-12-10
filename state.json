@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5480877-1-1.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 25754,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5480877-1-1.jpg?itok=BNvK2Gxr",
+    "title": "Ο Γιάντσουκ στην κορυφαία ομάδα της 7ης αγωνιστικής της Volley League",
+    "url": "https://www.trifillakia.gr/volei-andron/article/25754/o-giantsoyk-stin-koryfaia-omada-tis-7is-agonistikis-tis-volley-league"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-milanfc-700121_1.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25753,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-episkepsi-maik-tzeims-sto-chioyston-synantisi-me-ntoyrant-ka-20261129-1218.jpg?itok=hmTx8mdq",
     "title": "Μπράουν: «Το κάρμα γυρνάει πάντα πίσω» – Επίθεση σε Παναθηναϊκό και Αρμάνι",
     "url": "https://www.trifillakia.gr/mpasket/article/25704/mpraoyn-to-karma-gyrnaei-panta-piso-epithesi-se-panathinaiko-kai-armani"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/952326649_18114268313614476_2135077491982970352_n-scaled.jpg",
-    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
-    "nid": 25703,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/952326649_18114268313614476_2135077491982970352_n-scaled.jpg?itok=KQBiXzq4",
-    "title": "Νίκες για τα τμήματα Κ18, ήττα για την Κ20 στις ακαδημίες βόλεϊ κοριτσιών",
-    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25703/nikes-gia-ta-tmimata-k18-itta-gia-tin-k20-stis-akadimies-volei"
    }
   ],
   "rss_floor": 25103,
@@ -20051,6 +20051,12 @@
     "vb": "6311812608897009203"
    },
    "tries": 1
+  },
+  "news:25755": {
+   "at": 1796911173.7993846,
+   "claim": "48561659331",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
