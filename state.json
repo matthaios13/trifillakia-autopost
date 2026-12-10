@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25756,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f.jpg?itok=bmhCjKGV",
+    "title": "ELABET: 0% γκανιότα ο Παναθηναϊκός στη Γερμανία και «Ενισχυμένα» Bet Builders στα Τσέλιε-Ολυμπιακός & Μπενφίκα-ΟΦΗ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25756/elabet-0-gkaniota-o-panathinaikos-sti-germania-kai-enishymena"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-leverkusenfc-67d5d4.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25755,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94517.jpg?itok=w3gasVDw",
     "title": "Stoiximan Super League: Ο Ομπρένοβιτς στο ντέρμπι ΠΑΟΚ – Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/podosfairo/article/25706/stoiximan-super-league-o-omprenovits-sto-ntermpi-paok-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-academies.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25705,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-academies.jpg?itok=yXRmH9ER",
-    "title": "Τέσσερις νίκες για τις ακαδημίες μπάσκετ του Παναθηναϊκού στο ΕΣΚΑ",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25705/tesseris-nikes-gia-tis-akadimies-mpasket-toy-panathinaikoy-sto-eska"
    }
   ],
   "rss_floor": 25103,
@@ -20071,6 +20071,12 @@
     "vb": "6311812915732210565"
    },
    "tries": 1
+  },
+  "news:25757": {
+   "at": 1796911247.6420774,
+   "claim": "48561659331",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
