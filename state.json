@@ -35,9 +35,18 @@
    "25521": 1796240728.3379931,
    "25540": 1796299842.553216,
    "25661": 1796643037.9979413,
-   "25669": 1796670628.4529295
+   "25669": 1796670628.4529295,
+   "25767": 1796934922.4462295
   },
   "recent": [
+   {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-freiburg-pao-ittes-telikes-2026-12-10.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25766,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-freiburg-pao-ittes-telikes-2026-12-10.jpg?itok=ke2Nyi6q",
+    "title": "Φράιμπουργκ – Παναθηναϊκός 2-1: Έχασε με δύο μόλις τελικές στον στόχο του αντιπάλου",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25766/fraimpoyrgk-panathinaikos-2-1-ehase-me-dyo-molis-telikes-ston-stoho-toy"
+   },
    {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nistroup-freiburg-dilosi-2026-12-10.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
@@ -349,14 +358,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/929223360_2647958582333830_9072926834457108541_n.jpg?itok=w2uTdwgC",
     "title": "Τρίτος ο Πατρελάκης σε τουρνουά στην Ισπανία",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25719/tritos-o-patrelakis-se-toyrnoya-stin-ispania"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94562_0.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25718,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94562_0.jpg?itok=wRnhzt5g",
-    "title": "Παναθηναϊκός: Μετρά αντίστροφα για την επιστροφή του ο Παντελίδης",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25718/panathinaikos-metra-antistrofa-gia-tin-epistrofi-toy-o-pantelidis"
    }
   ],
   "rss_floor": 25103,
@@ -384,7 +385,8 @@
    "25521": 1796244327.1136897,
    "25540": 1796303428.7021255,
    "25661": 1796646323.2785447,
-   "25669": 1796674225.368025
+   "25669": 1796674225.368025,
+   "25767": 1796934922.4462295
   }
  },
  "pending": {
