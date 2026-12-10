@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25752,
+  "last": 25757,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20032,6 +20032,12 @@
    },
    "tries": 1
   },
+  "news:25753": {
+   "at": 1796911089.780442,
+   "claim": "48561659331",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22530,6 +22536,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55261",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/10/5480877-1-1.jpg",
+    "imported": 1796910926.9666533,
     "link": "https://www.pao1908.com/nea/stin-kalyteri-omada-tis-7is-agonistikis-tis-novibet-volley-league-o-giantsouk/",
     "source": "pao1908.com",
     "subtitle": "Ο Ουκρανός ακραίος του Παναθηναϊκού τελείωσε με 24 πόντους στο 3-2 σετ επί του Πανιωνίου στο κλειστό του Μετς.",
