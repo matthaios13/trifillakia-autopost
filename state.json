@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25771,
+  "last": 25772,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20236,6 +20236,12 @@
    },
    "tries": 1
   },
+  "news:25772": {
+   "at": 1796943735.6440103,
+   "claim": "48668138633",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22755,6 +22761,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74578",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ataman-gia-to-skandalo-sti-diaitisia-panta-chaname-me-tin-ts-20261210-2220.jpg",
+    "imported": 1796943649.8806667,
     "link": "https://totalbasket.gr/ataman-gia-to-skandalo-sti-diaitisia-panta-chaname-me-tin-tsaroucha/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Αταμάν λέει ότι ο Γιαννακόπουλος του είχε προαναγγείλει πως «όλα θα έρθουν στο φως» μέσα σε λίγους μήνες.",
