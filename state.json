@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25734,
+  "last": 25736,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19852,6 +19852,12 @@
    },
    "tries": 1
   },
+  "news:25735": {
+   "at": 1796889411.7316833,
+   "claim": "48499819220",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22351,6 +22357,7 @@
     "feature": false,
     "guid": "bala24.gr:94768",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-bergetis-ektos-orismon-2026-12-10.jpg",
+    "imported": 1796889320.9361827,
     "link": "https://bala24.gr/giati-o-vergetis-emeine-ektos-orismon-tis-14is-agonistikis/",
     "source": "bala24.gr",
     "subtitle": "Η απουσία του διαιτητή οφείλεται σε κώλυμα που δήλωσε ο ίδιος λόγω επαγγελματικών υποχρεώσεων και δεν συνδέεται με αγωνιστικό παράπτωμα ή δυσαρέσκεια της ΚΕΔ.",
@@ -22371,6 +22378,7 @@
     "feature": false,
     "guid": "bala24.gr:94746",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94746.jpg",
+    "imported": 1796889320.9361827,
     "link": "https://bala24.gr/evropaikes-maches-gia-olybiako-panathinaiko-kai-ofi-me-fonto-tin-prokrisi/",
     "source": "bala24.gr",
     "subtitle": "Ολυμπιακός, Παναθηναϊκός και ΟΦΗ ρίχνονται απόψε (10/12) στη μάχη των ευρωπαϊκών διοργανώσεων, με τις τρεις ελληνικές ομάδες να έχουν δύσκολες εκτός έδρας αποστολές σε Σλοβενία, Γερμανία και Πορτογαλία.",
