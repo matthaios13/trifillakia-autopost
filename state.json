@@ -39,6 +39,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-tiagko-palasios-panathinaikos-2026-12-10.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25741,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-tiagko-palasios-panathinaikos-2026-12-10.jpg?itok=Ou71b5We",
+    "title": "Παναθηναϊκός: Στο ραντάρ ο Τιάγκο Παλάσιος της Εστουδιάντες για τα άκρα της επίθεσης",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25741/panathinaikos-sto-rantar-o-tiagko-palasios-tis-estoydiantes-gia-ta-akra-tis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-germania-proistoria-dipla-2026-12-10_0.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25740,
@@ -349,14 +357,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kontos-kata-delimpaltadaki-fysikos-synechistis-tis-proigoyme-20261208-1319.jpg?itok=TGBoxFBK",
     "title": "Κοντός κατά Δελημπαλταδάκη: «Φυσικός συνεχιστής της προηγούμενης διοίκησης»",
     "url": "https://www.trifillakia.gr/mpasket/article/25691/kontos-kata-delimpaltadaki-fysikos-synehistis-tis-proigoymenis-dioikisis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_4241.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 25690,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_4241.jpg?itok=DtvKlDA3",
-    "title": "Διαθέσιμα τα εισιτήρια για τον πρώτο τελικό με τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/volei-andron/article/25690/diathesima-ta-eisitiria-gia-ton-proto-teliko-me-ton-olympiako"
    }
   ],
   "rss_floor": 25103,
@@ -19931,6 +19931,12 @@
     "vb": "6311768361967008515"
    },
    "tries": 1
+  },
+  "news:25742": {
+   "at": 1796900624.8838356,
+   "claim": "48529158421",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
