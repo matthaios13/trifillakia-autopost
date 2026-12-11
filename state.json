@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-partizanbc-23e72f.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25798,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-partizanbc-23e72f.jpg?itok=Gu5efKEk",
+    "title": "ELABET: Παρτιζάν – Μπαρτσελόνα με Bet Builder στους ανεβασμένους Σέρβους",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25798/elabet-partizan-mpartselona-me-bet-builder-stoys-anevasmenoys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-hamburgfc-6768ff.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25797,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-obradovic-pao-olympiakos-euroleague-2026-12-10.jpg?itok=nbvQtZwL",
     "title": "Ομπράντοβιτς πριν το ντέρμπι: «Να ελέγξουμε τα συναισθήματά μας, είναι ένα παιχνίδι μπάσκετ»",
     "url": "https://www.trifillakia.gr/mpasket/article/25747/omprantovits-prin-to-ntermpi-na-elegxoyme-ta-synaisthimata-mas-einai-ena"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpartzokas-prin-to-ntermpi-oi-kataggelies-moy-dinoyn-megalyt-20261210-1118.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25746,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpartzokas-prin-to-ntermpi-oi-kataggelies-moy-dinoyn-megalyt-20261210-1118.jpg?itok=EMB0DiqP",
-    "title": "Μπαρτζώκας πριν το ντέρμπι: «Οι καταγγελίες μου δίνουν μεγαλύτερο κίνητρο»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25746/mpartzokas-prin-to-ntermpi-oi-kataggelies-moy-dinoyn-megalytero-kinitro"
    }
   ],
   "rss_floor": 25103,
@@ -20437,6 +20437,12 @@
     "vb": "6312222716002052918"
    },
    "tries": 1
+  },
+  "news:25799": {
+   "at": 1797008950.1391,
+   "claim": "48832266044",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
