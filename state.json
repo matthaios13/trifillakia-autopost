@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25803,
+  "last": 25807,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20488,6 +20488,12 @@
    },
    "tries": 1
   },
+  "news:25804": {
+   "at": 1797023238.8559496,
+   "claim": "48875520624",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23007,6 +23013,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74787",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-20261211-2055.jpg",
+    "imported": 1797023123.3881109,
     "link": "https://totalbasket.gr/o-nan-xeperase-ton-batist-kai-anevike-sti-defteri-thesi-tis-istorias-tou-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Χρειάστηκε 121 ματς σε τέσσερις σεζόν, ενώ ο Μπατίστ είχε κάνει 204 για να φτάσει τους 2.210 πόντους.",
@@ -23027,6 +23034,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74778",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023.jpg",
+    "imported": 1797023123.3881109,
     "link": "https://totalbasket.gr/diamantidis-makari-na-doume-teliko-panathinaikos-olybiakos/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Διαμαντίδης εντυπωσιάστηκε από την εργατικότητα του Ναν και μίλησε για τον ρόλο του spacing στον Ομπράντοβιτς.",
@@ -23047,6 +23055,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74776",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-mpoyeno-terastio-perioysiako-stoicheio-to-panathinaikos-olym-20261211-2022.jpg",
+    "imported": 1797023123.3881109,
     "link": "https://totalbasket.gr/boueno-terastio-periousiako-stoicheio-to-panathinaikos-olybiakos-24-omades-kai-summer-league-sto-mellon/",
     "source": "totalbasket.gr",
     "subtitle": "Η Summer League θα ξεκινήσει με έξι ομάδες και θα θυμίζει pre-draft camp με στοιχεία NBA Combine.",
@@ -23067,6 +23076,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74774",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-thermi-ypodochi-ston-omprantovits-prin-to-tzampol-toy-ntermp-20261211-2022.jpg",
+    "imported": 1797023123.3881109,
     "link": "https://totalbasket.gr/thermi-ypodochi-ston-obrantovits-prin-to-tzabol-tou-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Το πρώτο ντέρμπι με τον Ολυμπιακό στη δεύτερη θητεία του στον πάγκο των «πράσινων»",
