@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-20261211-2055.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25804,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-20261211-2055.jpg?itok=b6mcWO3g",
+    "title": "Ο Ναν ξεπέρασε τον Μπατίστ και ανέβηκε στη δεύτερη θέση της ιστορίας του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/mpasket/article/25804/o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-istorias-toy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka-20261211-1920.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25802,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi-20261210-1220.jpg?itok=jXuOW2yM",
     "title": "Παπανικολάου: «Οι μικρές λεπτομέρειες κρίνουν τα ντέρμπι»",
     "url": "https://www.trifillakia.gr/mpasket/article/25752/papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5481800-1.jpg",
-    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
-    "nid": 25751,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481800-1.jpg?itok=sqI4eGOR",
-    "title": "Στην καλύτερη πεντάδα της ένατης αγωνιστικής η Γουάιτ του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/volei-gynaikon/article/25751/stin-kalyteri-pentada-tis-enatis-agonistikis-i-goyait-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -20497,6 +20497,12 @@
     "vb": "6312282838814868725"
    },
    "tries": 1
+  },
+  "news:25805": {
+   "at": 1797023284.9204476,
+   "claim": "48875520624",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
