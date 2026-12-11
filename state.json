@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25811,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg?itok=4Bej1DVX",
+    "title": "Ομπράντοβιτς: «Ο Ναν ήταν στο νοσοκομείο, αλλά βοήθησε την ομάδα χωρίς να είναι 100%»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25811/omprantovits-o-nan-itan-sto-nosokomeio-alla-voithise-tin-omada-horis-na-einai"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023_0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25810,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-74495.jpg?itok=ExGBelCr",
     "title": "Τζέιμς Γκιστ: «Ο Παναθηναϊκός είναι κομμάτι μου και είμαι κομμάτι του»",
     "url": "https://www.trifillakia.gr/mpasket/article/25759/tzeims-gkist-o-panathinaikos-einai-kommati-moy-kai-eimai-kommati-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-xekinise-i-propolisi-gia-to-panathinaikos-erythros-asteras-20261210-1420.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25758,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-xekinise-i-propolisi-gia-to-panathinaikos-erythros-asteras-20261210-1420.jpg?itok=9jzqrYHo",
-    "title": "Ξεκίνησε η προπώληση για το Παναθηναϊκός – Ερυθρός Αστέρας",
-    "url": "https://www.trifillakia.gr/mpasket/article/25758/xekinise-i-propolisi-gia-to-panathinaikos-erythros-asteras"
    }
   ],
   "rss_floor": 25103,
@@ -20669,6 +20669,12 @@
     "vb": "6312300533308376315"
    },
    "tries": 1
+  },
+  "news:25812": {
+   "at": 1797027503.4866805,
+   "claim": "48887203014",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
