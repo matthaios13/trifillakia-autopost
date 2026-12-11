@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panorama-euroleague-pao-ntermpi-2026-12-12.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25812,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panorama-euroleague-pao-ntermpi-2026-12-12.jpg?itok=CuGyhp08",
+    "title": "Euroleague: Ο Παναθηναϊκός νίκησε στο ντέρμπι και έπιασε τον Ολυμπιακό στην κορυφή",
+    "url": "https://www.trifillakia.gr/mpasket/article/25812/euroleague-o-panathinaikos-nikise-sto-ntermpi-kai-epiase-ton-olympiako-stin"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25811,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94892.jpg?itok=tiMjXclU",
     "title": "Δημάτος: «Ολυμπιακός και Παναθηναϊκός κρατούν την τύχη στα χέρια τους για το Champions League – Πολύ σημαντικές οι τελευταίες αγωνιστικές»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25761/dimatos-olympiakos-kai-panathinaikos-kratoyn-tin-tyhi-sta-heria-toys-gia-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-74495.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25759,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-74495.jpg?itok=ExGBelCr",
-    "title": "Τζέιμς Γκιστ: «Ο Παναθηναϊκός είναι κομμάτι μου και είμαι κομμάτι του»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25759/tzeims-gkist-o-panathinaikos-einai-kommati-moy-kai-eimai-kommati-toy"
    }
   ],
   "rss_floor": 25103,
@@ -20679,6 +20679,12 @@
     "vb": "6312300658663539898"
    },
    "tries": 1
+  },
+  "news:25813": {
+   "at": 1797027533.2851827,
+   "claim": "48887203014",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
