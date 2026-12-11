@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25805,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023.jpg?itok=pv5WHLoA",
+    "title": "Διαμαντίδης: «Μακάρι να δούμε τελικό Παναθηναϊκός-Ολυμπιακός!»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25805/diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-20261211-2055.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25804,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-milanfc-700121_1.jpg?itok=R3QqjMBv",
     "title": "ELABET: Επιθετικές «Ενισχύσεις» στο Μίλαν – Σάντερλαντ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25753/elabet-epithetikes-enishyseis-sto-milan-santerlant"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi-20261210-1220.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25752,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi-20261210-1220.jpg?itok=jXuOW2yM",
-    "title": "Παπανικολάου: «Οι μικρές λεπτομέρειες κρίνουν τα ντέρμπι»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25752/papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi"
    }
   ],
   "rss_floor": 25103,
@@ -20507,6 +20507,12 @@
     "vb": "6312283013253442399"
    },
    "tries": 1
+  },
+  "news:25806": {
+   "at": 1797023326.677062,
+   "claim": "48875520624",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
