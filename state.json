@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25790,
+  "last": 25791,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20386,6 +20386,12 @@
    },
    "tries": 1
   },
+  "news:25791": {
+   "at": 1796998018.8177254,
+   "claim": "48798577082",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22905,6 +22911,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74678",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-prostimo-1-000-eyro-ston-panathinaiko-gia-to-synthima-kata-t-20261211-1319.jpg",
+    "imported": 1796997921.4764354,
     "link": "https://totalbasket.gr/prostimo-1-000-evro-ston-panathinaiko-gia-to-synthima-kata-tou-tsibouri/",
     "source": "totalbasket.gr",
     "subtitle": "Το δεύτερο πρόστιμο των 250 ευρώ αφορά σύνθημα κατά μη φυσικού προσώπου.",
