@@ -40,6 +40,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-olympiakos-ntermpi-minyma-filous-2026-12-11.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25779,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-olympiakos-ntermpi-minyma-filous-2026-12-11.jpg?itok=yI8D3HQy",
+    "title": "Ντέρμπι στο ΟΑΚΑ: Το μήνυμα του Παναθηναϊκού προς τους φιλάθλους",
+    "url": "https://www.trifillakia.gr/mpasket/article/25779/ntermpi-sto-oaka-to-minyma-toy-panathinaikoy-pros-toys-filathloys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-verbic-tselie-olympiakos-trifylli-2026-12-11.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25777,
@@ -350,14 +358,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-10-retro.jpg?itok=u6jb5E_6",
     "title": "Σαν σήμερα, 10 Δεκεμβρίου: Παναθηναϊκός – Άλμπα Βερολίνου 82-67 (2021)",
     "url": "https://www.trifillakia.gr/san-simera/article/25733/san-simera-10-dekemvrioy-panathinaikos-almpa-verolinoy-82-67-2021"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/yree.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25732,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/yree.jpg?itok=1fhscHrr",
-    "title": "Σαν σήμερα το 2023: Χρυσή στα 50μ. πεταλούδα η Ντουντουνάκη στο Ευρωπαϊκό",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25732/san-simera-to-2023-hrysi-sta-50m-petaloyda-i-ntoyntoynaki-sto-eyropaiko"
    }
   ],
   "rss_floor": 25103,
@@ -20305,6 +20305,12 @@
     "vb": "6312114930582112269"
    },
    "tries": 1
+  },
+  "news:25780": {
+   "at": 1796983252.569915,
+   "claim": "48758656934",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
