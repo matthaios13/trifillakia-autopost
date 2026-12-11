@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bartzokas1.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25809,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bartzokas1.jpg?itok=newJgcxn",
+    "title": "Μπαρτζώκας: «Κάναμε πολλά λάθη και τους δώσαμε αυτοπεποίθηση — ο Παναθηναϊκός άξιζε να κερδίσει.»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25809/mpartzokas-kaname-polla-lathi-kai-toys-dosame-aytopepoithisi-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-omprantobits-ntermpi-pao-olympiakos-dilosis-2026-12-12.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25808,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-marseillefc-f9ec10.jpg?itok=lAGqUgS6",
     "title": "ELABET: Το Μαρσέιγ – Θέλτα έχει ισορροπία και γκολ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25757/elabet-to-marseig-thelta-ehei-isorropia-kai-gkol"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25756,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f.jpg?itok=bmhCjKGV",
-    "title": "ELABET: 0% γκανιότα ο Παναθηναϊκός στη Γερμανία και «Ενισχυμένα» Bet Builders στα Τσέλιε-Ολυμπιακός & Μπενφίκα-ΟΦΗ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25756/elabet-0-gkaniota-o-panathinaikos-sti-germania-kai-enishymena"
    }
   ],
   "rss_floor": 25103,
@@ -20653,6 +20653,12 @@
     "vb": "6312299882306257960"
    },
    "tries": 1
+  },
+  "news:25810": {
+   "at": 1797027348.2366924,
+   "claim": "48884793287",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
