@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka-20261211-1920.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25802,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka-20261211-1920.jpg?itok=WX2FoVEg",
+    "title": "Ντέρμπι αιωνίων: Οι 12άδες Ομπράντοβιτς και Μπαρτζώκα",
+    "url": "https://www.trifillakia.gr/mpasket/article/25802/ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-pao_oly-bc-5607b5_0.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25801,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5481800-1.jpg?itok=sqI4eGOR",
     "title": "Στην καλύτερη πεντάδα της ένατης αγωνιστικής η Γουάιτ του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25751/stin-kalyteri-pentada-tis-enatis-agonistikis-i-goyait-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/945412932_1155562300527697_1239730313383640055_n-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25750,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/945412932_1155562300527697_1239730313383640055_n-1.jpg?itok=z8eXeQCk",
-    "title": "Στην 16η και την 32η θέση Σμπόνιας και Παυλόπουλος στη Σπάθη",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25750/stin-16i-kai-tin-32i-thesi-smponias-kai-paylopoylos-sti-spathi"
    }
   ],
   "rss_floor": 25103,
@@ -20477,6 +20477,12 @@
     "vb": "6312266843088021107"
    },
    "tries": 1
+  },
+  "news:25803": {
+   "at": 1797019470.5636086,
+   "claim": "48862401390",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
