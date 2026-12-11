@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25813,
+  "last": 25816,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20694,6 +20694,12 @@
    },
    "tries": 1
   },
+  "news:25814": {
+   "at": 1797030860.7444744,
+   "claim": "48894114496",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23223,6 +23229,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74818",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-74818.jpg",
+    "imported": 1797030058.7618542,
     "link": "https://totalbasket.gr/o-panathinaikos-vrike-tis-apantiseis-o-olybiakos-afise-tin-efkairia-na-chathei/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Μαρίνος Λάβδας γράφει για την πρώτη μεγάλη μάχη των «αιωνίων» στην Ευρωλίγκα",
@@ -23241,6 +23248,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74808",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg",
+    "imported": 1797030058.7618542,
     "link": "https://totalbasket.gr/obrantovits-thelo-na-anafertho-ston-nan-i-apokalypsi-meta-to-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Σέρβος τεχνικός του Παναθηναϊκού ευχαρίστησε τον Ναν και το ιατρικό επιτελείο, ξεχώρισε την άμυνα του Μπόνγκα και την εμφάνιση του Εντζάι στη θέση του Βεζένκοφ.",
@@ -23259,6 +23267,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74805",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-74805.jpg",
+    "imported": 1797030058.7618542,
     "link": "https://totalbasket.gr/bartzokas-paizame-me-to-synaisthima-kai-ochi-me-ti-logiki-ti-eipe-gia-ton-vezenkof/",
     "source": "totalbasket.gr",
     "subtitle": "Ο προπονητής των Πειραιωτών στάθηκε στα 16 λάθη και στις βιαστικές αποφάσεις του τρίτου δεκαλέπτου, ενώ ανέφερε ότι αύριο θα είναι γνωστό το διάστημα αποχής του Βεζένκοφ.",
