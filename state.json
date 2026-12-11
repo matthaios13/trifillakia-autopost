@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-asead-oi-prosfyges-toy-dimitri-giannakopoyloy-gia-tis-po-20261211-1721.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25800,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-asead-oi-prosfyges-toy-dimitri-giannakopoyloy-gia-tis-po-20261211-1721.jpg?itok=8UNKbExc",
+    "title": "Στο ΑΣΕΑΔ οι προσφυγές του Δημήτρη Γιαννακόπουλου για τις ποινές και το πρόστιμο των 200.000 ευρώ",
+    "url": "https://www.trifillakia.gr/mpasket/article/25800/sto-asead-oi-prosfyges-toy-dimitri-giannakopoyloy-gia-tis-poines-kai-to"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-dubaibc-282ecc.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25799,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-mitoglou-pao-olympiakos-euroleague-2026-12-10.jpg?itok=u5aCB3pc",
     "title": "Ντέρμπι αιωνίων: Χωρίς Μήτογλου και Μαντζούκα ο Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/mpasket/article/25749/ntermpi-aionion-horis-mitogloy-kai-mantzoyka-o-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-hernangomez-pao-olympiakos-euroleague-2026-12-10.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25748,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-hernangomez-pao-olympiakos-euroleague-2026-12-10.jpg?itok=ygqYPI4t",
-    "title": "Χουάντσο Ερνανγκόμεθ πριν το ντέρμπι: «Δεν φοβόμαστε κανέναν, θα είναι ένας πόλεμος»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25748/hoyantso-ernangkometh-prin-to-ntermpi-den-fovomaste-kanenan-tha-einai-enas"
    }
   ],
   "rss_floor": 25103,
@@ -20457,6 +20457,12 @@
     "vb": "6312236815061393357"
    },
    "tries": 1
+  },
+  "news:25801": {
+   "at": 1797012312.2770805,
+   "claim": "48842539062",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
