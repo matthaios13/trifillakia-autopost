@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25772,
+  "last": 25774,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20246,6 +20246,12 @@
    },
    "tries": 1
   },
+  "news:25774": {
+   "at": 1796947995.617572,
+   "claim": "48676897676",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22765,6 +22771,7 @@
     "feature": true,
     "guid": "bala24.gr:95009",
     "image": "https://bala24.gr/wp-content/uploads/2026/11/panathinaikos.jpg",
+    "imported": 1796947246.0352733,
     "link": "https://bala24.gr/conference-league-i-vathmologia-tis-diorganosis-pou-vrisketai-o-panathinaikos/",
     "source": "bala24.gr",
     "subtitle": "Δείτε τη θέση του Παναθηναϊκού στη βαθμολογία, όπως διαμορφώθηκε μετά το τέλος της 6ης αγωνιστικής της League Phase του Conference League.",
