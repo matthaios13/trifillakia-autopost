@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpoyeno-terastio-perioysiako-stoicheio-to-panathinaikos-olym-20261211-2022.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25806,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpoyeno-terastio-perioysiako-stoicheio-to-panathinaikos-olym-20261211-2022.jpg?itok=ReBHqFjN",
+    "title": "Μπουένο: «Τεράστιο περιουσιακό στοιχείο το Παναθηναϊκός-Ολυμπιακός» – 24 ομάδες και Summer League στο μέλλον",
+    "url": "https://www.trifillakia.gr/mpasket/article/25806/mpoyeno-terastio-perioysiako-stoiheio-to-panathinaikos-olympiakos-24-omades"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25805,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5480877-1-1.jpg?itok=BNvK2Gxr",
     "title": "Ο Γιάντσουκ στην κορυφαία ομάδα της 7ης αγωνιστικής της Volley League",
     "url": "https://www.trifillakia.gr/volei-andron/article/25754/o-giantsoyk-stin-koryfaia-omada-tis-7is-agonistikis-tis-volley-league"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-milanfc-700121_1.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25753,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-milanfc-700121_1.jpg?itok=R3QqjMBv",
-    "title": "ELABET: Επιθετικές «Ενισχύσεις» στο Μίλαν – Σάντερλαντ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25753/elabet-epithetikes-enishyseis-sto-milan-santerlant"
    }
   ],
   "rss_floor": 25103,
@@ -20517,6 +20517,12 @@
     "vb": "6312283177456779975"
    },
    "tries": 1
+  },
+  "news:25807": {
+   "at": 1797023365.5822577,
+   "claim": "48875520624",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
