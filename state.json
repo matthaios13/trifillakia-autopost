@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25799,
+  "last": 25801,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20448,6 +20448,12 @@
    },
    "tries": 1
   },
+  "news:25800": {
+   "at": 1797012268.0979774,
+   "claim": "48842539062",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22967,6 +22973,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74740",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-sto-asead-oi-prosfyges-toy-dimitri-giannakopoyloy-gia-tis-po-20261211-1721.jpg",
+    "imported": 1797012162.3566837,
     "link": "https://totalbasket.gr/sto-asead-oi-prosfyges-tou-dimitri-giannakopoulou-gia-tis-poines-kai-to-prostimo-ton-200-000-evro/",
     "source": "totalbasket.gr",
     "subtitle": "Οι αναρτήσεις του για τη διαφορά των 63 βολών στους τελικούς της GBL έφεραν τις καταγγελίες του Ολυμπιακού.",
@@ -23425,6 +23432,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74470",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-choris-mitogloy-kai-mantzoyka-o-panathinaikos-sto-ntermpi-me-20261210-1320.jpg",
+    "imported": 1797012162.3566837,
     "link": "https://totalbasket.gr/choris-mitoglou-kai-mantzouka-o-panathinaikos-sto-nterbi-me-ton-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Μήτογλου κάνει ατομικό πρόγραμμα και η επιστροφή του στη δράση προγραμματίζεται τις επόμενες μέρες.",
