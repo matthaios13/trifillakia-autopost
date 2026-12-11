@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-hamburgfc-6768ff.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25797,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-hamburgfc-6768ff.jpg?itok=gVw8gFJS",
+    "title": "ELABET: Αμβούργο – Σάλκε: Μονομαχία με “Ενισχύσεις” στο γκολ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25797/elabet-amvoyrgo-salke-monomahia-me-enishyseis-sto-gkol"
+   },
+   {
     "image": "",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25793,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpartzokas-prin-to-ntermpi-oi-kataggelies-moy-dinoyn-megalyt-20261210-1118.jpg?itok=EMB0DiqP",
     "title": "Μπαρτζώκας πριν το ντέρμπι: «Οι καταγγελίες μου δίνουν μεγαλύτερο κίνητρο»",
     "url": "https://www.trifillakia.gr/mpasket/article/25746/mpartzokas-prin-to-ntermpi-oi-kataggelies-moy-dinoyn-megalytero-kinitro"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25745,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520.jpg?itok=xsWQeIXs",
-    "title": "Ο Ταϊρίκ Τζόουνς είναι έτοιμος για το ντέρμπι",
-    "url": "https://www.trifillakia.gr/mpasket/article/25745/o-tairik-tzooyns-einai-etoimos-gia-to-ntermpi"
    }
   ],
   "rss_floor": 25103,
@@ -20427,6 +20427,12 @@
     "vb": "6312222599375808050"
    },
    "tries": 1
+  },
+  "news:25798": {
+   "at": 1797008921.927735,
+   "claim": "48832266044",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
