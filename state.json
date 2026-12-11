@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25775,
+  "last": 25776,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20266,6 +20266,12 @@
    },
    "tries": 3
   },
+  "news:25776": {
+   "at": 1796965333.1155941,
+   "claim": "48717449233",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22785,6 +22791,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-11",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-11-retro.jpg",
+    "imported": 1796965246.5584087,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-11/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 11 Δεκεμβρίου 2025 ο Παναθηναϊκός έμεινε στην ισοπαλία 0-0 με τη Βικτόρια Πλζεν εντός έδρας, για το Europa League, φάση πρωταθλήματος.",
