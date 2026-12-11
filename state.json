@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25815,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg?itok=YwTjTfnO",
+    "title": "Ομπράντοβιτς: «Θέλω να αναφερθώ στον Ναν» – Η αποκάλυψη μετά το ντέρμπι",
+    "url": "https://www.trifillakia.gr/mpasket/article/25815/omprantovits-thelo-na-anafertho-ston-nan-i-apokalypsi-meta-to-ntermpi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-74818.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25814,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-freiburg-dilosi-2026-12-10.jpg?itok=ubJ1opvQ",
     "title": "Νίστρουπ για Φράιμπουργκ: «Δύο γκολ σε τέσσερα λεπτά μας ταρακούνησαν»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25765/nistroyp-gia-fraimpoyrgk-dyo-gkol-se-tessera-lepta-mas-tarakoynisan"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-vathmologia-conference-oktada-2026-12-10.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25764,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-vathmologia-conference-oktada-2026-12-10.jpg?itok=uXVOJ6Ib",
-    "title": "Conference League: Ο Παναθηναϊκός παίζει την οκτάδα με την Μπράιτον στο ΟΑΚΑ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25764/conference-league-o-panathinaikos-paizei-tin-oktada-me-tin-mpraiton-sto"
    }
   ],
   "rss_floor": 25103,
@@ -20713,6 +20713,12 @@
     "vb": "6312314936917410974"
    },
    "tries": 1
+  },
+  "news:25816": {
+   "at": 1797030938.0779977,
+   "claim": "48894114496",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
