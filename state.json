@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-74818.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25814,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-74818.jpg?itok=pqOLVCK1",
+    "title": "Ο Παναθηναϊκός βρήκε τις απαντήσεις, ο Ολυμπιακός άφησε την ευκαιρία να χαθεί",
+    "url": "https://www.trifillakia.gr/mpasket/article/25814/o-panathinaikos-vrike-tis-apantiseis-o-olympiakos-afise-tin-eykairia-na-hathei"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-lesor-nikh-ntermpi-dilosis-2026-12-12.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25813,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-vathmologia-conference-oktada-2026-12-10.jpg?itok=uXVOJ6Ib",
     "title": "Conference League: Ο Παναθηναϊκός παίζει την οκτάδα με την Μπράιτον στο ΟΑΚΑ",
     "url": "https://www.trifillakia.gr/podosfairo/article/25764/conference-league-o-panathinaikos-paizei-tin-oktada-me-tin-mpraiton-sto"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-rogkavopoylos-tha-paroyme-ti-niki-kai-tha-to-apodeixoyme-20261210-1718.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25762,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-rogkavopoylos-tha-paroyme-ti-niki-kai-tha-to-apodeixoyme-20261210-1718.jpg?itok=GDv7Y7ya",
-    "title": "Ρογκαβόπουλος: «Θα πάρουμε τη νίκη και θα το αποδείξουμε»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25762/rogkavopoylos-tha-paroyme-ti-niki-kai-tha-to-apodeixoyme"
    }
   ],
   "rss_floor": 25103,
@@ -20703,6 +20703,12 @@
     "vb": "6312314770911331138"
    },
    "tries": 1
+  },
+  "news:25815": {
+   "at": 1797030898.2139947,
+   "claim": "48894114496",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
