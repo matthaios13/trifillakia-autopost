@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-pleyro-toy-servikoy-laoy-o-panathinaikos-meta-tin-tragod-20261212-1921.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25853,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-pleyro-toy-servikoy-laoy-o-panathinaikos-meta-tin-tragod-20261212-1921.jpg?itok=E3qRhNJy",
+    "title": "Στο πλευρό του σερβικού λαού ο Παναθηναϊκός μετά την τραγωδία στο Βελιγράδι",
+    "url": "https://www.trifillakia.gr/mpasket/article/25853/sto-pleyro-toy-servikoy-laoy-o-panathinaikos-meta-tin-tragodia-sto-veligradi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/952515898_1011749155331815_2883369880610938756_n.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25851,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpoyeno-terastio-perioysiako-stoicheio-to-panathinaikos-olym-20261211-2022.jpg?itok=ReBHqFjN",
     "title": "Μπουένο: «Τεράστιο περιουσιακό στοιχείο το Παναθηναϊκός-Ολυμπιακός» – 24 ομάδες και Summer League στο μέλλον",
     "url": "https://www.trifillakia.gr/mpasket/article/25806/mpoyeno-terastio-perioysiako-stoiheio-to-panathinaikos-olympiakos-24-omades"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25805,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023.jpg?itok=pv5WHLoA",
-    "title": "Διαμαντίδης: «Μακάρι να δούμε τελικό Παναθηναϊκός-Ολυμπιακός!»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25805/diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos"
    }
   ],
   "rss_floor": 25103,
@@ -21195,6 +21195,12 @@
     "vb": "6312631594857134701"
    },
    "tries": 1
+  },
+  "news:25854": {
+   "at": 1797106434.1668007,
+   "claim": "49019575490",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
