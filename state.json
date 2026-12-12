@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25828,
+  "last": 25833,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20824,6 +20824,12 @@
    },
    "tries": 3
   },
+  "news:25832": {
+   "at": 1797052017.420331,
+   "claim": "48934267741",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23353,6 +23359,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74877",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-sko-20261212-0422.jpg",
+    "imported": 1797051922.4489744,
     "link": "https://totalbasket.gr/o-sloukas-perase-ton-spanouli-kai-bike-stin-tetrada-ton-skorer-tis-evroligkas/",
     "source": "totalbasket.gr",
     "subtitle": "Το ιστορικό τρίποντο μπήκε στην τέταρτη περίοδο του ντέρμπι «αιωνίων» με τον Ολυμπιακό.",
@@ -23373,6 +23380,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-12",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-12-retro.jpg",
+    "imported": 1797051922.4489744,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-12/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 2-0 για τον Παναθηναϊκό απέναντι στη Νιού Σέιντς εκτός έδρας, στις 12 Δεκεμβρίου 2024 (Conference League, φάση πρωταθλήματος). Τα γκολ των «πρασίνων»: Τζούριτσιτς 15′, Ιωαννίδης 62′ (πέν.).",
