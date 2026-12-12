@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas-20261212-0020.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25817,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas-20261212-0020.jpg?itok=gn4fY450",
+    "title": "Καμπερίδης: «Είμαστε ακόμα αρκετά μακριά από το ταβάνι μας»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25817/kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-74805.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25816,
@@ -351,14 +359,6 @@
     "thumb": "",
     "title": "Αγκαλιάστε όλοι την ομάδα, το ποτάμι πλέον δεν γυρίζει πίσω!",
     "url": "https://www.trifillakia.gr/blogs/mat/25767/agkaliaste-oloi-tin-omada-to-potami-pleon-den-gyrizei-piso"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-freiburg-pao-ittes-telikes-2026-12-10.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25766,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-freiburg-pao-ittes-telikes-2026-12-10.jpg?itok=ke2Nyi6q",
-    "title": "Φράιμπουργκ – Παναθηναϊκός 2-1: Έχασε με δύο μόλις τελικές στον στόχο του αντιπάλου",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25766/fraimpoyrgk-panathinaikos-2-1-ehase-me-dyo-molis-telikes-ston-stoho-toy"
    }
   ],
   "rss_floor": 25103,
@@ -20733,6 +20733,12 @@
     "vb": "6312346107617674023"
    },
    "tries": 1
+  },
+  "news:25818": {
+   "at": 1797038368.4339683,
+   "claim": "48910406224",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
