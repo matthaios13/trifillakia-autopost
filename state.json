@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-cheis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-20261212-0219.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25824,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-cheis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-20261212-0219.jpg?itok=My42wEIp",
+    "title": "Ο Χέις-Ντέιβις τρόλαρε τους οπαδούς του Ολυμπιακού: «Μείνετε δυνατοί, αγόρια»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25824/o-heis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-dynatoi-agoria"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giampoysele-kapoies-meres-ta-soyt-mpainoyn-kapoies-ochi-20261212-0118.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25823,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ataman-eimai-o-pio-epitychimenos-tis-teleytaias-dekaetias-20261211-0118.jpg?itok=kr4Xp4rR",
     "title": "Αταμάν: «Είμαι ο πιο επιτυχημένος της τελευταίας δεκαετίας»",
     "url": "https://www.trifillakia.gr/mpasket/article/25775/ataman-eimai-o-pio-epityhimenos-tis-teleytaias-dekaetias"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos_14.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25774,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos_14.jpg?itok=7SyW1LkD",
-    "title": "Conference League: Η βαθμολογία της διοργάνωσης – Που βρίσκεται ο Παναθηναϊκός",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25774/conference-league-i-vathmologia-tis-diorganosis-poy-vrisketai-o"
    }
   ],
   "rss_floor": 25103,
@@ -20793,6 +20793,12 @@
     "vb": "6312373202655700595"
    },
    "tries": 1
+  },
+  "news:25825": {
+   "at": 1797044829.2344549,
+   "claim": "48921564761",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
