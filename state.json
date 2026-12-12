@@ -20935,7 +20935,8 @@
    "tries": 3
   },
   "news:25841": {
-   "at": 1797067140.2154646,
+   "at": 1797067355.7943814,
+   "claim": "48957103626",
    "nets": {
     "fb": "349363601832677_1789315349861896",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AQDoTkUhphprYxlOWsoQWM9'}",
@@ -22672,7 +22673,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:71385",
    "bala24.gr:91208",
    "bala24.gr:90475",
    "bala24.gr:90298",
@@ -23071,7 +23071,8 @@
    "totalbasket.gr:74877",
    "totalbasket.gr:74891",
    "totalbasket.gr:74889",
-   "totalbasket.gr:74895"
+   "totalbasket.gr:74895",
+   "totalbasket.gr:74922"
   ],
   "done_titles": [
    "Στον δεύτερο όμιλο της Waterpolo League 2 το πόλο γυναικών του Παναθηναϊκού",
