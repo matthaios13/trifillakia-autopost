@@ -2087,6 +2087,46 @@
    "since": 1796238335.6533628,
    "team": "football"
   },
+  "tb:GKPpbrvC": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "8WFCnEH1",
+    "away_score": 20,
+    "comp": "Α1",
+    "comp_full": "ΕΛΛΑΔΑ: Α1",
+    "comp_logo": "https://static.flashscore.com/res/image/data/E18keuRp-OvnhoGhE.png",
+    "home": "Χανιά",
+    "home_id": "r9SGgyR4",
+    "home_score": 3,
+    "id": "GKPpbrvC",
+    "info": "",
+    "periods": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    "round": "",
+    "stage": "1",
+    "stage_id": "bTA0nNto",
+    "start": 1797083100,
+    "status": "3",
+    "tour_id": "hfdcqrn4",
+    "tour_path": "/water-polo/greece/a1/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 12",
+   "round": "12η Αγωνιστική",
+   "since": 1797087660.8692367,
+   "team": "waterpolo"
+  },
   "tb:IJdfnsIr": {
    "ev": {
     "away": "Μπρασόφ",
