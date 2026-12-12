@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao-box.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25859,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao-box.jpg?itok=mjXVkRnd",
+    "title": "Το 1998 στην Πάτρα: πρωταθλητές οι πυγμάχοι του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25859/to-1998-stin-patra-protathlites-oi-pygmahoi-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/6a8c86f3d45e8.image_.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25858,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg?itok=4Bej1DVX",
     "title": "Ομπράντοβιτς: «Ο Ναν ήταν στο νοσοκομείο, αλλά βοήθησε την ομάδα χωρίς να είναι 100%»",
     "url": "https://www.trifillakia.gr/mpasket/article/25811/omprantovits-o-nan-itan-sto-nosokomeio-alla-voithise-tin-omada-horis-na-einai"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25810,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023_0.jpg?itok=MlMOXY1t",
-    "title": "Παναθηναϊκός – Ολυμπιακός 83-76: Το ντέρμπι με τον Μπόνγκα και τα τρίποντα",
-    "url": "https://www.trifillakia.gr/mpasket/article/25810/panathinaikos-olympiakos-83-76-to-ntermpi-me-ton-mpongka-kai-ta-triponta"
    }
   ],
   "rss_floor": 25103,
