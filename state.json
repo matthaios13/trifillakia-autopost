@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-fulhamfc-86ab9a.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25839,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-fulhamfc-86ab9a.jpg?itok=l-Pxwkwf",
+    "title": "ELABET: Διπλή ευκαιρία η Φούλαμ σε σούπερ «Ενισχυμένο» Bet Builder",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25839/elabet-dipli-eykairia-i-foylam-se-soyper-enishymeno-bet"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-liverpoolfc-fdceb5.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25838,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-oktada-conference-league-2026-12-11.jpg?itok=_B39bX7b",
     "title": "Τα σενάρια του Παναθηναϊκού για την οκτάδα του Conference League",
     "url": "https://www.trifillakia.gr/podosfairo/article/25788/ta-senaria-toy-panathinaikoy-gia-tin-oktada-toy-conference-league"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-louza-apotheose-pao-opadous-2026-12-11.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25785,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-louza-apotheose-pao-opadous-2026-12-11.jpg?itok=gRgz-9G4",
-    "title": "Λούζα για τους οπαδούς του Παναθηναϊκού: «Δεν έχω ξαναζήσει κάτι τέτοιο στην καριέρα μου»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25785/loyza-gia-toys-opadoys-toy-panathinaikoy-den-eho-xanazisei-kati-tetoio-stin"
    }
   ],
   "rss_floor": 25103,
@@ -20893,6 +20893,12 @@
     "vb": "6312448841792659242"
    },
    "tries": 1
+  },
+  "news:25840": {
+   "at": 1797062863.0256276,
+   "claim": "48949054089",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
