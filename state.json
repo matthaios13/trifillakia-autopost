@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25825,
+  "last": 25828,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20804,6 +20804,12 @@
    },
    "tries": 1
   },
+  "news:25827": {
+   "at": 1797048404.7778037,
+   "claim": "48928730685",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23333,6 +23339,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74869",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-fransisko-valame-piesi-stin-amyna-sto-deytero-imichrono-20261212-0320.jpg",
+    "imported": 1797048320.6161625,
     "link": "https://totalbasket.gr/fransisko-valame-piesi-stin-amyna-sto-deftero-imichrono/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος γκαρντ ξεχώρισε την πίεση της τρίτης περιόδου και τη βραδιά του Φουρνιέ στον Ολυμπιακό.",
@@ -23352,6 +23359,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74867",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-entzai-etsi-einai-to-mpasket-prepei-na-sikotheis-to-minyma-m-20261212-0319.jpg",
+    "imported": 1797048320.6161625,
     "link": "https://totalbasket.gr/entzai-etsi-einai-to-basket-prepei-na-sikotheis-to-minyma-meta-tin-itta-apo-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ολυμπιακός έχασε πολλά ριμπάουντ και έκανε λάθη, ενώ ο Βεζένκοφ έλειπε από το ντέρμπι.",
