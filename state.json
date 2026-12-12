@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25834,
+  "last": 25836,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20854,6 +20854,12 @@
    },
    "tries": 3
   },
+  "news:25835": {
+   "at": 1797059864.2337344,
+   "claim": "48945032003",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23383,6 +23389,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74891",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-nt-20261212-0619.jpg",
+    "imported": 1797059122.9856696,
     "link": "https://totalbasket.gr/agkalia-kai-kouventoula-obrantovits-me-bartzoka-prin-to-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Η χειραψία έγινε λίγο πριν το τζάμπολ της 16ης αγωνιστικής, με την κορυφή της βαθμολογίας στο στόχαστρο.",
@@ -23403,6 +23410,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74889",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oi-vathmoi-toy-panathinaikoy-dekara-o-mpongka-8-gia-fransisk-20261212-0618.jpg",
+    "imported": 1797059122.9856696,
     "link": "https://totalbasket.gr/oi-vathmoi-tou-panathinaikou-dekara-o-bongka-8-gia-fransisko-kai-giabousele/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Φαλ με 2 ήταν ο χαμηλότερος βαθμός, με μόλις 5:47 συμμετοχή στο ντέρμπι.",
