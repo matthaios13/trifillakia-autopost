@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25816,
+  "last": 25820,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20724,6 +20724,12 @@
    },
    "tries": 1
   },
+  "news:25817": {
+   "at": 1797038336.2709234,
+   "claim": "48910406224",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23253,6 +23259,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74841",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas-20261212-0020.jpg",
+    "imported": 1797037539.6679392,
     "link": "https://totalbasket.gr/kaberidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas/",
     "source": "totalbasket.gr",
     "subtitle": "Ο βοηθός του Ομπράντοβιτς αποκάλυψε το πρόγραμμα του Μπόνγκα: έρχεται στο γήπεδο τρεις ώρες πριν.",
@@ -23273,6 +23280,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74839",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiri-20261212-0019.jpg",
+    "imported": 1797037539.6679392,
     "link": "https://totalbasket.gr/bongka-o-obrantovits-mas-ekane-dynati-omilia-sta-apodytiria/",
     "source": "totalbasket.gr",
     "subtitle": "Ο πανηγυρισμός του Γερμανού φόργουορντ ξεκίνησε από την εθνική ομάδα και τον Σρέντερ.",
@@ -23293,6 +23301,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74837",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-to-valte-ti-lezanta-toy-panathinaikoy-me-diamantidi-nikolas-20261212-0018.jpg",
+    "imported": 1797037539.6679392,
     "link": "https://totalbasket.gr/to-valte-ti-lezanta-tou-panathinaikou-me-diamantidi-nikolas-kai-alverti/",
     "source": "totalbasket.gr",
     "subtitle": "Οι τρεις είχαν κατακτήσει μαζί το triple crown το 2009, με πρωτάθλημα, Κύπελλο και Euroleague.",
@@ -23313,6 +23322,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74835",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-choyantso-megali-niki-gia-emas-kai-toys-filoys-tis-omadas-20261212-0018.jpg",
+    "imported": 1797037539.6679392,
     "link": "https://totalbasket.gr/chouantso-megali-niki-gia-emas-kai-tous-filous-tis-omadas/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Παναθηναϊκός είχε σχεδιάσει την άμυνά του πάνω στον Σάσα Βεζένκοφ, παρά την απουσία του.",
