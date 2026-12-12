@@ -20855,7 +20855,8 @@
    "tries": 3
   },
   "news:25835": {
-   "at": 1797059892.3476696,
+   "at": 1797060097.982624,
+   "claim": "48945930672",
    "nets": {
     "fb": "349363601832677_1789218496538248",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AEzXD0GMxIFhfnZfXiv9oI3'}",
@@ -23403,7 +23404,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74891",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-nt-20261212-0619.jpg",
-    "imported": 1797059122.9856696,
+    "imported": 1797060011.251395,
     "link": "https://totalbasket.gr/agkalia-kai-kouventoula-obrantovits-me-bartzoka-prin-to-nterbi/",
     "source": "totalbasket.gr",
     "subtitle": "Η χειραψία έγινε λίγο πριν το τζάμπολ της 16ης αγωνιστικής, με την κορυφή της βαθμολογίας στο στόχαστρο.",
@@ -23424,7 +23425,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74889",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oi-vathmoi-toy-panathinaikoy-dekara-o-mpongka-8-gia-fransisk-20261212-0618.jpg",
-    "imported": 1797059122.9856696,
+    "imported": 1797060011.251395,
     "link": "https://totalbasket.gr/oi-vathmoi-tou-panathinaikou-dekara-o-bongka-8-gia-fransisko-kai-giabousele/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Φαλ με 2 ήταν ο χαμηλότερος βαθμός, με μόλις 5:47 συμμετοχή στο ντέρμπι.",
