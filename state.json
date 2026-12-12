@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25855,
+  "last": 25857,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21206,6 +21206,12 @@
    },
    "tries": 1
   },
+  "news:25856": {
+   "at": 1797113506.1699731,
+   "claim": "49032667141",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23734,6 +23740,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55365",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/12/MCC-Sham_FB-030_full.jpg",
+    "imported": 1797113427.2831616,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-elkhart-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα από το Έλκχαρτ έπαιζε στο περιφερειακό Interstate Football League απέναντι σε συλλόγους της Ιντιάνα και του Μίσιγκαν και σήμερα έχει αναστείλει τη λειτουργία της.",
@@ -23753,6 +23760,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:29882",
     "image": "https://www.pao1908.com/wp-content/uploads/2024/12/12/vitalis-1-1024x576-1.jpg",
+    "imported": 1797113427.2831616,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1948-epaize-me-amnisia-o-mathios-2/",
     "source": "pao1908.com",
     "subtitle": "Στο φιλικό με τη Φενέρμπαξε στη Λεωφόρο ο τερματοφύλακας του Παναθηναϊκού δεν θυμόταν μεγάλο μέρος του αγώνα και κατέρρευσε μετά το τέλος.",
