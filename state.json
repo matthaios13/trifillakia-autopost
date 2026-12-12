@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25844,
+  "last": 25846,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20974,6 +20974,12 @@
    },
    "tries": 1
   },
+  "news:25845": {
+   "at": 1797084448.609716,
+   "claim": "48983324076",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23503,6 +23509,7 @@
     "feature": true,
     "guid": "bala24.gr:95303",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95303.jpg",
+    "imported": 1797084322.5766735,
     "link": "https://bala24.gr/taborda-ixera-oti-kapoia-stigmi-tha-epairna-tin-efkairia-mou/",
     "source": "bala24.gr",
     "subtitle": "Ο Βισέντε Ταμπόρδα μίλησε για τους δύσκολους πρώτους μήνες στον Παναθηναϊκό, τη σχέση του με τους φιλάθλους και το όνειρό του να αγωνιστεί στη Μάντσεστερ Γιουνάιτεντ.",
@@ -23521,6 +23528,7 @@
     "feature": true,
     "guid": "bala24.gr:95300",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95300.jpg",
+    "imported": 1797084322.5766735,
     "link": "https://bala24.gr/panathinaikos-anakoinose-ti-chorigiki-synergasia-me-to-efood/",
     "source": "bala24.gr",
     "subtitle": "Η νέα συμφωνία με μία από τις μεγαλύτερες πλατφόρμες delivery της χώρας έχει στο επίκεντρο τον φίλαθλο και στοχεύει να αναβαθμίσει την ποδοσφαιρική εμπειρία εντός και εκτός γηπέδου.",
