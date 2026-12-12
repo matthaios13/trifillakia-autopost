@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-to-valte-ti-lezanta-toy-panathinaikoy-me-diamantidi-nikolas-20261212-0018.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25819,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-to-valte-ti-lezanta-toy-panathinaikoy-me-diamantidi-nikolas-20261212-0018.jpg?itok=bECP57zn",
+    "title": "Το «βάλτε τη λεζάντα» του Παναθηναϊκού με Διαμαντίδη, Νίκολας και Αλβέρτη",
+    "url": "https://www.trifillakia.gr/mpasket/article/25819/to-valte-ti-lezanta-toy-panathinaikoy-me-diamantidi-nikolas-kai-alverti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiri-20261212-0019.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25818,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ataman-o-vezenkof-itan-poly-konta-ston-panathinaiko-ton-pira-20261210-2120.jpg?itok=y3FPYucq",
     "title": "Αταμάν: «Ο Βεζένκοφ ήταν πολύ κοντά στον Παναθηναϊκό, τον πήρα τηλέφωνο»",
     "url": "https://www.trifillakia.gr/mpasket/article/25770/ataman-o-vezenkof-itan-poly-konta-ston-panathinaiko-ton-pira-tilefono"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94982.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25768,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94982.jpg?itok=NuTr559M",
-    "title": "Νίστρουπ: «Δύο διαφορετικά ημίχρονα – Πιο αποτελεσματική η Φράιμπουργκ»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25768/nistroyp-dyo-diaforetika-imihrona-pio-apotelesmatiki-i-fraimpoyrgk"
    }
   ],
   "rss_floor": 25103,
@@ -20753,6 +20753,12 @@
     "vb": "6312346377621521445"
    },
    "tries": 1
+  },
+  "news:25820": {
+   "at": 1797038432.6850255,
+   "claim": "48910406224",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
