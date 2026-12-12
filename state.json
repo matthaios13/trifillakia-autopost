@@ -20935,7 +20935,8 @@
    "tries": 3
   },
   "news:25841": {
-   "at": 1797066972.5805333,
+   "at": 1797067125.4896815,
+   "claim": "48956647846",
    "nets": {
     "fb": "349363601832677_1789315349861896",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AIxlxxmJ0LdoYhLp_cNgMGU'}",
@@ -23477,7 +23478,7 @@
   ],
   "items": [
    {
-    "added": 1797066843.1519148,
+    "added": 1797067019.0679712,
     "body": "\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe loading=\"lazy\" title=\"GREEK DERBY RIVALS COLLIDE! | Panathinaikos AKTOR - Olympiacos | R16 Basketball Highlights 2026-27\" width=\"1240\" height=\"698\" src=\"https://www.youtube.com/embed/iCV4LWghrQA?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n",
     "category": "Μπασκετ",
     "feature": true,
@@ -23501,7 +23502,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74895",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oi-vathmoi-toy-panathinaikoy-dekara-o-mpongka-8-gia-fransisk-20261212-0618.jpg",
-    "imported": 1797066843.1519148,
+    "imported": 1797067019.0679712,
     "link": "https://totalbasket.gr/o-panigyrismos-tou-bongka-echei-germaniki-katagogi/",
     "source": "totalbasket.gr",
     "subtitle": "Με 4/4 τρίποντα και 23 βαθμούς αξιολόγησης ο Γερμανός φόργουορντ ξεχώρισε στο ντέρμπι.",
