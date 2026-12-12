@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-cityfc-3f4f81_0.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25841,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-cityfc-3f4f81_0.jpg?itok=Rr2_mRlp",
+    "title": "ELABET: Μαν. Σίτι – Τσέλσι με 0% γκανιότα και “Ενισχύσεις” σκοραρίσματος",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25841/elabet-man-siti-tselsi-me-0-gkaniota-kai-enishyseis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-malagafc-91413f.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25840,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5470518-1.jpg?itok=JcgTiM5f",
     "title": "Κωνσταντινίδου και Λαμπκόφσκα στην κορυφαία ομάδα της 8ης αγωνιστικής",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25790/konstantinidoy-kai-lampkofska-stin-koryfaia-omada-tis-8is-agonistikis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-tiganis-symeonidis-kai-agrafiotis-sto-olympiakos-paok-20261211-1219.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25789,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-tiganis-symeonidis-kai-agrafiotis-sto-olympiakos-paok-20261211-1219.jpg?itok=4qHw477i",
-    "title": "Τηγάνης, Συμεωνίδης και Αγραφιώτης στο Ολυμπιακός-ΠΑΟΚ",
-    "url": "https://www.trifillakia.gr/mpasket/article/25789/tiganis-symeonidis-kai-agrafiotis-sto-olympiakos-paok"
    }
   ],
   "rss_floor": 25103,
@@ -20943,6 +20943,12 @@
     "vb": "6312466092618737331"
    },
    "tries": 1
+  },
+  "news:25842": {
+   "at": 1797066975.526388,
+   "claim": "48956195173",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
