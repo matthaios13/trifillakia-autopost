@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25823,
+  "last": 25825,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20784,6 +20784,12 @@
    },
    "tries": 1
   },
+  "news:25824": {
+   "at": 1797044793.9054499,
+   "claim": "48921564761",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23313,6 +23319,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74855",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-cheis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-20261212-0219.jpg",
+    "imported": 1797043984.1612308,
     "link": "https://totalbasket.gr/o-cheis-nteivis-trolare-tous-opadous-tou-olybiakou-meinete-dynatoi-agoria/",
     "source": "totalbasket.gr",
     "subtitle": "Το βίντεο τον δείχνει να παίζει μόνος του στο άδειο T-Center, με μια κόκκινη σημαιούλα στη λεζάντα.",
@@ -23332,6 +23339,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74848",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-foyrnie-meta-to-ntermpi-mono-mesa-apo-ton-pono-sfyrilatoymas-20261212-0119.jpg",
+    "imported": 1797043984.1612308,
     "link": "https://totalbasket.gr/fournie-meta-to-nterbi-mono-mesa-apo-ton-pono-sfyrilatoumaste/",
     "source": "totalbasket.gr",
     "subtitle": "Ανάρτηση με φωτογραφία των παικτών του Ολυμπιακού από το Telekom Center και το hashtag #WeMoveAsOne.",
