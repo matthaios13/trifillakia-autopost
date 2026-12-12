@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25846,
+  "last": 25849,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21086,6 +21086,12 @@
    },
    "tries": 1
   },
+  "news:25847": {
+   "at": 1797091628.1370113,
+   "claim": "48995333840",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22804,7 +22810,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:54678",
    "bala24.gr:91278",
    "pao1908.com:54681",
    "bala24.gr:91302",
@@ -23203,7 +23208,8 @@
    "bala24.gr:95300",
    "bala24.gr:95303",
    "pao1908.com:55334",
-   "totalbasket.gr:74961"
+   "totalbasket.gr:74961",
+   "bala24.gr:95335"
   ],
   "done_titles": [
    "Διπλή πρόκριση για τον Γκιώνη στο WTT Feeder II του Ντίσελντορφ",
@@ -23615,6 +23621,7 @@
     "feature": true,
     "guid": "bala24.gr:95335",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95335.jpg",
+    "imported": 1797091531.495077,
     "link": "https://bala24.gr/panathinaikos-me-23-podosfairistes-i-apostoli-gia-to-nterbi-me-ton-paok/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός ολοκλήρωσε την προετοιμασία του για την εκτός έδρας αναμέτρηση με τον ΠΑΟΚ, με τον Τζέικομπ Νίστρουπ να ανακοινώνει την αποστολή των «πράσινων».",
@@ -23631,6 +23638,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55334",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/12/5480588-1.jpg",
+    "imported": 1797091531.495077,
     "link": "https://www.pao1908.com/nea/synexise-nikifora-sto-kataprasino-irakleio/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα του Δημήτρη Μάζη προηγήθηκε 0-5 στο πρώτο οκτάλεπτο και έφτασε σε διψήφια διαφορά στο τρίτο, με περίπου 200 οπαδούς στην εξέδρα.",
@@ -23651,6 +23659,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74961",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-iraklis-dyo-amerikanoi-ektos-gia-to-taxidi-sto-oaka-20261212-1519.jpg",
+    "imported": 1797091531.495077,
     "link": "https://totalbasket.gr/iraklis-dyo-amerikanoi-ektos-gia-to-taxidi-sto-oaka/",
     "source": "totalbasket.gr",
     "subtitle": "Η αποστολή των κυανόλευκων για την Αθήνα αποτελείται από μόλις 11 παίκτες.",
