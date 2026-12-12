@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5494084-1.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
+    "nid": 25850,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5494084-1.jpg?itok=YWeRu8sn",
+    "title": "Νίκη του Παναθηναϊκού επί της Αγίας Παρασκευής με δύο γκολ της Πις",
+    "url": "https://www.trifillakia.gr/podosfairo-gynaikon/article/25850/niki-toy-panathinaikoy-epi-tis-agias-paraskeyis-me-dyo-gkol-tis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-iraklis-dyo-amerikanoi-ektos-gia-to-taxidi-sto-oaka-20261212-1519.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25849,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-20261211-2055.jpg?itok=b6mcWO3g",
     "title": "Ο Ναν ξεπέρασε τον Μπατίστ και ανέβηκε στη δεύτερη θέση της ιστορίας του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket/article/25804/o-nan-xeperase-ton-mpatist-kai-anevike-sti-deyteri-thesi-tis-istorias-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka-20261211-1920.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25802,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka-20261211-1920.jpg?itok=WX2FoVEg",
-    "title": "Ντέρμπι αιωνίων: Οι 12άδες Ομπράντοβιτς και Μπαρτζώκα",
-    "url": "https://www.trifillakia.gr/mpasket/article/25802/ntermpi-aionion-oi-12ades-omprantovits-kai-mpartzoka"
    }
   ],
   "rss_floor": 25103,
