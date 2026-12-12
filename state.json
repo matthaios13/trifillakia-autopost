@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25850,
+  "last": 25851,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -1190,6 +1190,46 @@
    "raw_round": "Αγωνιστική ημέρα: 1",
    "round": "1η Αγωνιστική",
    "since": 1792866316.771346,
+   "team": "volley_m"
+  },
+  "tb:0fvxvGyP": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "d0FeiWQ6",
+    "away_score": 3,
+    "comp": "Novibet Volley League",
+    "comp_full": "ΕΛΛΑΔΑ: Novibet Volley League",
+    "comp_logo": "https://static.flashscore.com/res/image/data/dUqcElC7-feIEyNib.png",
+    "home": "ΠΑΟΚ",
+    "home_id": "vP40jjtD",
+    "home_score": 0,
+    "id": "0fvxvGyP",
+    "info": "",
+    "periods": [
+     [
+      22,
+      25
+     ],
+     [
+      17,
+      25
+     ],
+     [
+      21,
+      25
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "8zxfYRtn",
+    "start": 1797096600,
+    "status": "3",
+    "tour_id": "8nn94rPb",
+    "tour_path": "/volleyball/greece/volley-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 8",
+   "round": "8η Αγωνιστική",
+   "since": 1797102276.125385,
    "team": "volley_m"
   },
   "tb:2LaGfk56": {
@@ -21136,6 +21176,12 @@
    },
    "tries": 1
   },
+  "news:25851": {
+   "at": 1797103054.9751039,
+   "claim": "49013449797",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23664,6 +23710,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55353",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/12/952515898_1011749155331815_2883369880610938756_n.jpg",
+    "imported": 1797102276.125385,
     "link": "https://www.pao1908.com/nea/me-epityxia-i-proti-imera-tou-13ou-kypellou-xristougennon-tis-skopovolis-tou-panathinaikou-diakriseis-kai-koinoniki-prosfora/",
     "source": "pao1908.com",
     "subtitle": "Τέσσερις πρώτες θέσεις στην πρώτη ημέρα της διοργάνωσης, που στηρίζει παράλληλα το έργο του συλλόγου «Το Χαμόγελο του Παιδιού».",
@@ -23684,6 +23731,7 @@
     "feature": false,
     "guid": "bala24.gr:95376",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95376.jpg",
+    "imported": 1797102276.125385,
     "link": "https://bala24.gr/imanol-na-kanoume-ti-zoi-tou-panathinaikou-pio-dyskoli/",
     "source": "bala24.gr",
     "subtitle": "Ο Ιμανόλ Αλγκουαθίλ μίλησε για την αναμέτρηση του Ολυμπιακού με τον Ατρόμητο, την κόπωση των ποδοσφαιριστών του και τη μάχη της κατάκτησης του πρωταθλήματος",
