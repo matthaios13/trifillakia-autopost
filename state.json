@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25842,
+  "last": 25843,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20954,6 +20954,12 @@
    },
    "tries": 3
   },
+  "news:25843": {
+   "at": 1797070008.0202286,
+   "claim": "48961188143",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23483,6 +23489,7 @@
     "feature": true,
     "guid": "totalbasket.gr:74922",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-74922.jpg",
+    "imported": 1797069920.2405994,
     "link": "https://totalbasket.gr/ta-highlights-apo-ti-megali-niki-tou-panathinaikou-sto-proto-nterbi-aionion-tis-sezon/",
     "source": "totalbasket.gr",
     "subtitle": "Δείτε τα καλύτερα στιγμιότυπα από την εντός έδρας νίκη του Παναθηναϊκού επί του Ολυμπιακού στο Telekom Center Athens για την Ευρωλίγκα.",
