@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-12-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 25832,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-12-retro.jpg?itok=eucM23x3",
+    "title": "Σαν σήμερα, 12 Δεκεμβρίου: Νιού Σέιντς – Παναθηναϊκός 0-2 (2024)",
+    "url": "https://www.trifillakia.gr/san-simera/article/25832/san-simera-12-dekemvrioy-nioy-seints-panathinaikos-0-2-2024"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-entzai-etsi-einai-to-mpasket-prepei-na-sikotheis-to-minyma-m-20261212-0319.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25828,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-olympiakos-ntermpi-minyma-filous-2026-12-11.jpg?itok=yI8D3HQy",
     "title": "Ντέρμπι στο ΟΑΚΑ: Το μήνυμα του Παναθηναϊκού προς τους φιλάθλους",
     "url": "https://www.trifillakia.gr/mpasket/article/25779/ntermpi-sto-oaka-to-minyma-toy-panathinaikoy-pros-toys-filathloys"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-verbic-tselie-olympiakos-trifylli-2026-12-11.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25777,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-verbic-tselie-olympiakos-trifylli-2026-12-11.jpg?itok=0--HGF2B",
-    "title": "Βέρμπιτς: Σκόραρε στον Ολυμπιακό και πανηγύρισε με ένα τριφύλλι (vid)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25777/vermpits-skorare-ston-olympiako-kai-panigyrise-me-ena-trifylli-vid"
    }
   ],
   "rss_floor": 25103,
@@ -20833,6 +20833,12 @@
     "vb": "6312403523600041107"
    },
    "tries": 1
+  },
+  "news:25833": {
+   "at": 1797052059.0629394,
+   "claim": "48934267741",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
