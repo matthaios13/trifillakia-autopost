@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiri-20261212-0019.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25818,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiri-20261212-0019.jpg?itok=xWNbx3Cg",
+    "title": "Μπόνγκα: «Ο Ομπράντοβιτς μάς έκανε δυνατή ομιλία στα αποδυτήρια»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25818/mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiria"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas-20261212-0020.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25817,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94982.jpg?itok=NuTr559M",
     "title": "Νίστρουπ: «Δύο διαφορετικά ημίχρονα – Πιο αποτελεσματική η Φράιμπουργκ»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25768/nistroyp-dyo-diaforetika-imihrona-pio-apotelesmatiki-i-fraimpoyrgk"
-   },
-   {
-    "image": "",
-    "label": "BLOG",
-    "nid": 25767,
-    "thumb": "",
-    "title": "Αγκαλιάστε όλοι την ομάδα, το ποτάμι πλέον δεν γυρίζει πίσω!",
-    "url": "https://www.trifillakia.gr/blogs/mat/25767/agkaliaste-oloi-tin-omada-to-potami-pleon-den-gyrizei-piso"
    }
   ],
   "rss_floor": 25103,
@@ -20743,6 +20743,12 @@
     "vb": "6312346242515950149"
    },
    "tries": 1
+  },
+  "news:25819": {
+   "at": 1797038400.7062807,
+   "claim": "48910406224",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
