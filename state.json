@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25843,
+  "last": 25844,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20964,6 +20964,12 @@
    },
    "tries": 1
   },
+  "news:25844": {
+   "at": 1797073635.7614098,
+   "claim": "48966636870",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23493,6 +23499,7 @@
     "feature": false,
     "guid": "totalbasket.gr:74939",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-nan-kai-tzooyns-afisan-piso-tin-kontra-me-mia-agkalia-ayto-k-20261212-1020.jpg",
+    "imported": 1797073522.4454982,
     "link": "https://totalbasket.gr/nan-kai-tzoouns-afisan-piso-tin-kontra-me-mia-agkalia-afto-kanoun-oi-antagonistes/",
     "source": "totalbasket.gr",
     "subtitle": "Το επεισόδιο στη φυσούνα του ΣΕΦ στον περσινό τελικό της GBL έμεινε πια στο παρελθόν.",
