@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95303.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25845,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95303.jpg?itok=iZ0uJfTB",
+    "title": "Ταμπόρδα: «Ήξερα ότι κάποια στιγμή θα έπαιρνα την ευκαιρία μου»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25845/tamporda-ixera-oti-kapoia-stigmi-tha-epairna-tin-eykairia-moy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-nan-kai-tzooyns-afisan-piso-tin-kontra-me-mia-agkalia-ayto-k-20261212-1020.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25844,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-partizanbc-23e72f.jpg?itok=Gu5efKEk",
     "title": "ELABET: Παρτιζάν – Μπαρτσελόνα με Bet Builder στους ανεβασμένους Σέρβους",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25798/elabet-partizan-mpartselona-me-bet-builder-stoys-anevasmenoys"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-hamburgfc-6768ff.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25797,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-hamburgfc-6768ff.jpg?itok=gVw8gFJS",
-    "title": "ELABET: Αμβούργο – Σάλκε: Μονομαχία με “Ενισχύσεις” στο γκολ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25797/elabet-amvoyrgo-salke-monomahia-me-enishyseis-sto-gkol"
    }
   ],
   "rss_floor": 25103,
@@ -20983,6 +20983,12 @@
     "vb": "6312539523870870212"
    },
    "tries": 1
+  },
+  "news:25846": {
+   "at": 1797084483.4415274,
+   "claim": "48983324076",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
