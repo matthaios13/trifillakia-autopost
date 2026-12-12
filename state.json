@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-nt-20261212-0619.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25835,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-nt-20261212-0619.jpg?itok=51XtH-wt",
+    "title": "Αγκαλιά και κουβεντούλα Ομπράντοβιτς με Μπαρτζώκα πριν το ντέρμπι",
+    "url": "https://www.trifillakia.gr/mpasket/article/25835/agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-ntermpi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-alafouzos-proposi-euroleague-platforma-2026-12-12.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25834,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_10.jpg?itok=h9S_Syd1",
     "title": "Έως τη Δευτέρα οι αιτήσεις διαπίστευσης για το ματς του βόλεϊ ανδρών",
     "url": "https://www.trifillakia.gr/volei-andron/article/25782/eos-ti-deytera-oi-aitiseis-diapisteysis-gia-to-mats-toy-volei-andron"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_0679.jpg",
-    "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
-    "nid": 25781,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_0679.jpg?itok=iIkWvKlk",
-    "title": "Αντίπαλο από τη Σλοβενία έχει ο Παναθηναϊκός στη φάση των 32 του EuroCup",
-    "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/25781/antipalo-apo-ti-slovenia-ehei-o-panathinaikos-sti-fasi-ton-32-toy"
    }
   ],
   "rss_floor": 25103,
@@ -20863,6 +20863,12 @@
     "vb": "6312436395855898137"
    },
    "tries": 1
+  },
+  "news:25836": {
+   "at": 1797059895.6686292,
+   "claim": "48945032003",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
