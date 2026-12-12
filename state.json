@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/6a8c86f3d45e8.image_.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25858,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/6a8c86f3d45e8.image_.jpg?itok=MG7AAx-9",
+    "title": "Οι New Haven Shamrocks και η θρυλική ομάδα μπάσκετ του Μιζούρι",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25858/oi-new-haven-shamrocks-kai-i-thryliki-omada-mpasket-toy-mizoyri"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/vitalis-1-1024x576-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25857,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-diamantidis-makari-na-doyme-teliko-panathinaikos-olympiakos-20261211-2023_0.jpg?itok=MlMOXY1t",
     "title": "Παναθηναϊκός – Ολυμπιακός 83-76: Το ντέρμπι με τον Μπόνγκα και τα τρίποντα",
     "url": "https://www.trifillakia.gr/mpasket/article/25810/panathinaikos-olympiakos-83-76-to-ntermpi-me-ton-mpongka-kai-ta-triponta"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bartzokas1.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25809,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bartzokas1.jpg?itok=newJgcxn",
-    "title": "Μπαρτζώκας: «Κάναμε πολλά λάθη και τους δώσαμε αυτοπεποίθηση — ο Παναθηναϊκός άξιζε να κερδίσει.»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25809/mpartzokas-kaname-polla-lathi-kai-toys-dosame-aytopepoithisi-o-panathinaikos"
    }
   ],
   "rss_floor": 25103,
@@ -21235,6 +21235,12 @@
     "vb": "6312676627384770961"
    },
    "tries": 1
+  },
+  "news:25859": {
+   "at": 1797117170.961139,
+   "claim": "49038545584",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
