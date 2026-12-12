@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25857,
+  "last": 25859,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21226,6 +21226,12 @@
    },
    "tries": 1
   },
+  "news:25858": {
+   "at": 1797117131.3890395,
+   "claim": "49038545584",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23754,6 +23760,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55369",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/12/6a8c86f3d45e8.image_.jpg",
+    "imported": 1797117025.6423335,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-new-haven-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Οκτώ πολιτειακοί τίτλοι και δέκα συμμετοχές σε Final Four για το λύκειο του New Haven, που ιδρύθηκε το 1903.",
@@ -23773,6 +23780,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:17860",
     "image": "https://www.pao1908.com/wp-content/uploads/2023/12/13/pao-box.jpg",
+    "imported": 1797117025.6423335,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1998-protoi-kai-kalyteroi-stin-patra/",
     "source": "pao1908.com",
     "subtitle": "Με 108 βαθμούς το τμήμα πυγμαχίας άφησε πίσω την ΑΕΚ με 51 και τον Πολυδεύκη με 42, ενώ τέσσερις αθλητές του ανέβηκαν στην κορυφή των κατηγοριών τους.",
