@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-liverpoolfc-fdceb5.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25838,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-liverpoolfc-fdceb5.jpg?itok=wey42bzK",
+    "title": "ELABET: Η Λίβερπουλ έχει κατακόκκινο Bet Builder αντίδρασης",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25838/elabet-i-liverpoyl-ehei-katakokkino-bet-builder-antidrasis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oi-vathmoi-toy-panathinaikoy-dekara-o-mpongka-8-gia-fransisk-20261212-0618.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25836,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-louza-apotheose-pao-opadous-2026-12-11.jpg?itok=gRgz-9G4",
     "title": "Λούζα για τους οπαδούς του Παναθηναϊκού: «Δεν έχω ξαναζήσει κάτι τέτοιο στην καριέρα μου»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25785/loyza-gia-toys-opadoys-toy-panathinaikoy-den-eho-xanazisei-kati-tetoio-stin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-na-elegxoyme-ta-synaisthimata-mas-prin-to-nterm-20261210-1220.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25783,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-na-elegxoyme-ta-synaisthimata-mas-prin-to-nterm-20261210-1220.jpg?itok=f2ze_LLN",
-    "title": "Ομπράντοβιτς: «Να ελέγξουμε τα συναισθήματά μας» πριν το ντέρμπι με τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/mpasket/article/25783/omprantovits-na-elegxoyme-ta-synaisthimata-mas-prin-to-ntermpi-me-ton"
    }
   ],
   "rss_floor": 25103,
@@ -20883,6 +20883,12 @@
     "vb": "6312448722155297430"
    },
    "tries": 1
+  },
+  "news:25839": {
+   "at": 1797062834.5097518,
+   "claim": "48949054089",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
