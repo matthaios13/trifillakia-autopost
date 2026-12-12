@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mazi-san-ena-i-apantisi-toy-montero-meta-to-ntermpi-20261212-0118.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25822,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mazi-san-ena-i-apantisi-toy-montero-meta-to-ntermpi-20261212-0118.jpg?itok=v1QmXYYP",
+    "title": "«Μαζί σαν ένα»: Η απάντηση του Μοντέρο μετά το ντέρμπι",
+    "url": "https://www.trifillakia.gr/mpasket/article/25822/mazi-san-ena-i-apantisi-toy-montero-meta-to-ntermpi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-choyantso-megali-niki-gia-emas-kai-toys-filoys-tis-omadas-20261212-0018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25820,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ataman-gia-to-skandalo-sti-diaitisia-panta-chaname-me-tin-ts-20261210-2220.jpg?itok=6w_zvSpu",
     "title": "Αταμάν για το σκάνδαλο στη διαιτησία: «Πάντα χάναμε με την Τσαρούχα»",
     "url": "https://www.trifillakia.gr/mpasket/article/25772/ataman-gia-to-skandalo-sti-diaitisia-panta-haname-me-tin-tsaroyha"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-94990.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25771,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-94990.jpg?itok=oUyphKoa",
-    "title": "Λούζα: «Πρέπει να πεισμώσουμε και να κάνουμε το καλύτερο δυνατόν – Θέλαμε να δώσουμε μία μεγάλη νίκη στους οπαδούς»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25771/loyza-prepei-na-peismosoyme-kai-na-kanoyme-to-kalytero-dynaton-thelame-na"
    }
   ],
   "rss_floor": 25103,
@@ -20773,6 +20773,12 @@
     "vb": "6312358175201778192"
    },
    "tries": 1
+  },
+  "news:25823": {
+   "at": 1797041246.1707633,
+   "claim": "48916967731",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
