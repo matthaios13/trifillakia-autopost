@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/mcc-sham_fb-030_full.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25856,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/mcc-sham_fb-030_full.jpg?itok=SB3ckHWt",
+    "title": "Elkhart Shamrocks: η ημιεπαγγελματική ομάδα αμερικανικού ποδοσφαίρου από την Ιντιάνα",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25856/elkhart-shamrocks-i-imiepaggelmatiki-omada-amerikanikoy-podosfairoy-apo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5495600-1.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 25854,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-omprantobits-ntermpi-pao-olympiakos-dilosis-2026-12-12.jpg?itok=IURnsksm",
     "title": "Ομπράντοβιτς: «Το Παναθηναϊκός - Ολυμπιακός δεν είναι ποτέ απλώς ένα ακόμη παιχνίδι»",
     "url": "https://www.trifillakia.gr/mpasket/article/25808/omprantovits-to-panathinaikos-olympiakos-den-einai-pote-aplos-ena-akomi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-thermi-ypodochi-ston-omprantovits-prin-to-tzampol-toy-ntermp-20261211-2022.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25807,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-thermi-ypodochi-ston-omprantovits-prin-to-tzampol-toy-ntermp-20261211-2022.jpg?itok=8njJ5EWf",
-    "title": "Θερμή υποδοχή στον Ομπράντοβιτς πριν το τζάμπολ του ντέρμπι",
-    "url": "https://www.trifillakia.gr/mpasket/article/25807/thermi-ypodohi-ston-omprantovits-prin-to-tzampol-toy-ntermpi"
    }
   ],
   "rss_floor": 25103,
@@ -21215,6 +21215,12 @@
     "vb": "6312661407727755534"
    },
    "tries": 1
+  },
+  "news:25857": {
+   "at": 1797113542.282139,
+   "claim": "49032667141",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
