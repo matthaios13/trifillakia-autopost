@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-a63268f4f8428fd0.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25881,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-a63268f4f8428fd0.jpg?itok=U1XACGCX",
+    "title": "Και ο Λεσόρ εκτός κόντρα στον Ηρακλή",
+    "url": "https://www.trifillakia.gr/mpasket/article/25881/kai-o-lesor-ektos-kontra-ston-irakli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/957155585_1762248568802661_4516623593071024921_n.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25880,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-sko-20261212-0422_0.jpg?itok=4PxMn8lM",
     "title": "Ο Σλούκας πέρασε τον Σπανούλη και μπήκε στην τετράδα των σκόρερ της Ευρωλίγκας",
     "url": "https://www.trifillakia.gr/mpasket/article/25833/o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-skorer-tis-eyroligkas"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-12-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25832,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-12-retro.jpg?itok=eucM23x3",
-    "title": "Σαν σήμερα, 12 Δεκεμβρίου: Νιού Σέιντς – Παναθηναϊκός 0-2 (2024)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25832/san-simera-12-dekemvrioy-nioy-seints-panathinaikos-0-2-2024"
    }
   ],
   "rss_floor": 25103,
