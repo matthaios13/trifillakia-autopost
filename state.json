@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25889,
+  "last": 25891,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21696,6 +21696,12 @@
    },
    "tries": 1
   },
+  "news:25890": {
+   "at": 1797185515.4775853,
+   "claim": "49145077344",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24297,6 +24303,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75210",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-75210.jpg",
+    "imported": 1797185428.8607576,
     "link": "https://totalbasket.gr/loukits-prepei-na-fygoume-apo-edo-me-to-kefali-psila-ti-eipe-gia-ton-obrantovits/",
     "source": "totalbasket.gr",
     "subtitle": "Ο προπονητής του Ηρακλή μίλησε για τις δύο χαμένες βολές, για το «super sonic mode» των πρασίνων και για την τιμή να αντιμετωπίζει τον Ζέλικο Ομπράντοβιτς.",
@@ -24315,6 +24322,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75203",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/11/totalbasket-p-zeljko-obradovic-2.jpg",
+    "imported": 1797185428.8607576,
     "link": "https://totalbasket.gr/obrantovits-fransisko-na-echei-22-pontous-cheiristike-exairetika-to-paichnidi-sto-telos/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Σέρβος τεχνικός μίλησε για τις επτά απουσίες, εξήγησε πώς θα χρησιμοποιεί τον Γιαμπουσέλε στο «5» και εξέφρασε τα συλλυπητήριά του για την τραγωδία στη χώρα του.",
