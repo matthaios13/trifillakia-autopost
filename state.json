@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panathinaikos-iraklis-100-93-gbl-2026-12-13.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25882,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panathinaikos-iraklis-100-93-gbl-2026-12-13.jpg?itok=q6iRo7dy",
+    "title": "Ο Φρανσίσκο έκρινε το ματς: Ο Παναθηναϊκός νίκησε 100-93 τον Ηρακλή στο T-Center",
+    "url": "https://www.trifillakia.gr/mpasket/article/25882/o-fransisko-ekrine-to-mats-o-panathinaikos-nikise-100-93-ton-irakli-sto-t"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-a63268f4f8428fd0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25881,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-alafouzos-proposi-euroleague-platforma-2026-12-12.jpg?itok=pFr5iG6n",
     "title": "Πενταετής πρόταση Αλαφούζου για την Ευρωλίγκα στην πλατφόρμα του",
     "url": "https://www.trifillakia.gr/mpasket/article/25834/pentaetis-protasi-alafoyzoy-gia-tin-eyroligka-stin-platforma-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-sko-20261212-0422_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25833,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-sko-20261212-0422_0.jpg?itok=4PxMn8lM",
-    "title": "Ο Σλούκας πέρασε τον Σπανούλη και μπήκε στην τετράδα των σκόρερ της Ευρωλίγκας",
-    "url": "https://www.trifillakia.gr/mpasket/article/25833/o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-skorer-tis-eyroligkas"
    }
   ],
   "rss_floor": 25103,
@@ -21655,6 +21655,12 @@
     "vb": "6312942252469315247"
    },
    "tries": 1
+  },
+  "news:25883": {
+   "at": 1797180501.3850098,
+   "claim": "49136051598",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
