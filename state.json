@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25872,
+  "last": 25877,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21436,6 +21436,12 @@
    },
    "tries": 1
   },
+  "news:25875": {
+   "at": 1797167585.523121,
+   "claim": "49112662983",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23996,6 +24002,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55375",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/13/5496437-1.jpg",
+    "imported": 1797166850.2057297,
     "link": "https://www.pao1908.com/nea/anetos-ki-oraios-kontra-ston-ari/",
     "source": "pao1908.com",
     "subtitle": "Ο Παναθηναϊκός κράτησε το αήττητο με 3-0 σετ και ο Κιαπίνι έκανε rotation πριν από το παιχνίδι με την Πφέφινγκεν για το Challenge Cup.",
@@ -24016,6 +24023,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75154",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-choris-nan-kai-cheis-nteivis-o-panathinaikos-kontra-ston-ira-20261213-1217.jpg",
+    "imported": 1797166850.2057297,
     "link": "https://totalbasket.gr/choris-nan-kai-cheis-nteivis-o-panathinaikos-kontra-ston-irakli/",
     "source": "totalbasket.gr",
     "subtitle": "Η «διαβολοβδομάδα» με Ερυθρό Αστέρα και Μπάγερν οδήγησε τον Ομπράντοβιτς σε ρότασιον.",
