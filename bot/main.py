@@ -576,7 +576,7 @@ def write_live(shows):
         live.append(d)
     nxt = [pick(v) for v in shows]
     unknown = set(youtube.LAST["unknown"])
-    seen = {v["id"] for v in live + nxt}
+    seen = {v["id"] for v in live + nxt} | set(youtube.LAST["ended"])  # όσες τελείωσαν δεν κρατιούνται ποτέ
     for key, lst in (("live", live), ("next", nxt)):
         for v in old.get(key, []):
             if v["id"] in unknown and v["id"] not in seen and (v.get("since") or v.get("start") or 0) > now - 4 * 3600:
