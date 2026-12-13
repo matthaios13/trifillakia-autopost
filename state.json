@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25871,
+  "last": 25872,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21376,6 +21376,12 @@
    },
    "tries": 1
   },
+  "news:25872": {
+   "at": 1797160884.6009007,
+   "claim": "49101755407",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23937,6 +23943,7 @@
     "feature": true,
     "guid": "bala24.gr:95467",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95467.jpg",
+    "imported": 1797160137.9132655,
     "link": "https://bala24.gr/paok-panathinaikos-oi-provlepseis-tou-football-meets-data-gia-to-nterbi/",
     "source": "bala24.gr",
     "subtitle": "Το στατιστικό μοντέλο του Football Meets Data έκανε τη δική του πρόβλεψη για το αποτέλεσμα του ντέρμπι ανάμεσα στον ΠΑΟΚ και τον Παναθηναϊκό (13/12, 19:30).",
@@ -24527,6 +24534,7 @@
     "feature": true,
     "guid": "bala24.gr:94901",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94901.jpg",
+    "imported": 1797160137.9132655,
     "link": "https://bala24.gr/panathinaikos-me-giagkousits-piso-apo-ton-rastonter-kontra-sti-fraibourgk-oi-11-tou-nistroup/",
     "source": "bala24.gr",
     "subtitle": "Με σχηματισμό 4-2-3-1 παρατάσσει ο Τζέικομπ Νίστρουπ τον Παναθηναϊκό απέναντι στη Φράιμπουργκ. Δείτε την ενδεκάδα των \"πράσινων\".",
@@ -24806,15 +24814,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "DKQmO1s3FUE",
-    "image": "https://i.ytimg.com/vi/DKQmO1s3FUE/maxresdefault.jpg",
-    "show": "PAO INSIDE",
-    "start": 1797163200,
-    "topic": "ΦΟΥΛ ΜΕΤΑΓΡΑΦΕΣ ο ΠΑΝΑΘΗΝΑΪΚΟΣ – Για ΔΙΠΛΟ στην Τούμπα, ΚΑΘΑΡΙΣΕ τον Ολυμπιακό",
-    "url": "https://www.youtube.com/watch?v=DKQmO1s3FUE"
-   }
-  ]
+  "upcoming": []
  }
 }
