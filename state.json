@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f_0.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25862,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f_0.jpg?itok=yZ3X2O5D",
+    "title": "ELABET: Σούπερ Bet Builder για τον Ολυμπιακό & ΠΑΟΚ – Παναθηναϊκός με «Ενισχυμένα» ημίχρονα",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25862/elabet-soyper-bet-builder-gia-ton-olympiako-paok-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-13-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 25861,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-74818.jpg?itok=pqOLVCK1",
     "title": "Ο Παναθηναϊκός βρήκε τις απαντήσεις, ο Ολυμπιακός άφησε την ευκαιρία να χαθεί",
     "url": "https://www.trifillakia.gr/mpasket/article/25814/o-panathinaikos-vrike-tis-apantiseis-o-olympiakos-afise-tin-eykairia-na-hathei"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-lesor-nikh-ntermpi-dilosis-2026-12-12.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25813,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-lesor-nikh-ntermpi-dilosis-2026-12-12.jpg?itok=BMCTqj-w",
-    "title": "Λεσόρ μετά το ντέρμπι: «Κάναμε τη δουλειά μας και πήραμε τη νίκη, αυτό μετράει»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25813/lesor-meta-to-ntermpi-kaname-ti-doyleia-mas-kai-pirame-ti-niki-ayto-metraei"
    }
   ],
   "rss_floor": 25103,
@@ -21315,6 +21315,12 @@
     "vb": "6312812416997233425"
    },
    "tries": 1
+  },
+  "news:25863": {
+   "at": 1797149546.367688,
+   "claim": "49085165545",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
