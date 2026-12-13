@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25860,
+  "last": 25861,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21256,6 +21256,12 @@
    },
    "tries": 1
   },
+  "news:25861": {
+   "at": 1797138740.4282396,
+   "claim": "49070262132",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23785,6 +23791,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-13",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-13-retro.jpg",
+    "imported": 1797138636.7241938,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-13/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 79-77 για τον Παναθηναϊκό απέναντι στη Φορτιτούντο Μπολόνια εκτός έδρας, στις 13 Δεκεμβρίου 2001 (EuroLeague, 8η αγωνιστική).",
