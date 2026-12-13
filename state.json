@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95442.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25867,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95442.jpg?itok=y-vdGAk2",
+    "title": "Λίσι: «Μοιάζει με τελικό το ματς με τον Παναθηναϊκό»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25867/lisi-moiazei-me-teliko-to-mats-me-ton-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-lazio-fc-b23c24.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25865,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiri-20261212-0019.jpg?itok=xWNbx3Cg",
     "title": "Μπόνγκα: «Ο Ομπράντοβιτς μάς έκανε δυνατή ομιλία στα αποδυτήρια»",
     "url": "https://www.trifillakia.gr/mpasket/article/25818/mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiria"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas-20261212-0020.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25817,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas-20261212-0020.jpg?itok=gn4fY450",
-    "title": "Καμπερίδης: «Είμαστε ακόμα αρκετά μακριά από το ταβάνι μας»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25817/kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas"
    }
   ],
   "rss_floor": 25103,
