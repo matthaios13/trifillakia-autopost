@@ -22746,6 +22746,12 @@
    },
    "tries": 1
   },
+  "yt:DKQmO1s3FUE": {
+   "at": 1797156172.650732,
+   "claim": "49094849387",
+   "nets": {},
+   "tries": 0
+  },
   "yt:EZuSvBzGYbk": {
    "at": 1796420876.5228715,
    "nets": {
@@ -24768,6 +24774,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "DKQmO1s3FUE",
+    "image": "https://i.ytimg.com/vi/DKQmO1s3FUE/maxresdefault.jpg",
+    "show": "PAO INSIDE",
+    "start": 1797163200,
+    "topic": "ΦΟΥΛ ΜΕΤΑΓΡΑΦΕΣ ο ΠΑΝΑΘΗΝΑΪΚΟΣ – Για ΔΙΠΛΟ στην Τούμπα, ΚΑΘΑΡΙΣΕ τον Ολυμπιακό",
+    "url": "https://www.youtube.com/watch?v=DKQmO1s3FUE"
+   }
+  ]
  }
 }
