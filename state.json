@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aek-fc-c2d155.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25863,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-fc-c2d155.jpg?itok=-psP4bPJ",
+    "title": "ELABET: Η ΑΕΚ έχει «boost» για καθαρή νίκη στη Νέα Φιλαδέλφεια",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25863/elabet-i-aek-ehei-boost-gia-kathari-niki-sti-nea-filadelfeia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f_0.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25862,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-nan-nosokomeio-omprantobits-ntermpi-2026-12-12.jpg?itok=YwTjTfnO",
     "title": "Ομπράντοβιτς: «Θέλω να αναφερθώ στον Ναν» – Η αποκάλυψη μετά το ντέρμπι",
     "url": "https://www.trifillakia.gr/mpasket/article/25815/omprantovits-thelo-na-anafertho-ston-nan-i-apokalypsi-meta-to-ntermpi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-74818.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25814,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-74818.jpg?itok=pqOLVCK1",
-    "title": "Ο Παναθηναϊκός βρήκε τις απαντήσεις, ο Ολυμπιακός άφησε την ευκαιρία να χαθεί",
-    "url": "https://www.trifillakia.gr/mpasket/article/25814/o-panathinaikos-vrike-tis-apantiseis-o-olympiakos-afise-tin-eykairia-na-hathei"
    }
   ],
   "rss_floor": 25103,
@@ -21325,6 +21325,12 @@
     "vb": "6312812552114887395"
    },
    "tries": 1
+  },
+  "news:25864": {
+   "at": 1797149578.9056818,
+   "claim": "49085165545",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
