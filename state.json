@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-75210.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25890,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-75210.jpg?itok=qhuPuPDT",
+    "title": "Λούκιτς: «Πρέπει να φύγουμε από εδώ με το κεφάλι ψηλά» – Τι είπε για τον Ομπράντοβιτς",
+    "url": "https://www.trifillakia.gr/mpasket/article/25890/loykits-prepei-na-fygoyme-apo-edo-me-to-kefali-psila-ti-eipe-gia-ton"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-obradovic-fransisko-leso-gbl-20261213_0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25889,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-malagafc-91413f.jpg?itok=ki7XUb5l",
     "title": "ELABET: Μάλαγα – Μπαρτσελόνα με σούπερ Bet Builder και «Ενισχυμένα» γκολ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25840/elabet-malaga-mpartselona-me-soyper-bet-builder-kai-enishymena"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-fulhamfc-86ab9a.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25839,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-fulhamfc-86ab9a.jpg?itok=l-Pxwkwf",
-    "title": "ELABET: Διπλή ευκαιρία η Φούλαμ σε σούπερ «Ενισχυμένο» Bet Builder",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25839/elabet-dipli-eykairia-i-foylam-se-soyper-enishymeno-bet"
    }
   ],
   "rss_floor": 25103,
@@ -21705,6 +21705,12 @@
     "vb": "6312963454617314958"
    },
    "tries": 1
+  },
+  "news:25891": {
+   "at": 1797185555.9884505,
+   "claim": "49145077344",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
