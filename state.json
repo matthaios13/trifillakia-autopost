@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25894,
+  "last": 25899,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21769,7 +21769,8 @@
    "tries": 1
   },
   "news:25894": {
-   "at": 1797192472.6661744,
+   "at": 1797192734.1349096,
+   "claim": "49157840831",
    "nets": {
     "fb": "349363601832677_1791158166344281",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'ACWJ4Tm0Fs47t_4FHpL_9HY'}",
@@ -23568,7 +23569,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:54769",
    "pao1908.com:54773",
    "panathinaikanea.gr:san-simera-2026-11-28",
    "pao1908.com:29339",
@@ -23967,7 +23967,8 @@
    "pao1908.com:54754",
    "bala24.gr:91821",
    "bala24.gr:95571",
-   "bala24.gr:95619"
+   "bala24.gr:95619",
+   "bala24.gr:95038"
   ],
   "done_titles": [
    "Θυμόμαστε το 1965 και τους πρωταθλητές της άρσης βαρών",
@@ -24379,6 +24380,7 @@
     "feature": true,
     "guid": "bala24.gr:95619",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95619.jpg",
+    "imported": 1797192628.0761864,
     "link": "https://bala24.gr/oi-diloseis-tou-nistroup-meta-to-diplo-tou-panathinaikou-stin-touba/",
     "source": "bala24.gr",
     "subtitle": "Ο Τζέικομπ Νίστρουπ μίλησε μετά τη σπουδαία εκτός έδρας νίκη του Παναθηναϊκού με 2-1 επί του ΠΑΟΚ στην Τούμπα, με τους «πράσινους» να φτάνουν τις 13 νίκες σε 14 αγωνιστικές της Stoiximan Super League.",
@@ -24398,6 +24400,7 @@
     "feature": false,
     "guid": "bala24.gr:95571",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95571.jpg",
+    "imported": 1797192628.0761864,
     "link": "https://bala24.gr/paok-panathinaikos-1-2-terastio-diplo-stin-touba-me-lytroti-ton-taborda/",
     "source": "bala24.gr",
     "subtitle": "Με γκολ των Λιβάι Γκαρσία και Ταμπόρδα, ο Παναθηναϊκός επικράτησε με 2-1 του ΠΑΟΚ στην Τούμπα, παρά την ισοφάριση του Μπάνζα. Οι \"πράσινοι\" εκμεταλλεύτηκαν την αποβολή του Χατζηδιάκου και πανηγύρισαν ένα σπουδαίο διπλό.",
@@ -24415,6 +24418,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55397",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/13/Pali-panellinio.jpg",
+    "imported": 1797192628.0761864,
     "link": "https://www.pao1908.com/nea/eksi-metallia-gia-tin-prasini-pali-sto-panellinio-protathlima-avraveyton/",
     "source": "pao1908.com",
     "subtitle": "Οι Πάτσης και Κουτσοθανάσης στους άνδρες και ο Ζουρνατζίδης στα Κ17 ανέβηκαν στην πρώτη θέση του βάθρου.",
@@ -24971,6 +24975,7 @@
     "feature": true,
     "guid": "bala24.gr:95076",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-louza-apotheose-pao-opadous-2026-12-11.jpg",
+    "imported": 1797192628.0761864,
     "link": "https://bala24.gr/louza-gia-tous-opadous-tou-panathinaikou-den-echo-xanazisei-kati-tetoio-stin-kariera-mou/",
     "source": "bala24.gr",
     "subtitle": "Ο Ιμράν Λούζα εντυπωσιάστηκε από τον κόσμο του Παναθηναϊκού στη Γερμανία και είπε ότι δεν έχει ζήσει κάτι αντίστοιχο σε εκτός έδρας ματς σε όλη του την καριέρα.",
