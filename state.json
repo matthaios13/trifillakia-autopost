@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25902,
+  "last": 25904,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21829,7 +21829,8 @@
    "tries": 3
   },
   "news:25900": {
-   "at": 1797196382.0076783,
+   "at": 1797197267.4836767,
+   "claim": "49164812512",
    "nets": {
     "fb": "349363601832677_1791207816339316",
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AzHfm6BQmk-gFcfbL_Sm_HK'}",
@@ -23648,8 +23649,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:29339",
-   "bala24.gr:91939",
    "bala24.gr:91975",
    "pao1908.com:54786",
    "bala24.gr:91989",
@@ -24047,7 +24046,9 @@
    "bala24.gr:95619",
    "bala24.gr:95038",
    "bala24.gr:95632",
-   "bala24.gr:95642"
+   "bala24.gr:95642",
+   "bala24.gr:95650",
+   "bala24.gr:95494"
   ],
   "done_titles": [
    "O Φωτιάς στο ντέρμπι Ολυμπιακός – Παναθηναϊκός του Superbet Κυπέλλου Ελλάδας",
@@ -24459,6 +24460,7 @@
     "feature": true,
     "guid": "bala24.gr:95650",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95650.jpg",
+    "imported": 1797196531.7621834,
     "link": "https://bala24.gr/xespasma-nistroup-kata-paok-den-einai-lathos-ton-diaititon-pou-o-panathinaikos-paizei-stin-evropi-kai-o-paok-ochi-o-panathinaikos-echei-kerdisei-ta-13-apo-ta-14-paichnidia-kai-o-paok-einai-ko/",
     "source": "bala24.gr",
     "subtitle": "Δείτε όσα δήλωσε ο Τζέικομπ Νίστρουπ, στη συνέντευξη Τύπου, μετά τη νίκη του Παναθηναϊκού επί του ΠΑΟΚ με 2-1.",
