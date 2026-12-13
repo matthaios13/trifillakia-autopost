@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-13-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 25861,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-13-retro.jpg?itok=Ab1JL1Gd",
+    "title": "Σαν σήμερα, 13 Δεκεμβρίου: Φορτιτούντο Μπολόνια – Παναθηναϊκός 77-79 (2001)",
+    "url": "https://www.trifillakia.gr/san-simera/article/25861/san-simera-13-dekemvrioy-fortitoynto-mpolonia-panathinaikos-77-79-2001"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-fransisko-o-omprantovits-moy-milise-molis-15-20-deyterolepta-20261213-0018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25860,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-lesor-nikh-ntermpi-dilosis-2026-12-12.jpg?itok=BMCTqj-w",
     "title": "Λεσόρ μετά το ντέρμπι: «Κάναμε τη δουλειά μας και πήραμε τη νίκη, αυτό μετράει»",
     "url": "https://www.trifillakia.gr/mpasket/article/25813/lesor-meta-to-ntermpi-kaname-ti-doyleia-mas-kai-pirame-ti-niki-ayto-metraei"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panorama-euroleague-pao-ntermpi-2026-12-12.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25812,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panorama-euroleague-pao-ntermpi-2026-12-12.jpg?itok=CuGyhp08",
-    "title": "Euroleague: Ο Παναθηναϊκός νίκησε στο ντέρμπι και έπιασε τον Ολυμπιακό στην κορυφή",
-    "url": "https://www.trifillakia.gr/mpasket/article/25812/euroleague-o-panathinaikos-nikise-sto-ntermpi-kai-epiase-ton-olympiako-stin"
    }
   ],
   "rss_floor": 25103,
