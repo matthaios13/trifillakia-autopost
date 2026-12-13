@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55404.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25905,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55404.jpg?itok=VVojhyg2",
+    "title": "Όλοι οι αγώνες των τμημάτων του Παναθηναϊκού από 14 έως 20 Δεκεμβρίου",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25905/oloi-oi-agones-ton-tmimaton-toy-panathinaikoy-apo-14-eos-20-dekemvrioy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathi.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25904,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5495600-1.jpg?itok=jGnjZ-O4",
     "title": "Παναθηναϊκός: 8 νίκες σε 8 ματς μετά το 0-3 επί του ΠΑΟΚ",
     "url": "https://www.trifillakia.gr/volei-andron/article/25854/panathinaikos-8-nikes-se-8-mats-meta-to-0-3-epi-toy-paok"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-pleyro-toy-servikoy-laoy-o-panathinaikos-meta-tin-tragod-20261212-1921.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25853,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-pleyro-toy-servikoy-laoy-o-panathinaikos-meta-tin-tragod-20261212-1921.jpg?itok=E3qRhNJy",
-    "title": "Στο πλευρό του σερβικού λαού ο Παναθηναϊκός μετά την τραγωδία στο Βελιγράδι",
-    "url": "https://www.trifillakia.gr/mpasket/article/25853/sto-pleyro-toy-servikoy-laoy-o-panathinaikos-meta-tin-tragodia-sto-veligradi"
    }
   ],
   "rss_floor": 25103,
@@ -21877,6 +21877,12 @@
     "vb": "6313023985146817813"
    },
    "tries": 1
+  },
+  "news:25906": {
+   "at": 1797199988.0833626,
+   "claim": "49170676544",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
