@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25867,
+  "last": 25871,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21356,6 +21356,12 @@
    },
    "tries": 1
   },
+  "news:25870": {
+   "at": 1797156716.3910382,
+   "claim": "49096701716",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23106,7 +23112,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:91560",
    "bala24.gr:91563",
    "pao1908.com:54727",
    "pao1908.com:54731",
@@ -23505,7 +23510,8 @@
    "bala24.gr:95403",
    "bala24.gr:94901",
    "bala24.gr:95442",
-   "totalbasket.gr:75117"
+   "totalbasket.gr:75117",
+   "bala24.gr:95462"
   ],
   "done_titles": [
    "Θυμόμαστε την τραγωδία με τους οπαδούς του Παναθηναϊκού το 1966",
@@ -23917,6 +23923,7 @@
     "feature": true,
     "guid": "bala24.gr:95462",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95462.jpg",
+    "imported": 1797156629.073511,
     "link": "https://bala24.gr/eloustonto-xeroume-ti-simasia-tou-agona-me-ton-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Αρίτζ Ελουστόντο μίλησε στη NOVA για την αναμέτρηση του ΠΑΟΚ με τον Παναθηναϊκού και έδωσε το σύνθημα για επικράτηση.",
@@ -23937,6 +23944,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75117",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-panathinaikos-aktor-iraklis-gia-to-5o-seri-kai-me-to-vlemma-20261213-0918.jpg",
+    "imported": 1797156629.073511,
     "link": "https://totalbasket.gr/panathinaikos-aktor-iraklis-gia-to-5o-seri-kai-me-to-vlemma-stin-koryfi/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ηρακλής έχει να νικήσει στην Αθήνα τον Παναθηναϊκό από το 83-71, με τους «πράσινους» να μετρούν 46 σερί εντός έδρας.",
