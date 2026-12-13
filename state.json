@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95619.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25897,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95619.jpg?itok=JcUto9Jb",
+    "title": "Οι δηλώσεις του Νίστρουπ μετά το διπλό του Παναθηναϊκού στην Τούμπα",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25897/oi-diloseis-toy-nistroyp-meta-to-diplo-toy-panathinaikoy-stin-toympa"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-vathmologia-super-league-14i-2026-12-13.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25896,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95300.jpg?itok=NJZbZcKi",
     "title": "Παναθηναϊκός: Ανακοίνωσε τη χορηγική συνεργασία με το efood",
     "url": "https://www.trifillakia.gr/podosfairo/article/25846/panathinaikos-anakoinose-ti-horigiki-synergasia-me-to-efood"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95303.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25845,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95303.jpg?itok=iZ0uJfTB",
-    "title": "Ταμπόρδα: «Ήξερα ότι κάποια στιγμή θα έπαιρνα την ευκαιρία μου»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25845/tamporda-ixera-oti-kapoia-stigmi-tha-epairna-tin-eykairia-moy"
    }
   ],
   "rss_floor": 25103,
@@ -21807,6 +21807,12 @@
     "vb": "6312994122008320587"
    },
    "tries": 1
+  },
+  "news:25898": {
+   "at": 1797192868.2758873,
+   "claim": "49157840831",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
