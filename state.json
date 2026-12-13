@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25861,
+  "last": 25865,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21306,6 +21306,12 @@
    },
    "tries": 1
   },
+  "news:25862": {
+   "at": 1797149505.7612543,
+   "claim": "49085165545",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23426,7 +23432,6 @@
    "bala24.gr:95403"
   ],
   "done_titles": [
-   "Νίκη με 4-2 επί του Νέου Ψυχικού για το σκάκι του Παναθηναϊκού",
    "Νόρτζελαντ – Παναθηναϊκός (3-2): Από τον παράδεισο στην «κόλαση» – Ολική ανατροπή & νίκη των Δανών (vids)",
    "Ραστόντερ: «Εκανα κι εγώ ένα λάθος και δυστυχώς ήρθε η ανατροπή»",
    "Νίστρουπ: «Είμαστε ενωμένοι χάνουμε όλοι μαζί και κοιτάμε το επόμενο ματς»",
@@ -23825,7 +23830,8 @@
    "Παναθηναϊκός: Με Πελίστρι και Γιάγκουσιτς απέναντι στη Νόρτζελαντ",
    "Παναθηναϊκός: Οι φίλοι του “τριφυλλιού” δίνουν πράσινο χρώμα στο Right to Dream Park (vid)",
    "Σαν σήμερα, 13 Δεκεμβρίου: Φορτιτούντο Μπολόνια – Παναθηναϊκός 77-79 (2001)",
-   "Stoiximan Super League: Πού θα δείτε τις αναμετρήσεις ΠΑΟΚ – Παναθηναϊκός, Ατρόμητος – Ολυμπιακός και ΑΕΚ – Βόλος Elabet"
+   "Stoiximan Super League: Πού θα δείτε τις αναμετρήσεις ΠΑΟΚ – Παναθηναϊκός, Ατρόμητος – Ολυμπιακός και ΑΕΚ – Βόλος Elabet",
+   "Παναθηναϊκός: Με Γιάγκουσιτς πίσω από τον Ραστόντερ κόντρα στη Φράιμπουργκ – Οι 11 του Νίστρουπ"
   ],
   "items": [
    {
@@ -23835,6 +23841,7 @@
     "feature": false,
     "guid": "bala24.gr:95403",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95403.jpg",
+    "imported": 1797149259.801167,
     "link": "https://bala24.gr/stoiximan-super-league-pou-tha-deite-paok-panathinaikos-atromitos-olybiakos-kai-aek-volos-elabet/",
     "source": "bala24.gr",
     "subtitle": "Τρεις αναμετρήσεις περιλαμβάνει το σημερινό (13/12) πρόγραμμα της 14ης αγωνιστικής στη Stoiximan Super League, με το ντέρμπι ΠΑΟΚ - Παναθηναϊκός (19:30) να ξεχωρίζει.",
@@ -24416,6 +24423,24 @@
     ],
     "title": "«Μαζί σαν ένα»: Η απάντηση του Μοντέρο μετά το ντέρμπι",
     "ts": 1797038343.0
+   },
+   {
+    "added": 1797149259.801167,
+    "body": "\n<p class=\"wp-block-paragraph\">Γνωστή έγινε η ενδεκάδα του Παναθηναϊκού για την εκτός έδρας αναμέτρηση με τη Φράιμπουργκ, στο πλαίσιο της 5ης αγωνιστικής της League Phase του Conference League, με τον Τζέικομπ Νίστρουπ να επιλέγει σχηματισμό 4-2-3-1.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ο Δανός τεχνικός επαναφέρει το σύστημα που χρησιμοποίησε σε αρκετά παιχνίδια όταν είχε στη διάθεσή του τον Αζεντίν Ουναΐ, επιλέγοντας αυτή τη φορά τον Γιάγκουσιτς σε ρόλο πίσω από τον μοναδικό προωθημένο.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Κάτω από τα δοκάρια βρίσκεται ο Πένια, με τους Ντε Φράι και Πάλμερ-Μπράουν να συνθέτουν το δίδυμο στο κέντρο της άμυνας. Στα δύο άκρα θα αγωνιστούν ο Καλάμπρια στα δεξιά και ο Κρίστιανσεν στα αριστερά.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στον άξονα ξεκινούν οι Κάνγκουα και Λούζα, ενώ μπροστά τους θα κινείται ο Γιάγκουσιτς. Στις πτέρυγες τοποθετούνται ο Ταμπόρδα δεξιά και ο Πελίστρι αριστερά, με τον Ραστόντερ στην κορυφή της επίθεσης.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Η ενδεκάδα του Παναθηναϊκού:</strong> Πένια, Καλάμπρια, Ντε Φράι, Πάλμερ-Μπράουν, Κρίστιανσεν, Κάνγκουα, Λούζα, Ταμπόρδα, Γιάγκουσιτς, Πελίστρι, Ραστόντερ.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Η 11άδα της Φράιμπουργκ: </strong>Μπάκχαους, Λίενχαρτ, Έγκσταϊν, Σουζούκι, Κίμπλερ, Γιαμαμότο, Ιριέ, Γκίντερ, Ματάνοβιτς, Γκρίφο, Μακένγκο</p>\n\n\n\n<figure class=\"wp-block-embed is-type-rich is-provider-twitter wp-block-embed-twitter\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"twitter-tweet\" data-width=\"550\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The Greens take on Freiburg ☘️<a href=\"https://x.com/hashtag/Panathinaikos?src=hash&amp;ref_src=twsrc%5Etfw\">#Panathinaikos</a> <a href=\"https://x.com/hashtag/PAOFC?src=hash&amp;ref_src=twsrc%5Etfw\">#PAOFC</a> <a href=\"https://x.com/hashtag/UECL?src=hash&amp;ref_src=twsrc%5Etfw\">#UECL</a> <a href=\"https://x.com/hashtag/FREPAO?src=hash&amp;ref_src=twsrc%5Etfw\">#FREPAO</a> <a href=\"https://t.co/eSkPoTsDH1\">pic.twitter.com/eSkPoTsDH1</a></p>&mdash; Panathinaikos F.C. (@paofc_) <a href=\"https://x.com/paofc_/status/2131064835852960043?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote><script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n</div></figure>\n",
+    "category": "Ποδοσφαιρο",
+    "feature": true,
+    "guid": "bala24.gr:94901",
+    "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-94901.jpg",
+    "link": "https://bala24.gr/panathinaikos-me-giagkousits-piso-apo-ton-rastonter-kontra-sti-fraibourgk-oi-11-tou-nistroup/",
+    "source": "bala24.gr",
+    "subtitle": "Με σχηματισμό 4-2-3-1 παρατάσσει ο Τζέικομπ Νίστρουπ τον Παναθηναϊκό απέναντι στη Φράιμπουργκ. Δείτε την ενδεκάδα των \"πράσινων\".",
+    "tags": [
+     "UEFA CONFERENCE LEAGUE",
+     "Παναθηναϊκός",
+     "Φράιμπουργκ"
+    ],
+    "title": "Παναθηναϊκός: Με Γιάγκουσιτς πίσω από τον Ραστόντερ κόντρα στη Φράιμπουργκ – Οι 11 του Νίστρουπ",
+    "ts": 1796921308.0
    }
   ],
   "pao_fail": {},
