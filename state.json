@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pali-panellinio.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25899,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pali-panellinio.jpg?itok=GU3AyhB3",
+    "title": "Τρία χρυσά και συνολικά έξι μετάλλια για τους παλαιστές του Παναθηναϊκού στο Πανελλήνιο αβράβευτων",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25899/tria-hrysa-kai-synolika-exi-metallia-gia-toys-palaistes-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95571.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25898,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5480588-1.jpg?itok=WLNtMEmv",
     "title": "Πόλο: Ο Παναθηναϊκός επικράτησε των Χανίων με 3-20 στο Ηράκλειο",
     "url": "https://www.trifillakia.gr/polo/article/25848/polo-o-panathinaikos-epikratise-ton-hanion-me-3-20-sto-irakleio"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95335.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25847,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95335.jpg?itok=-a25ihpq",
-    "title": "Παναθηναϊκός: Με 23 ποδοσφαιριστές η αποστολή για το ντέρμπι με τον ΠΑΟΚ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25847/panathinaikos-me-23-podosfairistes-i-apostoli-gia-to-ntermpi-me-ton-paok"
    }
   ],
   "rss_floor": 25103,
