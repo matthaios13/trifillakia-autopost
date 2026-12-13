@@ -23126,7 +23126,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:91563",
    "pao1908.com:54727",
    "pao1908.com:54731",
    "bala24.gr:91601",
@@ -23525,7 +23524,8 @@
    "bala24.gr:94901",
    "bala24.gr:95442",
    "totalbasket.gr:75117",
-   "bala24.gr:95462"
+   "bala24.gr:95462",
+   "bala24.gr:95467"
   ],
   "done_titles": [
    "Mülheim Shamrocks: η ιστορία του γερμανικού συλλόγου αμερικανικού ποδοσφαίρου",
@@ -24806,15 +24806,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "DKQmO1s3FUE",
-    "image": "https://i.ytimg.com/vi/DKQmO1s3FUE/maxresdefault.jpg",
-    "show": "PAO INSIDE",
-    "start": 1797163200,
-    "topic": "ΦΟΥΛ ΜΕΤΑΓΡΑΦΕΣ ο ΠΑΝΑΘΗΝΑΪΚΟΣ – Για ΔΙΠΛΟ στην Τούμπα, ΚΑΘΑΡΙΣΕ τον Ολυμπιακό",
-    "url": "https://www.youtube.com/watch?v=DKQmO1s3FUE"
-   }
-  ]
+  "upcoming": []
  }
 }
