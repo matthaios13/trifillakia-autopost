@@ -3149,6 +3149,38 @@
    "since": 1796481857.970389,
    "team": "waterpolo"
   },
+  "tb:Sfc18RVP": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "SENMmweG",
+    "away_score": 2,
+    "comp": "Stoiximan Super League",
+    "comp_full": "ΕΛΛΑΔΑ: Stoiximan Super League",
+    "comp_logo": "https://static.flashscore.com/res/image/data/UyLJdoW1-OrtkLuwK.png",
+    "home": "ΠΑΟΚ",
+    "home_id": "Kry6HxA9",
+    "home_score": 1,
+    "id": "Sfc18RVP",
+    "info": "",
+    "periods": [
+     [
+      0,
+      1
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "MNJDddac",
+    "start": 1797183000,
+    "status": "3",
+    "tour_id": "d2pwJFHI",
+    "tour_path": "/football/greece/super-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 14",
+   "round": "14η Αγωνιστική",
+   "since": 1797191127.824836,
+   "team": "football"
+  },
   "tb:StMnto1e": {
    "ev": {
     "away": "Πανιώνιος",
@@ -23526,7 +23558,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:91894",
    "pao1908.com:54765",
    "pao1908.com:54769",
    "pao1908.com:54773",
@@ -23925,7 +23956,8 @@
    "pao1908.com:55397",
    "pao1908.com:54751",
    "pao1908.com:54754",
-   "bala24.gr:91821"
+   "bala24.gr:91821",
+   "bala24.gr:95571"
   ],
   "done_titles": [
    "Η ιστορία της Werderaner FC Viktoria 1920 από τη Γερμανία",
