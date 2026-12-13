@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-choris-nan-kai-cheis-nteivis-o-panathinaikos-kontra-ston-ira-20261213-1217.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25876,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-choris-nan-kai-cheis-nteivis-o-panathinaikos-kontra-ston-ira-20261213-1217.jpg?itok=vlPhioaI",
+    "title": "Χωρίς Ναν και Χέις-Ντέιβις ο Παναθηναϊκός κόντρα στον Ηρακλή",
+    "url": "https://www.trifillakia.gr/mpasket/article/25876/horis-nan-kai-heis-nteivis-o-panathinaikos-kontra-ston-irakli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5496437-1.jpg",
     "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
     "nid": 25875,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-cheis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-20261212-0219.jpg?itok=My42wEIp",
     "title": "Ο Χέις-Ντέιβις τρόλαρε τους οπαδούς του Ολυμπιακού: «Μείνετε δυνατοί, αγόρια»",
     "url": "https://www.trifillakia.gr/mpasket/article/25824/o-heis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-dynatoi-agoria"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giampoysele-kapoies-meres-ta-soyt-mpainoyn-kapoies-ochi-20261212-0118.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25823,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giampoysele-kapoies-meres-ta-soyt-mpainoyn-kapoies-ochi-20261212-0118.jpg?itok=VtnU2xGG",
-    "title": "Γιαμπουσέλε: «Κάποιες μέρες τα σουτ μπαίνουν, κάποιες όχι»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25823/giampoysele-kapoies-meres-ta-soyt-mpainoyn-kapoies-ohi"
    }
   ],
   "rss_floor": 25103,
@@ -21455,6 +21455,12 @@
     "vb": "6312888345184655951"
    },
    "tries": 1
+  },
+  "news:25877": {
+   "at": 1797167647.9719136,
+   "claim": "49112662983",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
