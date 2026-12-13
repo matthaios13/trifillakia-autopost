@@ -22783,6 +22783,12 @@
    },
    "tries": 3
   },
+  "yt:PZSt2viqIlE": {
+   "at": 1797152218.454765,
+   "claim": "49089696806",
+   "nets": {},
+   "tries": 0
+  },
   "yt:PcjD-PqIGrA": {
    "at": 1795696096.566682,
    "nets": {
@@ -24741,6 +24747,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "PZSt2viqIlE",
+    "image": "https://i.ytimg.com/vi/PZSt2viqIlE/maxresdefault.jpg",
+    "show": "PITCH TALK",
+    "start": 1797153300,
+    "topic": "Ψάχνει \"διπλό τίτλου\" στην Τούμπα - The Obradovic Effect",
+    "url": "https://www.youtube.com/watch?v=PZSt2viqIlE"
+   }
+  ]
  }
 }
