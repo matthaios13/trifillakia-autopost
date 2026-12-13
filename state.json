@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/957155585_1762248568802661_4516623593071024921_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25880,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/957155585_1762248568802661_4516623593071024921_n.jpg?itok=JgFME_h9",
+    "title": "Διακρίσεις για το τμήμα σκοποβολής στο 13ο Κύπελλο Χριστουγέννων",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25880/diakriseis-gia-to-tmima-skopovolis-sto-13o-kypello-hristoygennon"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5497128.jpg",
     "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
     "nid": 25879,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-12-retro.jpg?itok=eucM23x3",
     "title": "Σαν σήμερα, 12 Δεκεμβρίου: Νιού Σέιντς – Παναθηναϊκός 0-2 (2024)",
     "url": "https://www.trifillakia.gr/san-simera/article/25832/san-simera-12-dekemvrioy-nioy-seints-panathinaikos-0-2-2024"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-entzai-etsi-einai-to-mpasket-prepei-na-sikotheis-to-minyma-m-20261212-0319.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25828,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-entzai-etsi-einai-to-mpasket-prepei-na-sikotheis-to-minyma-m-20261212-0319.jpg?itok=CJOSUlMv",
-    "title": "Εντζάι: «Έτσι είναι το μπάσκετ, πρέπει να σηκωθείς» – Το μήνυμα μετά την ήττα από τον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/mpasket/article/25828/entzai-etsi-einai-to-mpasket-prepei-na-sikotheis-to-minyma-meta-tin-itta-apo"
    }
   ],
   "rss_floor": 25103,
@@ -21635,6 +21635,12 @@
     "vb": "6312933329271991996"
    },
    "tries": 1
+  },
+  "news:25881": {
+   "at": 1797178373.7771175,
+   "claim": "49132305370",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
