@@ -18,6 +18,9 @@ FEED = "https://www.youtube.com/feeds/videos.xml?playlist_id=UULV" + CHANNEL[2:]
 
 _s = requests.Session()
 _s.headers.update({"User-Agent": UA, "Accept-Language": "el"})
+# Cookies συναίνεσης: χωρίς αυτά οι servers του GitHub παίρνουν συχνά σελίδα consent (χωρίς τίτλο/στοιχεία live).
+_s.cookies.set("SOCS", "CAI", domain=".youtube.com")
+_s.cookies.set("CONSENT", "YES+1", domain=".youtube.com")
 
 
 def _split_title(title):
@@ -64,18 +67,19 @@ def video(vid):
         "start": int(m.group(1)) if m else None,
         "upcoming": '"isUpcoming":true' in page,
         "live": '"isLiveNow":true' in page,
+        "ended": bool(re.search(r'"endTimestamp":"', page)),  # η μετάδοση έχει τελειώσει (το YouTube γράφει endTimestamp)
         "image": _thumb(vid),
     }
 
 
-LAST = {"live": [], "unknown": []}  # από το τελευταίο upcoming(): εκπομπές LIVE τώρα / σελίδες χωρίς στοιχεία
+LAST = {"live": [], "unknown": [], "ended": []}  # από το τελευταίο upcoming(): εκπομπές LIVE τώρα / σελίδες χωρίς στοιχεία
 
 
 def upcoming(max_age_days=14):
     """Οι εκπομπές που είναι ακόμα προγραμματισμένες (δεν έχουν ξεκινήσει), με τη σειρά έναρξης.
     Στο ίδιο πέρασμα γεμίζει το LAST: όσες είναι LIVE τώρα και όσες η σελίδα δεν έδωσε στοιχεία
     (consent/bot check στους servers του GitHub), για το «LIVE ΤΩΡΑ / Επόμενη εκπομπή» του site."""
-    LAST["live"], LAST["unknown"] = [], []
+    LAST["live"], LAST["unknown"], LAST["ended"] = [], [], []
     r = _s.get(FEED, params={"nc": int(time.time())}, timeout=30)
     if r.status_code != 200:
         return []
@@ -88,7 +92,9 @@ def upcoming(max_age_days=14):
         if time.time() - time.mktime(time.strptime("-".join(pub.groups()), "%Y-%m-%d")) > max_age_days * 86400:
             continue
         v = video(vid.group(1))
-        if v and v["live"]:
+        if v and v["ended"] and not v["live"]:
+            LAST["ended"].append(vid.group(1))
+        elif v and v["live"]:
             LAST["live"].append(v)
         elif v is None or not v["title"]:
             LAST["unknown"].append(vid.group(1))
