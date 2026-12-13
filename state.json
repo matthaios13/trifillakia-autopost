@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25865,
+  "last": 25867,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21346,6 +21346,12 @@
    },
    "tries": 1
   },
+  "news:25867": {
+   "at": 1797153111.302016,
+   "claim": "49091102641",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23891,6 +23897,7 @@
     "feature": false,
     "guid": "bala24.gr:95442",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95442.jpg",
+    "imported": 1797153026.01869,
     "link": "https://bala24.gr/lisi-moiazei-me-teliko-to-mats-me-ton-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Αλέσιο Λίσι μίλησε στην κάμερα της NOVA για την αναμέτρηση του ΠΑΟΚ με τον Παναθηναϊκό (13/12, 19:30) στο γήπεδο της Τούμπας.",
