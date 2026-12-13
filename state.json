@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25879,
+  "last": 25881,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21626,6 +21626,12 @@
    },
    "tries": 1
   },
+  "news:25880": {
+   "at": 1797178333.818983,
+   "claim": "49132305370",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24226,6 +24232,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55390",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/13/957155585_1762248568802661_4516623593071024921_n.jpg",
+    "imported": 1797178228.6499119,
     "link": "https://www.pao1908.com/nea/me-165-symmetoxes-kai-koinoniko-prosimo-to-13o-kypello-xristougennon/",
     "source": "pao1908.com",
     "subtitle": "Στο 13ο Κύπελλο Χριστουγέννων με 165 συμμετοχές, οι σκοπευτές του Παναθηναϊκού ανέβηκαν στο βάθρο, ενώ υπήρξε και συγκέντρωση ειδών πρώτης ανάγκης για «Το Χαμόγελο του Παιδιού».",
@@ -24246,6 +24253,7 @@
     "feature": false,
     "guid": "totalbasket.gr:75195",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-news-a63268f4f8428fd0.jpg",
+    "imported": 1797178228.6499119,
     "link": "https://totalbasket.gr/kai-o-lesor-ektos-kontra-ston-irakli/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ομπράντοβιτς θα έχει μόλις 11 διαθέσιμους παίκτες, με τους Ναν και Χέιζ-Ντέιβις επίσης εκτός.",
