@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-enneadika-paok-4-4-2-tetei-ntesers-2026-12-13.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25883,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-enneadika-paok-4-4-2-tetei-ntesers-2026-12-13.jpg?itok=pjDHiY7v",
+    "title": "Με 4-4-2 και δίδυμο Τετέι - Ντέσερς ο Παναθηναϊκός στην Τούμπα (pic)",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25883/me-4-4-2-kai-didymo-tetei-ntesers-o-panathinaikos-stin-toympa-pic"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panathinaikos-iraklis-100-93-gbl-2026-12-13.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25882,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-nt-20261212-0619.jpg?itok=51XtH-wt",
     "title": "Αγκαλιά και κουβεντούλα Ομπράντοβιτς με Μπαρτζώκα πριν το ντέρμπι",
     "url": "https://www.trifillakia.gr/mpasket/article/25835/agkalia-kai-koyventoyla-omprantovits-me-mpartzoka-prin-to-ntermpi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-alafouzos-proposi-euroleague-platforma-2026-12-12.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25834,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-alafouzos-proposi-euroleague-platforma-2026-12-12.jpg?itok=pFr5iG6n",
-    "title": "Πενταετής πρόταση Αλαφούζου για την Ευρωλίγκα στην πλατφόρμα του",
-    "url": "https://www.trifillakia.gr/mpasket/article/25834/pentaetis-protasi-alafoyzoy-gia-tin-eyroligka-stin-platforma-toy"
    }
   ],
   "rss_floor": 25103,
@@ -21665,6 +21665,12 @@
     "vb": "6312942418780969714"
    },
    "tries": 1
+  },
+  "news:25884": {
+   "at": 1797180540.8691494,
+   "claim": "49136051598",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
