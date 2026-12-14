@@ -23375,6 +23375,12 @@
    },
    "tries": 1
   },
+  "yt:DFjYz2hYHlo": {
+   "at": 1797239240.9900308,
+   "claim": "49250464958",
+   "nets": {},
+   "tries": 0
+  },
   "yt:DKQmO1s3FUE": {
    "at": 1797156205.0879457,
    "nets": {
@@ -25399,6 +25405,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "DFjYz2hYHlo",
+    "image": "https://i.ytimg.com/vi/DFjYz2hYHlo/maxresdefault.jpg",
+    "show": "Ο ΝΙΣΤΡΟΥΠ οδηγεί τον ΠΑΟ στο ΠΡΩΤΑΘΛΗΜΑ & στέλνει στον ψυχίατρο τους ΠΡΟΠΑΓΑΝΔΙΣΤΕΣ",
+    "start": 1797243300,
+    "topic": "Roi Mat Show",
+    "url": "https://www.youtube.com/watch?v=DFjYz2hYHlo"
+   }
+  ]
  }
 }
