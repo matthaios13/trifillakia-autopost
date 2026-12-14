@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25940,
+  "last": 25941,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22180,6 +22180,12 @@
    },
    "tries": 1
   },
+  "news:25941": {
+   "at": 1797276010.7435288,
+   "claim": "49370234378",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24817,6 +24823,7 @@
     "feature": true,
     "guid": "bala24.gr:95832",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95832.jpg",
+    "imported": 1797275928.9512978,
     "link": "https://bala24.gr/panathinaikos-choris-kamara-i-apostoli-gia-to-mats-me-ton-atromito/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός θα παραταχθεί χωρίς τον Ετιέν Καμαρά στην αναμέτρηση με τον Ατρόμητο για τη 18η αγωνιστική της Stoiximan Super League, καθώς ο μέσος συμπλήρωσε κάρτες.",
