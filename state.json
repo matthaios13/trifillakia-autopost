@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_16.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25917,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_16.jpg?itok=Hgcs1jSV",
+    "title": "ELABET: Κηφισιά-ΟΦΗ & Χαλ-Τότεναμ με “Ενισχυμένα” Bet Builder έδρας και διπλής ευκαιρίας ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25917/elabet-kifisia-ofi-hal-totenam-me-enishymena-bet-builder-edras"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-92-3-proto-gyro-stats.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25915,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-lazio-fc-b23c24.jpg?itok=ahj0y9WM",
     "title": "ELABET: Ντέρμπι κορυφής Λάτσιο – Ρόμα με «Ενισχυμένα» ημίχρονα σε δυνατό Bet Builder",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25865/elabet-ntermpi-koryfis-latsio-roma-me-enishymena-imihrona-se"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-napolifc-5315e1.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25864,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-napolifc-5315e1.jpg?itok=hUjMmHca",
-    "title": "ELABET: Ματσάρα Νάπολι – Μίλαν με σούπερ «Ενισχύσεις» και διπλή… ροσονέρο ευκαιρία",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25864/elabet-matsara-napoli-milan-me-soyper-enishyseis-kai-dipli"
    }
   ],
   "rss_floor": 25103,
@@ -21977,6 +21977,12 @@
     "vb": "6313236361297847885"
    },
    "tries": 1
+  },
+  "news:25918": {
+   "at": 1797250621.9475627,
+   "claim": "49283000973",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
