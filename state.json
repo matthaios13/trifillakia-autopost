@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25912,
+  "last": 25913,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21938,6 +21938,12 @@
    },
    "tries": 1
   },
+  "news:25913": {
+   "at": 1797239782.4366844,
+   "claim": "49252189829",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24573,6 +24579,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55406",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/14/legends.jpeg",
+    "imported": 1797239739.2928848,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-new-york-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα που ίδρυσαν Ιρλανδοί μετανάστες το 1960 αγωνίζεται στην Cosmopolitan Soccer League και τιμήθηκε από την ιρλανδική κυβέρνηση το 2014.",
