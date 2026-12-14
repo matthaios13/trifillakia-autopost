@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-fransisko-mvp-tis-10is-agonistikis-20261214-1219.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25925,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-fransisko-mvp-tis-10is-agonistikis-20261214-1219.jpg?itok=L5dNfZCt",
+    "title": "Ο Φρανσίσκο MVP της 10ης αγωνιστικής",
+    "url": "https://www.trifillakia.gr/mpasket/article/25925/o-fransisko-mvp-tis-10is-agonistikis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95734.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25921,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5496437-1.jpg?itok=dUlkbu9k",
     "title": "Τριφύλλι με 3-0 επί του Άρη στη Volley League γυναικών",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25875/trifylli-me-3-0-epi-toy-ari-sti-volley-league-gynaikon"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95467.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25872,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95467.jpg?itok=1h0M6_Ju",
-    "title": "ΠΑΟΚ – Παναθηναϊκός: Οι προβλέψεις του Football Meets Data για το ντέρμπι",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25872/paok-panathinaikos-oi-provlepseis-toy-football-meets-data-gia-to-ntermpi"
    }
   ],
   "rss_floor": 25103,
@@ -22029,6 +22029,12 @@
     "vb": "6313251611402759703"
    },
    "tries": 1
+  },
+  "news:25926": {
+   "at": 1797254257.8939617,
+   "claim": "49294824778",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
