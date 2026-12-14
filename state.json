@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25923,
+  "last": 25926,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -390,7 +390,7 @@
    "25669": 1796674225.368025,
    "25767": 1796938246.5442188,
    "25793": 1797004642.8143969,
-   "25923": 1797253826.7558486
+   "25923": 1797254134.1886914
   }
  },
  "pending": {
@@ -22020,6 +22020,12 @@
    },
    "tries": 1
   },
+  "news:25925": {
+   "at": 1797254229.506748,
+   "claim": "49294824778",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24655,6 +24661,7 @@
     "feature": false,
     "guid": "totalbasket.gr:75350",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-fransisko-mvp-tis-10is-agonistikis-20261214-1219.jpg",
+    "imported": 1797254134.1886914,
     "link": "https://totalbasket.gr/o-fransisko-mvp-tis-10is-agonistikis/",
     "source": "totalbasket.gr",
     "subtitle": "Με 32 μονάδες αξιολόγησης ξεπέρασε κάθε άλλον παίκτη των αγώνων του Σαββατοκύριακου.",
@@ -24675,6 +24682,7 @@
     "feature": true,
     "guid": "bala24.gr:95756",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95756.jpg",
+    "imported": 1797254134.1886914,
     "link": "https://bala24.gr/manatzer-frouk-gia-panathinaiko-kai-paok-einai-ola-eikasies/",
     "source": "bala24.gr",
     "subtitle": "Ο εκπρόσωπος του Τόνι Φρουκ, Σρτζαν Λάκιτς, πήρε θέση για τα μεταγραφικά σενάρια που συνδέουν τον Κροάτη μεσοεπιθετικό με τον Παναθηναϊκό και τον ΠΑΟΚ.",
