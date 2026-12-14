@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25932,
+  "last": 25935,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22110,6 +22110,12 @@
    },
    "tries": 2
   },
+  "news:25933": {
+   "at": 1797265043.4302402,
+   "claim": "49332295838",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24737,6 +24743,7 @@
     "feature": true,
     "guid": "bala24.gr:95771",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95771.jpg",
+    "imported": 1797264928.0296488,
     "link": "https://bala24.gr/panathinaikos-diapsevdei-ta-senaria-peri-endiaferontos-tis-peniarol-gia-ton-pelistri/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός διαψεύδει τα δημοσιεύματα περί συζητήσεων ή επαφών με την Πενιαρόλ για ενδεχόμενη μεταγραφή του Φακούντο Πελίστρι.",
@@ -24755,6 +24762,7 @@
     "feature": false,
     "guid": "totalbasket.gr:75389",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-epeteiaki-fanela-gia-ta-30-chronia-apo-to-parisi-ntempoyto-m-20261214-1521.jpg",
+    "imported": 1797264928.0296488,
     "link": "https://totalbasket.gr/epeteiaki-fanela-gia-ta-30-chronia-apo-to-parisi-ntebouto-me-erythro-astera/",
     "source": "totalbasket.gr",
     "subtitle": "Το λογότυπο Trefoil της adidas φοριέται για πρώτη φορά από ελληνική ομάδα μπάσκετ.",
