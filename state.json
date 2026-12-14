@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-fanela-30-chronia-parisi-2026-12-14_0.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25930,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-fanela-30-chronia-parisi-2026-12-14_0.jpg?itok=-e5kiRf6",
+    "title": "Με επετειακή φανέλα για τα 30 χρόνια από το Παρίσι ο Παναθηναϊκός κόντρα στον Ερυθρό Αστέρα",
+    "url": "https://www.trifillakia.gr/mpasket/article/25930/me-epeteiaki-fanela-gia-ta-30-hronia-apo-to-parisi-o-panathinaikos-kontra-ston"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pelistri-peniarol-diapsevsi-2026-12-14.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25929,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panathinaikos-iraklis-100-93-gbl-2026-12-13.jpg?itok=q6iRo7dy",
     "title": "Ο Φρανσίσκο έκρινε το ματς: Ο Παναθηναϊκός νίκησε 100-93 τον Ηρακλή στο T-Center",
     "url": "https://www.trifillakia.gr/mpasket/article/25882/o-fransisko-ekrine-to-mats-o-panathinaikos-nikise-100-93-ton-irakli-sto-t"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-a63268f4f8428fd0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25881,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-a63268f4f8428fd0.jpg?itok=U1XACGCX",
-    "title": "Και ο Λεσόρ εκτός κόντρα στον Ηρακλή",
-    "url": "https://www.trifillakia.gr/mpasket/article/25881/kai-o-lesor-ektos-kontra-ston-irakli"
    }
   ],
   "rss_floor": 25103,
@@ -22089,6 +22089,12 @@
     "vb": "6313289433946877135"
    },
    "tries": 1
+  },
+  "news:25931": {
+   "at": 1797263276.566816,
+   "claim": "49325776285",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
