@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25908,
+  "last": 25909,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21898,6 +21898,12 @@
    },
    "tries": 1
   },
+  "news:25909": {
+   "at": 1797225929.7019966,
+   "claim": "49218632317",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24499,6 +24505,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-14",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-14-retro.jpg",
+    "imported": 1797225846.7907276,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-14/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 14 Δεκεμβρίου 2018 ο Παναθηναϊκός νίκησε την Νταρουσάφακα με 75-67 εντός έδρας, για την EuroLeague, 12η αγωνιστική.",
