@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/futsal-neoi_0.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25927,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/futsal-neoi_0.jpg?itok=w4cuyltg",
+    "title": "Ήττες για Νέους, Εφήβους και Κ12 στις ακαδημίες futsal",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25927/ittes-gia-neoys-efivoys-kai-k12-stis-akadimies-futsal"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95756.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25926,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5497128.jpg?itok=8I0zF4iy",
     "title": "Άνετη νίκη του Παναθηναϊκού επί του Αμύντα με 85-62",
     "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/25879/aneti-niki-toy-panathinaikoy-epi-toy-amynta-me-85-62"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-paok-extreme-makeover-ennia-2026-12-13.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25877,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-paok-extreme-makeover-ennia-2026-12-13.jpg?itok=cMEjoOOg",
-    "title": "Παναθηναϊκός: Ολικό λίφτινγκ στην ενδεκάδα από την περσινή επίσκεψη στην Τούμπα",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25877/panathinaikos-oliko-liftingk-stin-endekada-apo-tin-persini-episkepsi-stin"
    }
   ],
   "rss_floor": 25103,
@@ -22059,6 +22059,12 @@
     "vb": "6313266835129551253"
    },
    "tries": 1
+  },
+  "news:25928": {
+   "at": 1797257887.9141994,
+   "claim": "49306537413",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
