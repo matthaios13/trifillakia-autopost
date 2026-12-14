@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25909,
+  "last": 25910,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21908,6 +21908,12 @@
    },
    "tries": 3
   },
+  "news:25910": {
+   "at": 1797236244.872531,
+   "claim": "49242373447",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24509,6 +24515,7 @@
     "feature": false,
     "guid": "totalbasket.gr:75323",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-istoriki-synedriasi-stin-euroleague-franchise-gia-paok-wild-20261214-0804.jpg",
+    "imported": 1797236127.055565,
     "link": "https://totalbasket.gr/istoriki-synedriasi-stin-euroleague-franchise-gia-paok-wild-card-gia-ari/",
     "source": "totalbasket.gr",
     "subtitle": "Το ΝΒΑ Europe σχεδιάζει να ξεκινήσει τον Οκτώβριο του 2027 με 16 ομάδες και ανακοινώσεις franchises από τις αρχές του έτους.",
