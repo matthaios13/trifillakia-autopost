@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25926,
+  "last": 25928,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22050,6 +22050,12 @@
    },
    "tries": 1
   },
+  "news:25927": {
+   "at": 1797257847.7105596,
+   "claim": "49306537413",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24666,6 +24672,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55415",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/11/18/Futsal-neoi.jpg",
+    "imported": 1797257732.3316457,
     "link": "https://www.pao1908.com/nea/ta-apotelesmata-ton-akadimion-futsal-3/",
     "source": "pao1908.com",
     "subtitle": "Οι τρεις ομάδες της ακαδημίας futsal ανδρών του Παναθηναϊκού έμειναν χωρίς νίκη στους αγώνες τους απέναντι σε Ερμή, Δόξα και Αστέρα Αλίμου.",
@@ -24686,6 +24693,7 @@
     "feature": true,
     "guid": "bala24.gr:95763",
     "image": "https://bala24.gr/wp-content/uploads/2025/11/pellistriiiii.jpg",
+    "imported": 1797257732.3316457,
     "link": "https://bala24.gr/panathinaikos-epivevaiose-to-endiaferon-gia-ton-pelistri-o-proedros-tis-peniarol/",
     "source": "bala24.gr",
     "subtitle": "Ο νέος πρόεδρος της Πενιαρόλ, Μαρσέλο Σολομίτα, επιβεβαίωσε το ενδιαφέρον για τον Φακούντο Πελίστρι, αποκαλύπτοντας πως εξετάζεται το ενδεχόμενο δανεισμού του από τον Παναθηναϊκό.",
