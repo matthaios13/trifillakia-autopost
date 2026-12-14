@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-atalantafc-bc7b4f.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25918,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-atalantafc-bc7b4f.jpg?itok=3zzcxvqa",
+    "title": "ELABET: “Ενίσχυση” στην ανοδική πορεία της Αταλάντα ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25918/elabet-enishysi-stin-anodiki-poreia-tis-atalanta-elabet-ela"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_16.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25917,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95442.jpg?itok=y-vdGAk2",
     "title": "Λίσι: «Μοιάζει με τελικό το ματς με τον Παναθηναϊκό»",
     "url": "https://www.trifillakia.gr/podosfairo/article/25867/lisi-moiazei-me-teliko-to-mats-me-ton-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-lazio-fc-b23c24.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25865,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-lazio-fc-b23c24.jpg?itok=ahj0y9WM",
-    "title": "ELABET: Ντέρμπι κορυφής Λάτσιο – Ρόμα με «Ενισχυμένα» ημίχρονα σε δυνατό Bet Builder",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25865/elabet-ntermpi-koryfis-latsio-roma-me-enishymena-imihrona-se"
    }
   ],
   "rss_floor": 25103,
@@ -21987,6 +21987,12 @@
     "vb": "6313236511251716678"
    },
    "tries": 1
+  },
+  "news:25919": {
+   "at": 1797250657.5312436,
+   "claim": "49283000973",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
