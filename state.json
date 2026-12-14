@@ -41,6 +41,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tre.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25914,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tre.jpg?itok=nE_ZWnX4",
+    "title": "Πρωταθλητής Αθήνας το 1958 ο Παναθηναϊκός με νίκη επί του Αθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25914/protathlitis-athinas-to-1958-o-panathinaikos-me-niki-epi-toy-athinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/legends.jpeg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25913,
@@ -351,14 +359,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-fc-c2d155.jpg?itok=-psP4bPJ",
     "title": "ELABET: Η ΑΕΚ έχει «boost» για καθαρή νίκη στη Νέα Φιλαδέλφεια",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25863/elabet-i-aek-ehei-boost-gia-kathari-niki-sti-nea-filadelfeia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f_0.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25862,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-static_1080x1350_xmas-offer-1-989e9f_0.jpg?itok=yZ3X2O5D",
-    "title": "ELABET: Σούπερ Bet Builder για τον Ολυμπιακό & ΠΑΟΚ – Παναθηναϊκός με «Ενισχυμένα» ημίχρονα",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25862/elabet-soyper-bet-builder-gia-ton-olympiako-paok-panathinaikos"
    }
   ],
   "rss_floor": 25103,
@@ -25436,15 +25436,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "DFjYz2hYHlo",
-    "image": "https://i.ytimg.com/vi/DFjYz2hYHlo/maxresdefault.jpg",
-    "show": "Ο ΝΙΣΤΡΟΥΠ οδηγεί τον ΠΑΟ στο ΠΡΩΤΑΘΛΗΜΑ & στέλνει στον ψυχίατρο τους ΠΡΟΠΑΓΑΝΔΙΣΤΕΣ",
-    "start": 1797243300,
-    "topic": "Roi Mat Show",
-    "url": "https://www.youtube.com/watch?v=DFjYz2hYHlo"
-   }
-  ]
+  "upcoming": []
  }
 }
