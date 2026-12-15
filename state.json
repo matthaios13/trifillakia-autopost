@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95960.jpg",
+    "label": "ΓΗΠΕΔΙΚΟ",
+    "nid": 25948,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95960.jpg?itok=KVBsJhlF",
+    "title": "Ο Δούκας επέστρεψε στον Βοτανικό και προανήγγειλε μία μικρή έκπληξη (vid)",
+    "url": "https://www.trifillakia.gr/gipediko/article/25948/o-doykas-epestrepse-ston-votaniko-kai-proaniggeile-mia-mikri-ekplixi-vid"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-doukas-votanikos-eptsopsi-ergasies-2026-12-15.jpg",
     "label": "ΓΗΠΕΔΙΚΟ",
     "nid": 25947,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95642.jpg?itok=7H3U9vvD",
     "title": "Το μήνυμα του Ταμπόρδα μετά το «διπλό» του Παναθηναϊκού στην Τούμπα",
     "url": "https://www.trifillakia.gr/podosfairo/article/25901/to-minyma-toy-tamporda-meta-to-diplo-toy-panathinaikoy-stin-toympa"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95650.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25900,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95650.jpg?itok=EKGTbmp-",
-    "title": "Ξέσπασμα Νίστρουπ κατά ΠΑΟΚ: «Δεν είναι λάθος των διαιτητών που ο Παναθηναϊκός παίζει στην Ευρώπη και ο ΠΑΟΚ όχι – Ο Παναθηναϊκός έχει κερδίσει τα 13 από τα 14 παιχνίδια και ο ΠΑΟΚ είναι κοντά στο να μείνει εκτός Ευρώπης.",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25900/xespasma-nistroyp-kata-paok-den-einai-lathos-ton-diaititon-poy-o"
    }
   ],
   "rss_floor": 25103,
@@ -22249,6 +22249,12 @@
     "vb": "6313539828534322108"
    },
    "tries": 1
+  },
+  "news:25949": {
+   "at": 1797322974.5013926,
+   "claim": "49496346827",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
