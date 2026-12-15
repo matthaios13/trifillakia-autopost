@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-t-20261215-1922.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25982,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-t-20261215-1922.jpg?itok=xpURGDEc",
+    "title": "Ομπράντοβιτς: «Δεν τα παρατάμε ποτέ» ο Παναθηναϊκός πριν από τον Ερυθρό Αστέρα",
+    "url": "https://www.trifillakia.gr/mpasket/article/25982/omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-ton-erythro-astera"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mykonos-panathinaikos-72-89-06122026_0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25981,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-euroleague-24-omades-perifereies-play-in-2026-12-14.jpg?itok=4rJ2h8O9",
     "title": "Οριστικό: Η Euroleague επεκτείνεται σε 24 ομάδες, με δύο περιφέρειες και νέο play-in",
     "url": "https://www.trifillakia.gr/mpasket/article/25940/oristiko-i-euroleague-epekteinetai-se-24-omades-me-dyo-perifereies-kai-neo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-parakamera-toumpa-xespasma-kyriakopoulos-2026-12-14.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25939,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-parakamera-toumpa-xespasma-kyriakopoulos-2026-12-14.jpg?itok=Vd-kUUNk",
-    "title": "Η παρακάμερα του διπλού στην Τούμπα: Το πάθος του Νίστρουπ και το ξέσπασμα Τσάπρα - Κυριακόπουλου",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25939/i-parakamera-toy-diploy-stin-toympa-to-pathos-toy-nistroyp-kai-to-xespasma"
    }
   ],
   "rss_floor": 25103,
@@ -22589,6 +22589,12 @@
     "vb": "6313722492617535565"
    },
    "tries": 1
+  },
+  "news:25983": {
+   "at": 1797366524.8860312,
+   "claim": "49637166650",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
