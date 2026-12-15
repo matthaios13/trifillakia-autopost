@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25988,
+  "last": 25991,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22657,7 +22657,8 @@
    "tries": 1
   },
   "news:25985": {
-   "at": 1797375140.5818384,
+   "at": 1797377278.010078,
+   "claim": "49671811575",
    "first": 1797373263.2738378,
    "nets": {
     "fb": "349363601832677_1793720929421338",
@@ -22665,7 +22666,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AK5bw7b41qraHgL_kmDO7bM'}",
     "vb": "6313744885871275762"
    },
-   "retry_at": 1797376940.5818384,
    "tries": 2
   },
   "news:25986": {
@@ -25335,6 +25335,7 @@
     "feature": false,
     "guid": "totalbasket.gr:75755",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-75755.jpg",
+    "imported": 1797376534.718339,
     "link": "https://totalbasket.gr/i-vathmologia-tis-euroleague-meta-ti-niki-tou-olybiakou-sto-parisi/",
     "source": "totalbasket.gr",
     "subtitle": "Η Ρεάλ Μαδρίτης έμεινε στο 9-8 παρά τη διαφορά +96, ενώ η Μπάγερν Μονάχου έφτασε τις 5 νίκες.",
