@@ -1,0 +1,38 @@
+name: Trifillakia manual post
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "manual/<id> φάκελος με post.jpg, story.jpg, caption.txt"
+        required: true
+        type: string
+
+concurrency:
+  group: manual-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  manual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Git identity
+        run: |
+          git config user.name "trifillakia-bot"
+          git config user.email "trifillakia-bot@users.noreply.github.com"
+      - name: Post
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python -m bot manual "${{ inputs.ids }}"
