@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95987.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25954,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95987.jpg?itok=BjjjrKfi",
+    "title": "Παναθηναϊκός: Ανανέωσε τα συμβόλαια των Νεμπή και Λάβδα έως το 2029",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25954/panathinaikos-ananeose-ta-symvolaia-ton-nempi-kai-lavda-eos-to-2029"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-dimatos-conference-league-brighton-pao-2026-12-15.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25953,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-14-retro.jpg?itok=hbU9rb60",
     "title": "Σαν σήμερα, 14 Δεκεμβρίου: Παναθηναϊκός – Νταρουσάφακα 75-67 (2018)",
     "url": "https://www.trifillakia.gr/san-simera/article/25909/san-simera-14-dekemvrioy-panathinaikos-ntaroysafaka-75-67-2018"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-exallos-o-omprantovits-gia-to-faoyl-ston-kalaitzaki-20261213-2219.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25908,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-exallos-o-omprantovits-gia-to-faoyl-ston-kalaitzaki-20261213-2219.jpg?itok=Ed16h5k4",
-    "title": "Έξαλλος ο Ομπράντοβιτς για το φάουλ στον Καλαϊτζάκη",
-    "url": "https://www.trifillakia.gr/mpasket/article/25908/exallos-o-omprantovits-gia-to-faoyl-ston-kalaitzaki"
    }
   ],
   "rss_floor": 25103,
@@ -22309,6 +22309,12 @@
     "vb": "6313586527763531510"
    },
    "tries": 1
+  },
+  "news:25955": {
+   "at": 1797334107.80819,
+   "claim": "49528984276",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
