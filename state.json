@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-ekdilosi-1996-omprantovits-paiktes-2026-12-15.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25977,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-ekdilosi-1996-omprantovits-paiktes-2026-12-15.jpg?itok=cYcg-NLt",
+    "title": "Σύσσωμος ο Παναθηναϊκός στην επετειακή εκδήλωση για τα 30 χρόνια από το 1996",
+    "url": "https://www.trifillakia.gr/mpasket/article/25977/syssomos-o-panathinaikos-stin-epeteiaki-ekdilosi-gia-ta-30-hronia-apo-to-1996"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-goulkins-tapa-vrankovits-parisi-1996-2026-12-15.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25976,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-epeteiaki-fanela-gia-ta-30-chronia-apo-to-parisi-ntempoyto-m-20261214-1521.jpg?itok=LF7Dl0JM",
     "title": "Επετειακή φανέλα για τα 30 χρόνια από το Παρίσι: Ντεμπούτο με Ερυθρό Αστέρα",
     "url": "https://www.trifillakia.gr/mpasket/article/25935/epeteiaki-fanela-gia-ta-30-hronia-apo-to-parisi-ntempoyto-me-erythro-astera"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95771.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25934,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95771.jpg?itok=06jEzjoW",
-    "title": "Παναθηναϊκός: Διαψεύδει τα σενάρια περί ενδιαφέροντος της Πενιαρόλ για τον Πελίστρι",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25934/panathinaikos-diapseydei-ta-senaria-peri-endiaferontos-tis-peniarol-gia-ton"
    }
   ],
   "rss_floor": 25103,
@@ -22539,6 +22539,12 @@
     "vb": "6313695677895758068"
    },
    "tries": 1
+  },
+  "news:25978": {
+   "at": 1797360132.3015168,
+   "claim": "49616665895",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
