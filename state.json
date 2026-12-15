@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/fio6veqxwaauvxe.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25951,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/fio6veqxwaauvxe.jpg?itok=tMKXeOiE",
+    "title": "Θυμόμαστε τον διηπειρωτικό τελικό του Παναθηναϊκού με τη Νασιονάλ το 1971",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25951/thymomaste-ton-diipeirotiko-teliko-toy-panathinaikoy-me-ti-nasional-to"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/thtg.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 25950,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55404.jpg?itok=VVojhyg2",
     "title": "Όλοι οι αγώνες των τμημάτων του Παναθηναϊκού από 14 έως 20 Δεκεμβρίου",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25905/oloi-oi-agones-ton-tmimaton-toy-panathinaikoy-apo-14-eos-20-dekemvrioy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathi.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25904,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathi.jpg?itok=9o0mSCAb",
-    "title": "«Ο Παναθηναϊκός είναι η καλύτερη ομάδα του πρωταθλήματος» – Πράσινα πυρά για τη διαιτησία και την προπαγάνδα!",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25904/o-panathinaikos-einai-i-kalyteri-omada-toy-protathlimatos-prasina-pyra-gia"
    }
   ],
   "rss_floor": 25103,
@@ -22279,6 +22279,12 @@
     "vb": "6313570035043509182"
    },
    "tries": 1
+  },
+  "news:25952": {
+   "at": 1797330176.5450866,
+   "claim": "49517380113",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
