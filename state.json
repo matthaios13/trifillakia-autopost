@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-goulkins-tapa-vrankovits-parisi-1996-2026-12-15.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25976,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-goulkins-tapa-vrankovits-parisi-1996-2026-12-15.jpg?itok=-U1wp076",
+    "title": "Γουίλκινς: «Αυτό που μας έσωσε ήταν η τάπα του Βράνκοβιτς – Ο κόσμος δεν ξεχνά ποτέ»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25976/goyilkins-ayto-poy-mas-esose-itan-i-tapa-toy-vrankovits-o-kosmos-den-xehna"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520_0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25975,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95771.jpg?itok=06jEzjoW",
     "title": "Παναθηναϊκός: Διαψεύδει τα σενάρια περί ενδιαφέροντος της Πενιαρόλ για τον Πελίστρι",
     "url": "https://www.trifillakia.gr/podosfairo/article/25934/panathinaikos-diapseydei-ta-senaria-peri-endiaferontos-tis-peniarol-gia-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-1000014518-259ee6.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25933,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-1000014518-259ee6.jpg?itok=xEVKEnKe",
-    "title": "Ο Μιχάλης Γρηγορίου στο “Foxbet Black & Yellow”:",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25933/o-mihalis-grigorioy-sto-foxbet-black-yellow"
    }
   ],
   "rss_floor": 25103,
@@ -22529,6 +22529,12 @@
     "vb": "6313695507931496316"
    },
    "tries": 1
+  },
+  "news:25977": {
+   "at": 1797360091.4786534,
+   "claim": "49616665895",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
