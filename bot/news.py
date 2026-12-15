@@ -93,12 +93,35 @@ def feed_items():
 _blog_img = {}
 
 
+def _blog_listing_images():
+    """{nid: φωτογραφία} από τη λίστα /blog (πρώτη σελίδα). Ο σύνδεσμος του blog και η φωτογραφία είναι στο ίδιο
+    «thumb-wrap»: <a href="/blogs/<χρήστης>/<nid>/…"><span …></span><img src="…/styles/…/public/<αρχείο>?itok=…">."""
+    out = {}
+    try:
+        r = _s.get(SITE + "/blog", timeout=30)
+    except requests.RequestException:
+        return out
+    if r.status_code != 200 or "thumb-wrap" not in r.text:
+        return out
+    for m in re.finditer(r'<div class="thumb-wrap">\s*<a href="/blogs/[^/"]+/(\d+)/[^"]*"[^>]*>.*?<img[^>]+src="([^"]+)"', r.text, re.S):
+        img = html.unescape(m.group(2))
+        out[int(m.group(1))] = re.sub(r"/styles/[^/]+/public/", "/", img).split("?", 1)[0]
+    return out
+
+
 def _blog_images(items):
     """Το RSS των blog (/blog/feed) δεν περιέχει φωτογραφία, οπότε οι κάρτες IG/FB έβγαιναν χωρίς εικόνα (07/12).
     Για κάθε blog χωρίς φωτογραφία την παίρνουμε από το og:image της σελίδας (μία φορά ανά blog)."""
     blogs = sorted((i for i in items.values() if i["section"] == "blogs" and not i["image"]), key=lambda i: -i["nid"])[:3]
+    # 15/12: η σελίδα κάθε blog (/blogs/…) δίνει «Security Check» στο bot, άρα το og:image έβγαινε κενό και οι κάρτες
+    # ανέβαιναν χωρίς φωτογραφία. Η λίστα /blog είναι δημόσια σελίδα όπως τα RSS και έχει τη φωτογραφία κάθε blog.
+    listing = _blog_listing_images() if blogs else {}
     for it in blogs:   # μόνο τα 3 νεότερα: τα παλιά έχουν ήδη ανέβει και δεν θέλουμε αιτήματα κάθε 5′
         nid = it["nid"]
+        if listing.get(nid):
+            _blog_img[nid] = listing[nid]
+            it["image"] = it["thumb"] = listing[nid]
+            continue
         if nid not in _blog_img:
             try:
                 r = _s.get(it["url"], timeout=30)
