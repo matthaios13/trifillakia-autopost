@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-lessort-nan-diathesimoi-erythros-asteras-2026-12-15.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25967,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-lessort-nan-diathesimoi-erythros-asteras-2026-12-15.jpg?itok=NwVzTNyc",
+    "title": "Με Λεσόρ και Ναν ο Παναθηναϊκός κόντρα στον Ερυθρό Αστέρα",
+    "url": "https://www.trifillakia.gr/mpasket/article/25967/me-lesor-kai-nan-o-panathinaikos-kontra-ston-erythro-astera"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-75593.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25966,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-fransisko-mvp-tis-10is-agonistikis-20261214-1219.jpg?itok=L5dNfZCt",
     "title": "Ο Φρανσίσκο MVP της 10ης αγωνιστικής",
     "url": "https://www.trifillakia.gr/mpasket/article/25925/o-fransisko-mvp-tis-10is-agonistikis"
-   },
-   {
-    "image": "",
-    "label": "BLOG",
-    "nid": 25923,
-    "thumb": "",
-    "title": "Το διαμάντι του Παναθηναϊκού βρίσκεται στον πάγκο του και λέγεται Τζέικομπ Νίστρουπ",
-    "url": "https://www.trifillakia.gr/blogs/apapanikolaou/25923/to-diamanti-toy-panathinaikoy-vrisketai-ston-pagko-toy-kai-legetai"
    }
   ],
   "rss_floor": 25103,
@@ -22439,6 +22439,12 @@
     "vb": "6313658022342946469"
    },
    "tries": 1
+  },
+  "news:25968": {
+   "at": 1797351154.0536249,
+   "claim": "49585603407",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
