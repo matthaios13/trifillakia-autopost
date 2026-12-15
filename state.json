@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25955,
+  "last": 25960,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22320,6 +22320,12 @@
    },
    "tries": 1
   },
+  "news:25956": {
+   "at": 1797337321.5005624,
+   "claim": "49538526419",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24956,6 +24962,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55425",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/15/5416385.jpg",
+    "imported": 1797337221.7652676,
     "link": "https://www.pao1908.com/nea/o-panathinaikos-einai-etoimos-na-antapokrithei-stis-ypsiles-prokliseis-tou-champions-league/",
     "source": "pao1908.com",
     "subtitle": "Ο προπονητής του Παναθηναϊκού μίλησε στο site της CEV για την επιστροφή στη διοργάνωση μετά από 16 χρόνια και τους στόχους της ομάδας.",
