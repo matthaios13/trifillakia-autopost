@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25945,
+  "last": 25946,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22210,6 +22210,12 @@
    },
    "tries": 1
   },
+  "news:25946": {
+   "at": 1797312265.4419122,
+   "claim": "49470170921",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24847,6 +24853,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-15",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-15-retro.jpg",
+    "imported": 1797312171.0874538,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-15/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 15 Δεκεμβρίου 1996 ο Παναθηναϊκός νίκησε την ΑΕΚ με 2-0 εντός έδρας, για την Α΄ Εθνική.",
