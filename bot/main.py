@@ -79,6 +79,8 @@ def is_done(st, key):
         return True
     nets = p.get("nets", {})
     failed = [n for n, v in nets.items() if str(v).startswith("error")]
+    if failed and p.get("retry_at", 0) > time.time():  # όριο IG: περιμένουμε πριν ξαναδοκιμάσουμε
+        return True
     if p.get("claim") and not nets:
         return False
     return not failed or p.get("tries", 0) >= MAX_TRIES
@@ -178,7 +180,7 @@ def claim(st, key):
         if is_done(st, key):
             return False
         prev = st["posts"].get(key, {})
-        st["posts"][key] = {"at": time.time(), "nets": prev.get("nets", {}), "tries": prev.get("tries", 0), "claim": RUN_ID}
+        st["posts"][key] = {"at": time.time(), "nets": prev.get("nets", {}), "tries": prev.get("tries", 0), "claim": RUN_ID, **({"first": prev["first"]} if "first" in prev else {})}
         save_state(st)
         _git("add", "state.json")
         _git("commit", "-q", "-m", f"claim {key}")
@@ -267,7 +269,17 @@ def post(st, key, card, caption, dry, story_card=None, publisher=None):
     prev = st["posts"].get(key, {})
     nets = dict(prev.get("nets", {}))
     nets.update((publisher or meta.publish)(feed, story, caption, done=nets))
-    st["posts"][key] = {"at": time.time(), "nets": nets, "tries": prev.get("tries", 0) + 1}
+    now_t = time.time()
+    failed = [v for v in nets.values() if str(v).startswith("error")]
+    # 16/12: «Media publish limit exceeded» (2207042) = όριο 24ω του Instagram API. Δεν είναι σφάλμα του άρθρου: οι 3
+    # προσπάθειες καίγονταν σε 10′ και το IG έμενε για πάντα απέξω (blog 25985). Τώρα δεν μετράει προσπάθεια και
+    # ξαναδοκιμάζει ανά 30′ (έως 26 ώρες από την πρώτη προσπάθεια).
+    first = prev.get("first", now_t)
+    limited = bool(failed) and all("2207042" in str(v) for v in failed) and now_t - first < 26 * 3600
+    entry = {"at": now_t, "nets": nets, "tries": prev.get("tries", 0) + (0 if limited else 1), "first": first}
+    if limited:
+        entry["retry_at"] = now_t + 1800
+    st["posts"][key] = entry
     log("ΑΝΑΡΤΗΣΗ", key, nets)
     sync_state(st, f"posted {key}")
 
@@ -668,7 +680,17 @@ def manual(mid):
     prev = st["posts"].get(key, {})
     nets = dict(prev.get("nets", {}))
     nets.update(meta.publish(os.path.join(base, "post.jpg"), os.path.join(base, "story.jpg"), caption, done=nets))
-    st["posts"][key] = {"at": time.time(), "nets": nets, "tries": prev.get("tries", 0) + 1}
+    now_t = time.time()
+    failed = [v for v in nets.values() if str(v).startswith("error")]
+    # 16/12: «Media publish limit exceeded» (2207042) = όριο 24ω του Instagram API. Δεν είναι σφάλμα του άρθρου: οι 3
+    # προσπάθειες καίγονταν σε 10′ και το IG έμενε για πάντα απέξω (blog 25985). Τώρα δεν μετράει προσπάθεια και
+    # ξαναδοκιμάζει ανά 30′ (έως 26 ώρες από την πρώτη προσπάθεια).
+    first = prev.get("first", now_t)
+    limited = bool(failed) and all("2207042" in str(v) for v in failed) and now_t - first < 26 * 3600
+    entry = {"at": now_t, "nets": nets, "tries": prev.get("tries", 0) + (0 if limited else 1), "first": first}
+    if limited:
+        entry["retry_at"] = now_t + 1800
+    st["posts"][key] = entry
     log("ΑΝΑΡΤΗΣΗ", key, nets)
     sync_state(st, f"posted {key}")
 
