@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25972,
+  "last": 25975,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22490,6 +22490,12 @@
    },
    "tries": 1
   },
+  "news:25973": {
+   "at": 1797355329.955332,
+   "claim": "49600987678",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25127,6 +25133,7 @@
     "feature": true,
     "guid": "bala24.gr:96098",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96098.jpg",
+    "imported": 1797355225.404286,
     "link": "https://bala24.gr/panathinaikos-entono-endiaferon-gia-ton-serchi-ntomingketh-symfona-me-kroatiko-meso/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός ενδιαφέρεται για την απόκτηση του Σέρχι Ντομίνγκεθ, σύμφωνα με κροατικό δημοσίευμα.",
@@ -25144,6 +25151,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75628",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ntomprits-panta-yparchoyn-pithanotites-apenanti-ston-panathi-20261215-1620.jpg",
+    "imported": 1797355225.404286,
     "link": "https://totalbasket.gr/ntobrits-panta-yparchoun-pithanotites-apenanti-ston-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο σύλλογος επιβεβαίωσε διαπραγματεύσεις με τη Χάποελ για τον Μπάτλερ, ενώ ο Οτζελέγε χάνει το ματς.",
@@ -25164,6 +25172,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75626",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520.jpg",
+    "imported": 1797355225.404286,
     "link": "https://totalbasket.gr/navaro-dyskolo-na-fantasteis-megalyteri-proklisi-apo-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Χωρίς Οτζελέγε και με τον Μπάτλερ στη διαδικασία επιστροφής ταξιδεύει η ομάδα του Βελιγραδίου στην Αθήνα.",
