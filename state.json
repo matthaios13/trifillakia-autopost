@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96098.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25973,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96098.jpg?itok=DsbSKYze",
+    "title": "Παναθηναϊκός: ‘Έντονο ενδιαφέρον για τον Σέρχι Ντομίνγκεθ, σύμφωνα με κροατικό μέσο",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25973/panathinaikos-entono-endiaferon-gia-ton-serhi-ntomingketh-symfona-me"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-omprantobits-dilosis-erythros-asteras-2026-12-15.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25972,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-brighton-40000-opadoi-oaka-2026-12-14.jpg?itok=M_nf5Uso",
     "title": "Πράσινη πανστρατιά για τη Μπράιτον: Πάνω από 40.000 οπαδοί αναμένονται στο ΟΑΚΑ",
     "url": "https://www.trifillakia.gr/podosfairo/article/25931/prasini-panstratia-gia-ti-mpraiton-pano-apo-40000-opadoi-anamenontai-sto"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-fanela-30-chronia-parisi-2026-12-14_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25930,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-fanela-30-chronia-parisi-2026-12-14_0.jpg?itok=-e5kiRf6",
-    "title": "Με επετειακή φανέλα για τα 30 χρόνια από το Παρίσι ο Παναθηναϊκός κόντρα στον Ερυθρό Αστέρα",
-    "url": "https://www.trifillakia.gr/mpasket/article/25930/me-epeteiaki-fanela-gia-ta-30-hronia-apo-to-parisi-o-panathinaikos-kontra-ston"
    }
   ],
   "rss_floor": 25103,
@@ -22499,6 +22499,12 @@
     "vb": "6313675719124979786"
    },
    "tries": 1
+  },
+  "news:25974": {
+   "at": 1797355374.0248172,
+   "claim": "49600987678",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
