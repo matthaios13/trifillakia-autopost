@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-b5fb70.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25956,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-b5fb70.jpg?itok=NCK-YVVU",
+    "title": "ELABET: Ερυθρόλευκο Bet Builder με «Ενισχυμένο» Φουρνιέ στο Παρίσι και δυνατό «boost» στη Βαλένθια",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25956/elabet-erythroleyko-bet-builder-me-enishymeno-foyrnie-sto"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-toyrkos-italos-kai-ispanos-sti-sfyrichtra-gia-to-panathinaik-20261215-1017.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25955,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-deutero-kalutero-ksekinima-2026-12-14.jpg?itok=kDLjZX4E",
     "title": "13 νίκες σε 14 αγώνες: Το δεύτερο καλύτερο ξεκίνημα στην ιστορία του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/podosfairo/article/25911/13-nikes-se-14-agones-to-deytero-kalytero-xekinima-stin-istoria-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-istoriki-synedriasi-stin-euroleague-franchise-gia-paok-wild-20261214-0804.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25910,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-istoriki-synedriasi-stin-euroleague-franchise-gia-paok-wild-20261214-0804.jpg?itok=6z2WjlaA",
-    "title": "Ιστορική συνεδρίαση στην EuroLeague: Franchise για ΠΑΟΚ, wild card για Άρη;",
-    "url": "https://www.trifillakia.gr/mpasket/article/25910/istoriki-synedriasi-stin-euroleague-franchise-gia-paok-wild-card-gia-ari"
    }
   ],
   "rss_floor": 25103,
@@ -22329,6 +22329,12 @@
     "vb": "6313600186782253826"
    },
    "tries": 1
+  },
+  "news:25957": {
+   "at": 1797337365.1020317,
+   "claim": "49538526419",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
