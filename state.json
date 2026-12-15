@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mykonos-panathinaikos-72-89-06122026_0.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25981,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mykonos-panathinaikos-72-89-06122026_0.jpg?itok=VD0vbmv4",
+    "title": "Μπαντιό: «Πρέπει να περιορίσουμε την περιφέρεια του Ερυθρού Αστέρα»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25981/mpantio-prepei-na-periorisoyme-tin-perifereia-toy-erythroy-astera"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giannakis-sygklonistiko-na-termatizeis-tin-kariera-soy-archi-20261215-1819.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25979,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-parakamera-toumpa-xespasma-kyriakopoulos-2026-12-14.jpg?itok=Vd-kUUNk",
     "title": "Η παρακάμερα του διπλού στην Τούμπα: Το πάθος του Νίστρουπ και το ξέσπασμα Τσάπρα - Κυριακόπουλου",
     "url": "https://www.trifillakia.gr/podosfairo/article/25939/i-parakamera-toy-diploy-stin-toympa-to-pathos-toy-nistroyp-kai-to-xespasma"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kamara-tmoria-atromitos-2026-12-14.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25938,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kamara-tmoria-atromitos-2026-12-14.jpg?itok=vjCYcmQH",
-    "title": "Τιμωρία για τον Καμαρά: Θα εκτίσει την ποινή του στο παιχνίδι με τον Ατρόμητο",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25938/timoria-gia-ton-kamara-tha-ektisei-tin-poini-toy-sto-paihnidi-me-ton"
    }
   ],
   "rss_floor": 25103,
@@ -22579,6 +22579,12 @@
     "vb": "6313722377101111019"
    },
    "tries": 1
+  },
+  "news:25982": {
+   "at": 1797366497.238138,
+   "claim": "49637166650",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
