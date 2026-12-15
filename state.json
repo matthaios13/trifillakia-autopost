@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25947,
+  "last": 25949,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22240,6 +22240,12 @@
    },
    "tries": 1
   },
+  "news:25948": {
+   "at": 1797322933.8375492,
+   "claim": "49496346827",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24877,6 +24883,7 @@
     "feature": false,
     "guid": "bala24.gr:95960",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95960.jpg",
+    "imported": 1797322835.4874368,
     "link": "https://bala24.gr/o-doukas-epestrepse-ston-votaniko-kai-proaningeile-mia-mikri-ekplixi-vid/",
     "source": "bala24.gr",
     "subtitle": "Ο Χάρης Δούκας βρέθηκε για ακόμη μία φορά στο εργοτάξιο του νέου γηπέδου του Παναθηναϊκού στον Βοτανικό, παρακολουθώντας την πορεία των εργασιών για την ανέγερσή του.",
