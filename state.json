@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25953,
+  "last": 25955,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22300,6 +22300,12 @@
    },
    "tries": 1
   },
+  "news:25954": {
+   "at": 1797334064.9227104,
+   "claim": "49528984276",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24937,6 +24943,7 @@
     "feature": true,
     "guid": "bala24.gr:95987",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95987.jpg",
+    "imported": 1797333938.1926088,
     "link": "https://bala24.gr/panathinaikos-ananeose-ta-symvolaia-ton-nebi-kai-lavda-eos-to-2029/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός ανακοίνωσε την επέκταση των συμβολαίων των Ιάσωνα Νεμπή και Βασίλη Λάβδα μέχρι το καλοκαίρι του 2029, επενδύοντας στο μέλλον του συλλόγου.",
@@ -24953,6 +24960,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75549",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-toyrkos-italos-kai-ispanos-sti-sfyrichtra-gia-to-panathinaik-20261215-1017.jpg",
+    "imported": 1797333938.1926088,
     "link": "https://totalbasket.gr/tourkos-italos-kai-ispanos-sti-sfyrichtra-gia-to-panathinaikos-erythros-asteras/",
     "source": "totalbasket.gr",
     "subtitle": "Το ρολόι δείχνει 21:15 την Τετάρτη για το T-Center και την 17η αγωνιστική της διοργάνωσης.",
