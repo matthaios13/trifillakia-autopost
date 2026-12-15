@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25961,
+  "last": 25962,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22380,6 +22380,12 @@
    },
    "tries": 1
   },
+  "news:25962": {
+   "at": 1797344515.567299,
+   "claim": "49561520158",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25016,6 +25022,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55434",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/05/08/Ticketmaster-Tickets-800-X-538px.jpg",
+    "imported": 1797344426.6341558,
     "link": "https://www.pao1908.com/deltia-typoy/ta-eisitiria-gia-tous-agones-tou-savvatou/",
     "source": "pao1908.com",
     "subtitle": "Το Σάββατο 19 Δεκεμβρίου αγωνίζονται τα τμήματα βόλεϊ και υδατοσφαίρισης, στις 18:00 και στις 21:00 αντίστοιχα.",
