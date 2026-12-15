@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-arisbc-43227d.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25959,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-arisbc-43227d.jpg?itok=cNxtTueK",
+    "title": "ELABET: Ο Άρης έχει «Ενισχυμένους» πόντους για αντίδραση στην Ιταλία",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25959/elabet-o-aris-ehei-enishymenoys-pontoys-gia-antidrasi-stin"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aek-bc-dbbe9f_2.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25958,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tre.jpg?itok=nE_ZWnX4",
     "title": "Πρωταθλητής Αθήνας το 1958 ο Παναθηναϊκός με νίκη επί του Αθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25914/protathlitis-athinas-to-1958-o-panathinaikos-me-niki-epi-toy-athinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/legends.jpeg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25913,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/legends.jpeg?itok=LfSUt-ZL",
-    "title": "Η ιστορία των New York Shamrocks, ερασιτεχνικής ομάδας του Κουίνς",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25913/i-istoria-ton-new-york-shamrocks-erasitehnikis-omadas-toy-koyins"
    }
   ],
   "rss_floor": 25103,
@@ -22359,6 +22359,12 @@
     "vb": "6313600660212260952"
    },
    "tries": 1
+  },
+  "news:25960": {
+   "at": 1797337477.8801928,
+   "claim": "49538526419",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
