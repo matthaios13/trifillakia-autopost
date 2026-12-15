@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-75596.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25965,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-75596.jpg?itok=7hkoDUe7",
+    "title": "Παναθηναϊκός: Η φανέλα του Παρισιού «επιστρέφει» – Πότε θα τη φορέσει για πρώτη φορά (pics)",
+    "url": "https://www.trifillakia.gr/mpasket/article/25965/panathinaikos-i-fanela-toy-parisioy-epistrefei-pote-tha-ti-foresei-gia-proti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-oaka-gemato-proprosi-mpraiton-conference-2026-12-15.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25964,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95734.jpg?itok=-H5FwEE4",
     "title": "Παναθηναϊκός: «Get busy living, or get busy dying» – Η πολυτέλεια να καθορίζεις ο ίδιος την πορεία σου",
     "url": "https://www.trifillakia.gr/podosfairo/article/25921/panathinaikos-get-busy-living-or-get-busy-dying-i-polyteleia-na-kathorizeis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_17.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25920,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_17.jpg?itok=HA5CCx-Q",
-    "title": "ELABET: Φουλ επιθετικό Bet Builder η Γιούβε με Μόντσα ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25920/elabet-foyl-epithetiko-bet-builder-i-gioyve-me-montsa-elabet"
    }
   ],
   "rss_floor": 25103,
@@ -22419,6 +22419,12 @@
     "vb": "6313645507154809059"
    },
    "tries": 1
+  },
+  "news:25966": {
+   "at": 1797348171.0378828,
+   "claim": "49574463149",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
