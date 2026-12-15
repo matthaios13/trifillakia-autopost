@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-fanela-tropaio-1996-t-center-2026-12-15.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25969,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-fanela-tropaio-1996-t-center-2026-12-15.jpg?itok=KcRIBSrf",
+    "title": "Το τρόπαιο του 1996 δίπλα στην επετειακή φανέλα του Παναθηναϊκού στο T-Center",
+    "url": "https://www.trifillakia.gr/mpasket/article/25969/to-tropaio-toy-1996-dipla-stin-epeteiaki-fanela-toy-panathinaikoy-sto-t-center"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-proponisi-podosfairo-erythros-asteras-2026-12-15.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25968,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/futsal-neoi_0.jpg?itok=w4cuyltg",
     "title": "Ήττες για Νέους, Εφήβους και Κ12 στις ακαδημίες futsal",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25927/ittes-gia-neoys-efivoys-kai-k12-stis-akadimies-futsal"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95756.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25926,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95756.jpg?itok=fvVvTLU-",
-    "title": "Μάνατζερ Φρουκ για Παναθηναϊκό και ΠΑΟΚ: «Είναι όλα εικασίες»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25926/manatzer-froyk-gia-panathinaiko-kai-paok-einai-ola-eikasies"
    }
   ],
   "rss_floor": 25103,
@@ -22459,6 +22459,12 @@
     "vb": "6313659257836563047"
    },
    "tries": 1
+  },
+  "news:25970": {
+   "at": 1797351448.5988646,
+   "claim": "49586728409",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
