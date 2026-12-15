@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-realbc-ccdc1f.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25957,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-realbc-ccdc1f.jpg?itok=4RHLH4y6",
+    "title": "ELABET: Η Ρεάλ στηρίζεται στους πόντους του Μαλεντόν για το ραντεβού με Μπάγερν",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25957/elabet-i-real-stirizetai-stoys-pontoys-toy-malenton-gia-to"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-b5fb70.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25956,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-toni-fruk-rieka-metagrafi-2026-12-14.jpg?itok=YyT7D1G9",
     "title": "Κροατικά ΜΜΕ: Η Ριέκα βρήκε συμφωνία με ελληνική ομάδα για τον Τόνι Φρουκ",
     "url": "https://www.trifillakia.gr/podosfairo/article/25912/kroatika-mme-i-rieka-vrike-symfonia-me-elliniki-omada-gia-ton-toni-froyk"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-deutero-kalutero-ksekinima-2026-12-14.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25911,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-deutero-kalutero-ksekinima-2026-12-14.jpg?itok=kDLjZX4E",
-    "title": "13 νίκες σε 14 αγώνες: Το δεύτερο καλύτερο ξεκίνημα στην ιστορία του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25911/13-nikes-se-14-agones-to-deytero-kalytero-xekinima-stin-istoria-toy"
    }
   ],
   "rss_floor": 25103,
@@ -22339,6 +22339,12 @@
     "vb": "6313600333218836077"
    },
    "tries": 1
+  },
+  "news:25958": {
+   "at": 1797337399.9679472,
+   "claim": "49538526419",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
