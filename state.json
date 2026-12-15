@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dpg2e32432.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25987,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dpg2e32432.jpg?itok=Ay9XZIvY",
+    "title": "Συγκινημένος ο Δημήτρης Γιαννακόπουλος: «Είμαστε ο μεγαλύτερος σύλλογος της Ευρώπης»",
+    "url": "https://www.trifillakia.gr/mpasket/article/25987/sygkinimenos-o-dimitris-giannakopoylos-eimaste-o-megalyteros-syllogos-tis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_3186.jpg",
     "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
     "nid": 25986,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-rogkavopoylos-eimai-diathesimos-gia-tin-ethniki-isos-enochle-20261215-0019.jpg?itok=3A7j6usF",
     "title": "Ρογκαβόπουλος: «Είμαι διαθέσιμος για την Εθνική, ίσως ενοχλεί η προσωπικότητά μου»",
     "url": "https://www.trifillakia.gr/mpasket/article/25945/rogkavopoylos-eimai-diathesimos-gia-tin-ethniki-isos-enohlei-i-prosopikotita"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-c1c02efe2120bdba.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25943,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-c1c02efe2120bdba.jpg?itok=MValYjYm",
-    "title": "Ο Ντομινίκ Ουίλκινς στην Αθήνα για τα γενέθλια του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket/article/25943/o-ntominik-oyilkins-stin-athina-gia-ta-genethlia-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -22675,6 +22675,12 @@
     "vb": "6313736552930078229"
    },
    "tries": 1
+  },
+  "news:25988": {
+   "at": 1797369877.715943,
+   "claim": "49650164268",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
