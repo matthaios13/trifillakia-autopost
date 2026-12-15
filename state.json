@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25985,
+  "last": 25988,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -392,7 +392,7 @@
    "25767": 1796938246.5442188,
    "25793": 1797004642.8143969,
    "25923": 1797254428.001302,
-   "25985": 1797369548.0735064
+   "25985": 1797369691.4025676
   }
  },
  "pending": {
@@ -22656,6 +22656,12 @@
    },
    "tries": 1
   },
+  "news:25986": {
+   "at": 1797369792.107109,
+   "claim": "49650164268",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25292,6 +25298,7 @@
     "category": "Βόλεϊ Γυναικών",
     "guid": "pao1908.com:55437",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/15/DSC_3186.jpg",
+    "imported": 1797369691.4025676,
     "link": "https://www.pao1908.com/nea/proto-vima-gia-tin-oktada-tou-challenge-cup/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι s πήρε το πρώτο βήμα για την οκτάδα του Challenge Cup, με 28 πόντους της Γουάιτ και ρεβάνς στο Μετς στις 13 Ιανουαρίου.",
@@ -25312,6 +25319,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75711",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/06/dpg2e32432.jpg",
+    "imported": 1797369691.4025676,
     "link": "https://totalbasket.gr/sygkinimenos-o-dimitris-giannakopoulos-eimaste-o-megalyteros-syllogos-tis-evropis/",
     "source": "totalbasket.gr",
     "subtitle": "Συγκινημένος ο Δημήτρης Γιαννακόπουλος, μίλησε με περηφάνια για τον Παναθηναϊκό και τη θέση του στο ευρωπαϊκό μπάσκετ.",
@@ -25330,6 +25338,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75708",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-75708.jpg",
+    "imported": 1797369691.4025676,
     "link": "https://totalbasket.gr/gouilkins-i-omada-tou-1996-itan-xechoristi-irthame-ston-panathinaiko-me-ti-nootropia-oti-tha-kataktisoume-ta-panta/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ντομινίκ Ουίλκινς μιλά για την ξεχωριστή ομάδα του Παναθηναϊκού το 1996 και τη νοοτροπία κατάκτησης τίτλων με την οποία ήρθε στην Ελλάδα.",
