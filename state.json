@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aek-bc-dbbe9f_2.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 25958,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-bc-dbbe9f_2.jpg?itok=xbh0xAgC",
+    "title": "ELABET: Θέαμα και «Ενισχυμένοι» πόντοι από το ταξίδι της ΑΕΚ στη Φινλανδία",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25958/elabet-theama-kai-enishymenoi-pontoi-apo-to-taxidi-tis-aek-sti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-realbc-ccdc1f.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 25957,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/legends.jpeg?itok=LfSUt-ZL",
     "title": "Η ιστορία των New York Shamrocks, ερασιτεχνικής ομάδας του Κουίνς",
     "url": "https://www.trifillakia.gr/erasitehnis/article/25913/i-istoria-ton-new-york-shamrocks-erasitehnikis-omadas-toy-koyins"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-toni-fruk-rieka-metagrafi-2026-12-14.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25912,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-toni-fruk-rieka-metagrafi-2026-12-14.jpg?itok=YyT7D1G9",
-    "title": "Κροατικά ΜΜΕ: Η Ριέκα βρήκε συμφωνία με ελληνική ομάδα για τον Τόνι Φρουκ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25912/kroatika-mme-i-rieka-vrike-symfonia-me-elliniki-omada-gia-ton-toni-froyk"
    }
   ],
   "rss_floor": 25103,
@@ -22349,6 +22349,12 @@
     "vb": "6313600496352628410"
    },
    "tries": 1
+  },
+  "news:25959": {
+   "at": 1797337438.6875541,
+   "claim": "49538526419",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
