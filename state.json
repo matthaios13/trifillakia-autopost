@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25964,
+  "last": 25966,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22410,6 +22410,12 @@
    },
    "tries": 1
   },
+  "news:25965": {
+   "at": 1797348129.1461852,
+   "claim": "49574463149",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25047,6 +25053,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75596",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-75596.jpg",
+    "imported": 1797348024.9667861,
     "link": "https://totalbasket.gr/panathinaikos-i-fanela-tou-parisiou-epistrefei-pote-tha-ti-foresei-gia-proti-fora-pics/",
     "source": "totalbasket.gr",
     "subtitle": "Η επετειακή εμφάνιση για τις τρεις δεκαετίες από τον πρώτο ευρωπαϊκό θρίαμβο του τριφυλλιού κυκλοφορεί από τις 16 Δεκεμβρίου στα επίσημα καταστήματα και στο e-shop της ΚΑΕ.",
@@ -25063,6 +25070,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75593",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-75593.jpg",
+    "imported": 1797348024.9667861,
     "link": "https://totalbasket.gr/panathinaikos-to-1996-zontanevei-se-fouter-kai-tzaket-apopse-i-epeteiaki-fanela-pics/",
     "source": "totalbasket.gr",
     "subtitle": "Το τριφύλλι τιμά τον θρίαμβο του 1996 και στη γκαρνταρόμπα, ενώ απόψε στο ΟΑΚΑ, μαζί με τους πρωταγωνιστές εκείνης της χρονιάς, παρουσιάζει την επετειακή φανέλα.",
