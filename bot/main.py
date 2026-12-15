@@ -655,6 +655,24 @@ def preview():
         log("preview", team_key, "ok", "next:", nxt and nxt["home"] + "-" + nxt["away"], "last:", last and last["home"] + "-" + last["away"])
 
 
+def manual(mid):
+    """Έτοιμη κάρτα από το manual/<id>/{post.jpg,story.jpg,caption.txt}: IG post + story, FB post + story."""
+    st = load_state()
+    base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "manual", mid)
+    with open(os.path.join(base, "caption.txt"), encoding="utf-8") as fh:
+        caption = fh.read().strip()
+    key = f"manual:{mid}"
+    if not claim(st, key):
+        log("Ήδη αναρτημένο ή σε εξέλιξη:", key)
+        return
+    prev = st["posts"].get(key, {})
+    nets = dict(prev.get("nets", {}))
+    nets.update(meta.publish(os.path.join(base, "post.jpg"), os.path.join(base, "story.jpg"), caption, done=nets))
+    st["posts"][key] = {"at": time.time(), "nets": nets, "tries": prev.get("tries", 0) + 1}
+    log("ΑΝΑΡΤΗΣΗ", key, nets)
+    sync_state(st, f"posted {key}")
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
     if cmd == "preview":
@@ -664,6 +682,8 @@ def main():
         viber.check(log)
     elif cmd == "viber":
         viber_only([x for x in sys.argv[2:] for x in x.replace(",", " ").split()])
+    elif cmd == "manual":
+        manual(sys.argv[2])
     elif cmd == "delete":
         meta.delete([x for x in sys.argv[2:] for x in x.replace(",", " ").split()])
     else:
