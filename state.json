@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25979,
+  "last": 25983,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22570,6 +22570,12 @@
    },
    "tries": 1
   },
+  "news:25981": {
+   "at": 1797366465.2492385,
+   "claim": "49637166650",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25207,6 +25213,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75683",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-mykonos-panathinaikos-72-89-06122026.jpg",
+    "imported": 1797365719.681362,
     "link": "https://totalbasket.gr/bantio-prepei-na-periorisoume-tin-perifereia-tou-erythrou-astera/",
     "source": "totalbasket.gr",
     "subtitle": "Ο γκαρντ των «πρασίνων» μίλησε για το πρώτο του ντέρμπι και τον υγιή ανταγωνισμό στην ομάδα.",
@@ -25226,6 +25233,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75682",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-t-20261215-1922.jpg",
+    "imported": 1797365719.681362,
     "link": "https://totalbasket.gr/obrantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-ton-erythro-astera/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Σέρβος τεχνικός θυμήθηκε και την ομάδα του 1996, που κατέκτησε το πρώτο ευρωπαϊκό του συλλόγου.",
@@ -25245,6 +25253,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75676",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-giannakopoylos-o-pio-ygiis-kai-megalyteros-syllogos-tis-eyro-20261215-1919.jpg",
+    "imported": 1797365719.681362,
     "link": "https://totalbasket.gr/giannakopoulos-o-pio-ygiis-kai-megalyteros-syllogos-tis-evropis-o-panathinaikos/",
     "source": "totalbasket.gr",
     "subtitle": "Υπόσχεση στον Ομπράντοβιτς: μαζί μέχρι να ξεπεράσουν τη Ρεάλ Μαδρίτης σε ευρωπαϊκούς τίτλους.",
