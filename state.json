@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntomprits-panta-yparchoyn-pithanotites-apenanti-ston-panathi-20261215-1620.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 25974,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ntomprits-panta-yparchoyn-pithanotites-apenanti-ston-panathi-20261215-1620.jpg?itok=F2QmXwgg",
+    "title": "Ντόμπριτς: «Πάντα υπάρχουν πιθανότητες» απέναντι στον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/mpasket/article/25974/ntomprits-panta-yparhoyn-pithanotites-apenanti-ston-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96098.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 25973,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-kyriarhia-podosfairo-mpasket-volley-2026-12-14.jpg?itok=8LhdkQnI",
     "title": "Πρώτος σε τέσσερα τμήματα ο Παναθηναϊκός: Ποδόσφαιρο, μπάσκετ και βόλεϊ ανδρών και γυναικών",
     "url": "https://www.trifillakia.gr/podosfairo/article/25932/protos-se-tessera-tmimata-o-panathinaikos-podosfairo-mpasket-kai-volei"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-brighton-40000-opadoi-oaka-2026-12-14.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25931,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-brighton-40000-opadoi-oaka-2026-12-14.jpg?itok=M_nf5Uso",
-    "title": "Πράσινη πανστρατιά για τη Μπράιτον: Πάνω από 40.000 οπαδοί αναμένονται στο ΟΑΚΑ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25931/prasini-panstratia-gia-ti-mpraiton-pano-apo-40000-opadoi-anamenontai-sto"
    }
   ],
   "rss_floor": 25103,
@@ -22509,6 +22509,12 @@
     "vb": "6313675871667099436"
    },
    "tries": 1
+  },
+  "news:25975": {
+   "at": 1797355410.7022715,
+   "claim": "49600987678",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
