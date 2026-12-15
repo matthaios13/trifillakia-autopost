@@ -42,6 +42,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ticketmaster-tickets-800-x-538px_8.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 25962,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ticketmaster-tickets-800-x-538px_8.jpg?itok=lvEC4hoE",
+    "title": "Διαθέσιμα τα εισιτήρια για Παναθηναϊκός – Φοίνικας Σύρου και Παναθηναϊκός – ΑΝΟ Γλυφάδας",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/25962/diathesima-ta-eisitiria-gia-panathinaikos-foinikas-syroy-kai-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/953826782_18115169102614476_5568322369230815470_n-scaled.jpg",
     "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
     "nid": 25961,
@@ -352,14 +360,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-atalantafc-bc7b4f.jpg?itok=3zzcxvqa",
     "title": "ELABET: “Ενίσχυση” στην ανοδική πορεία της Αταλάντα ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25918/elabet-enishysi-stin-anodiki-poreia-tis-atalanta-elabet-ela"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_16.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25917,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_16.jpg?itok=Hgcs1jSV",
-    "title": "ELABET: Κηφισιά-ΟΦΗ & Χαλ-Τότεναμ με “Ενισχυμένα” Bet Builder έδρας και διπλής ευκαιρίας ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25917/elabet-kifisia-ofi-hal-totenam-me-enishymena-bet-builder-edras"
    }
   ],
   "rss_floor": 25103,
