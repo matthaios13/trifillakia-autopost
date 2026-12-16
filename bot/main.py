@@ -702,6 +702,11 @@ def main():
     elif cmd == "check":
         meta.check()
         viber.check(log)
+        # Διάγνωση φωτογραφιών blog (16/12): τι βλέπει ο runner στη λίστα /blog και στα RSS
+        li = news._blog_listing_images()
+        print("Blogs: λίστα /blog →", len(li), "φωτογραφίες", dict(list(li.items())[:3]))
+        its = news.feed_items()
+        print("Blogs: RSS →", {n: (a["image"][-45:] or "ΧΩΡΙΣ") for n, a in sorted(its.items(), reverse=True) if a["section"] == "blogs"})
     elif cmd == "viber":
         viber_only([x for x in sys.argv[2:] for x in x.replace(",", " ").split()])
     elif cmd == "manual":
