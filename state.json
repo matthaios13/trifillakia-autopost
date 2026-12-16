@@ -1030,6 +1030,48 @@
    "since": 1794605720.1989226,
    "team": "basketball"
   },
+  "mvp:fRf4lVhl": {
+   "ev": {
+    "away": "Ερυθρός Αστέρας",
+    "away_id": "6uAuZ6Pt",
+    "away_score": 103,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "bqRyXX9C",
+    "home_score": 91,
+    "id": "fRf4lVhl",
+    "info": "",
+    "periods": [
+     [
+      26,
+      20
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      20,
+      27
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1797448500,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "since": 1797456021.1906526,
+   "team": "basketball"
+  },
   "mvp:hQbsp1qC": {
    "ev": {
     "away": "Παναθηναϊκός",
@@ -3984,6 +4026,50 @@
    "round": "2η Αγωνιστική",
    "since": 1792610423.8928578,
    "team": "basketball_w"
+  },
+  "tb:fRf4lVhl": {
+   "ev": {
+    "away": "Ερυθρός Αστέρας",
+    "away_id": "6uAuZ6Pt",
+    "away_score": 103,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "bqRyXX9C",
+    "home_score": 91,
+    "id": "fRf4lVhl",
+    "info": "",
+    "periods": [
+     [
+      26,
+      20
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      20,
+      27
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1797448500,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 17",
+   "round": "17η Αγωνιστική",
+   "since": 1797456021.1906526,
+   "team": "basketball"
   },
   "tb:fZ0YNkuo": {
    "ev": {
@@ -24018,6 +24104,12 @@
     "igs": "17915492295533647"
    },
    "tries": 1
+  },
+  "tb:fRf4lVhl": {
+   "at": 1797456177.640779,
+   "claim": "49907647306",
+   "nets": {},
+   "tries": 0
   },
   "tb:fZ0YNkuo": {
    "at": 1795452433.205975,
