@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-besiktasbc-68946c.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26008,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-besiktasbc-68946c.jpg?itok=ujUEyBn1",
+    "title": "ELABET: Μπεσίκτας-Ολίμπια Μιλάνο με ιταλικο Boost ημιχρόνου",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26008/elabet-mpesiktas-olimpia-milano-me-italiko-boost-imihronoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-1-b5fb70.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26007,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-oaka-gemato-proprosi-mpraiton-conference-2026-12-15.jpg?itok=KOEAEzlG",
     "title": "Ξεπέρασαν τις 19.000 τα εισιτήρια για το Παναθηναϊκός – Μπράιτον: ο κόσμος ανοίγει και τις θύρες 34 και 32",
     "url": "https://www.trifillakia.gr/podosfairo/article/25964/xeperasan-tis-19000-ta-eisitiria-gia-to-panathinaikos-mpraiton-o-kosmos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-oulkins-synenteyxi-pao-1996-2026-12-15.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25963,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-oulkins-synenteyxi-pao-1996-2026-12-15.jpg?itok=kM-9Qhy2",
-    "title": "Ουίλκινς: «Η οικογένεια Γιαννακόπουλου μου φέρθηκε υπέροχα – Οικογενειακό το reunion με την ομάδα του 1996»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25963/oyilkins-i-oikogeneia-giannakopoyloy-moy-ferthike-yperoha-oikogeneiako-to"
    }
   ],
   "rss_floor": 25103,
@@ -22916,6 +22916,12 @@
     "vb": "6314010800713250268"
    },
    "tries": 1
+  },
+  "news:26009": {
+   "at": 1797435263.0352547,
+   "claim": "49831250486",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
