@@ -102,6 +102,7 @@ def _blog_listing_images():
     except requests.RequestException:
         return out
     if r.status_code != 200 or "thumb-wrap" not in r.text:
+        print(f"Blogs: λίστα /blog → {r.status_code} {len(r.text)} bytes url={r.url[:90]} thumb-wrap={'thumb-wrap' in r.text}", flush=True)
         return out
     for m in re.finditer(r'<div class="thumb-wrap">\s*<a href="/blogs/[^/"]+/(\d+)/[^"]*"[^>]*>.*?<img[^>]+src="([^"]+)"', r.text, re.S):
         img = html.unescape(m.group(2))
