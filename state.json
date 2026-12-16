@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96231.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26015,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96231.jpg?itok=orGyAmQZ",
+    "title": "Νίστρουπ: «Θα προσπαθήσουμε να νικήσουμε αύριο – Δεν σκόπευα να μειώσω τον ΠΑΟΚ»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26015/nistroyp-tha-prospathisoyme-na-nikisoyme-ayrio-den-skopeya-na-meioso-ton"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/ue.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26014,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-media-day-ompradovits-mpantio-erythros-asteras-2026-12-15.jpg?itok=PtDZOi5m",
     "title": "Μπαντιό: «Έχουμε βάθος και ταλέντο, ο ανταγωνισμός μάς κάνει καλύτερους»",
     "url": "https://www.trifillakia.gr/mpasket/article/25970/mpantio-ehoyme-vathos-kai-talento-o-antagonismos-mas-kanei-kalyteroys"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-fanela-tropaio-1996-t-center-2026-12-15.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25969,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-fanela-tropaio-1996-t-center-2026-12-15.jpg?itok=KcRIBSrf",
-    "title": "Το τρόπαιο του 1996 δίπλα στην επετειακή φανέλα του Παναθηναϊκού στο T-Center",
-    "url": "https://www.trifillakia.gr/mpasket/article/25969/to-tropaio-toy-1996-dipla-stin-epeteiaki-fanela-toy-panathinaikoy-sto-t-center"
    }
   ],
   "rss_floor": 25103,
@@ -22982,6 +22982,12 @@
     "vb": "6314039472068209770"
    },
    "tries": 1
+  },
+  "news:26016": {
+   "at": 1797442099.1384609,
+   "claim": "49858808151",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
