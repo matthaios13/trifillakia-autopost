@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25994,
+  "last": 25996,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22774,6 +22774,12 @@
    },
    "tries": 1
   },
+  "news:25995": {
+   "at": 1797416612.223471,
+   "claim": "49773698735",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25410,6 +25416,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55454",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/03/30/Ticketmaster-Tickets-800-X-538px.jpg",
+    "imported": 1797416420.2699466,
     "link": "https://www.pao1908.com/nea/sold-out-me-olympiako/",
     "source": "pao1908.com",
     "subtitle": "Sold out για τον πρώτο τελικό του Novibet League Cup «Νίκος Σαμαράς», που θα διεξαχθεί στις 16/12 στις 18:00.",
@@ -25429,6 +25436,7 @@
     "feature": true,
     "guid": "bala24.gr:96190",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96190.jpg",
+    "imported": 1797416420.2699466,
     "link": "https://bala24.gr/pos-antedrase-o-ivan-savvidis-stis-diloseis-tou-nistroup/",
     "source": "bala24.gr",
     "subtitle": "Ο Ιβάν Σαββίδης ενημερώθηκε το βράδυ της Κυριακής για τις δηλώσεις του Δανού προπονητή, δίνοντας στη συνέχεια τις σχετικές κατευθύνσεις στους ανθρώπους του ΠΑΟΚ.",
