@@ -636,8 +636,53 @@ def _news_text(c, a, bottom, maxlines, size, min_top):
     return y + 8
 
 
+def _sg(a, w, h, story):
+    """Στήλη Sherlock Green (tid 6074, 16/12): banner με το λογότυπο + το εξώφυλλο του άρθρου ολόκληρο σε πλαίσιο.
+    Το εξώφυλλο έχει ήδη τον τίτλο και τον Πουαρό, γι' αυτό ΔΕΝ ξαναγράφουμε τον τίτλο από πάνω του."""
+    c = background(h, seed=71)
+    d = ImageDraw.Draw(c, "RGBA")
+    inner = w - 120
+    lk = Image.open(os.path.join(ASSETS, "sherlock_green_lockup.png")).convert("RGBA")
+    lw = int(inner * 0.6)
+    lk = lk.resize((lw, int(lk.height * lw / lk.width)), Image.LANCZOS)
+    y = 150 if story else 70
+    m = Image.new("L", lk.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, lk.width, lk.height), radius=28, fill=255)
+    lx = (w - lw) // 2
+    c.paste(lk, (lx, y), m)
+    shape(c, "rounded_rectangle", (lx, y, lx + lw, y + lk.height), radius=28, outline=NEON + (255,), width=4)
+    y += lk.height + 44
+    ph = fetch_image(a.get("image"))
+    ph_h = int(inner * 9 / 16)
+    sh = Image.new("RGBA", (inner + 80, ph_h + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((40, 40, inner + 40, ph_h + 40), radius=28, fill=(0, 0, 0, 180))
+    c.alpha_composite(sh.filter(ImageFilter.GaussianBlur(22)), (60 - 40, y - 28))
+    if ph is not None:
+        im = cover(ph, inner, ph_h, focus_y=0.5)
+        mk = Image.new("L", (inner, ph_h), 0)
+        ImageDraw.Draw(mk).rounded_rectangle((0, 0, inner, ph_h), radius=28, fill=255)
+        c.paste(im, (60, y), mk)
+    shape(c, "rounded_rectangle", (60, y, 60 + inner, y + ph_h), radius=28, outline=NEON + (255,), width=4)
+    y += ph_h + 40
+    if story:
+        _news_text(c, {**a, "label": "ΝΕΑ ΥΠΟΘΕΣΗ"}, y + 470, 4, 80, y + 20)
+    else:
+        _news_text(c, {**a, "label": "ΝΕΑ ΥΠΟΘΕΣΗ"}, H - 120, 4, 74, y)
+    if story:
+        box = (60, SH - 250, w - 60, SH - 150)
+        shape(c, "rounded_rectangle", box, radius=50, fill=NEON + (255,))
+        ctext(d, w / 2, SH - 200, "ΤΟ ΡΕΠΟΡΤΑΖ ΣΤΟ LINK ΤΟΥ BIO", font("black", 46), fill=DARK, anchor="mm")
+        ctext(d, w / 2, SH - 90, "@trifillakiagr", font("semi", 38), fill=MUTED, anchor="mm")
+    else:
+        d.text((60, H - 62), "ΔΙΑΒΑΣΤΕ ΠΕΡΙΣΣΟΤΕΡΑ ΣΤΟ TRIFILLAKIA.GR", font=font("semi", 32), fill=NEON_SOFT, anchor="lm")
+        d.text((w - 60, H - 62), "LINK ΣΤΟ BIO", font=font("xbold", 32), fill=WHITE, anchor="rm")
+    return c
+
+
 def news_card(a):
     """Post 1080x1350."""
+    if a.get("section") == "sherlock-green":
+        return _sg(a, W, H, False)
     c = _news_base(a, W, H, 860)
     d = ImageDraw.Draw(c, "RGBA")
     _news_text(c, a, H - 120, 4, 96, 700)
@@ -649,6 +694,8 @@ def news_card(a):
 
 def news_story(a):
     """Story 1080x1920."""
+    if a.get("section") == "sherlock-green":
+        return _sg(a, W, SH, True)
     c = _news_base(a, W, SH, 1180)
     d = ImageDraw.Draw(c, "RGBA")
     _news_text(c, a, SH - 290, 5, 104, 1000)
