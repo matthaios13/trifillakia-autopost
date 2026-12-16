@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-16-at-23.01.56.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26024,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-16-at-23.01.56.jpg?itok=bUJ1xLtw",
+    "title": "Πανελλήνιο πυγμαχίας: Οι αγώνες των πυγμάχων του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26024/panellinio-pygmahias-oi-agones-ton-pygmahon-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-30128.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26023,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-ekdilosi-1996-omprantovits-paiktes-2026-12-15.jpg?itok=cYcg-NLt",
     "title": "Σύσσωμος ο Παναθηναϊκός στην επετειακή εκδήλωση για τα 30 χρόνια από το 1996",
     "url": "https://www.trifillakia.gr/mpasket/article/25977/syssomos-o-panathinaikos-stin-epeteiaki-ekdilosi-gia-ta-30-hronia-apo-to-1996"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-goulkins-tapa-vrankovits-parisi-1996-2026-12-15.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25976,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-goulkins-tapa-vrankovits-parisi-1996-2026-12-15.jpg?itok=-U1wp076",
-    "title": "Γουίλκινς: «Αυτό που μας έσωσε ήταν η τάπα του Βράνκοβιτς – Ο κόσμος δεν ξεχνά ποτέ»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25976/goyilkins-ayto-poy-mas-esose-itan-i-tapa-toy-vrankovits-o-kosmos-den-xehna"
    }
   ],
   "rss_floor": 25103,
@@ -23299,6 +23299,12 @@
     "vb": "6314116432129877250"
    },
    "tries": 1
+  },
+  "news:26025": {
+   "at": 1797460447.8967485,
+   "claim": "49919451029",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
