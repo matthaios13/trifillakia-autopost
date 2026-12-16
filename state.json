@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25991,
+  "last": 25992,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22698,7 +22698,8 @@
    "tries": 1
   },
   "news:25991": {
-   "at": 1797396849.6165757,
+   "at": 1797398999.315726,
+   "claim": "49726266181",
    "first": 1797377341.229754,
    "nets": {
     "fb": "349363601832677_1793781636081934",
@@ -22706,7 +22707,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AYX3q3gzQp6STJBve9LuU8O'}",
     "vb": "6313767872958856982"
    },
-   "retry_at": 1797398649.6165757,
    "tries": 0
   },
   "tb:0E6ima3c": {
@@ -25346,6 +25346,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-16",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-16-retro.jpg",
+    "imported": 1797398904.7666087,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-16/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 81-77 για τον Παναθηναϊκό απέναντι στη Φενερμπαχτσέ εκτός έδρας, στις 16 Δεκεμβρίου 2025 (EuroLeague, 16η αγωνιστική).",
