@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 25997,
+  "last": 26000,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22807,6 +22807,12 @@
    },
    "tries": 1
   },
+  "news:25998": {
+   "at": 1797420441.7308748,
+   "claim": "49785436418",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25035,7 +25041,6 @@
    "bala24.gr:96199"
   ],
   "done_titles": [
-   "VfR Schleswig: ο ιστορικός ερασιτεχνικός σύλλογος της βόρειας Γερμανίας",
    "Ρεκόρ και υψηλό επίπεδο στο 10ο Τρόπαιο Κολύμβησης του Παναθηναϊκού",
    "Παναθηναϊκός: Καταγγελία Αλαφούζου κατά Καραπαπά στον ποδοσφαιρικό εισαγγελέα",
    "Καραπαπάς για την καταγγελία του Παναθηναϊκού: «Ετοιμαστείτε για λουτρό ιστορίας»",
@@ -25434,7 +25439,8 @@
    "Εξαντλήθηκαν τα εισιτήρια για τον τελικό με τον Ολυμπιακό",
    "Πού και πότε θα δείτε το Παναθηναϊκός – Μπράιτον",
    "Η μάχη για τη 10η θέση της UEFA: Τα σενάρια για την Ελλάδα και ο ρόλος του Παναθηναϊκού",
-   "Κόβατσιτς: Τέλος από τη Σίτι τον Ιανουάριο – Τα δεδομένα για τον Παναθηναϊκό"
+   "Κόβατσιτς: Τέλος από τη Σίτι τον Ιανουάριο – Τα δεδομένα για τον Παναθηναϊκό",
+   "Παναθηναϊκός: Το ξέσπασμα Τσάπρα και το “πάμε” του Κυριακόπουλου μετά το διπλό στην Τούμπα (vid)"
   ],
   "items": [
    {
@@ -25444,6 +25450,7 @@
     "feature": false,
     "guid": "bala24.gr:96199",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96199.jpg",
+    "imported": 1797420321.4686093,
     "link": "https://bala24.gr/kovatsits-telos-apo-ti-siti-ton-ianouario-ta-dedomena-gia-ton-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Ματέο Κόβατσιτς βρίσκεται κοντά στην έξοδο από τη Μάντσεστερ Σίτι, σύμφωνα με τον Νικολό Σίρα, με τον Κροάτη μέσο, που είχε συνδεθεί μεταγραφικά με τον Παναθηναϊκό, να ετοιμάζεται να αποχωρήσει τον Ιανουάριο.",
@@ -25463,6 +25470,7 @@
     "feature": false,
     "guid": "bala24.gr:96197",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96197.jpg",
+    "imported": 1797420321.4686093,
     "link": "https://bala24.gr/i-machi-gia-ti-10i-thesi-tis-uefa-ta-senaria-gia-tin-ellada-kai-o-rolos-tou-panathinaikou/",
     "source": "bala24.gr",
     "subtitle": "Ο Ανδρέας Δημάτος παρουσιάζει τα δεδομένα και τα πιθανά σενάρια στη μάχη της Ελλάδας για τη 10η θέση στο UEFA Ranking, εξηγώντας γιατί το Παναθηναϊκός – Μπράιτον μπορεί να αποδειχθεί καθοριστικό.",
@@ -25482,6 +25490,7 @@
     "feature": true,
     "guid": "bala24.gr:96195",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/panathinaikos-12-skorer-super-league.jpg",
+    "imported": 1797420321.4686093,
     "link": "https://bala24.gr/pou-kai-pote-tha-deite-to-panathinaikos-braiton/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός υποδέχεται την Μπράιτον στο ΟΑΚΑ την Πέμπτη (17/12, 22:00), για την τελευταία αγωνιστική της League Phase του Conference League. Δείτε πού θα μεταδοθεί τηλεοπτικά η αναμέτρηση.",
@@ -26021,6 +26030,25 @@
     ],
     "title": "Οι North Edison Shamrocks, ένας ιστορικός σύλλογος νέων του Νιου Τζέρσεϊ",
     "ts": 1797328589.0
+   },
+   {
+    "added": 1797420321.4686093,
+    "body": "\n<p class=\"wp-block-paragraph\">Ο Παναθηναϊκός πανηγύρισε μια σπουδαία νίκη στην Τούμπα, επικρατώντας με 2-1 του ΠΑΟΚ και κάνοντας ακόμη ένα σημαντικό βήμα στη μάχη για τον τίτλο.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Το τελευταίο σφύριγμα βρήκε τους &#8220;πράσινους&#8221; να ξεσπούν σε πανηγυρισμούς, με τον Ηλία Τσάπρα και τον Γιώργο Κυριακόπουλο να εκφράζουν με τον δικό τους τρόπο τη χαρά τους.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ο Τζέικομπ Νίστρουπ έζησε με ένταση ακόμη μία αναμέτρηση, όπως και οι ποδοσφαιριστές που βρίσκονταν στον πάγκο. Με το τέλος του αγώνα, οι πανηγυρισμοί έγιναν ακόμη πιο έντονοι, με τον Τσάπρα να ξεσπά και τον Κυριακόπουλο να φωνάζει &#8220;πάμε&#8221;, αποτυπώνοντας το κλίμα που επικράτησε στο &#8220;πράσινο&#8221; στρατόπεδο μετά το μεγάλο διπλό.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Δείτε την παρακάμερα της αναμέτρησης: </p>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe loading=\"lazy\" title=\"Against the Noise - Aftermovie v PAOK 13.12.2026\" width=\"1240\" height=\"698\" src=\"https://www.youtube.com/embed/XNBrM5Pp4aE?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n",
+    "category": "Ποδοσφαιρο",
+    "feature": true,
+    "guid": "bala24.gr:95886",
+    "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95886.jpg",
+    "link": "https://bala24.gr/panathinaikos-to-xespasma-tsapra-kai-to-pame-tou-kyriakopoulou-meta-to-diplo-stin-touba-vid/",
+    "source": "bala24.gr",
+    "subtitle": "Η παρακάμερα της τεράστιας σημασίας νίκης του Παναθηναϊκού επί του ΠΑΟΚ",
+    "tags": [
+     "BALA2",
+     "VIDEO",
+     "Παναθηναϊκός",
+     "ΠΑΟΚ"
+    ],
+    "title": "Παναθηναϊκός: Το ξέσπασμα Τσάπρα και το “πάμε” του Κυριακόπουλου μετά το διπλό στην Τούμπα (vid)",
+    "ts": 1797282070.0
    }
   ],
   "pao_fail": {},
