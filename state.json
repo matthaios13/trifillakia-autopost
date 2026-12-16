@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26011,
+  "last": 26016,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22950,6 +22950,12 @@
    },
    "tries": 1
   },
+  "news:26013": {
+   "at": 1797442004.0605228,
+   "claim": "49858808151",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24776,7 +24782,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:72225",
    "totalbasket.gr:72239",
    "totalbasket.gr:72252",
    "panathinaikanea.gr:san-simera-2026-12-01",
@@ -25175,7 +25180,8 @@
    "pao1908.com:55463",
    "pao1908.com:55465",
    "bala24.gr:96231",
-   "pao1908.com:30108"
+   "pao1908.com:30108",
+   "bala24.gr:96235"
   ],
   "done_titles": [
    "Παναθηναϊκός: Εξασφάλισε επιπλέον εισιτήρια για το μεγάλο ματς με τη Φράιμπουργκ στη Γερμανία",
@@ -25587,6 +25593,7 @@
     "feature": true,
     "guid": "bala24.gr:96235",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96235.jpg",
+    "imported": 1797441918.008994,
     "link": "https://bala24.gr/louza-prepei-na-eimaste-etoimoi-na-antimetopisoume-mia-poly-dynati-omada/",
     "source": "bala24.gr",
     "subtitle": "Ο Ιμράν Λούζα εκπροσώπησε τους παίκτες του Παναθηναϊκού στη συνέντευξη τύπου, ενόψει της αναμέτρησης με τη Μπράιτον στο ΟΑΚΑ (17/12, 22:00).",
@@ -25606,6 +25613,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:30108",
     "image": "https://www.pao1908.com/wp-content/uploads/2025/12/16/ue.jpg",
+    "imported": 1797441918.008994,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-2007-einai-trelos-o-romanos/",
     "source": "pao1908.com",
     "subtitle": "Ο κολυμβητής του Παναθηναϊκού τερμάτισε στα 200 μέτρα πρόσθιο σε 2.09.58 και βελτίωσε το δικό του πανελλήνιο ρεκόρ, παρότι έμεινε εκτός τελικού.",
@@ -25626,6 +25634,7 @@
     "feature": true,
     "guid": "bala24.gr:96231",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96231.jpg",
+    "imported": 1797441918.008994,
     "link": "https://bala24.gr/nistroup-tha-prospathisoume-na-nikisoume-avrio-den-skopeva-na-meioso-ton-paok/",
     "source": "bala24.gr",
     "subtitle": "Ο Τζέικομπ Νίστρουπ μίλησε για την αυριανή αναμέτρηση του Παναθηναϊκού απέναντι στη Μπράιτον (17/12, 22:00), ενώ αναφέρθηκε και στις δηλώσεις που έκανε μετά το ματς της Τούμπας.",
@@ -25645,6 +25654,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55465",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/16/962106849_18115229243614476_1745642236057966522_n-scaled.jpg",
+    "imported": 1797441918.008994,
     "link": "https://www.pao1908.com/nea/dipli-prokrisi-sto-final-6-gia-ta-agoria-tou-panathinaikou/",
     "source": "pao1908.com",
     "subtitle": "Παρά την ήττα από τον Α.Ο. Παγκρατίου, η Κ21 προκρίθηκε, ενώ η Κ18 νίκησε εκτός έδρας τον Α.Ο. Νέοι Βύρωνος με 3-0 σετ.",
@@ -26167,26 +26177,6 @@
     ],
     "title": "Ουίλκινς: «Η οικογένεια Γιαννακόπουλου μου φέρθηκε υπέροχα – Οικογενειακό το reunion με την ομάδα του 1996»",
     "ts": 1797344862.0
-   },
-   {
-    "added": 1797420321.4686093,
-    "body": "\n<p class=\"wp-block-paragraph\">Ο Παναθηναϊκός πανηγύρισε μια σπουδαία νίκη στην Τούμπα, επικρατώντας με 2-1 του ΠΑΟΚ και κάνοντας ακόμη ένα σημαντικό βήμα στη μάχη για τον τίτλο.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Το τελευταίο σφύριγμα βρήκε τους &#8220;πράσινους&#8221; να ξεσπούν σε πανηγυρισμούς, με τον Ηλία Τσάπρα και τον Γιώργο Κυριακόπουλο να εκφράζουν με τον δικό τους τρόπο τη χαρά τους.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ο Τζέικομπ Νίστρουπ έζησε με ένταση ακόμη μία αναμέτρηση, όπως και οι ποδοσφαιριστές που βρίσκονταν στον πάγκο. Με το τέλος του αγώνα, οι πανηγυρισμοί έγιναν ακόμη πιο έντονοι, με τον Τσάπρα να ξεσπά και τον Κυριακόπουλο να φωνάζει &#8220;πάμε&#8221;, αποτυπώνοντας το κλίμα που επικράτησε στο &#8220;πράσινο&#8221; στρατόπεδο μετά το μεγάλο διπλό.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Δείτε την παρακάμερα της αναμέτρησης: </p>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe loading=\"lazy\" title=\"Against the Noise - Aftermovie v PAOK 13.12.2026\" width=\"1240\" height=\"698\" src=\"https://www.youtube.com/embed/XNBrM5Pp4aE?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n",
-    "category": "Ποδοσφαιρο",
-    "feature": true,
-    "guid": "bala24.gr:95886",
-    "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95886.jpg",
-    "imported": 1797431123.2059422,
-    "link": "https://bala24.gr/panathinaikos-to-xespasma-tsapra-kai-to-pame-tou-kyriakopoulou-meta-to-diplo-stin-touba-vid/",
-    "source": "bala24.gr",
-    "subtitle": "Η παρακάμερα της τεράστιας σημασίας νίκης του Παναθηναϊκού επί του ΠΑΟΚ",
-    "tags": [
-     "BALA2",
-     "VIDEO",
-     "Παναθηναϊκός",
-     "ΠΑΟΚ"
-    ],
-    "title": "Παναθηναϊκός: Το ξέσπασμα Τσάπρα και το “πάμε” του Κυριακόπουλου μετά το διπλό στην Τούμπα (vid)",
-    "ts": 1797282070.0
    }
   ],
   "pao_fail": {},
