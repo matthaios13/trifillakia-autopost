@@ -4384,6 +4384,50 @@
    "since": 1797171921.382294,
    "team": "basketball_w"
   },
+  "tb:jZmQfVIl": {
+   "ev": {
+    "away": "Ολυμπιακός",
+    "away_id": "p84AgERs",
+    "away_score": 1,
+    "comp": "Λιγκ Καπ",
+    "comp_full": "ΕΛΛΑΔΑ: Λιγκ Καπ",
+    "comp_logo": "https://static.flashscore.com/res/image/data/61QjLhmd-UJkWPKGG.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "d0FeiWQ6",
+    "home_score": 3,
+    "id": "jZmQfVIl",
+    "info": "",
+    "periods": [
+     [
+      25,
+      27
+     ],
+     [
+      25,
+      22
+     ],
+     [
+      25,
+      21
+     ],
+     [
+      25,
+      19
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "dKAidDpR",
+    "start": 1797436800,
+    "status": "3",
+    "tour_id": "KMybLyqp",
+    "tour_path": "/volleyball/greece/league-cup/"
+   },
+   "raw_round": "Τελικός",
+   "round": "Τελικός",
+   "since": 1797444860.396776,
+   "team": "volley_m"
+  },
   "tb:johsbafU": {
    "ev": {
     "away": "Αστέρας Τρίπολης",
