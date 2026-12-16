@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26018,
+  "last": 26020,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23071,6 +23071,12 @@
    },
    "tries": 1
   },
+  "news:26019": {
+   "at": 1797449872.2848637,
+   "claim": "49884089833",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25707,6 +25713,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55481",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/16/5503441-1.jpg",
+    "imported": 1797449130.2098172,
     "link": "https://www.pao1908.com/nea/o-telikos-krithike-stis-leptomereies/",
     "source": "pao1908.com",
     "subtitle": "Ο προπονητής της ομάδας βόλεϊ ανδρών του Παναθηναϊκού μίλησε για τη νίκη με 3-1 σετ, τη ρεβάνς και τον τραυματισμό του Γκάσμαν.",
@@ -25726,6 +25733,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55476",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/16/5503876-1.jpg",
+    "imported": 1797449130.2098172,
     "link": "https://www.pao1908.com/nea/afentiko-sto-mets/",
     "source": "pao1908.com",
     "subtitle": "Ο Παναθηναϊκός έχασε το πρώτο σετ με 25-27 και πήρε τα επόμενα τρία, με MVP τον Άρη Χανδρινό.",
