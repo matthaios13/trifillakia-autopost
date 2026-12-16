@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26022,
+  "last": 26026,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23278,6 +23278,12 @@
    },
    "tries": 1
   },
+  "news:26023": {
+   "at": 1797460367.1730258,
+   "claim": "49919451029",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25925,6 +25931,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:30128",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-30128.jpg",
+    "imported": 1797459622.4245768,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1949-to-proto-protathlima-stin-pygmaxia/",
     "source": "pao1908.com",
     "subtitle": "Με 55 βαθμούς, έναντι 22 του Εθνικού Γ.Σ., το τμήμα πυγμαχίας του «τριφυλλιού» πήρε την πρώτη του μεγάλη επιτυχία.",
@@ -25944,6 +25951,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55492",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/16/WhatsApp-Image-2026-12-16-at-23.01.56.jpg",
+    "imported": 1797459622.4245768,
     "link": "https://www.pao1908.com/nea/dynamiko-ksekinima-sto-panellinio-pygmaxias/",
     "source": "pao1908.com",
     "subtitle": "Οι πυγμάχοι του Παναθηναϊκού είχαν νίκες και ήττες στις κατηγορίες από 55 έως 85 κιλά, με αρκετές εσωτερικές αναμετρήσεις.",
@@ -25963,6 +25971,7 @@
     "category": "Ποδόσφαιρο Γυναικών",
     "guid": "pao1908.com:55489",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/16/WhatsApp-Image-2026-12-16-at-20.54.36.jpeg",
+    "imported": 1797459622.4245768,
     "link": "https://www.pao1908.com/nea/eyreia-niki-i-k17-kontra-ston-odyssea-mosxatou/",
     "source": "pao1908.com",
     "subtitle": "Η Δόβρα σημείωσε δύο γκολ, ενώ από ένα πέτυχαν οι Τζανετοπούλου, Ρούντα και Σουλτάτη· την Κυριακή στις 18:00 το ματς με τον Φωστήρα Καισαριανής.",
@@ -25982,6 +25991,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55486",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/16/IMG_0741_2400x1600.jpeg",
+    "imported": 1797459622.4245768,
     "link": "https://www.pao1908.com/nea/finale-ston-omilo-me-niki-sto-voukouresti/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι έκλεισε τον όμιλο με 8 βαθμούς, επικρατώντας 18-20 στα πέναλτι στο Βουκουρέστι μετά το 16-16 της κανονικής διάρκειας.",
