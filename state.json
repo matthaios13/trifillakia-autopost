@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96284.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26021,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96284.jpg?itok=rz1z-arm",
+    "title": "Χιρτσέλερ για Παναθηναϊκό: «Θα αντιμετωπίσουμε τον πιο δύσκολο αντίπαλο μέχρι στιγμής»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26021/hirtseler-gia-panathinaiko-tha-antimetopisoyme-ton-pio-dyskolo-antipalo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5503441-1.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26019,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520_0.jpg?itok=wbuJnPgg",
     "title": "Ναβάρο: «Δύσκολο να φανταστείς μεγαλύτερη πρόκληση από τον Παναθηναϊκό»",
     "url": "https://www.trifillakia.gr/mpasket/article/25975/navaro-dyskolo-na-fantasteis-megalyteri-proklisi-apo-ton-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ntomprits-panta-yparchoyn-pithanotites-apenanti-ston-panathi-20261215-1620.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25974,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ntomprits-panta-yparchoyn-pithanotites-apenanti-ston-panathi-20261215-1620.jpg?itok=F2QmXwgg",
-    "title": "Ντόμπριτς: «Πάντα υπάρχουν πιθανότητες» απέναντι στον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/mpasket/article/25974/ntomprits-panta-yparhoyn-pithanotites-apenanti-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -23255,6 +23255,12 @@
     "vb": "6314102548801723519"
    },
    "tries": 1
+  },
+  "news:26022": {
+   "at": 1797457137.6365921,
+   "claim": "49908638561",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
