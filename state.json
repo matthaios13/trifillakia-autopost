@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-proponisi-apostoli-braiton-2026-12-16.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26001,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-proponisi-apostoli-braiton-2026-12-16.jpg?itok=1Z6_y8JB",
+    "title": "Έτοιμος για την Μπράιτον ο Παναθηναϊκός: Η αποστολή του Νίστρουπ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26001/etoimos-gia-tin-mpraiton-o-panathinaikos-i-apostoli-toy-nistroyp"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-12-skorer-super-league_0.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26000,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-bc-dbbe9f_2.jpg?itok=xbh0xAgC",
     "title": "ELABET: Θέαμα και «Ενισχυμένοι» πόντοι από το ταξίδι της ΑΕΚ στη Φινλανδία",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25958/elabet-theama-kai-enishymenoi-pontoi-apo-to-taxidi-tis-aek-sti"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-realbc-ccdc1f.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25957,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-realbc-ccdc1f.jpg?itok=4RHLH4y6",
-    "title": "ELABET: Η Ρεάλ στηρίζεται στους πόντους του Μαλεντόν για το ραντεβού με Μπάγερν",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25957/elabet-i-real-stirizetai-stoys-pontoys-toy-malenton-gia-to"
    }
   ],
   "rss_floor": 25103,
@@ -22852,6 +22852,12 @@
     "vb": "6313950055802574201"
    },
    "tries": 1
+  },
+  "news:26002": {
+   "at": 1797420780.4745545,
+   "claim": "49786323139",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
