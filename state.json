@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-braiton-eisitiria-40000-oaka-2026-12-16.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26002,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-braiton-eisitiria-40000-oaka-2026-12-16.jpg?itok=Auu2JYeJ",
+    "title": "Πράσινη «τρέλα» για την Μπράιτον: Πάνω από 41.000 φίλοι στο ΟΑΚΑ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26002/prasini-trela-gia-tin-mpraiton-pano-apo-41000-filoi-sto-oaka"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-proponisi-apostoli-braiton-2026-12-16.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26001,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-arisbc-43227d.jpg?itok=cNxtTueK",
     "title": "ELABET: Ο Άρης έχει «Ενισχυμένους» πόντους για αντίδραση στην Ιταλία",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25959/elabet-o-aris-ehei-enishymenoys-pontoys-gia-antidrasi-stin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aek-bc-dbbe9f_2.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25958,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-bc-dbbe9f_2.jpg?itok=xbh0xAgC",
-    "title": "ELABET: Θέαμα και «Ενισχυμένοι» πόντοι από το ταξίδι της ΑΕΚ στη Φινλανδία",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25958/elabet-theama-kai-enishymenoi-pontoi-apo-to-taxidi-tis-aek-sti"
    }
   ],
   "rss_floor": 25103,
