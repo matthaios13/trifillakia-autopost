@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-16-at-20.54.36.jpeg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
+    "nid": 26025,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-16-at-20.54.36.jpeg?itok=Dxs0Mmqv",
+    "title": "Χατ τρικ της Ελευθεριάδη στη νίκη της Κ17 επί του Οδυσσέα Μοσχάτου",
+    "url": "https://www.trifillakia.gr/podosfairo-gynaikon/article/26025/hat-trik-tis-eleytheriadi-sti-niki-tis-k17-epi-toy-odyssea"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-16-at-23.01.56.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26024,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-giannakis-oulkins-epeteiaki-ekdilosi-1996-2026-12-15.jpg?itok=FODrk1sB",
     "title": "Γιαννάκης: «Ήταν απίστευτη η μεταγραφή του Ουίλκινς – Συγκλονιστικό να τερματίζεις την καριέρα σου σαν αρχηγός της πρωταθλήτριας Ευρώπης»",
     "url": "https://www.trifillakia.gr/mpasket/article/25978/giannakis-itan-apisteyti-i-metagrafi-toy-oyilkins-sygklonistiko-na-termatizeis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-ekdilosi-1996-omprantovits-paiktes-2026-12-15.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25977,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-ekdilosi-1996-omprantovits-paiktes-2026-12-15.jpg?itok=cYcg-NLt",
-    "title": "Σύσσωμος ο Παναθηναϊκός στην επετειακή εκδήλωση για τα 30 χρόνια από το 1996",
-    "url": "https://www.trifillakia.gr/mpasket/article/25977/syssomos-o-panathinaikos-stin-epeteiaki-ekdilosi-gia-ta-30-hronia-apo-to-1996"
    }
   ],
   "rss_floor": 25103,
@@ -23310,6 +23310,12 @@
     "vb": "6314116587803447959"
    },
    "tries": 1
+  },
+  "news:26026": {
+   "at": 1797460485.8980176,
+   "claim": "49919451029",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
