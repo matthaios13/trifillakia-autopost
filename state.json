@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-ntomingkes-kroatiki-agora-2026-12-16.jpg",
+    "label": "SHERLOCK GREEN",
+    "nid": 26003,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-ntomingkes-kroatiki-agora-2026-12-16.jpg?itok=DV8zifsz",
+    "title": "Ντομίνγκες: Ο Παναθηναϊκός πατάει γερά στην κροατική αγορά",
+    "url": "https://www.trifillakia.gr/sherlock-green/article/26003/ntomingkes-o-panathinaikos-pataei-gera-stin-kroatiki-agora"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-braiton-eisitiria-40000-oaka-2026-12-16.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26002,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5416385.jpg?itok=M98Em3Cy",
     "title": "Ανδρεόπουλος: «Η ομάδα είναι έτοιμη για το Champions League",
     "url": "https://www.trifillakia.gr/volei-andron/article/25960/andreopoylos-i-omada-einai-etoimi-gia-to-champions-league"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-arisbc-43227d.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 25959,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-arisbc-43227d.jpg?itok=cNxtTueK",
-    "title": "ELABET: Ο Άρης έχει «Ενισχυμένους» πόντους για αντίδραση στην Ιταλία",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/25959/elabet-o-aris-ehei-enishymenoys-pontoys-gia-antidrasi-stin"
    }
   ],
   "rss_floor": 25103,
