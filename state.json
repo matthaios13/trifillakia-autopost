@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ue.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26014,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ue.jpg?itok=cvNqcvCC",
+    "title": "Σαν σήμερα το 2007: Πανελλήνιο ρεκόρ για τον Ρωμανό Αλυφαντή στο Ντέμπρετσεν",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26014/san-simera-to-2007-panellinio-rekor-gia-ton-romano-alyfanti-sto"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96235.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26013,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-epeteiaki-fanela-tropaio-1996-t-center-2026-12-15.jpg?itok=KcRIBSrf",
     "title": "Το τρόπαιο του 1996 δίπλα στην επετειακή φανέλα του Παναθηναϊκού στο T-Center",
     "url": "https://www.trifillakia.gr/mpasket/article/25969/to-tropaio-toy-1996-dipla-stin-epeteiaki-fanela-toy-panathinaikoy-sto-t-center"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-proponisi-podosfairo-erythros-asteras-2026-12-15.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25968,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-proponisi-podosfairo-erythros-asteras-2026-12-15.jpg?itok=vjoBXhf3",
-    "title": "Κέφια στην προπόνηση του Παναθηναϊκού: οι «πράσινοι» το έριξαν στο ποδόσφαιρο",
-    "url": "https://www.trifillakia.gr/mpasket/article/25968/kefia-stin-proponisi-toy-panathinaikoy-oi-prasinoi-to-erixan-sto-podosfairo"
    }
   ],
   "rss_floor": 25103,
@@ -22971,6 +22971,12 @@
     "vb": "6314039340899734956"
    },
    "tries": 1
+  },
+  "news:26015": {
+   "at": 1797442067.7680566,
+   "claim": "49858808151",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
