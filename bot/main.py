@@ -705,6 +705,12 @@ def main():
         # Διάγνωση φωτογραφιών blog (16/12): τι βλέπει ο runner στη λίστα /blog και στα RSS
         li = news._blog_listing_images()
         print("Blogs: λίστα /blog →", len(li), "φωτογραφίες", dict(list(li.items())[:3]))
+        for u in news.FEED_URLS:
+            try:
+                rr = news._s.get(u, timeout=30)
+                print("Feed", u.replace(news.SITE, "")[:30], rr.status_code, len(rr.text), "items", rr.text.count("<item>"), "blogs", rr.text.count("/blogs/"), "→", rr.url[-40:], flush=True)
+            except Exception as e:  # noqa: BLE001
+                print("Feed", u, "σφάλμα", repr(e)[:80], flush=True)
         its = news.feed_items()
         print("Blogs: RSS →", {n: (a["image"][-45:] or "ΧΩΡΙΣ") for n, a in sorted(its.items(), reverse=True) if a["section"] == "blogs"})
     elif cmd == "viber":
