@@ -7046,9 +7046,15 @@
    }
   },
   "gd:Iq4Anm7F": {
-   "at": 1797408418.3513823,
-   "claim": "49749728173",
-   "nets": {},
+   "at": 1797408444.951722,
+   "first": 1797408444.951722,
+   "nets": {
+    "fb": "349363601832677_1794140502712714",
+    "fbs": "2046494866754910",
+    "ig": "18016753214801559",
+    "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AHA-G0RmJ3NdqxsTVUS3apU'}"
+   },
+   "retry_at": 1797410244.951722,
    "tries": 0
   },
   "gd:KGiXerjI": {
