@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/4ceb5f18-ddfd-4c4f-805a-faa4802f7b71-1.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26027,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/4ceb5f18-ddfd-4c4f-805a-faa4802f7b71-1.jpg?itok=G_LniHav",
+    "title": "Ήττα με 7-1 από την Τουρκία για την εθνική νέων στην Ανδριανούπολη",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26027/itta-me-7-1-apo-tin-toyrkia-gia-tin-ethniki-neon-stin-andrianoypoli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-16-at-20.54.36.jpeg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
     "nid": 26025,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giannakis-sygklonistiko-na-termatizeis-tin-kariera-soy-archi-20261215-1819.jpg?itok=0EjZgKJD",
     "title": "Γιαννάκης: «Συγκλονιστικό να τερματίζεις την καριέρα σου αρχηγός της πρωταθλήτριας Ευρώπης»",
     "url": "https://www.trifillakia.gr/mpasket/article/25979/giannakis-sygklonistiko-na-termatizeis-tin-kariera-soy-arhigos-tis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-giannakis-oulkins-epeteiaki-ekdilosi-1996-2026-12-15.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25978,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-giannakis-oulkins-epeteiaki-ekdilosi-1996-2026-12-15.jpg?itok=FODrk1sB",
-    "title": "Γιαννάκης: «Ήταν απίστευτη η μεταγραφή του Ουίλκινς – Συγκλονιστικό να τερματίζεις την καριέρα σου σαν αρχηγός της πρωταθλήτριας Ευρώπης»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25978/giannakis-itan-apisteyti-i-metagrafi-toy-oyilkins-sygklonistiko-na-termatizeis"
    }
   ],
   "rss_floor": 25103,
@@ -23332,6 +23332,12 @@
     "vb": "6314129877111739058"
    },
    "tries": 1
+  },
+  "news:26028": {
+   "at": 1797463652.8552158,
+   "claim": "49931272037",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
