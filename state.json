@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96199.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 25998,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96199.jpg?itok=TOBh5PRn",
+    "title": "Κόβατσιτς: Τέλος από τη Σίτι τον Ιανουάριο – Τα δεδομένα για τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/25998/kovatsits-telos-apo-ti-siti-ton-ianoyario-ta-dedomena-gia-ton-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-epeteiaki-ekdilosi-1996-metadosi-2026-12-16.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 25997,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-toyrkos-italos-kai-ispanos-sti-sfyrichtra-gia-to-panathinaik-20261215-1017.jpg?itok=D5nNQ3oj",
     "title": "Τούρκος, Ιταλός και Ισπανός στη σφυρίχτρα για το Παναθηναϊκός-Ερυθρός Αστέρας",
     "url": "https://www.trifillakia.gr/mpasket/article/25955/toyrkos-italos-kai-ispanos-sti-sfyrihtra-gia-to-panathinaikos-erythros-asteras"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-95987.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25954,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-95987.jpg?itok=BjjjrKfi",
-    "title": "Παναθηναϊκός: Ανανέωσε τα συμβόλαια των Νεμπή και Λάβδα έως το 2029",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25954/panathinaikos-ananeose-ta-symvolaia-ton-nempi-kai-lavda-eos-to-2029"
    }
   ],
   "rss_floor": 25103,
@@ -22817,6 +22817,12 @@
     "vb": "6313948797608951074"
    },
    "tries": 1
+  },
+  "news:25999": {
+   "at": 1797420480.5791314,
+   "claim": "49785436418",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
