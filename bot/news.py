@@ -29,6 +29,7 @@ SECTIONS = {
     "podosfairo-gynaikon": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
     "futsal-gynaikon": "FUTSAL ΓΥΝΑΙΚΩΝ",
     "futsal-andron": "FUTSAL ΑΝΔΡΩΝ",
+    "sherlock-green": "SHERLOCK GREEN",  # 16/12: στήλη μεταγραφών/φημών, tid 6074
 }
 # «antipaloi» (ειδήσεις αντιπάλων) σκόπιμα ΔΕΝ ανεβαίνουν στα social.
 # Ό,τι δεν είναι στη λίστα δεν ανεβαίνει.
@@ -46,7 +47,7 @@ _s.headers.update({"User-Agent": UA})
 # 19/11: ο server του trifillakia στέλνει τα αυτόματα αιτήματα στο /node/N σε «Security Check» (από 18/11 22:38).
 # Τα δημόσια RSS περνάνε κανονικά και είναι σε cache (ελαφριά), οπότε όλα τα στοιχεία των άρθρων έρχονται από εκεί:
 # αριθμός (guid «N at …»), link, τίτλος, φωτογραφία και κείμενο (description), ημερομηνία.
-FEED_TERMS = (1, 2, 4, 5, 299, 300, 301, 302, 5419, 5456, 5524, 5525, 5553)
+FEED_TERMS = (1, 2, 4, 5, 299, 300, 301, 302, 5419, 5456, 5524, 5525, 5553, 6074)
 FEED_URLS = [f"{SITE}/taxonomy/term/{t}/feed" for t in FEED_TERMS] + [f"{SITE}/blog/feed"]
 
 
@@ -139,7 +140,7 @@ def latest_nid():
     ids = []
     # 18/11: ΧΩΡΙΣ «nc» και χωρίς την αρχική: τα uncached render (αρχική ~5″) κάθε 5′ γέμιζαν το shared hosting.
     # Η cache σελίδων καθαρίζει σε κάθε αποθήκευση άρθρου (κανόνας Rules), άρα οι ροές είναι φρέσκιες.
-    for url in [f"{SITE}/taxonomy/term/{t}/feed" for t in (1, 2, 4, 5, 302, 5419, 5456, 5524, 5525, 5553)]:
+    for url in [f"{SITE}/taxonomy/term/{t}/feed" for t in (1, 2, 4, 5, 302, 5419, 5456, 5524, 5525, 5553, 6074)]:
         try:
             r = _s.get(url, timeout=30)
         except requests.RequestException:
