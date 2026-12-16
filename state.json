@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26005,
+  "last": 26006,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22884,6 +22884,12 @@
    },
    "tries": 1
   },
+  "news:26006": {
+   "at": 1797431238.2602475,
+   "claim": "49819270222",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25619,6 +25625,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75828",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-pao-erythros-asteras-epeteiaki-fanela-ntebouto-2026-12-16.jpg",
+    "imported": 1797431123.2059422,
     "link": "https://totalbasket.gr/me-tin-epeteiaki-fanela-o-panathinaikos-apenanti-ston-erythro-astera/",
     "source": "totalbasket.gr",
     "subtitle": "Οι «πράσινοι» φορούν τη φανέλα για τα 30 χρόνια από το πρώτο ευρωπαϊκό στο Παρίσι, στο ματς της 17ης αγωνιστικής της EuroLeague στο «T-Center» στις 21:15.",
@@ -26107,6 +26114,7 @@
     "feature": true,
     "guid": "bala24.gr:95886",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-95886.jpg",
+    "imported": 1797431123.2059422,
     "link": "https://bala24.gr/panathinaikos-to-xespasma-tsapra-kai-to-pame-tou-kyriakopoulou-meta-to-diplo-stin-touba-vid/",
     "source": "bala24.gr",
     "subtitle": "Η παρακάμερα της τεράστιας σημασίας νίκης του Παναθηναϊκού επί του ΠΑΟΚ",
