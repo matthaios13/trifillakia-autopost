@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hk.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26028,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hk.jpg?itok=UwEQcHAh",
+    "title": "Οι Orlando Shamrocks, νεανική ομάδα μπέιζμπολ από τη Φλόριντα",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26028/oi-orlando-shamrocks-neaniki-omada-mpeizmpol-apo-ti-florinta"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/4ceb5f18-ddfd-4c4f-805a-faa4802f7b71-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26027,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mykonos-panathinaikos-72-89-06122026_0.jpg?itok=VD0vbmv4",
     "title": "Μπαντιό: «Πρέπει να περιορίσουμε την περιφέρεια του Ερυθρού Αστέρα»",
     "url": "https://www.trifillakia.gr/mpasket/article/25981/mpantio-prepei-na-periorisoyme-tin-perifereia-toy-erythroy-astera"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giannakis-sygklonistiko-na-termatizeis-tin-kariera-soy-archi-20261215-1819.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25979,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giannakis-sygklonistiko-na-termatizeis-tin-kariera-soy-archi-20261215-1819.jpg?itok=0EjZgKJD",
-    "title": "Γιαννάκης: «Συγκλονιστικό να τερματίζεις την καριέρα σου αρχηγός της πρωταθλήτριας Ευρώπης»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25979/giannakis-sygklonistiko-na-termatizeis-tin-kariera-soy-arhigos-tis"
    }
   ],
   "rss_floor": 25103,
@@ -23343,6 +23343,12 @@
     "vb": "6314129992271207435"
    },
    "tries": 1
+  },
+  "news:26029": {
+   "at": 1797463680.699678,
+   "claim": "49931272037",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
