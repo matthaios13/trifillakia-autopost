@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-30128.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26023,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-30128.jpg?itok=Wu2LfK1p",
+    "title": "Το 1949 οι πυγμάχοι του Παναθηναϊκού κατέκτησαν το πρώτο πανελλήνιο πρωτάθλημα",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26023/to-1949-oi-pygmahoi-toy-panathinaikoy-katektisan-to-proto-panellinio"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96284.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26021,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-goulkins-tapa-vrankovits-parisi-1996-2026-12-15.jpg?itok=-U1wp076",
     "title": "Γουίλκινς: «Αυτό που μας έσωσε ήταν η τάπα του Βράνκοβιτς – Ο κόσμος δεν ξεχνά ποτέ»",
     "url": "https://www.trifillakia.gr/mpasket/article/25976/goyilkins-ayto-poy-mas-esose-itan-i-tapa-toy-vrankovits-o-kosmos-den-xehna"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25975,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-navaro-esvise-ta-senaria-gia-kris-tzooyns-stamatiste-na-ta-20261209-1520_0.jpg?itok=wbuJnPgg",
-    "title": "Ναβάρο: «Δύσκολο να φανταστείς μεγαλύτερη πρόκληση από τον Παναθηναϊκό»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25975/navaro-dyskolo-na-fantasteis-megalyteri-proklisi-apo-ton-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -23288,6 +23288,12 @@
     "vb": "6314116269766810872"
    },
    "tries": 1
+  },
+  "news:26024": {
+   "at": 1797460409.4310257,
+   "claim": "49919451029",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
