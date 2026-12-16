@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-game-e2026-170.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26030,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-game-e2026-170.jpg?itok=_wR1JJfs",
+    "title": "Παναθηναϊκός – Ερυθρός Αστέρας 91-103: Ο Τζόουνς «σκότωσε» το ΟΑΚΑ",
+    "url": "https://www.trifillakia.gr/mpasket/article/26030/panathinaikos-erythros-asteras-91-103-o-tzooyns-skotose-to-oaka"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-standings-2026-12-16.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26029,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giannakopoylos-o-pio-ygiis-kai-megalyteros-syllogos-tis-eyro-20261215-1919.jpg?itok=bcWU1qN4",
     "title": "Γιαννακόπουλος: «Ο πιο υγιής και μεγαλύτερος σύλλογος της Ευρώπης ο Παναθηναϊκός»",
     "url": "https://www.trifillakia.gr/mpasket/article/25983/giannakopoylos-o-pio-ygiis-kai-megalyteros-syllogos-tis-eyropis-o"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-t-20261215-1922.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25982,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-t-20261215-1922.jpg?itok=xpURGDEc",
-    "title": "Ομπράντοβιτς: «Δεν τα παρατάμε ποτέ» ο Παναθηναϊκός πριν από τον Ερυθρό Αστέρα",
-    "url": "https://www.trifillakia.gr/mpasket/article/25982/omprantovits-den-ta-paratame-pote-o-panathinaikos-prin-apo-ton-erythro-astera"
    }
   ],
   "rss_floor": 25103,
