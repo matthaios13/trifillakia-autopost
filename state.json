@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-1-b5fb70.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26007,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-1-b5fb70.jpg?itok=BZ8BgTel",
+    "title": "ELABET: Bet Builder έδρας στο Νάπολι-Φιορεντίνα ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26007/elabet-bet-builder-edras-sto-napoli-fiorentina-elabet-ela-opos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-pao-erythros-asteras-epeteiaki-fanela-ntebouto-2026-12-16.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26006,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-oulkins-synenteyxi-pao-1996-2026-12-15.jpg?itok=kM-9Qhy2",
     "title": "Ουίλκινς: «Η οικογένεια Γιαννακόπουλου μου φέρθηκε υπέροχα – Οικογενειακό το reunion με την ομάδα του 1996»",
     "url": "https://www.trifillakia.gr/mpasket/article/25963/oyilkins-i-oikogeneia-giannakopoyloy-moy-ferthike-yperoha-oikogeneiako-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ticketmaster-tickets-800-x-538px_8.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 25962,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ticketmaster-tickets-800-x-538px_8.jpg?itok=lvEC4hoE",
-    "title": "Διαθέσιμα τα εισιτήρια για Παναθηναϊκός – Φοίνικας Σύρου και Παναθηναϊκός – ΑΝΟ Γλυφάδας",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/25962/diathesima-ta-eisitiria-gia-panathinaikos-foinikas-syroy-kai-panathinaikos"
    }
   ],
   "rss_floor": 25103,
@@ -22905,6 +22905,12 @@
     "vb": "6314010626473008155"
    },
    "tries": 1
+  },
+  "news:26008": {
+   "at": 1797435221.5544403,
+   "claim": "49831250486",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
