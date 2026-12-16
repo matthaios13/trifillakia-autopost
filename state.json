@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-choris-mitogloy-kai-mantzoyka-o-panathinaikos-sto-ntermpi-me-20261210-1320_0.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26017,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-choris-mitogloy-kai-mantzoyka-o-panathinaikos-sto-ntermpi-me-20261210-1320_0.jpg?itok=eqlMILI8",
+    "title": "Injury report EuroLeague: Οι απουσίες στα τρία ματς που κλείνουν την 17η αγωνιστική",
+    "url": "https://www.trifillakia.gr/mpasket/article/26017/injury-report-euroleague-oi-apoysies-sta-tria-mats-poy-kleinoyn-tin-17i"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/962106849_18115229243614476_1745642236057966522_n-scaled_0.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26016,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-omprantobits-dilosis-erythros-asteras-2026-12-15.jpg?itok=VfHwI_oX",
     "title": "Ομπράντοβιτς: «Πολύ δύσκολο το αυριανό παιχνίδι – Η ομάδα του 1996 έδωσε το παράδειγμα»",
     "url": "https://www.trifillakia.gr/mpasket/article/25972/omprantovits-poly-dyskolo-to-ayriano-paihnidi-i-omada-toy-1996-edose-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96088.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 25971,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96088.jpg?itok=WNGYdA3f",
-    "title": "Παναθηναϊκός: Συνεχίζεται με «γοργούς» ρυθμούς η προπώληση των εισιτηρίων για το παιχνίδι με τη Μπράιτον στο ΟΑΚΑ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/25971/panathinaikos-synehizetai-me-gorgoys-rythmoys-i-propolisi-ton-eisitirion"
    }
   ],
   "rss_floor": 25103,
@@ -23059,6 +23059,12 @@
     "vb": "6314058070897911130"
    },
    "tries": 1
+  },
+  "news:26018": {
+   "at": 1797446533.582287,
+   "claim": "49873602985",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
