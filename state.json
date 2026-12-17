@@ -23412,7 +23412,8 @@
    "tries": 1
   },
   "news:26034": {
-   "at": 1797493954.6384597,
+   "at": 1797495785.3360643,
+   "claim": "50009015890",
    "first": 1797470827.3892992,
    "nets": {
     "fb": "349363601832677_1795015629291868",
@@ -23420,7 +23421,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'A5xBIczJjNDJROV05C6TjH5'}",
     "vb": "6314159982406198727"
    },
-   "retry_at": 1797495754.6384597,
    "tries": 0
   },
   "news:26035": {
@@ -26148,7 +26148,7 @@
   ],
   "items": [
    {
-    "added": 1797495538.891386,
+    "added": 1797495696.1596115,
     "body": "\n<p class=\"wp-block-paragraph\">Η EuroLeague έκανε γνωστούς τους διαιτητές για τις αναμετρήσεις της Παρασκευής για την 18η αγωνιστική.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στο <strong>Ολυμπιακός-Παρτίζαν (20:30)</strong> ορίστηκαν οι Όλεγκς Λάτισεβς (Λετονία), Τζόρντι Αλιάγκα (Ισπανία) και Κερέμ Μπακί (Τουρκία).</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στο <strong>Μπάγερν-Παναθηναϊκός (21:00)</strong> διαιτητές θα είναι οι Μπόρις Ρίζικ (Ουκρανία), Ράιν Πεεράντι (Εσθονία) και Ντένις Χάτζιτς (Κροατία).<br><br>Στο Εφές-Μιλάνο (21:30) μεταξύ των διαιτητών θα είναι ο <strong>Γιάννης Τηγάνης</strong>, μαζί με τους Μεντί Ντιφαλά (Γαλλία) και Σάσο Πέτεκ (Σλοβενία).</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178\" target=\"_blank\" rel=\"noopener\"></a><a href=\"https://twitter.com/intent/tweet?url=https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178&amp;text=%CE%9F%CE%B9%20%CE%B4%CE%B9%CE%B1%CE%B9%CF%84%CE%B7%CF%84%CE%AD%CF%82%20%CF%83%CF%84%CE%B1%20%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CF%84%CE%AF%CE%B6%CE%B1%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%9C%CF%80%CE%AC%CE%B3%CE%B5%CF%81%CE%BD-%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82\" target=\"_blank\" rel=\"noopener\"></a><a href=\"https://api.whatsapp.com/send?text=%CE%9F%CE%B9%20%CE%B4%CE%B9%CE%B1%CE%B9%CF%84%CE%B7%CF%84%CE%AD%CF%82%20%CF%83%CF%84%CE%B1%20%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CF%84%CE%AF%CE%B6%CE%B1%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%9C%CF%80%CE%AC%CE%B3%CE%B5%CF%81%CE%BD-%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82%20https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178\" target=\"_blank\" rel=\"noopener\"></a><a href=\"https://www.linkedin.com/sharing/share-offsite/?url=https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178\" target=\"_blank\" rel=\"noopener\"></a></p>\n",
     "category": "Μπασκετ",
     "feature": false,
