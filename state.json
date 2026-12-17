@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pygmaxia-oropos.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26057,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pygmaxia-oropos.jpg?itok=0qDOH_EX",
+    "title": "Τα αποτελέσματα των πυγμάχων του ΠΑΟ στο Πανελλήνιο πρωτάθλημα",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26057/ta-apotelesmata-ton-pygmahon-toy-pao-sto-panellinio-protathlima"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96432.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26056,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ue.jpg?itok=cvNqcvCC",
     "title": "Σαν σήμερα το 2007: Πανελλήνιο ρεκόρ για τον Ρωμανό Αλυφαντή στο Ντέμπρετσεν",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26014/san-simera-to-2007-panellinio-rekor-gia-ton-romano-alyfanti-sto"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96235.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26013,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96235.jpg?itok=IpsffJpF",
-    "title": "Λούζα: «Πρέπει να είμαστε έτοιμοι να αντιμετωπίσουμε μια πολύ δυνατή ομάδα»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26013/loyza-prepei-na-eimaste-etoimoi-na-antimetopisoyme-mia-poly-dynati-omada"
    }
   ],
   "rss_floor": 25103,
@@ -23662,6 +23662,12 @@
     "vb": "6314463387743266825"
    },
    "tries": 1
+  },
+  "news:26058": {
+   "at": 1797543167.9258425,
+   "claim": "50162236744",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
