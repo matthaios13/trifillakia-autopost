@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26047,
+  "last": 26049,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23564,6 +23564,12 @@
    },
    "tries": 1
   },
+  "news:26048": {
+   "at": 1797517920.1546545,
+   "claim": "50076323173",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26212,6 +26218,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76159",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-panathinaikos-choris-cheiz-nteivis-sto-monacho-amfivolos-o-f-20261217-1419.jpg",
+    "imported": 1797517828.6942003,
     "link": "https://totalbasket.gr/panathinaikos-choris-cheiz-nteivis-sto-monacho-amfivolos-o-fransisko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ιάσωνας Βαρβαρίτης μπαίνει στην αποστολή στη θέση του Καλαϊτζάκη, που έχει πρόβλημα στη βουβωνική χώρα.",
@@ -26231,6 +26238,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55511",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/17/IMG_0827_2400x1600.jpg",
+    "imported": 1797517828.6942003,
     "link": "https://www.pao1908.com/nea/ta-dedomena-gia-ton-panathinaiko-sto-eurocup/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι τερμάτισε τρίτο στον τέταρτο όμιλο του Champions League με 8 βαθμούς και η κλήρωση του EuroCup γίνεται την Παρασκευή 18 Δεκεμβρίου στις 11:00.",
