@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-trome-20261216-2318.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26032,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-trome-20261216-2318.jpg?itok=LkVW_FXD",
+    "title": "Τόμιτς: «Φοβερή ομάδα ο Παναθηναϊκός, αλλά εμείς παίξαμε τρομερά»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26032/tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-tromera"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna-20261216-2319.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26031,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_3186.jpg?itok=VTmSQ7Ga",
     "title": "Νίκη με 1-3 επί της Πφέφινγκεν για το βόλεϊ γυναικών του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/25986/niki-me-1-3-epi-tis-pfefingken-gia-to-volei-gynaikon-toy-panathinaikoy"
-   },
-   {
-    "image": "",
-    "label": "BLOG",
-    "nid": 25985,
-    "thumb": "",
-    "title": "Το εντεκάχρονο παιδί μεγάλωσε… αλλά το Παρίσι δεν το ξέχασε ποτέ",
-    "url": "https://www.trifillakia.gr/blogs/mat/25985/to-entekahrono-paidi-megalose-alla-to-parisi-den-to-xehase-pote"
    }
   ],
   "rss_floor": 25103,
@@ -23389,6 +23389,12 @@
     "vb": "6314144794815994924"
    },
    "retry_at": 1797469006.3724127,
+   "tries": 0
+  },
+  "news:26033": {
+   "at": 1797467209.3744087,
+   "claim": "49940313373",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
