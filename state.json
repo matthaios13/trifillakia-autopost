@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-17-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 26037,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-17-retro.jpg?itok=JCuYr5Os",
+    "title": "Σαν σήμερα, 17 Δεκεμβρίου: Παναθηναϊκός – Άλμπα Βερολίνου 92-69 (2020)",
+    "url": "https://www.trifillakia.gr/san-simera/article/26037/san-simera-17-dekemvrioy-panathinaikos-almpa-verolinoy-92-69-2020"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giampoysele-den-imastan-sygkentromenoi-sto-megalytero-meros-20261217-0219.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26036,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-erythros-asteras-epeteiaki-fanela-ntebouto-2026-12-16.jpg?itok=1uQscuVn",
     "title": "Απέναντι στον Ερυθρό Αστέρα με την επετειακή φανέλα ο Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/mpasket/article/25993/apenanti-ston-erythro-astera-me-tin-epeteiaki-fanela-o-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-16-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 25992,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-16-retro.jpg?itok=Vd5Y6HF7",
-    "title": "Σαν σήμερα, 16 Δεκεμβρίου: Φενερμπαχτσέ – Παναθηναϊκός 77-81 (2025)",
-    "url": "https://www.trifillakia.gr/san-simera/article/25992/san-simera-16-dekemvrioy-fenermpahtse-panathinaikos-77-81-2025"
    }
   ],
   "rss_floor": 25103,
@@ -23448,6 +23448,12 @@
     "vb": "6314208396733968337"
    },
    "retry_at": 1797484170.2792163,
+   "tries": 0
+  },
+  "news:26038": {
+   "at": 1797482374.0065272,
+   "claim": "49975508778",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
