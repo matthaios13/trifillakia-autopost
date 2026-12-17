@@ -23401,7 +23401,8 @@
    "tries": 1
   },
   "news:26033": {
-   "at": 1797493635.9275484,
+   "at": 1797495619.6404948,
+   "claim": "50008185053",
    "first": 1797467229.199913,
    "nets": {
     "fb": "349363601832677_1794975065962591",
@@ -23409,7 +23410,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AzMt9GEF0ZYVjMwJBsCbpEl'}",
     "vb": "6314144890559372460"
    },
-   "retry_at": 1797495435.9275484,
    "tries": 0
   },
   "news:26034": {
@@ -25747,7 +25747,6 @@
    "bala24.gr:96305"
   ],
   "done_titles": [
-   "Κύπελλο Ελλάδας: Τα ζευγάρια των playoffs, οι διασταυρώσεις μέχρι τον τελικό και ο δρόμος του Παναθηναϊκού",
    "Ολυμπιακός – Παναθηναϊκός 3-0: Τα γκολ και οι καλύτερες φάσεις του ντέρμπι (vid)",
    "Με πέναλτι στους οκτώ του Κυπέλλου η ομάδα Futsal του Παναθηναϊκού",
    "Ντε Φράι: «Μία πολύ κακή νύχτα, να μάθουμε από την ήττα»",
@@ -26146,9 +26145,28 @@
    "Ο Γιούρτσεβεν σάρωσε στη G League και αναδείχθηκε MVP της εβδομάδας",
    "Ο Γιαμπουσέλε έζησε το πρώτο του ντέρμπι μέσα από την κάμερά του",
    "Σαν σήμερα, 17 Δεκεμβρίου: Παναθηναϊκός – Άλμπα Βερολίνου 92-69 (2020)",
-   "Παναθηναϊκός – Μπράιτον: Πού θα δείτε τον μεγάλο αγώνα του «τριφυλλιού» για το Conference League"
+   "Παναθηναϊκός – Μπράιτον: Πού θα δείτε τον μεγάλο αγώνα του «τριφυλλιού» για το Conference League",
+   "Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός"
   ],
   "items": [
+   {
+    "added": 1797495538.891386,
+    "body": "\n<p class=\"wp-block-paragraph\">Η EuroLeague έκανε γνωστούς τους διαιτητές για τις αναμετρήσεις της Παρασκευής για την 18η αγωνιστική.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στο <strong>Ολυμπιακός-Παρτίζαν (20:30)</strong> ορίστηκαν οι Όλεγκς Λάτισεβς (Λετονία), Τζόρντι Αλιάγκα (Ισπανία) και Κερέμ Μπακί (Τουρκία).</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στο <strong>Μπάγερν-Παναθηναϊκός (21:00)</strong> διαιτητές θα είναι οι Μπόρις Ρίζικ (Ουκρανία), Ράιν Πεεράντι (Εσθονία) και Ντένις Χάτζιτς (Κροατία).<br><br>Στο Εφές-Μιλάνο (21:30) μεταξύ των διαιτητών θα είναι ο <strong>Γιάννης Τηγάνης</strong>, μαζί με τους Μεντί Ντιφαλά (Γαλλία) και Σάσο Πέτεκ (Σλοβενία).</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178\" target=\"_blank\" rel=\"noopener\"></a><a href=\"https://twitter.com/intent/tweet?url=https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178&amp;text=%CE%9F%CE%B9%20%CE%B4%CE%B9%CE%B1%CE%B9%CF%84%CE%B7%CF%84%CE%AD%CF%82%20%CF%83%CF%84%CE%B1%20%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CF%84%CE%AF%CE%B6%CE%B1%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%9C%CF%80%CE%AC%CE%B3%CE%B5%CF%81%CE%BD-%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82\" target=\"_blank\" rel=\"noopener\"></a><a href=\"https://api.whatsapp.com/send?text=%CE%9F%CE%B9%20%CE%B4%CE%B9%CE%B1%CE%B9%CF%84%CE%B7%CF%84%CE%AD%CF%82%20%CF%83%CF%84%CE%B1%20%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CF%84%CE%AF%CE%B6%CE%B1%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CE%9C%CF%80%CE%AC%CE%B3%CE%B5%CF%81%CE%BD-%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82%20https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178\" target=\"_blank\" rel=\"noopener\"></a><a href=\"https://www.linkedin.com/sharing/share-offsite/?url=https://www.sport-fm.gr/article/basket/euroleague/oi-diaitites-sta-olumpiakos-partizan-kai-mpagern-panathinaikos/5168178\" target=\"_blank\" rel=\"noopener\"></a></p>\n",
+    "category": "Μπασκετ",
+    "feature": false,
+    "guid": "totalbasket.gr:76080",
+    "image": "https://totalbasket.gr/wp-content/uploads/2024/12/balenthia-olympiacos-diaitites.jpg",
+    "link": "https://totalbasket.gr/oi-diaitites-sta-olybiakos-partizan-kai-bagern-panathinaikos/",
+    "source": "totalbasket.gr",
+    "subtitle": "Ποιοι διαιτητές ορίστηκαν στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός την Παρασκευή.",
+    "tags": [
+     "Euroleague",
+     "Ολυμπιακός",
+     "Παναθηναϊκός"
+    ],
+    "title": "Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός",
+    "ts": 1797495260.0
+   },
    {
     "added": 1797491118.0191886,
     "body": "\n<p class=\"wp-block-paragraph\">Ο Παναθηναϊκός υποδέχεται την Μπράιτον του Μπάμπη Κωστούλα στο ΟΑΚΑ για την 6η και τελευταία αγωνιστική της League Phase του Conference League.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Το «τριφύλλι» βρίσκεται στην 11η θέση της βαθμολογίας με εννέα βαθμούς και με νίκη, σε συνδυασμό και με κάποια ευνοϊκά αποτελέσματα στα υπόλοιπα παιχνίδια, θα εξασφαλίσει την παρουσία του στην οκτάδα και την απευθείας πρόκριση στους «16» της διοργάνωσης.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στην αντίπερα όχθη, το σύνολο του Φάμπιαν Χιρτσέλερ, που συγκαταλέγεται στα μεγάλα φαβορί της διοργάνωσης, φιγουράρει στην 5η θέση της βαθμολογίας με 11 βαθμούς.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Η σέντρα του μεγάλου αγώνα είναι προγραμματισμένη να γίνει στις <strong>22:00</strong>, με τηλεοπτική μετάδοση από τον <strong>ANT</strong><strong>1</strong> και το <strong>Magenta</strong> <strong></strong><strong>Sport</strong> <strong>2</strong>.</p>\n",
@@ -26735,26 +26753,6 @@
     ],
     "title": "Με 0-3 στα προημιτελικά του Κυπέλλου ο Παναθηναϊκός γυναικών",
     "ts": 1797433975.0
-   },
-   {
-    "added": 1797418837.8724015,
-    "body": "\n<p class=\"wp-block-paragraph\"><br>Ο Ματέο Κόβατσιτς φαίνεται πως βρίσκεται κοντά στην αποχώρησή του από τη Μάντσεστερ Σίτι, με τον Κροάτη μέσο να έχει συνδεθεί το προηγούμενο διάστημα με τον Παναθηναϊκό, μέσα από δημοσιεύματα και αναφορές στα social media.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Σύμφωνα με τον Ιταλό δημοσιογράφο Νικολό Σίρα, ο 32χρονος ποδοσφαιριστής δεν βρίσκεται πλέον στα αγωνιστικά πλάνα του Έντσο Μαρέσκα και είναι πιθανό να αποχωρήσει από τους «πολίτες» κατά τη χειμερινή μεταγραφική περίοδο.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Το συμβόλαιο του Κόβατσιτς με τη Μάντσεστερ Σίτι έχει ισχύ έως το καλοκαίρι του 2027, ωστόσο, σύμφωνα με τις ίδιες πληροφορίες, δεν αναμένεται να υπάρξει ανανέωση. Ως εκ τούτου, η αποχώρησή του τον προσεχή Ιανουάριο αποτελεί ένα πιθανό ενδεχόμενο.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Οι οικονομικές απολαβές του Κόβατσιτς</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Ο Κροάτης μέσος φέρεται να αμείβεται με περίπου 171.000 ευρώ την εβδομάδα, με τις ετήσιες αποδοχές του να αγγίζουν τα 8,9 εκατομμύρια ευρώ.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Το «Man City News» χαρακτηρίζει το συγκεκριμένο ποσό σχετικά συγκρατημένο για τα δεδομένα της Premier League, εκτιμώντας πως δεν θα αποτελέσει απαγορευτικό παράγοντα για μεγάλους ευρωπαϊκούς συλλόγους που ενδέχεται να εξετάσουν την περίπτωσή του.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Οι αριθμοί του Κροάτη μέσου</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Σε διεθνές επίπεδο, ο Κόβατσιτς μετρά 123 συμμετοχές με την εθνική ομάδα της Κροατίας, έχοντας σημειώσει πέντε γκολ.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Τη φετινή σεζόν έχει καταγράψει 11 συμμετοχές με τη Μάντσεστερ Σίτι, με απολογισμό ένα γκολ και μία ασίστ. Συνολικά, με τη φανέλα των «πολιτών» έχει αγωνιστεί σε 108 αναμετρήσεις, έχοντας πετύχει 11 τέρματα και μοιράσει έξι ασίστ.</p>\n",
-    "category": "Ποδοσφαιρο",
-    "feature": false,
-    "guid": "bala24.gr:96199",
-    "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96199.jpg",
-    "imported": 1797420321.4686093,
-    "link": "https://bala24.gr/kovatsits-telos-apo-ti-siti-ton-ianouario-ta-dedomena-gia-ton-panathinaiko/",
-    "source": "bala24.gr",
-    "subtitle": "Ο Ματέο Κόβατσιτς βρίσκεται κοντά στην έξοδο από τη Μάντσεστερ Σίτι, σύμφωνα με τον Νικολό Σίρα, με τον Κροάτη μέσο, που είχε συνδεθεί μεταγραφικά με τον Παναθηναϊκό, να ετοιμάζεται να αποχωρήσει τον Ιανουάριο.",
-    "tags": [
-     "BALA3",
-     "Stoiximan Super League",
-     "Ματέο Κόβατσιτς",
-     "Παναθηναϊκός"
-    ],
-    "title": "Κόβατσιτς: Τέλος από τη Σίτι τον Ιανουάριο – Τα δεδομένα για τον Παναθηναϊκό",
-    "ts": 1797418792.0
    }
   ],
   "pao_fail": {},
