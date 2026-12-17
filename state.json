@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26059,
+  "last": 26060,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -4837,6 +4837,38 @@
    "round": "6η Αγωνιστική",
    "since": 1794143117.060743,
    "team": "basketball"
+  },
+  "tb:nFbJlRAM": {
+   "ev": {
+    "away": "Μπράιτον",
+    "away_id": "2XrRecc3",
+    "away_score": 1,
+    "comp": "Conference League - League phase",
+    "comp_full": "ΕΥΡΩΠΗ: Conference League - League phase",
+    "comp_logo": "https://static.flashscore.com/res/image/data/pEK5ZhhD-Obb0yKBr.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "SENMmweG",
+    "home_score": 1,
+    "id": "nFbJlRAM",
+    "info": "",
+    "periods": [
+     [
+      1,
+      0
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "8WHkz50k",
+    "start": 1797537600,
+    "status": "3",
+    "tour_id": "GfRbsVWM",
+    "tour_path": "/football/europe/conference-league/"
+   },
+   "raw_round": "League phase - Αγωνιστική ημέρα: 6",
+   "round": "6η Αγωνιστική",
+   "since": 1797545120.800955,
+   "team": "football"
   },
   "tb:pvKsRxsT": {
    "ev": {
@@ -23695,6 +23727,12 @@
     "vb": "6314463631402969253"
    },
    "tries": 1
+  },
+  "news:26060": {
+   "at": 1797545271.810129,
+   "claim": "50168817802",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
