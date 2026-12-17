@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96484.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26063,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96484.jpg?itok=f7o9pbnR",
+    "title": "Παναθηναϊκός: Ανησυχία με τον τραυματισμό του Λιβάι Γκαρσία",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26063/panathinaikos-anisyhia-me-ton-traymatismo-toy-livai-gkarsia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-96-kataggelies-kai-metrima-apantisi-ston-olymp-20261217-2219.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26062,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96284.jpg?itok=rz1z-arm",
     "title": "Χιρτσέλερ για Παναθηναϊκό: «Θα αντιμετωπίσουμε τον πιο δύσκολο αντίπαλο μέχρι στιγμής»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26021/hirtseler-gia-panathinaiko-tha-antimetopisoyme-ton-pio-dyskolo-antipalo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5503441-1.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 26019,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5503441-1.jpg?itok=9hl4bV10",
-    "title": "Ανδρεόπουλος: Στις λεπτομέρειες θα κριθεί ο τελικός με τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/volei-andron/article/26019/andreopoylos-stis-leptomereies-tha-krithei-o-telikos-me-ton-olympiako"
    }
   ],
   "rss_floor": 25103,
@@ -23771,6 +23771,12 @@
     "vb": "6314481409617592154"
    },
    "tries": 1
+  },
+  "news:26064": {
+   "at": 1797547464.3266473,
+   "claim": "50173414019",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
