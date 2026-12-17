@@ -25620,7 +25620,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "pao1908.com:55005",
    "pao1908.com:55009",
    "totalbasket.gr:72850",
    "bala24.gr:93163",
@@ -26019,7 +26018,8 @@
    "bala24.gr:96484",
    "totalbasket.gr:76281",
    "totalbasket.gr:76279",
-   "bala24.gr:96494"
+   "bala24.gr:96494",
+   "bala24.gr:96464"
   ],
   "done_titles": [
    "Σαν σήμερα, 4 Δεκεμβρίου: Παναθηναϊκός – ΠΑΟΚ 1-0 (2016)",
@@ -26610,7 +26610,7 @@
     "category": "Αντίπαλοι",
     "feature": false,
     "guid": "bala24.gr:96464",
-    "image": "",
+    "image": "https://bala24.gr/wp-content/uploads/2025/11/BALA24_Logo-01-scaled.jpg",
     "link": "https://bala24.gr/oaka-apodokimastike-o-kostoulas-kata-tin-prothermansi/",
     "source": "bala24.gr",
     "subtitle": "Αποδοκιμασίες από μερίδα φίλων του Παναθηναϊκού δέχθηκε ο Μπάμπης Κωστούλας, κατά την είσοδό του στον αγωνιστικό χώρο του ΟΑΚΑ πριν από τη σέντρα της αναμέτρησης με την Μπράιτον.",
