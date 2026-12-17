@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-96-kataggelies-kai-metrima-apantisi-ston-olymp-20261217-2219.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26062,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-96-kataggelies-kai-metrima-apantisi-ston-olymp-20261217-2219.jpg?itok=phP5OrYa",
+    "title": "Παναθηναϊκός: «96 καταγγελίες» και μέτρημα απάντηση στον Ολυμπιακό",
+    "url": "https://www.trifillakia.gr/mpasket/article/26062/panathinaikos-96-kataggelies-kai-metrima-apantisi-ston-olympiako"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-laimpenat-mas-voleyei-na-paizoyme-me-anoteres-omades-20261217-2221.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26061,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5503441-1.jpg?itok=9hl4bV10",
     "title": "Ανδρεόπουλος: Στις λεπτομέρειες θα κριθεί ο τελικός με τον Ολυμπιακό",
     "url": "https://www.trifillakia.gr/volei-andron/article/26019/andreopoylos-stis-leptomereies-tha-krithei-o-telikos-me-ton-olympiako"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/image0_2_large.jpeg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26018,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/image0_2_large.jpeg?itok=QPyJcFGj",
-    "title": "Οι North Shore Shamrocks, ο σύλλογος νεανικού χόκεϊ από τη Μασαχουσέτη",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26018/oi-north-shore-shamrocks-o-syllogos-neanikoy-hokei-apo-ti-masahoyseti"
    }
   ],
   "rss_floor": 25103,
@@ -23760,6 +23760,12 @@
     "vb": "6314481323971291198"
    },
    "tries": 1
+  },
+  "news:26063": {
+   "at": 1797547444.0094492,
+   "claim": "50173414019",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
