@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna-20261216-2319.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26031,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna-20261216-2319.jpg?itok=5_4HBDue",
+    "title": "Ομπράντοβιτς: «Ο Ερυθρός άξιζε τη νίκη, δεν παίξαμε άμυνα»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26031/omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-game-e2026-170.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26030,
@@ -353,14 +361,6 @@
     "thumb": "",
     "title": "Το εντεκάχρονο παιδί μεγάλωσε… αλλά το Παρίσι δεν το ξέχασε ποτέ",
     "url": "https://www.trifillakia.gr/blogs/mat/25985/to-entekahrono-paidi-megalose-alla-to-parisi-den-to-xehase-pote"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giannakopoylos-o-pio-ygiis-kai-megalyteros-syllogos-tis-eyro-20261215-1919.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25983,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giannakopoylos-o-pio-ygiis-kai-megalyteros-syllogos-tis-eyro-20261215-1919.jpg?itok=bcWU1qN4",
-    "title": "Γιαννακόπουλος: «Ο πιο υγιής και μεγαλύτερος σύλλογος της Ευρώπης ο Παναθηναϊκός»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25983/giannakopoylos-o-pio-ygiis-kai-megalyteros-syllogos-tis-eyropis-o"
    }
   ],
   "rss_floor": 25103,
@@ -23377,6 +23377,12 @@
     "vb": "6314144691118859761"
    },
    "retry_at": 1797468981.6515784,
+   "tries": 0
+  },
+  "news:26032": {
+   "at": 1797467184.6570857,
+   "claim": "49940313373",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
