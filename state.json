@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26056,
+  "last": 26059,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23652,6 +23652,12 @@
    },
    "tries": 1
   },
+  "news:26057": {
+   "at": 1797543127.31558,
+   "claim": "50162236744",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26299,6 +26305,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55514",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/17/pygmaxia-oropos.jpg",
+    "imported": 1797543033.7858531,
     "link": "https://www.pao1908.com/nea/prasini-synexeia-sto-panellinio-protathlima/",
     "source": "pao1908.com",
     "subtitle": "Νίκες για Τριφύλλη, Χάσκελ, Κωστούρο, Νικολάου και Φωτιάδη, ενώ οι υπόλοιποι αγώνες των πρασίνων έληξαν με ήττα.",
@@ -26319,6 +26326,7 @@
     "feature": true,
     "guid": "bala24.gr:96477",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96477.jpg",
+    "imported": 1797543033.7858531,
     "link": "https://bala24.gr/panathinaikos-kai-braiton-timisan-ti-mnimi-tou-balntok/",
     "source": "bala24.gr",
     "subtitle": "Σε μια συμβολική κίνηση τιμής και μνήμης, η Μπράιτον τίμησε τον Τζορτζ Μπάλντοκ πριν από τη σέντρα της αναμέτρησης με τον Παναθηναϊκό, προσφέροντας μια υπογεγραμμένη φανέλα στη μνήμη του.",
@@ -26339,6 +26347,7 @@
     "feature": true,
     "guid": "bala24.gr:96470",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96470.jpg",
+    "imported": 1797543033.7858531,
     "link": "https://bala24.gr/panathinaikos-braiton-o-kostoulas-skorare-kai-panigyrise-brosta-stous-filous-ton-prasinon/",
     "source": "bala24.gr",
     "subtitle": "Ο Μπάμπης Κωστούλας έδωσε προβάδισμα στην Μπράιτον στο 32ο λεπτό και πανηγύρισε μπροστά στους φίλους του Παναθηναϊκού, δείχνοντας τη φανέλα του και κάνοντας χαρακτηριστική κίνηση να σωπάσουν.",
