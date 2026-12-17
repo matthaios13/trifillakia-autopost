@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26065,
+  "last": 26066,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23783,6 +23783,12 @@
    },
    "tries": 1
   },
+  "news:26066": {
+   "at": 1797550327.464339,
+   "claim": "50183610275",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26431,6 +26437,7 @@
     "feature": true,
     "guid": "bala24.gr:96494",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96494.jpg",
+    "imported": 1797550231.74292,
     "link": "https://bala24.gr/me-gkol-tou-pelistri-i-isofarisi-tou-panathinaikou-xespasma-charas-sto-oaka-vid/",
     "source": "bala24.gr",
     "subtitle": "Ο Φακούντο Πελίστρι εκμεταλλεύτηκε την εξαιρετική ενέργεια του Ανδρέα Τεττέη και έφερε το παιχνίδι στα ίσα στο 62ο λεπτό, βάζοντας τέλος σε μια περίοδο σχεδόν 22 μηνών χωρίς γκολ.",
@@ -26611,6 +26618,7 @@
     "feature": false,
     "guid": "bala24.gr:96464",
     "image": "https://bala24.gr/wp-content/uploads/2025/11/BALA24_Logo-01-scaled.jpg",
+    "imported": 1797550231.74292,
     "link": "https://bala24.gr/oaka-apodokimastike-o-kostoulas-kata-tin-prothermansi/",
     "source": "bala24.gr",
     "subtitle": "Αποδοκιμασίες από μερίδα φίλων του Παναθηναϊκού δέχθηκε ο Μπάμπης Κωστούλας, κατά την είσοδό του στον αγωνιστικό χώρο του ΟΑΚΑ πριν από τη σέντρα της αναμέτρησης με την Μπράιτον.",
