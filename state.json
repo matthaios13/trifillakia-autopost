@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26050,
+  "last": 26053,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23597,6 +23597,12 @@
    },
    "tries": 1
   },
+  "news:26052": {
+   "at": 1797529029.4417052,
+   "claim": "50115525603",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26245,6 +26251,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76214",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisiti-20261217-1723.jpg",
+    "imported": 1797528919.1837826,
     "link": "https://totalbasket.gr/makabi-panathinaikos-stin-kypro-apo-tin-paraskevi-ta-eisitiria/",
     "source": "totalbasket.gr",
     "subtitle": "Τα court seats κοστίζουν από 350 έως 600 ευρώ, με τις θέσεις στις κερκίδες από 120 έως 160",
@@ -26264,6 +26271,7 @@
     "feature": true,
     "guid": "bala24.gr:96413",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96413.jpg",
+    "imported": 1797528919.1837826,
     "link": "https://bala24.gr/panathinaikos-braiton-me-aftes-tis-faneles-tha-agonistoun-oi-dyo-omades/",
     "source": "bala24.gr",
     "subtitle": "Με κοινό post τους στα social media, Παναθηναϊκός και Μπράιτον έκαναν γνωστές τις εμφανίσεις τους στην αποψινή (17/12, 22:00, Magenta Sport 2 και ANT1) αναμέτρηση του ΟΑΚΑ για την 6η και τελευταία αγωνιστική της League Phase του Conference League.",
