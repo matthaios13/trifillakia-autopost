@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-navaro-psachname-panta-ton-eleythero-paikti-20261217-0230.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26035,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-navaro-psachname-panta-ton-eleythero-paikti-20261217-0230.jpg?itok=FjNF4rW5",
+    "title": "Ναβάρο: «Ψάχναμε πάντα τον ελεύθερο παίκτη»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26035/navaro-psahname-panta-ton-eleythero-paikti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oi-thryloi-toy-1996-piran-tis-epeteiakes-faneles-toy-panathi-20261217-0018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26034,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-75755.jpg?itok=pRD2e3pj",
     "title": "Η βαθμολογία της EuroLeague μετά τη νίκη του Ολυμπιακού στο Παρίσι",
     "url": "https://www.trifillakia.gr/mpasket/article/25991/i-vathmologia-tis-euroleague-meta-ti-niki-toy-olympiakoy-sto-parisi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-75708.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 25988,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-75708.jpg?itok=l5aFmAI5",
-    "title": "Γουίλκινς: «Η ομάδα του 1996 ήταν ξεχωριστή – Ήρθαμε στον Παναθηναϊκό με τη νοοτροπία ότι θα κατακτήσουμε τα πάντα»",
-    "url": "https://www.trifillakia.gr/mpasket/article/25988/goyilkins-i-omada-toy-1996-itan-xehoristi-irthame-ston-panathinaiko-me-ti"
    }
   ],
   "rss_floor": 25103,
@@ -23424,6 +23424,12 @@
     "vb": "6314193814405117326"
    },
    "retry_at": 1797480693.5574229,
+   "tries": 0
+  },
+  "news:26036": {
+   "at": 1797478896.4827864,
+   "claim": "49968844556",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
