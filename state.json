@@ -23762,16 +23762,15 @@
    "tries": 1
   },
   "news:26063": {
-   "at": 1797547648.8681183,
-   "claim": "50176070068",
+   "at": 1797547664.1736283,
    "first": 1797547461.605424,
    "nets": {
     "fb": "349363601832677_1796053342521430",
-    "ig": "error: {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AgMzCf3eaEJZAj2WmwWG-TA'}",
+    "ig": "18007032123041903",
     "igs": "18113503196119111",
     "vb": "6314481409617592154"
    },
-   "tries": 1
+   "tries": 2
   },
   "news:26064": {
    "at": 1797547497.481853,
