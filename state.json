@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26053,
+  "last": 26056,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23619,6 +23619,12 @@
    },
    "tries": 1
   },
+  "news:26054": {
+   "at": 1797537892.426144,
+   "claim": "50144771945",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26267,6 +26273,7 @@
     "feature": true,
     "guid": "bala24.gr:96447",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96447.jpg",
+    "imported": 1797537745.848891,
     "link": "https://bala24.gr/braiton-me-kostoula-kai-kostinia-vasikous-oi-glaroi-apenanti-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Διαβάστε την ενδεκάδα που επέλεξε ο Φάμπιαν Χίρτσελερ, για την αναμέτρηση της Μπράιτον κόντρα στον Παναθηναϊκό (17/12, 22:00, Magenta Sport 2 και ANT1), στο ΟΑΚΑ, για την 6η και τελευταία αγωνιστική της League Phase του Conference League.",
@@ -26286,6 +26293,7 @@
     "feature": true,
     "guid": "bala24.gr:96444",
     "image": "https://bala24.gr/wp-content/uploads/2026/11/panathinaikos.jpg",
+    "imported": 1797537745.848891,
     "link": "https://bala24.gr/96444-2/",
     "source": "bala24.gr",
     "subtitle": "Διαβάστε την εντεκάδα του Παναθηναϊκού κόντρα στη Μπράιτον (17/12, 22:00), για την 6η και τελευταία αγωνιστική της League Phase του Conference League.",
@@ -26304,6 +26312,7 @@
     "feature": true,
     "guid": "bala24.gr:96432",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96432.jpg",
+    "imported": 1797537745.848891,
     "link": "https://bala24.gr/me-aftes-tis-faneles-tha-agonistoun-panathinaikos-kai-braiton/",
     "source": "bala24.gr",
     "subtitle": "Παναθηναϊκός και Μπράιτον προχώρησαν σε μια ξεχωριστή κοινή ανάρτηση στα social media, λίγες ώρες πριν από τη μεταξύ τους ευρωπαϊκή αναμέτρηση στο ΟΑΚΑ.",
