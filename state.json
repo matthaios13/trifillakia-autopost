@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26033,
+  "last": 26034,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23403,6 +23403,12 @@
    "retry_at": 1797471729.6464045,
    "tries": 0
   },
+  "news:26034": {
+   "at": 1797470794.720361,
+   "claim": "49950411809",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26051,6 +26057,7 @@
     "feature": true,
     "guid": "totalbasket.gr:75988",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oi-thryloi-toy-1996-piran-tis-epeteiakes-faneles-toy-panathi-20261217-0018.jpg",
+    "imported": 1797470717.2545638,
     "link": "https://totalbasket.gr/oi-thryloi-tou-1996-piran-tis-epeteiakes-faneles-tou-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Η επετειακή φανέλα συνδέει το σήμερα με το πρώτο ευρωπαϊκό τρόπαιο του συλλόγου, πριν από 30 χρόνια.",
