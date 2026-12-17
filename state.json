@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26042,
+  "last": 26044,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23433,7 +23433,8 @@
    "tries": 1
   },
   "news:26036": {
-   "at": 1797497970.7187076,
+   "at": 1797501076.5723498,
+   "claim": "50023803464",
    "first": 1797478926.437328,
    "nets": {
     "fb": "349363601832677_1795114742615290",
@@ -23441,7 +23442,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AJXp032ikAkd5bqYHfqTPan'}",
     "vb": "6314193952313832799"
    },
-   "retry_at": 1797499770.7187076,
    "tries": 0
   },
   "news:26037": {
@@ -26163,6 +26163,7 @@
     "feature": true,
     "guid": "bala24.gr:96324",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96324.jpg",
+    "imported": 1797500934.9854496,
     "link": "https://bala24.gr/panathinaikos-ta-senaria-gia-tin-oktada-tou-conference-league/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός χρειάζεται μόνο νίκη κόντρα στην Μπράιτον στο ΟΑΚΑ (17/12, 22:00), αλλά και ορισμένα ευνοϊκά αποτελέσματα στα υπόλοιπα παιχνίδια, προκειμένου να τερματίσει στην οκτάδα της League Phase του Conference League.",
@@ -26179,6 +26180,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:55502",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-55502.jpg",
+    "imported": 1797500934.9854496,
     "link": "https://www.pao1908.com/nea/ston-panathinaiko-i-savana-gouilkinson/",
     "source": "pao1908.com",
     "subtitle": "Η Βρετανίδα φόργουορντ, αρχηγός της Εθνικής Μεγάλης Βρετανίας, έρχεται από τον Ερυθρό Αστέρα και δήλωσε ενθουσιασμένη για τη νέα της πρόκληση.",
