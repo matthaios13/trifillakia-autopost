@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26060,
+  "last": 26065,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23739,6 +23739,12 @@
    },
    "tries": 1
   },
+  "news:26061": {
+   "at": 1797547372.11942,
+   "claim": "50173414019",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25576,8 +25582,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "panathinaikanea.gr:san-simera-2026-12-03",
-   "totalbasket.gr:72791",
    "bala24.gr:93106",
    "pao1908.com:55005",
    "pao1908.com:55009",
@@ -25975,7 +25979,9 @@
    "pao1908.com:55514",
    "pao1908.com:55517",
    "pao1908.com:55520",
-   "bala24.gr:96484"
+   "bala24.gr:96484",
+   "totalbasket.gr:76281",
+   "totalbasket.gr:76279"
   ],
   "done_titles": [
    "Cinkarna Celje θα αντιμετωπίσει ο Παναθηναϊκός στη φάση των 32 του EuroCup",
@@ -26387,6 +26393,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76281",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-laimpenat-mas-voleyei-na-paizoyme-me-anoteres-omades-20261217-2221.jpg",
+    "imported": 1797546633.7618408,
     "link": "https://totalbasket.gr/laibenat-mas-volevei-na-paizoume-me-anoteres-omades/",
     "source": "totalbasket.gr",
     "subtitle": "Οι Βαυαροί θέλουν να στηριχθούν στην αυτοπεποίθηση που απέκτησαν από τη νίκη επί της Ρεάλ.",
@@ -26406,6 +26413,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76279",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-panathinaikos-96-kataggelies-kai-metrima-apantisi-ston-olymp-20261217-2219.jpg",
+    "imported": 1797546633.7618408,
     "link": "https://totalbasket.gr/panathinaikos-96-katangelies-kai-metrima-apantisi-ston-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Το κλείσιμο της ανακοίνωσης παραπέμπει σε ένα «μέτρημα» με τους αριθμούς 7, 41 και 22.",
@@ -26426,6 +26434,7 @@
     "feature": true,
     "guid": "bala24.gr:96484",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96484.jpg",
+    "imported": 1797546633.7618408,
     "link": "https://bala24.gr/panathinaikos-anisychia-me-ton-travmatismo-tou-livai-gkarsia/",
     "source": "bala24.gr",
     "subtitle": "Ο Λιβάι Γκαρσία δεν κατάφερε να ολοκληρώσει την αναμέτρηση, καθώς έγινε αλλαγή στην αλλαγή, δείχνοντας να αντιμετωπίζει πρόβλημα στον δεξιό οπίσθιο μηριαίο.",
@@ -26444,6 +26453,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55520",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/17/WhatsApp-Image-2026-12-17-at-19.06.41.jpg",
+    "imported": 1797546633.7618408,
     "link": "https://www.pao1908.com/nea/filiki-niki-kontra-stin-tourkia-me-tessera-trifyllia/",
     "source": "pao1908.com",
     "subtitle": "Η εθνική ομάδα επικράτησε στον δεύτερο φιλικό αγώνα, έχοντας στο ρόστερ τέσσερις ποδοσφαιριστές της ακαδημίας futsal του Παναθηναϊκού.",
@@ -26463,6 +26473,7 @@
     "category": "Φούτσαλ Γυναικών",
     "guid": "pao1908.com:55517",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/17/5506430-1.jpg",
+    "imported": 1797546633.7618408,
     "link": "https://www.pao1908.com/nea/xtizei-seri-to-futsal-gynaikon/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι είναι στην κορυφή της βαθμολογίας με 21 βαθμούς, με γκολ από Κουδούνη, Σουλτάτη και Μιχαλοπούλου.",
