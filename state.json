@@ -23499,15 +23499,15 @@
    "tries": 1
   },
   "news:26042": {
-   "at": 1797509024.2926686,
-   "claim": "50046049404",
+   "at": 1797509035.6086183,
    "first": 1797496061.8626244,
    "nets": {
     "fb": "349363601832677_1795319239261507",
-    "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AOzCiu0KfD4RCYRY8TL2JRc'}",
-    "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'Aupz7m0OjWHS-0GKgwFCdob'}",
+    "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AdoZCLjOUqwtepgeidJ10IX'}",
+    "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'APFKnKquvuK5lt90uGHjH9x'}",
     "vb": "6314265823387121687"
    },
+   "retry_at": 1797510835.6086183,
    "tries": 0
   },
   "news:26043": {
