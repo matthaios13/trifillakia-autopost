@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96368.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26047,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96368.jpg?itok=h9f5-5NB",
+    "title": "Συγκινητική πρωτοβουλία από την Μπράιτον: Τιμάει τον αδικοχαμένο Μπάλντοκ πριν από το ματς με τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26047/sygkinitiki-protovoylia-apo-tin-mpraiton-timaei-ton-adikohameno-mpalntok"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako-gi-20261217-1039.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26046,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-ntomingkes-kroatiki-agora-2026-12-16.jpg?itok=DV8zifsz",
     "title": "Ντομίνγκες: Ο Παναθηναϊκός πατάει γερά στην κροατική αγορά",
     "url": "https://www.trifillakia.gr/sherlock-green/article/26003/ntomingkes-o-panathinaikos-pataei-gera-stin-kroatiki-agora"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-braiton-eisitiria-40000-oaka-2026-12-16.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26002,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-braiton-eisitiria-40000-oaka-2026-12-16.jpg?itok=Auu2JYeJ",
-    "title": "Πράσινη «τρέλα» για την Μπράιτον: Πάνω από 41.000 φίλοι στο ΟΑΚΑ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26002/prasini-trela-gia-tin-mpraiton-pano-apo-41000-filoi-sto-oaka"
    }
   ],
   "rss_floor": 25103,
