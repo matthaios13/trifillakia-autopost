@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisiti-20261217-1723.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26052,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisiti-20261217-1723.jpg?itok=OCeNrEjH",
+    "title": "Μακάμπι – Παναθηναϊκός στην Κύπρο: Από την Παρασκευή τα εισιτήρια",
+    "url": "https://www.trifillakia.gr/mpasket/article/26052/makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisitiria"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pao-braiton-thyra-30-eisitiria-2026-12-17.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26050,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-besiktasbc-68946c.jpg?itok=ujUEyBn1",
     "title": "ELABET: Μπεσίκτας-Ολίμπια Μιλάνο με ιταλικο Boost ημιχρόνου",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26008/elabet-mpesiktas-olimpia-milano-me-italiko-boost-imihronoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-1-b5fb70.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26007,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-1-b5fb70.jpg?itok=BZ8BgTel",
-    "title": "ELABET: Bet Builder έδρας στο Νάπολι-Φιορεντίνα ELABET ELA ΟΠΩΣ ΕΙΣΑΙ |",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26007/elabet-bet-builder-edras-sto-napoli-fiorentina-elabet-ela-opos"
    }
   ],
   "rss_floor": 25103,
@@ -23607,6 +23607,12 @@
     "vb": "6314404224102427930"
    },
    "tries": 1
+  },
+  "news:26053": {
+   "at": 1797529063.9020798,
+   "claim": "50115525603",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
