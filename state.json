@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96477.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26058,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96477.jpg?itok=FumenTO1",
+    "title": "Παναθηναϊκός και Μπράιτον τίμησαν τη μνήμη του Μπάλντοκ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26058/panathinaikos-kai-mpraiton-timisan-ti-mnimi-toy-mpalntok"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pygmaxia-oropos.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26057,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96231.jpg?itok=orGyAmQZ",
     "title": "Νίστρουπ: «Θα προσπαθήσουμε να νικήσουμε αύριο – Δεν σκόπευα να μειώσω τον ΠΑΟΚ»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26015/nistroyp-tha-prospathisoyme-na-nikisoyme-ayrio-den-skopeya-na-meioso-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ue.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26014,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ue.jpg?itok=cvNqcvCC",
-    "title": "Σαν σήμερα το 2007: Πανελλήνιο ρεκόρ για τον Ρωμανό Αλυφαντή στο Ντέμπρετσεν",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26014/san-simera-to-2007-panellinio-rekor-gia-ton-romano-alyfanti-sto"
    }
   ],
   "rss_floor": 25103,
@@ -23673,6 +23673,12 @@
     "vb": "6314463507426223274"
    },
    "tries": 1
+  },
+  "news:26059": {
+   "at": 1797543196.6160867,
+   "claim": "50162236744",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
