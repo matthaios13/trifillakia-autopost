@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26036,
+  "last": 26039,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23438,6 +23438,12 @@
    "retry_at": 1797482665.5062516,
    "tries": 0
   },
+  "news:26037": {
+   "at": 1797482338.2126012,
+   "claim": "49975508778",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26086,6 +26092,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-17",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-17-retro.jpg",
+    "imported": 1797481519.2502096,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-17/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 92-69 για τον Παναθηναϊκό απέναντι στην Άλμπα Βερολίνου εντός έδρας, στις 17 Δεκεμβρίου 2020 (EuroLeague, 15η αγωνιστική).",
@@ -26103,6 +26110,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76028",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-giampoysele-ezise-to-proto-toy-ntermpi-mesa-apo-tin-kamera-20261217-0323.jpg",
+    "imported": 1797481519.2502096,
     "link": "https://totalbasket.gr/o-giabousele-ezise-to-proto-tou-nterbi-mesa-apo-tin-kamera-tou/",
     "source": "totalbasket.gr",
     "subtitle": "Το «The Bear Files» υπόσχεται να εξερευνήσει τις καθοριστικές στιγμές της σεζόν του Γάλλου, εντός και εκτός παρκέ.",
@@ -26122,6 +26130,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76024",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-gioyrtseven-sarose-sti-g-league-kai-anadeichthike-mvp-tis-20261217-0322.jpg",
+    "imported": 1797481519.2502096,
     "link": "https://totalbasket.gr/o-giourtseven-sarose-sti-g-league-kai-anadeichthike-mvp-tis-evdomadas/",
     "source": "totalbasket.gr",
     "subtitle": "Με 12 παιχνίδια στο Tip-Off Tournament, μετράει 24,2 πόντους και 9,5 ριμπάουντ μέσο όρο.",
