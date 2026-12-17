@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-panathinaikos-choris-cheiz-nteivis-sto-monacho-amfivolos-o-f-20261217-1419.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26048,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-choris-cheiz-nteivis-sto-monacho-amfivolos-o-f-20261217-1419.jpg?itok=hKCZ-G1Y",
+    "title": "Παναθηναϊκός: Χωρίς Χέιζ-Ντέιβις στο Μόναχο, αμφίβολος ο Φρανσίσκο",
+    "url": "https://www.trifillakia.gr/mpasket/article/26048/panathinaikos-horis-heiz-nteivis-sto-monaho-amfivolos-o-fransisko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96368.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26047,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/jakobbbb.jpg?itok=JmtVs0W4",
     "title": "Νίστρουπ: «Θα παίξουμε για τη νίκη, αλλά δεν θα τζογάρουμε»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26005/nistroyp-tha-paixoyme-gia-ti-niki-alla-den-tha-tzogaroyme"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-ntomingkes-kroatiki-agora-2026-12-16.jpg",
-    "label": "SHERLOCK GREEN",
-    "nid": 26003,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-ntomingkes-kroatiki-agora-2026-12-16.jpg?itok=DV8zifsz",
-    "title": "Ντομίνγκες: Ο Παναθηναϊκός πατάει γερά στην κροατική αγορά",
-    "url": "https://www.trifillakia.gr/sherlock-green/article/26003/ntomingkes-o-panathinaikos-pataei-gera-stin-kroatiki-agora"
    }
   ],
   "rss_floor": 25103,
@@ -23574,6 +23574,12 @@
     "vb": "6314357621735302750"
    },
    "retry_at": 1797519748.2556615,
+   "tries": 0
+  },
+  "news:26049": {
+   "at": 1797517952.223649,
+   "claim": "50076323173",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
