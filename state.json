@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-1200x628-1-c1071f.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26045,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-1200x628-1-c1071f.jpg?itok=PV2Vrasv",
+    "title": "ELABET: ΑΠΙΣΤΕΥΤΗ απόδοση στο Παναθηναϊκός – Μπράιτον!",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26045/elabet-apisteyti-apodosi-sto-panathinaikos-mpraiton"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55502.jpg",
     "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
     "nid": 26044,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-proponisi-apostoli-braiton-2026-12-16.jpg?itok=1Z6_y8JB",
     "title": "Έτοιμος για την Μπράιτον ο Παναθηναϊκός: Η αποστολή του Νίστρουπ",
     "url": "https://www.trifillakia.gr/podosfairo/article/26001/etoimos-gia-tin-mpraiton-o-panathinaikos-i-apostoli-toy-nistroyp"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikos-12-skorer-super-league_0.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26000,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikos-12-skorer-super-league_0.jpg?itok=seY7JbFy",
-    "title": "Πού και πότε θα δείτε το Παναθηναϊκός – Μπράιτον",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26000/poy-kai-pote-tha-deite-to-panathinaikos-mpraiton"
    }
   ],
   "rss_floor": 25103,
@@ -23547,6 +23547,12 @@
     "vb": "6314311336488093823"
    },
    "tries": 1
+  },
+  "news:26046": {
+   "at": 1797506916.9277537,
+   "claim": "50041750452",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
