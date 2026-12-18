@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkavel-meta-to-monacho-sygcharitiria-ston-panathinaiko-20261218-2319.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26120,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkavel-meta-to-monacho-sygcharitiria-ston-panathinaiko-20261218-2319.jpg?itok=WzBCUhdd",
+    "title": "Γκαβέλ μετά το Μόναχο: «Συγχαρητήρια στον Παναθηναϊκό»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26120/gkavel-meta-to-monaho-sygharitiria-ston-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-18-at-22.49.05.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26119,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpagern-panathinaikos-apostoli-antidrasis-sto-monacho-me-pol-20261218-0723_0.jpg?itok=Rga7Hqm8",
     "title": "Μπάγερν-Παναθηναϊκός: Αποστολή αντίδρασης στο Μόναχο με πολλές απουσίες",
     "url": "https://www.trifillakia.gr/mpasket/article/26079/mpagern-panathinaikos-apostoli-antidrasis-sto-monaho-me-polles-apoysies"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-palmer-brown-pao-braiton-dilosis-2026-12-18.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26078,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-palmer-brown-pao-braiton-dilosis-2026-12-18.jpg?itok=GVsksJa7",
-    "title": "Πάλμερ-Μπράουν: «Θα θέλαμε να κερδίσουμε περισσότερους πόντους»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26078/palmer-mpraoyn-tha-thelame-na-kerdisoyme-perissoteroys-pontoys"
    }
   ],
   "rss_floor": 25103,
@@ -19567,6 +19567,12 @@
     "vb": "6314857292824085021"
    },
    "tries": 1
+  },
+  "news:26121": {
+   "at": 1797637083.540769,
+   "claim": "50411418012",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
