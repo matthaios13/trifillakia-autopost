@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96536.jpg",
+    "label": "ΓΗΠΕΔΙΚΟ",
+    "nid": 26084,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96536.jpg?itok=FonRrZGK",
+    "title": "Δούκας για Παναθηναϊκό: Ξεκινά η τοποθέτηση του στεγάστρου στον Βοτανικό",
+    "url": "https://www.trifillakia.gr/gipediko/article/26084/doykas-gia-panathinaiko-xekina-i-topothetisi-toy-stegastroy-ston-votaniko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-sef-ochi-sto-telekom-center-athens-i-doxa-leykadas-elabe-20261218-1018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26083,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giampoysele-den-imastan-sygkentromenoi-sto-megalytero-meros-20261217-0219.jpg?itok=el1VXxt2",
     "title": "Γιαμπουσέλε: «Δεν ήμασταν συγκεντρωμένοι στο μεγαλύτερο μέρος του ματς»",
     "url": "https://www.trifillakia.gr/mpasket/article/26036/giampoysele-den-imastan-sygkentromenoi-sto-megalytero-meros-toy-mats"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-navaro-psachname-panta-ton-eleythero-paikti-20261217-0230.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26035,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-navaro-psachname-panta-ton-eleythero-paikti-20261217-0230.jpg?itok=FjNF4rW5",
-    "title": "Ναβάρο: «Ψάχναμε πάντα τον ελεύθερο παίκτη»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26035/navaro-psahname-panta-ton-eleythero-paikti"
    }
   ],
   "rss_floor": 25103,
@@ -23947,6 +23947,12 @@
     "vb": "6314659892926717993"
    },
    "tries": 1
+  },
+  "news:26085": {
+   "at": 1797590019.4880772,
+   "claim": "50276534840",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
