@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96524.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26081,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96524.jpg?itok=CJL1zOl5",
+    "title": "Παναθηναϊκός: Ενεργοποιήθηκε η δυνατότητα μεταβίβασης εισιτηρίων διαρκείας",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26081/panathinaikos-energopoiithike-i-dynatotita-metavivasis-eisitirion-diarkeias"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpagern-panathinaikos-apostoli-antidrasis-sto-monacho-me-pol-20261218-0723_0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26079,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-fransisko-meta-tin-itta-toy-panathinaikoy-to-cheirotero-paic-20261216-2318.jpg?itok=6N3RDBtC",
     "title": "Φρανσίσκο μετά την ήττα του Παναθηναϊκού: «Το χειρότερο παιχνίδι μας»",
     "url": "https://www.trifillakia.gr/mpasket/article/26033/fransisko-meta-tin-itta-toy-panathinaikoy-to-heirotero-paihnidi-mas"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-trome-20261216-2318.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26032,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-trome-20261216-2318.jpg?itok=LkVW_FXD",
-    "title": "Τόμιτς: «Φοβερή ομάδα ο Παναθηναϊκός, αλλά εμείς παίξαμε τρομερά»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26032/tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-tromera"
    }
   ],
   "rss_floor": 25103,
@@ -23914,6 +23914,12 @@
     "vb": "6314644446890917180"
    },
    "tries": 1
+  },
+  "news:26082": {
+   "at": 1797586336.398901,
+   "claim": "50266784612",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
