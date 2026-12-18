@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26079,
+  "last": 26082,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23904,6 +23904,12 @@
    },
    "tries": 1
   },
+  "news:26081": {
+   "at": 1797586285.0013852,
+   "claim": "50266784612",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26552,6 +26558,7 @@
     "feature": true,
     "guid": "bala24.gr:96524",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96524.jpg",
+    "imported": 1797586247.6626456,
     "link": "https://bala24.gr/panathinaikos-energopoiithike-i-dynatotita-metavivasis-eisitirion-diarkeias/",
     "source": "bala24.gr",
     "subtitle": "Η ΠΑΕ Παναθηναϊκός ανακοίνωσε την ενεργοποίηση της δυνατότητας μεταβίβασης εισιτηρίων διαρκείας μέσω της εφαρμογής Gov.gr Wallet.",
@@ -26569,6 +26576,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76353",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-76353.jpg",
+    "imported": 1797586247.6626456,
     "link": "https://totalbasket.gr/episima-ston-panathinaiko-i-gouilkinson/",
     "source": "totalbasket.gr",
     "subtitle": "Η 27χρονη Βρετανίδα φόργουορντ, αρχηγός της Εθνικής Μεγάλης Βρετανίας και πρώην παίκτρια του Ερυθρού Αστέρα, ενισχύει το τμήμα μπάσκετ γυναικών.",
@@ -27138,7 +27146,9 @@
     "ts": 1797498609.0
    }
   ],
-  "pao_fail": {},
+  "pao_fail": {
+   "pao1908.com:55525": 1
+  },
   "pao_people": [
    "a",
    "aktor",
