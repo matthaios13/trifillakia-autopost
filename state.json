@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kritiki-paiktwn-pao-bayern-bonga-fransisko-2026-12-19.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26113,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kritiki-paiktwn-pao-bayern-bonga-fransisko-2026-12-19.jpg?itok=Rn2PtRr1",
+    "title": "Οι βαθμολογίες των παικτών του Παναθηναϊκού στο Μόναχο: Εννιάρια Φρανσίσκο και Μπόνγκα",
+    "url": "https://www.trifillakia.gr/mpasket/article/26113/oi-vathmologies-ton-paikton-toy-panathinaikoy-sto-monaho-enniaria-fransisko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/zeljiko.png",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26112,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg?itok=cV7lFtGn",
     "title": "Γκαβέλ: «Θέλουμε να δώσουμε σκληρή μάχη στον Παναθηναϊκό»",
     "url": "https://www.trifillakia.gr/mpasket/article/26068/gkavel-theloyme-na-dosoyme-skliri-mahi-ston-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96494.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26066,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96494.jpg?itok=XuH3EEKW",
-    "title": "Με γκολ του Πελίστρι η ισοφάριση του Παναθηναϊκού – Ξέσπασμα χαράς στο ΟΑΚΑ (vid)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26066/me-gkol-toy-pelistri-i-isofarisi-toy-panathinaikoy-xespasma-haras-sto-oaka"
    }
   ],
   "rss_floor": 25103,
@@ -19486,6 +19486,12 @@
     "vb": "6314837097029319200"
    },
    "retry_at": 1797634064.113749,
+   "tries": 0
+  },
+  "news:26114": {
+   "at": 1797632266.7588348,
+   "claim": "50399698272",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
