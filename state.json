@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-diaitites-partizan-olympiakos-mozzartsport-2026-12-19.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26116,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-diaitites-partizan-olympiakos-mozzartsport-2026-12-19.jpg?itok=30cqtCjB",
+    "title": "Στη Σερβία γράφουν ότι οι διαιτητές «φρέναραν» την Παρτιζάν στην Αθήνα",
+    "url": "https://www.trifillakia.gr/mpasket/article/26116/sti-servia-grafoyn-oti-oi-diaitites-frenaran-tin-partizan-stin-athina"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-bonga-dilosi-stathrotita-sygkentrosi-amyna-2026-12-19.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26115,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-palmer-brown-pao-braiton-dilosis-2026-12-18_0.jpg?itok=RLDmml-P",
     "title": "Πάλμερ-Μπράουν μετά την ισοπαλία με την Μπράιτον: «Θέλαμε περισσότερους βαθμούς»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26075/palmer-mpraoyn-meta-tin-isopalia-me-tin-mpraiton-thelame-perissoteroys"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-18-retro_0.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 26072,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-18-retro_0.jpg?itok=YqvuRD4z",
-    "title": "Σαν σήμερα, 18 Δεκεμβρίου: Παναθηναϊκός – Χαποέλ Τελ Αβίβ 93-82 (2025)",
-    "url": "https://www.trifillakia.gr/san-simera/article/26072/san-simera-18-dekemvrioy-panathinaikos-hapoel-tel-aviv-93-82-2025"
    }
   ],
   "rss_floor": 25103,
@@ -19522,6 +19522,12 @@
     "vb": "6314838316795042119"
    },
    "retry_at": 1797634354.8876922,
+   "tries": 0
+  },
+  "news:26117": {
+   "at": 1797632558.0146282,
+   "claim": "50400487288",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
