@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26101,
+  "last": 26102,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24137,6 +24137,12 @@
    },
    "tries": 1
   },
+  "news:26102": {
+   "at": 1797611825.627983,
+   "claim": "50339624874",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26836,6 +26842,7 @@
     "feature": true,
     "guid": "bala24.gr:96582",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96582.jpg",
+    "imported": 1797611723.7199032,
     "link": "https://bala24.gr/panathinaikos-defteros-sti-lista-me-ti-megalyteri-proselefsi-stin-6i-agonistiki-tou-conference-league/",
     "source": "bala24.gr",
     "subtitle": "Το παιχνίδι του Παναθηναϊκού με τη Μπράιτον (17/12) κατέλαβε τη δεύτερη θέση στη λίστα με τη μεγαλύτερη προσέλευση θεατών από όλες τις αναμετρήσεις της 6ης αγωνιστικής του Conference League, πίσω μόνο από το Άγιαξ – Χετάφε.",
