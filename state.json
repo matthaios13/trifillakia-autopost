@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26082,
+  "last": 26085,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23926,6 +23926,12 @@
    },
    "tries": 1
   },
+  "news:26083": {
+   "at": 1797589952.894413,
+   "claim": "50276534840",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26574,6 +26580,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76369",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-sto-sef-ochi-sto-telekom-center-athens-i-doxa-leykadas-elabe-20261218-1018.jpg",
+    "imported": 1797589832.5990157,
     "link": "https://totalbasket.gr/sto-sef-ochi-sto-telekom-center-athens-i-doxa-lefkadas-elabet-vgikan-ta-eisitiria/",
     "source": "totalbasket.gr",
     "subtitle": "Έως πέντε εισιτήρια ανά χρήστη και αγώνα, μόνο με Membership 2026/27 και αποκλειστικά μέσω more.com.",
@@ -26594,6 +26601,7 @@
     "feature": true,
     "guid": "bala24.gr:96536",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96536.jpg",
+    "imported": 1797589832.5990157,
     "link": "https://bala24.gr/doukas-gia-panathinaiko-xekina-i-topothetisi-tou-stegastrou-ston-votaniko/",
     "source": "bala24.gr",
     "subtitle": "Ο δήμαρχος Αθηναίων, Χάρης Δούκας, αποκάλυψε πως την επόμενη εβδομάδα αναμένεται να ξεκινήσουν οι εργασίες τοποθέτησης του στεγάστρου στο νέο γήπεδο του Παναθηναϊκού.",
@@ -26610,6 +26618,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55525",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/18/DSC_8709.jpg",
+    "imported": 1797589832.5990157,
     "link": "https://www.pao1908.com/nea/i-antipalos-tou-panathinaikou-stous-16-tou-eurocup/",
     "source": "pao1908.com",
     "subtitle": "Το πρώτο παιχνίδι θα διεξαχθεί στην Ουγγαρία στις 4 Φεβρουαρίου 2027 και η ρεβάνς στην Αθήνα στις 11 του ίδιου μήνα.",
