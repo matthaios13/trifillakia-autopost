@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96597.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26100,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96597.jpg?itok=sKqn8pgp",
+    "title": "Παναθηναϊκός: Επιστροφή στις προπονήσεις και το «βλέμμα» όλων στο παιχνίδι με τον Ηρακλή",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26100/panathinaikos-epistrofi-stis-proponiseis-kai-to-vlemma-olon-sto-paihnidi-me"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sylvain-francisco-pao-bayern-monacho-2026-12-18.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26099,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96413.jpg?itok=uGSvGhCF",
     "title": "Παναθηναϊκός – Μπράιτον: Με αυτές τις φανέλες θα αγωνιστούν οι δύο ομάδες",
     "url": "https://www.trifillakia.gr/podosfairo/article/26053/panathinaikos-mpraiton-me-aytes-tis-faneles-tha-agonistoyn-oi-dyo-omades"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisiti-20261217-1723.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26052,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisiti-20261217-1723.jpg?itok=OCeNrEjH",
-    "title": "Μακάμπι – Παναθηναϊκός στην Κύπρο: Από την Παρασκευή τα εισιτήρια",
-    "url": "https://www.trifillakia.gr/mpasket/article/26052/makampi-panathinaikos-stin-kypro-apo-tin-paraskeyi-ta-eisitiria"
    }
   ],
   "rss_floor": 25103,
