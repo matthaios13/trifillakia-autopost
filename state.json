@@ -386,6 +386,92 @@
   }
  },
  "pending": {
+  "mvp:88XGF7im": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 85,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Μπάγερν",
+    "home_id": "6LstMRPo",
+    "home_score": 70,
+    "id": "88XGF7im",
+    "info": "",
+    "periods": [
+     [
+      17,
+      24
+     ],
+     [
+      18,
+      22
+     ],
+     [
+      13,
+      10
+     ],
+     [
+      22,
+      29
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1797620400,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "since": 1797627274.236128,
+   "team": "basketball"
+  },
+  "tb:88XGF7im": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 85,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Μπάγερν",
+    "home_id": "6LstMRPo",
+    "home_score": 70,
+    "id": "88XGF7im",
+    "info": "",
+    "periods": [
+     [
+      17,
+      24
+     ],
+     [
+      18,
+      22
+     ],
+     [
+      13,
+      10
+     ],
+     [
+      22,
+      29
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1797620400,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 18",
+   "round": "18η Αγωνιστική",
+   "since": 1797627274.236128,
+   "team": "basketball"
+  },
   "tb:nFbJlRAM": {
    "ev": {
     "away": "Μπράιτον",
@@ -3617,6 +3703,12 @@
    "nets": {
     "seed": "ok"
    }
+  },
+  "mvp:88XGF7im": {
+   "at": 1797628131.3407161,
+   "claim": "50385644035",
+   "nets": {},
+   "tries": 0
   },
   "mvp:8lyw0QHi": {
    "at": 1791985793.189812,
