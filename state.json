@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-palmer-brown-pao-braiton-dilosis-2026-12-18.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26078,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-palmer-brown-pao-braiton-dilosis-2026-12-18.jpg?itok=GVsksJa7",
+    "title": "Πάλμερ-Μπράουν: «Θα θέλαμε να κερδίσουμε περισσότερους πόντους»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26078/palmer-mpraoyn-tha-thelame-na-kerdisoyme-perissoteroys-pontoys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pellistri-myalo-moy-einai-ston-panathinaiko-2026-12-18.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26077,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna-20261216-2319.jpg?itok=5_4HBDue",
     "title": "Ομπράντοβιτς: «Ο Ερυθρός άξιζε τη νίκη, δεν παίξαμε άμυνα»",
     "url": "https://www.trifillakia.gr/mpasket/article/26031/omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-game-e2026-170.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26030,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-game-e2026-170.jpg?itok=_wR1JJfs",
-    "title": "Παναθηναϊκός – Ερυθρός Αστέρας 91-103: Ο Τζόουνς «σκότωσε» το ΟΑΚΑ",
-    "url": "https://www.trifillakia.gr/mpasket/article/26030/panathinaikos-erythros-asteras-91-103-o-tzooyns-skotose-to-oaka"
    }
   ],
   "rss_floor": 25103,
@@ -23892,6 +23892,12 @@
     "vb": "6314629526062069458"
    },
    "tries": 1
+  },
+  "news:26079": {
+   "at": 1797582780.9377408,
+   "claim": "50257375340",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
