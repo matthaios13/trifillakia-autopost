@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26077,
+  "last": 26079,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23882,6 +23882,12 @@
    },
    "tries": 1
   },
+  "news:26078": {
+   "at": 1797582744.230906,
+   "claim": "50257375340",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26530,6 +26536,7 @@
     "feature": true,
     "guid": "bala24.gr:96503",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-palmer-brown-pao-braiton-dilosis-2026-12-18.jpg",
+    "imported": 1797582632.7818437,
     "link": "https://bala24.gr/palmer-braoun-tha-thelame-na-kerdisoume-perissoterous-pontous/",
     "source": "bala24.gr",
     "subtitle": "Ο μέσος του Παναθηναϊκού τόνισε ότι η ομάδα έδωσε μάχη με την 3η της Premier League, στήριξε τους φιλάθλους και έστρεψε ήδη το βλέμμα στο παιχνίδι της Κυριακής.",
@@ -26549,6 +26556,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76337",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-mpagern-panathinaikos-apostoli-antidrasis-sto-monacho-me-pol-20261218-0723.jpg",
+    "imported": 1797582632.7818437,
     "link": "https://totalbasket.gr/bagern-panathinaikos-apostoli-antidrasis-sto-monacho-me-polles-apousies/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Παναθηναϊκός θέλει να σβήσει την ήττα από τον Ερυθρό Αστέρα στο SAP Garden, χωρίς τον Χέιζ-Ντέιβις, με αμφίβολο τον Φρανσίσκο και εκτός αποστολής τους Καλαϊτζάκη, Μήτογλου, Μαντζούκα.",
