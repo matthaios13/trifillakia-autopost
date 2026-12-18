@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26070,
+  "last": 26072,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23827,6 +23827,12 @@
    },
    "tries": 1
   },
+  "news:26072": {
+   "at": 1797572796.2075849,
+   "claim": "50233980581",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26475,6 +26481,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-18",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-18-retro.jpg",
+    "imported": 1797572675.5267923,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-18/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 18 Δεκεμβρίου 2025 ο Παναθηναϊκός νίκησε τη Χαποέλ Τελ Αβίβ με 93-82 εντός έδρας, για την EuroLeague, 17η αγωνιστική.",
