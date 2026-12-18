@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26106,
+  "last": 26108,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19313,6 +19313,12 @@
    },
    "tries": 1
   },
+  "news:26108": {
+   "at": 1797626232.0595667,
+   "claim": "50383099058",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21972,6 +21978,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76461",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-michailovits-den-yponomeysa-pote-ton-omprantovits-20261217-1420.jpg",
+    "imported": 1797626125.1822376,
     "link": "https://totalbasket.gr/obrantovits-na-moirastoume-ti-bala-kai-na-meiosoume-ta-lathi/",
     "source": "totalbasket.gr",
     "subtitle": "Οι «πράσινοι» δέχτηκαν 103 πόντους από τον Ερυθρό Αστέρα και ψάχνουν διέξοδο στο Μόναχο.",
