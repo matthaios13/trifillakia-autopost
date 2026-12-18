@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26105,
+  "last": 26106,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24181,6 +24181,12 @@
    },
    "tries": 1
   },
+  "news:26106": {
+   "at": 1797619030.0084057,
+   "claim": "50362032102",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26840,6 +26846,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76430",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-76430.jpg",
+    "imported": 1797618923.6924822,
     "link": "https://totalbasket.gr/kae-olybiakos-gia-giannakopoulo-anavoli-mechri-ton-septemvrio-tou-2027-itan-gia-mia-akomi-fora-apon/",
     "source": "totalbasket.gr",
     "subtitle": "Σύμφωνα με την ΚΑΕ, η αναβολή δόθηκε λόγω ασθένειας της συνηγόρου του κατηγορουμένου. Η υπόθεση αφορά απειλές που, κατά τους ερυθρόλευκους, δέχτηκαν οι ιδιοκτήτες τους και ένα ανήλικο παιδί.",
