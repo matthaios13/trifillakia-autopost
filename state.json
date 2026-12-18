@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26094,
+  "last": 26097,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24059,6 +24059,12 @@
    },
    "tries": 1
   },
+  "news:26095": {
+   "at": 1797597199.895141,
+   "claim": "50295606347",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26707,6 +26713,7 @@
     "feature": true,
     "guid": "bala24.gr:96548",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96548.jpg",
+    "imported": 1797597038.0294895,
     "link": "https://bala24.gr/panathinaikos-timise-ton-rio-ferntinant-me-mia-prasini-fanela/",
     "source": "bala24.gr",
     "subtitle": "Ο Ρίο Φέρντιναντ βρέθηκε στο ΟΑΚΑ για την αναμέτρηση του Παναθηναϊκού με την Μπράιτον, με τους «πράσινους» να του προσφέρουν μια φανέλα της ομάδας.",
@@ -26724,6 +26731,7 @@
     "category": "Ποδόσφαιρο Γυναικών",
     "guid": "pao1908.com:55531",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/18/DSC_5305.jpg",
+    "imported": 1797597038.0294895,
     "link": "https://www.pao1908.com/nea/me-astera-tripolis-sta-proimitelika-tou-kypellou-podosfairou-gynaikon/",
     "source": "pao1908.com",
     "subtitle": "Οι δύο προημιτελικοί θα διεξαχθούν στις 13 και στις 27 Ιανουαρίου, με πέναλτι απευθείας σε περίπτωση ισοπαλίας στο συνολικό σκορ.",
@@ -27061,6 +27069,7 @@
     "feature": true,
     "guid": "bala24.gr:96451",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96451.jpg",
+    "imported": 1797597038.0294895,
     "link": "https://bala24.gr/panathinaikos-braiton-1-1-piesan-gia-ti-niki-me-gkol-tou-pelistri-alla-emeinan-stin-isopalia-oi-prasinoi-vids/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός έμεινε στο 1-1 με την Μπράιτον στο ΟΑΚΑ, με τον Πελίστρι να πετυχαίνει το γκολ της ισοφάρισης στο δεύτερο ημίχρονο. Οι \"πράσινοι\" είχαν ευκαιρίες για την ανατροπή, σε ένα παιχνίδι που παρακολούθησαν περισσότεροι από 50.000 φίλαθλοι.",
