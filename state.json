@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-elliniki-eisvoli-sto-monacho-1-500-opadoi-toy-panathinaikoy-20261218-0020.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26069,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-elliniki-eisvoli-sto-monacho-1-500-opadoi-toy-panathinaikoy-20261218-0020.jpg?itok=9xcGATFk",
+    "title": "Ελληνική «εισβολή» στο Μόναχο: 1.500 οπαδοί του Παναθηναϊκού στο SAP Garden",
+    "url": "https://www.trifillakia.gr/mpasket/article/26069/elliniki-eisvoli-sto-monaho-1500-opadoi-toy-panathinaikoy-sto-sap-garden"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26068,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-16-at-20.54.36.jpeg?itok=Dxs0Mmqv",
     "title": "Χατ τρικ της Ελευθεριάδη στη νίκη της Κ17 επί του Οδυσσέα Μοσχάτου",
     "url": "https://www.trifillakia.gr/podosfairo-gynaikon/article/26025/hat-trik-tis-eleytheriadi-sti-niki-tis-k17-epi-toy-odyssea"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-16-at-23.01.56.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26024,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-16-at-23.01.56.jpg?itok=bUJ1xLtw",
-    "title": "Πανελλήνιο πυγμαχίας: Οι αγώνες των πυγμάχων του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26024/panellinio-pygmahias-oi-agones-ton-pygmahon-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -23815,6 +23815,12 @@
     "vb": "6314511593674548330"
    },
    "tries": 1
+  },
+  "news:26070": {
+   "at": 1797554661.8595083,
+   "claim": "50192894572",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
