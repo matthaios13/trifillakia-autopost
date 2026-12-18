@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96548.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26095,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96548.jpg?itok=21szvkRr",
+    "title": "Παναθηναϊκός: Τίμησε τον Ρίο Φέρντιναντ με μια πράσινη φανέλα",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26095/panathinaikos-timise-ton-rio-ferntinant-me-mia-prasini-fanela"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18_1.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26094,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96368.jpg?itok=h9f5-5NB",
     "title": "Συγκινητική πρωτοβουλία από την Μπράιτον: Τιμάει τον αδικοχαμένο Μπάλντοκ πριν από το ματς με τον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/podosfairo/article/26047/sygkinitiki-protovoylia-apo-tin-mpraiton-timaei-ton-adikohameno-mpalntok"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako-gi-20261217-1039.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26046,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako-gi-20261217-1039.jpg?itok=iT6DVRMq",
-    "title": "Πρόστιμα από την Euroleague σε Παναθηναϊκό και Ολυμπιακό για υβριστικά συνθήματα",
-    "url": "https://www.trifillakia.gr/mpasket/article/26046/prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako-gia-yvristika"
    }
   ],
   "rss_floor": 25103,
@@ -24069,6 +24069,12 @@
     "vb": "6314690161515865154"
    },
    "tries": 1
+  },
+  "news:26096": {
+   "at": 1797597236.415058,
+   "claim": "50295606347",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
