@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18_0.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26093,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18_0.jpg?itok=bfq26Nc8",
+    "title": "Δούκας για Βοτανικό: «Την επόμενη εβδομάδα ξεκινά η ανέγερση του στεγάστρου»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26093/doykas-gia-votaniko-tin-epomeni-evdomada-xekina-i-anegersi-toy-stegastroy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26092,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-1200x628-1-c1071f.jpg?itok=PV2Vrasv",
     "title": "ELABET: ΑΠΙΣΤΕΥΤΗ απόδοση στο Παναθηναϊκός – Μπράιτον!",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26045/elabet-apisteyti-apodosi-sto-panathinaikos-mpraiton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55502.jpg",
-    "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
-    "nid": 26044,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55502.jpg?itok=UH-RCChp",
-    "title": "Η Σαβάνα Γουίλκινσον ενισχύει το μπάσκετ γυναικών του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/26044/i-savana-goyilkinson-enishyei-to-mpasket-gynaikon-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -24046,6 +24046,12 @@
     "vb": "6314677316410948230"
    },
    "retry_at": 1797595969.4125853,
+   "tries": 0
+  },
+  "news:26094": {
+   "at": 1797594172.306374,
+   "claim": "50287715074",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
