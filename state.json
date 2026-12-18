@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26117,
+  "last": 26119,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19536,6 +19536,12 @@
    "retry_at": 1797634382.6421502,
    "tries": 0
   },
+  "news:26118": {
+   "at": 1797633481.2516742,
+   "claim": "50401257179",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -21396,7 +21402,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:73084",
    "bala24.gr:93456",
    "bala24.gr:93501",
    "totalbasket.gr:73141",
@@ -21795,7 +21800,8 @@
    "totalbasket.gr:76461",
    "totalbasket.gr:76491",
    "totalbasket.gr:76488",
-   "pao1908.com:55537"
+   "pao1908.com:55537",
+   "totalbasket.gr:76522"
   ],
   "done_titles": [
    "Θα εκτίσει την ποινή του με τον Παναθηναϊκό ο Μακέντα",
@@ -22207,6 +22213,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76522",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-euroleague-panorama-18i-agonistiki-2026-12-19.jpg",
+    "imported": 1797632733.6864426,
     "link": "https://totalbasket.gr/euroleague-to-panorama-tis-18is-agonistikis-meta-tis-nikes-panathinaikou-kai-olybiakou/",
     "source": "totalbasket.gr",
     "subtitle": "Ολοκληρώθηκε η 18η αγωνιστική της Euroleague, με τον Παναθηναϊκό να επικρατεί στην έδρα της Μπάγερν και τον Ολυμπιακό να νικά στη SUNEL Arena την Παρτιζάν.",
@@ -22225,6 +22232,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55537",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/18/WhatsApp-Image-2026-12-18-at-22.49.05.jpg",
+    "imported": 1797632733.6864426,
     "link": "https://www.pao1908.com/nea/spoudaies-nikes-gia-ta-trifyllia-sto-panellinio-protathlima/",
     "source": "pao1908.com",
     "subtitle": "Οι αθλητές και οι αθλήτριες του τμήματος πυγμαχίας έδωσαν τις αναμετρήσεις τους σε διάφορες κατηγορίες βάρους, με αρκετές νίκες απέναντι σε boxers του Ολυμπιακού.",
