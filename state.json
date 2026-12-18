@@ -19600,8 +19600,8 @@
    }
   },
   "tb:88XGF7im": {
-   "at": 1797628166.3945484,
-   "claim": "50385644035",
+   "at": 1797629224.1563942,
+   "claim": "50391561048",
    "nets": {},
    "tries": 0
   },
@@ -21287,8 +21287,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:93409",
-   "bala24.gr:93414",
    "bala24.gr:93434",
    "totalbasket.gr:73084",
    "bala24.gr:93456",
@@ -21686,7 +21684,9 @@
    "bala24.gr:96601",
    "bala24.gr:96582",
    "totalbasket.gr:76430",
-   "totalbasket.gr:76461"
+   "totalbasket.gr:76461",
+   "totalbasket.gr:76491",
+   "totalbasket.gr:76488"
   ],
   "done_titles": [
    "Πετροπόλεμος στην Κωνσταντινούπολη μετά το «διπλό» του Παναθηναϊκού",
