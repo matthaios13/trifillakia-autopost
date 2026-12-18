@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26068,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg?itok=cV7lFtGn",
+    "title": "Γκαβέλ: «Θέλουμε να δώσουμε σκληρή μάχη στον Παναθηναϊκό»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26068/gkavel-theloyme-na-dosoyme-skliri-mahi-ston-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96494.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26066,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-16-at-23.01.56.jpg?itok=bUJ1xLtw",
     "title": "Πανελλήνιο πυγμαχίας: Οι αγώνες των πυγμάχων του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26024/panellinio-pygmahias-oi-agones-ton-pygmahon-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-30128.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26023,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-30128.jpg?itok=Wu2LfK1p",
-    "title": "Το 1949 οι πυγμάχοι του Παναθηναϊκού κατέκτησαν το πρώτο πανελλήνιο πρωτάθλημα",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26023/to-1949-oi-pygmahoi-toy-panathinaikoy-katektisan-to-proto-panellinio"
    }
   ],
   "rss_floor": 25103,
@@ -23804,6 +23804,12 @@
     "vb": "6314511468027656118"
    },
    "tries": 1
+  },
+  "news:26069": {
+   "at": 1797554631.719525,
+   "claim": "50192894572",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
