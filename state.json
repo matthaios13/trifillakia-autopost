@@ -24492,6 +24492,12 @@
     "seed": "ok"
    }
   },
+  "tb:Iq4Anm7F": {
+   "at": 1797605409.9899852,
+   "claim": "50318683581",
+   "nets": {},
+   "tries": 0
+  },
   "tb:KGiXerjI": {
    "at": 1791985793.189812,
    "nets": {
@@ -26774,7 +26780,7 @@
     "feature": true,
     "guid": "bala24.gr:96597",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96597.jpg",
-    "imported": 1797605082.9156096,
+    "imported": 1797605278.664564,
     "link": "https://bala24.gr/panathinaikos-epistrofi-stis-proponiseis-kai-to-vlemma-olon-sto-paichnidi-me-ton-irakli/",
     "source": "bala24.gr",
     "subtitle": "Επιστροφή στις προπονήσεις για του παίκτες του Παναθηναϊκού ενόψει της τελευταίας αγωνιστικής υποχρέωσης για το 2026, με τον Ηρακλή στο ΟΑΚΑ (20/12, 17:30).",
