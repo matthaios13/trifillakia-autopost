@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26108,
+  "last": 26110,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -19433,6 +19433,12 @@
    },
    "tries": 1
   },
+  "news:26109": {
+   "at": 1797629811.0851555,
+   "claim": "50393183362",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22104,6 +22110,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76491",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ataman-eimai-o-pio-epitychimenos-tis-teleytaias-dekaetias-20261211-0118.jpg",
+    "imported": 1797629721.0242739,
     "link": "https://totalbasket.gr/to-sap-garden-egine-oaka-chorto-magiko-me-5-000-prasinous-sto-monacho/",
     "source": "totalbasket.gr",
     "subtitle": "Παίκτες και φίλαθλοι έγιναν ένα στο παρκέ μετά το φινάλε, με τον ύμνο να ακούγεται σε όλο το γήπεδο.",
@@ -22123,6 +22130,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76488",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-game-E2026-179.jpg",
+    "imported": 1797629721.0242739,
     "link": "https://totalbasket.gr/bagern-panathinaikos-70-85-i-triara-ekane-ti-diafora-sto-finale/",
     "source": "totalbasket.gr",
     "subtitle": "Οι Αθηναίοι έβαλαν 17 τρίποντα και η Μπάγερν είχε μόλις 6/31 έξω από τα 6,75.",
