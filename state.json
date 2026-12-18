@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kamperidis-dilosis-bayern-giampoysele-2026-12-19.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26114,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kamperidis-dilosis-bayern-giampoysele-2026-12-19.jpg?itok=QhsrE-np",
+    "title": "Καμπερίδης μετά τη νίκη στο Μόναχο: «Το γήπεδο ήταν του Παναθηναϊκού»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26114/kamperidis-meta-ti-niki-sto-monaho-to-gipedo-itan-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kritiki-paiktwn-pao-bayern-bonga-fransisko-2026-12-19.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26113,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-elliniki-eisvoli-sto-monacho-1-500-opadoi-toy-panathinaikoy-20261218-0020.jpg?itok=9xcGATFk",
     "title": "Ελληνική «εισβολή» στο Μόναχο: 1.500 οπαδοί του Παναθηναϊκού στο SAP Garden",
     "url": "https://www.trifillakia.gr/mpasket/article/26069/elliniki-eisvoli-sto-monaho-1500-opadoi-toy-panathinaikoy-sto-sap-garden"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26068,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg?itok=cV7lFtGn",
-    "title": "Γκαβέλ: «Θέλουμε να δώσουμε σκληρή μάχη στον Παναθηναϊκό»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26068/gkavel-theloyme-na-dosoyme-skliri-mahi-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -19498,6 +19498,12 @@
     "vb": "6314837232597613058"
    },
    "retry_at": 1797634096.4334903,
+   "tries": 0
+  },
+  "news:26115": {
+   "at": 1797632300.1189532,
+   "claim": "50399698272",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
