@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26066,
+  "last": 26070,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23794,6 +23794,12 @@
    },
    "tries": 1
   },
+  "news:26068": {
+   "at": 1797554600.596681,
+   "claim": "50192894572",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26442,6 +26448,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76301",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-gkavel-theloyme-na-dosoyme-skliri-machi-ston-panathinaiko-20261218-0021.jpg",
+    "imported": 1797553856.6565387,
     "link": "https://totalbasket.gr/gkavel-theloume-na-dosoume-skliri-machi-ston-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο προπονητής των Βαυαρών υπόσχεται εξαιρετική ατμόσφαιρα στην αναμέτρηση της 18ης αγωνιστικής",
@@ -26462,6 +26469,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76299",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-elliniki-eisvoli-sto-monacho-1-500-opadoi-toy-panathinaikoy-20261218-0020.jpg",
+    "imported": 1797553856.6565387,
     "link": "https://totalbasket.gr/elliniki-eisvoli-sto-monacho-1-500-opadoi-tou-panathinaikou-sto-sap-garden/",
     "source": "totalbasket.gr",
     "subtitle": "Περίπου 11.500 θεατές αναμένονται στο εξαντλημένο SAP Garden του Μονάχου.",
@@ -26481,6 +26489,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76297",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oyasingkton-o-panathinaikos-tha-echei-megalo-kinitro-sto-mon-20261218-0019.jpg",
+    "imported": 1797553856.6565387,
     "link": "https://totalbasket.gr/ouasingkton-o-panathinaikos-tha-echei-megalo-kinitro-sto-monacho/",
     "source": "totalbasket.gr",
     "subtitle": "Η Μπάγερν θέλει να χτίσει πάνω στη νίκη της στη Μαδρίτη και να υπερασπιστεί την έδρα της.",
