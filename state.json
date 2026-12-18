@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96546.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26086,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96546.jpg?itok=fsrI3OPE",
+    "title": "Ηρακλής: Με τρεις σημαντικές απουσίες απέναντι στον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26086/iraklis-me-treis-simantikes-apoysies-apenanti-ston-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_8709.jpg",
     "label": "ΠΟΛΟ",
     "nid": 26085,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-giampoysele-ezise-to-proto-toy-ntermpi-mesa-apo-tin-kamera-20261217-0323.jpg?itok=a2HP1sFl",
     "title": "Ο Γιαμπουσέλε έζησε το πρώτο του ντέρμπι μέσα από την κάμερά του",
     "url": "https://www.trifillakia.gr/mpasket/article/26038/o-giampoysele-ezise-to-proto-toy-ntermpi-mesa-apo-tin-kamera-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-17-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 26037,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-17-retro.jpg?itok=JCuYr5Os",
-    "title": "Σαν σήμερα, 17 Δεκεμβρίου: Παναθηναϊκός – Άλμπα Βερολίνου 92-69 (2020)",
-    "url": "https://www.trifillakia.gr/san-simera/article/26037/san-simera-17-dekemvrioy-panathinaikos-almpa-verolinoy-92-69-2020"
    }
   ],
   "rss_floor": 25103,
@@ -23969,6 +23969,12 @@
     "vb": "6314675160501429972"
    },
    "tries": 1
+  },
+  "news:26087": {
+   "at": 1797593658.8339307,
+   "claim": "50286131277",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
