@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26100,
+  "last": 26101,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24126,6 +24126,12 @@
    },
    "tries": 1
   },
+  "news:26101": {
+   "at": 1797608036.0264409,
+   "claim": "50327163750",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26376,7 +26382,6 @@
    "bala24.gr:96601"
   ],
   "done_titles": [
-   "Μήνυμα στήριξης του Παναθηναϊκού στον Μετεσάν Μπιρσέν μετά την πτώση στην Κωνσταντινούπολη",
    "Αταμάν: Στην κερκίδα για τον Παναθηναϊκό και αποθέωση από τους πράσινους (video)",
    "Μπεσίκτας – Παναθηναϊκός: Στιγμές αγωνίας με τον τραυματισμό του Μπιρσέν",
    "Ομπράντοβιτς: «Ήταν παιδί μου στη Φενέρμπαχτσε» – Τα λόγια για τον Μπιρσέν",
@@ -26775,7 +26780,8 @@
    "Παναθηναϊκός – Μπράιτον 1-1: Πίεσαν για τη νίκη με γκολ του Πελίστρι αλλά έμειναν στην ισοπαλία οι Πράσινοι (vids)",
    "Νέος χορηγός του Παναθηναϊκού η TUTU DEALS",
    "Παναθηναϊκός: Επιστροφή στις προπονήσεις και το «βλέμμα» όλων στο παιχνίδι με τον Ηρακλή",
-   "Χιουρτσέλερ για το ακυρωθέν γκολ της Μπράιτον κόντρα στον Παναθηναϊκό: «Έπρεπε να μετρήσει – Δεν έχω ξαναδεί κάτι τέτοιο»"
+   "Χιουρτσέλερ για το ακυρωθέν γκολ της Μπράιτον κόντρα στον Παναθηναϊκό: «Έπρεπε να μετρήσει – Δεν έχω ξαναδεί κάτι τέτοιο»",
+   "Παναθηναϊκός: Δεύτερος στη λίστα με τη μεγαλύτερη προσέλευση στην 6η αγωνιστική του Conference League"
   ],
   "items": [
    {
@@ -26785,6 +26791,7 @@
     "feature": true,
     "guid": "bala24.gr:96601",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96601.jpg",
+    "imported": 1797607929.4685998,
     "link": "https://bala24.gr/chiourtseler-gia-to-akyrothen-gkol-tis-braiton-kontra-ston-panathinaiko-eprepe-na-metrisei-den-echo-xanadei-kati-tetoio/",
     "source": "bala24.gr",
     "subtitle": "Ο Φάμπιαν Χιουρτσέλερ και ο Πασκάλ Γκρος υποστήριξαν πως κακώς ακυρώθηκε το γκολ της Μπράιτον απέναντι στον Παναθηναϊκό (17/12).",
@@ -26816,6 +26823,24 @@
     ],
     "title": "Παναθηναϊκός: Επιστροφή στις προπονήσεις  και το «βλέμμα» όλων στο παιχνίδι με τον Ηρακλή",
     "ts": 1797603627.0
+   },
+   {
+    "added": 1797607929.4685998,
+    "body": "\n<p class=\"wp-block-paragraph\">Ο Παναθηναϊκός αναδείχθηκε ισόπαλος 1-1 με την Μπράιτον στο ΟΑΚΑ (17/12) για την 6η αγωνιστική του Conference League.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Οι φίλοι του «τριφυλλιού» έδωσαν δυναμικό παρόν, αφού συνολικά 42.758 θεατές βρέθηκαν στις κερκίδες του Ολυμπιακού Σταδίου.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ο αριθμός αυτός ήταν ο δεύτερος μεγαλύτερος σε όλη την αγωνιστική, πίσω μόνο από τους 51.477 φιλάθλους που παρακολούθησαν το παιχνίδι του Άγιαξ με τη Χετάφε.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Στην τρίτη θέση βρίσκεται η αναμέτρηση της Τβέντε με την Καϊράτ Αλμάτι, με 28.000 θεατές.</p>\n\n\n\n<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">🏟️ UECL Matchday 6: 259,402 fans at the 18 matches, 14,411 per match.\n\n🇳🇱 Ajax drew the biggest crowd, 51,477 for their Top 8 decider with 🇪🇸 Getafe.\n\n51,477 🇳🇱 Ajax v 🇪🇸 Getafe\n42,758 🇬🇷 Panathinaikos v 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton\n28,000 🇳🇱 Twente v 🇰🇿 Kairat Almaty\n23,829 🇷🇸 Crvena zvezda v 🇹🇷 Trabzonspor\n23,616 🇷🇴 Univ. Craiova v 🇩🇰 FC København\n17,975 🇮🇹 Atalanta v 🇸🇪 Mjällby\n16,601 🇧🇬 CSKA Sofia v 🇨🇭 Thun\n9,534 🇧🇪 Gent v 🇳🇴 Brann\n7,705 🇩🇰 Midtjylland v 🇭🇷 Hajduk Split\n7,339 🇵🇹 Braga v 🇦🇱 Egnatia\n7,238 🇧🇦 Borac Banja Luka v 🇱🇻 Riga\n5,932 🇨🇭 Lugano v 🇧🇪 STVV\n3,631 🇨🇿 Jablonec v 🇬🇪 Iberia 1999\n3,524 🇱🇹 Kauno Žalgiris v 🇩🇪 Freiburg\n3,350 🇨🇾 Pafos v 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Hearts\n3,254 🇫🇷 Monaco v 🇬🇮 Lincoln Red Imps\n2,252 🇩🇰 Nordsjælland v 🇫🇮 KuPS\n1,387 🇦🇩 Inter Escaldes v 🇩🇰 Aarhus\n\n👉 Attendance details: https://t.co/luZHrGv463</p>&mdash; Football Meets Data (@fmeetsdata) <a href=\"https://x.com/fmeetsdata/status/2133884992933470371?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n",
+    "category": "Ποδοσφαιρο",
+    "feature": true,
+    "guid": "bala24.gr:96582",
+    "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96582.jpg",
+    "link": "https://bala24.gr/panathinaikos-defteros-sti-lista-me-ti-megalyteri-proselefsi-stin-6i-agonistiki-tou-conference-league/",
+    "source": "bala24.gr",
+    "subtitle": "Το παιχνίδι του Παναθηναϊκού με τη Μπράιτον (17/12) κατέλαβε τη δεύτερη θέση στη λίστα με τη μεγαλύτερη προσέλευση θεατών από όλες τις αναμετρήσεις της 6ης αγωνιστικής του Conference League, πίσω μόνο από το Άγιαξ – Χετάφε.",
+    "tags": [
+     "BALA3",
+     "Conference League",
+     "Παναθηναϊκός"
+    ],
+    "title": "Παναθηναϊκός: Δεύτερος στη λίστα με τη μεγαλύτερη προσέλευση στην 6η αγωνιστική του Conference League",
+    "ts": 1797601588.0
    },
    {
     "added": 1797600315.8362892,
@@ -27351,26 +27376,6 @@
     ],
     "title": "ΟΑΚΑ: Αποδοκιμάστηκε ο Κωστούλας κατά την προθέρμανση",
     "ts": 1797537614.0
-   },
-   {
-    "added": 1797534623.8893683,
-    "body": "\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Η ενδεκάδα της Μπράιτον:</strong> Φερμπρούγκεν, Κοστίνια, Βούσκοβιτς, Μποσκαλί, Χαντζάμ, Αγιάρι, Γκρος, Τσίμα Αντρές, Ρουτέρ, Οσμάν, Κωστούλας</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Στον πάγκο βρίσκονται οι:</strong> Στιλ, ΜακΓκίλ, Χίνσελγουντ, Ντέιβιντ, Καντιόγλου, Γκόμες, Σβόμποντα, Ντε Κάιπερ, Φέρντιναντ, Ο’ Ράιλι, Αζίζ</p>\n\n\n\n<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-permalink=\"https://www.instagram.com/p/DhD2v_LNTwY/?utm_source=ig_embed&amp;utm_campaign=loading\" data-instgrm-version=\"14\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:16px;\"> <a href=\"https://www.instagram.com/p/DhD2v_LNTwY/?utm_source=ig_embed&amp;utm_campaign=loading\" style=\" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;\" target=\"_blank\"> <div style=\" display: flex; flex-direction: row; align-items: center;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex; flex-direction: column; flex-grow: 1; justify-content: center;\"> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display:block; height:50px; margin:0 auto 12px; width:50px;\"><svg width=\"50px\" height=\"50px\" viewBox=\"0 0 60 60\" version=\"1.1\" xmlns=\"https://www.w3.org/2000/svg\" xmlns:xlink=\"https://www.w3.org/1999/xlink\"><g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\"><g transform=\"translate(-511.000000, -20.000000)\" fill=\"#000000\"><g><path d=\"M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631\"></path></g></g></g></svg></div><div style=\"padding-top: 8px;\"> <div style=\" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;\">Δείτε αυτή τη δημοσίευση στο Instagram.</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;\"><div> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);\"></div> <div style=\"background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);\"></div></div><div style=\"margin-left: 8px;\"> <div style=\" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;\"></div> <div style=\" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)\"></div></div><div style=\"margin-left: auto;\"> <div style=\" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);\"></div> <div style=\" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);\"></div> <div style=\" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);\"></div></div></div> <div style=\"display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;\"> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;\"></div></div></a><p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\"><a href=\"https://www.instagram.com/p/DhD2v_LNTwY/?utm_source=ig_embed&amp;utm_campaign=loading\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;\" target=\"_blank\">Η δημοσίευση κοινοποιήθηκε από το χρήστη Brighton &amp; Hove Albion FC (@officialbhafc)</a></p></div></blockquote>\n<script async src=\"//www.instagram.com/embed.js\"></script>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
-    "category": "Ποδοσφαιρο",
-    "feature": true,
-    "guid": "bala24.gr:96447",
-    "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96447.jpg",
-    "imported": 1797537745.848891,
-    "link": "https://bala24.gr/braiton-me-kostoula-kai-kostinia-vasikous-oi-glaroi-apenanti-ston-panathinaiko/",
-    "source": "bala24.gr",
-    "subtitle": "Διαβάστε την ενδεκάδα που επέλεξε ο Φάμπιαν Χίρτσελερ, για την αναμέτρηση της Μπράιτον κόντρα στον Παναθηναϊκό (17/12, 22:00, Magenta Sport 2 και ANT1), στο ΟΑΚΑ, για την 6η και τελευταία αγωνιστική της League Phase του Conference League.",
-    "tags": [
-     "BALA2",
-     "UEFA CONFERENCE LEAGUE",
-     "Μπράιτον",
-     "Παναθηναϊκός"
-    ],
-    "title": "Μπράιτον: Με Κωστούλα και Κοστίνια βασικούς οι «γλάροι» απέναντι στον Παναθηναϊκό",
-    "ts": 1797534624.0
    }
   ],
   "pao_fail": {},
