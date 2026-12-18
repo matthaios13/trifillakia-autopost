@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-monacho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern-20261218-1119.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26089,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-monacho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern-20261218-1119.jpg?itok=ZMUZQfZY",
+    "title": "Στο Μόναχο ο Φρανσίσκο για το κρίσιμο ματς με την Μπάγερν",
+    "url": "https://www.trifillakia.gr/mpasket/article/26089/sto-monaho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-inter-fc-bb515b.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26088,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-conference-league-teleytaia-agonistiki-league-phase-2026-12-17.jpg?itok=mDIFZlWe",
     "title": "Conference League: Τελικές αποφάσεις απόψε για την οκτάδα και τα νοκ άουτ",
     "url": "https://www.trifillakia.gr/podosfairo/article/26041/conference-league-telikes-apofaseis-apopse-gia-tin-oktada-kai-ta-nok-aoyt"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96305.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26040,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96305.jpg?itok=TwgXHCGm",
-    "title": "Παναθηναϊκός – Μπράιτον: Πού θα δείτε τον μεγάλο αγώνα του «τριφυλλιού» για το Conference League",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26040/panathinaikos-mpraiton-poy-tha-deite-ton-megalo-agona-toy-trifyllioy-gia-to"
    }
   ],
   "rss_floor": 25103,
@@ -24002,6 +24002,12 @@
     "vb": "6314675619508137736"
    },
    "tries": 1
+  },
+  "news:26090": {
+   "at": 1797593769.337697,
+   "claim": "50286131277",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
