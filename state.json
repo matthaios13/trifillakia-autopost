@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-euroleague-panorama-18i-agonistiki-2026-12-19.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26118,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-euroleague-panorama-18i-agonistiki-2026-12-19.jpg?itok=1FNh9e8z",
+    "title": "Euroleague: Το πανόραμα της 18ης αγωνιστικής μετά τις νίκες Παναθηναϊκού και Ολυμπιακού",
+    "url": "https://www.trifillakia.gr/mpasket/article/26118/euroleague-to-panorama-tis-18is-agonistikis-meta-tis-nikes-panathinaikoy-kai"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-grant-dilosi-amyna-pao-bayern-2026-12-19.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26117,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pellistri-myalo-moy-einai-ston-panathinaiko-2026-12-18.jpg?itok=V3imNUHD",
     "title": "Πελίστρι για τις φήμες: «Το μυαλό μου είναι στον Παναθηναϊκό»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26077/pelistri-gia-tis-fimes-to-myalo-moy-einai-ston-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nistroup-dilosis-braiton-livai-2026-12-18.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26076,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-dilosis-braiton-livai-2026-12-18.jpg?itok=eVbo8WMr",
-    "title": "Νίστρουπ: «Ο Λιβάι δεν θα παίξει άλλο φέτος, εμπιστεύομαι τον Κοτσόλη»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26076/nistroyp-o-livai-den-tha-paixei-allo-fetos-empisteyomai-ton-kotsoli"
    }
   ],
   "rss_floor": 25103,
@@ -19546,6 +19546,12 @@
     "vb": "6314842354676846826"
    },
    "retry_at": 1797635317.6302514,
+   "tries": 0
+  },
+  "news:26119": {
+   "at": 1797633520.8192775,
+   "claim": "50401257179",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
