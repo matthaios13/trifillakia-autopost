@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_5305.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
+    "nid": 26096,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_5305.jpg?itok=7u54h28B",
+    "title": "Αστέρας Τρίπολης ο αντίπαλος του Παναθηναϊκού στα προημιτελικά του Κυπέλλου γυναικών",
+    "url": "https://www.trifillakia.gr/podosfairo-gynaikon/article/26096/asteras-tripolis-o-antipalos-toy-panathinaikoy-sta-proimitelika"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96548.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26095,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-panathinaikos-choris-cheiz-nteivis-sto-monacho-amfivolos-o-f-20261217-1419.jpg?itok=hKCZ-G1Y",
     "title": "Παναθηναϊκός: Χωρίς Χέιζ-Ντέιβις στο Μόναχο, αμφίβολος ο Φρανσίσκο",
     "url": "https://www.trifillakia.gr/mpasket/article/26048/panathinaikos-horis-heiz-nteivis-sto-monaho-amfivolos-o-fransisko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96368.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26047,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96368.jpg?itok=h9f5-5NB",
-    "title": "Συγκινητική πρωτοβουλία από την Μπράιτον: Τιμάει τον αδικοχαμένο Μπάλντοκ πριν από το ματς με τον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26047/sygkinitiki-protovoylia-apo-tin-mpraiton-timaei-ton-adikohameno-mpalntok"
    }
   ],
   "rss_floor": 25103,
@@ -24080,6 +24080,12 @@
     "vb": "6314690279016232348"
    },
    "retry_at": 1797599059.953584,
+   "tries": 0
+  },
+  "news:26097": {
+   "at": 1797597264.2052867,
+   "claim": "50295606347",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
