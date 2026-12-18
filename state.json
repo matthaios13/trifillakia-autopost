@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-barcelona-fc-e3f518.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26090,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-barcelona-fc-e3f518.jpg?itok=ItGZs0Nc",
+    "title": "ELABET: Με την πλάτη στον τοίχο η Μπαρτσελόνα έχει δυνατό Bet Builder",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26090/elabet-me-tin-plati-ston-toiho-i-mpartselona-ehei-dynato-bet"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-monacho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern-20261218-1119.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26089,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/balenthia-olympiacos-diaitites_1.jpg?itok=6YDtsvi2",
     "title": "Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/mpasket/article/26042/oi-diaitites-sta-olympiakos-partizan-kai-mpagern-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-conference-league-teleytaia-agonistiki-league-phase-2026-12-17.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26041,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-conference-league-teleytaia-agonistiki-league-phase-2026-12-17.jpg?itok=mDIFZlWe",
-    "title": "Conference League: Τελικές αποφάσεις απόψε για την οκτάδα και τα νοκ άουτ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26041/conference-league-telikes-apofaseis-apopse-gia-tin-oktada-kai-ta-nok-aoyt"
    }
   ],
   "rss_floor": 25103,
@@ -24013,6 +24013,12 @@
     "vb": "6314675791503327132"
    },
    "tries": 1
+  },
+  "news:26091": {
+   "at": 1797593809.656838,
+   "claim": "50286131277",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
