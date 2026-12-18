@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-sef-ochi-sto-telekom-center-athens-i-doxa-leykadas-elabe-20261218-1018.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26083,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-sef-ochi-sto-telekom-center-athens-i-doxa-leykadas-elabe-20261218-1018.jpg?itok=evLorvpI",
+    "title": "Στο ΣΕΦ… όχι, στο Telekom Center Athens η Δόξα Λευκάδας Elabet: Βγήκαν τα εισιτήρια",
+    "url": "https://www.trifillakia.gr/mpasket/article/26083/sto-sef-ohi-sto-telekom-center-athens-i-doxa-leykadas-elabet-vgikan-ta"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-76353.jpg",
     "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
     "nid": 26082,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-navaro-psachname-panta-ton-eleythero-paikti-20261217-0230.jpg?itok=FjNF4rW5",
     "title": "Ναβάρο: «Ψάχναμε πάντα τον ελεύθερο παίκτη»",
     "url": "https://www.trifillakia.gr/mpasket/article/26035/navaro-psahname-panta-ton-eleythero-paikti"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oi-thryloi-toy-1996-piran-tis-epeteiakes-faneles-toy-panathi-20261217-0018.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26034,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-oi-thryloi-toy-1996-piran-tis-epeteiakes-faneles-toy-panathi-20261217-0018.jpg?itok=0ozVSBQ6",
-    "title": "Οι θρύλοι του 1996 πήραν τις επετειακές φανέλες του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket/article/26034/oi-thryloi-toy-1996-piran-tis-epeteiakes-faneles-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -23936,6 +23936,12 @@
     "vb": "6314659765676760166"
    },
    "tries": 1
+  },
+  "news:26084": {
+   "at": 1797589988.4057662,
+   "claim": "50276534840",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
