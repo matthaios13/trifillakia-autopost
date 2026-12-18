@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/zeljiko.png",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26112,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/zeljiko.png?itok=eRiawrI6",
+    "title": "Ομπράντοβιτς: «Είμαι πολύ χαρούμενος που έχω τον Μπόνγκα - Παίξαμε επιθετική άμυνα»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26112/omprantovits-eimai-poly-haroymenos-poy-eho-ton-mpongka-paixame-epithetiki"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/paobccc_2.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26111,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96494.jpg?itok=XuH3EEKW",
     "title": "Με γκολ του Πελίστρι η ισοφάριση του Παναθηναϊκού – Ξέσπασμα χαράς στο ΟΑΚΑ (vid)",
     "url": "https://www.trifillakia.gr/podosfairo/article/26066/me-gkol-toy-pelistri-i-isofarisi-toy-panathinaikoy-xespasma-haras-sto-oaka"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96484.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26063,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96484.jpg?itok=f7o9pbnR",
-    "title": "Παναθηναϊκός: Ανησυχία με τον τραυματισμό του Λιβάι Γκαρσία",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26063/panathinaikos-anisyhia-me-ton-traymatismo-toy-livai-gkarsia"
    }
   ],
   "rss_floor": 25103,
