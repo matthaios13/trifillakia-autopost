@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-palmer-brown-pao-braiton-dilosis-2026-12-18_0.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26075,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-palmer-brown-pao-braiton-dilosis-2026-12-18_0.jpg?itok=RLDmml-P",
+    "title": "Πάλμερ-Μπράουν μετά την ισοπαλία με την Μπράιτον: «Θέλαμε περισσότερους βαθμούς»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26075/palmer-mpraoyn-meta-tin-isopalia-me-tin-mpraiton-thelame-perissoteroys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-18-retro_0.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26072,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hk.jpg?itok=UwEQcHAh",
     "title": "Οι Orlando Shamrocks, νεανική ομάδα μπέιζμπολ από τη Φλόριντα",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26028/oi-orlando-shamrocks-neaniki-omada-mpeizmpol-apo-ti-florinta"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/4ceb5f18-ddfd-4c4f-805a-faa4802f7b71-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26027,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/4ceb5f18-ddfd-4c4f-805a-faa4802f7b71-1.jpg?itok=G_LniHav",
-    "title": "Ήττα με 7-1 από την Τουρκία για την εθνική νέων στην Ανδριανούπολη",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26027/itta-me-7-1-apo-tin-toyrkia-gia-tin-ethniki-neon-stin-andrianoypoli"
    }
   ],
   "rss_floor": 25103,
@@ -23848,6 +23848,12 @@
     "vb": "6314614488764447062"
    },
    "tries": 1
+  },
+  "news:26076": {
+   "at": 1797579193.0868526,
+   "claim": "50248626708",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
