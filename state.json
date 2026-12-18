@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-panathinaikos-stoys-opadoys-toy-vapsate-alli-mia-poli-pras-20261218-2317.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26121,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-panathinaikos-stoys-opadoys-toy-vapsate-alli-mia-poli-pras-20261218-2317.jpg?itok=Alt6643t",
+    "title": "Ο Παναθηναϊκός στους οπαδούς του: «Βάψατε άλλη μια πόλη πράσινη!»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26121/o-panathinaikos-stoys-opadoys-toy-vapsate-alli-mia-poli-prasini"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkavel-meta-to-monacho-sygcharitiria-ston-panathinaiko-20261218-2319.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26120,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96524.jpg?itok=CJL1zOl5",
     "title": "Παναθηναϊκός: Ενεργοποιήθηκε η δυνατότητα μεταβίβασης εισιτηρίων διαρκείας",
     "url": "https://www.trifillakia.gr/podosfairo/article/26081/panathinaikos-energopoiithike-i-dynatotita-metavivasis-eisitirion-diarkeias"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpagern-panathinaikos-apostoli-antidrasis-sto-monacho-me-pol-20261218-0723_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26079,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpagern-panathinaikos-apostoli-antidrasis-sto-monacho-me-pol-20261218-0723_0.jpg?itok=Rga7Hqm8",
-    "title": "Μπάγερν-Παναθηναϊκός: Αποστολή αντίδρασης στο Μόναχο με πολλές απουσίες",
-    "url": "https://www.trifillakia.gr/mpasket/article/26079/mpagern-panathinaikos-apostoli-antidrasis-sto-monaho-me-polles-apoysies"
    }
   ],
   "rss_floor": 25103,
@@ -19578,6 +19578,12 @@
     "vb": "6314857446320126472"
    },
    "retry_at": 1797638915.750564,
+   "tries": 0
+  },
+  "news:26122": {
+   "at": 1797637119.548918,
+   "claim": "50411418012",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
