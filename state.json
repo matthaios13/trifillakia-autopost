@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-inter-fc-bb515b.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26088,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-inter-fc-bb515b.jpg?itok=FF5SFs-D",
+    "title": "ELABET: Bet Builder αντίδρασης για την Ίντερ στο Λέτσε",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26088/elabet-bet-builder-antidrasis-gia-tin-inter-sto-letse"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-baskoniabc-c318f0.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26087,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96305.jpg?itok=TwgXHCGm",
     "title": "Παναθηναϊκός – Μπράιτον: Πού θα δείτε τον μεγάλο αγώνα του «τριφυλλιού» για το Conference League",
     "url": "https://www.trifillakia.gr/podosfairo/article/26040/panathinaikos-mpraiton-poy-tha-deite-ton-megalo-agona-toy-trifyllioy-gia-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-gioyrtseven-sarose-sti-g-league-kai-anadeichthike-mvp-tis-20261217-0322.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26039,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-gioyrtseven-sarose-sti-g-league-kai-anadeichthike-mvp-tis-20261217-0322.jpg?itok=2AvqWyQk",
-    "title": "Ο Γιούρτσεβεν σάρωσε στη G League και αναδείχθηκε MVP της εβδομάδας",
-    "url": "https://www.trifillakia.gr/mpasket/article/26039/o-gioyrtseven-sarose-sti-g-league-kai-anadeihthike-mvp-tis-evdomadas"
    }
   ],
   "rss_floor": 25103,
@@ -23991,6 +23991,12 @@
     "vb": "6314675487634586957"
    },
    "tries": 1
+  },
+  "news:26089": {
+   "at": 1797593736.8292918,
+   "claim": "50286131277",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
