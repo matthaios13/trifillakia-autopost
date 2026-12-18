@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26092,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18.jpg?itok=QT1VH6P_",
+    "title": "Δούκας για Βοτανικό: «Την επόμενη εβδομάδα ξεκινά η ανέγερση του στεγάστρου»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26092/doykas-gia-votaniko-tin-epomeni-evdomada-xekina-i-anegersi-toy-stegastroy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-bayernfc-01554f.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26091,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55502.jpg?itok=UH-RCChp",
     "title": "Η Σαβάνα Γουίλκινσον ενισχύει το μπάσκετ γυναικών του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/26044/i-savana-goyilkinson-enishyei-to-mpasket-gynaikon-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96324.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26043,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96324.jpg?itok=w3SFRw4W",
-    "title": "Παναθηναϊκός: Tα σενάρια για την οκτάδα του Conference League",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26043/panathinaikos-ta-senaria-gia-tin-oktada-toy-conference-league"
    }
   ],
   "rss_floor": 25103,
@@ -24035,6 +24035,12 @@
     "vb": "6314677205541755611"
    },
    "tries": 1
+  },
+  "news:26093": {
+   "at": 1797594145.958233,
+   "claim": "50287715074",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
