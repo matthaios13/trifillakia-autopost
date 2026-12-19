@@ -19499,16 +19499,15 @@
    "tries": 1
   },
   "news:26115": {
-   "at": 1797654149.4216022,
-   "claim": "50442659546",
+   "at": 1797654163.2130675,
    "first": 1797632330.5439453,
    "nets": {
     "fb": "349363601832677_1797287479064683",
-    "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'ASBqEgt83Cumbh5iOtDeiDK'}",
-    "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AAcGbfPlzv5fiYzXBF-V3fN'}",
+    "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'A7NARC5I3tvr66V3x-4mofA'}",
+    "igs": "error: {'message': 'The requested resource does not exist', 'code': 24, 'type': 'OAuthException', 'error_subcode': 2207006, 'is_transient': False, 'error_user_msg': 'The media with ID 18,479,690,584,190,860 cannot be found.', 'error_user_title': 'Media not found', 'fbtrace_id': 'ARUfuSclsGAnVmg70Wtguqf'}",
     "vb": "6314837375663793141"
    },
-   "tries": 0
+   "tries": 1
   },
   "news:26116": {
    "at": 1797635283.1403975,
