@@ -150,6 +150,9 @@ def _title_names(text):
 RESULT_RE = re.compile(r"νικ|ηττ|επικρατ|ισοπαλ|εχασε|λυγισε|υπεταξε|κερδισε|απωλει|βαθμο|προκρι|αποκλει")
 
 
+RECURRING_RE = re.compile(r"σαν σημερα|διαθεσιμα τα εισιτηρια|τα αποτελεσματα|το προγραμμα|ελαβετ|elabet|προγνωστικ|bet builder")
+
+
 def same_story(title, doc, body=""):
     """doc = {"title", "body", "ts"}: άρθρο του trifillakia ή άρθρο που μπήκε ήδη στη ροή. Ίδια είδηση αν:
     1. μοιάζουν πολύ οι τίτλοι, ή
@@ -198,6 +201,21 @@ def same_story(title, doc, body=""):
             if ((sc in ot or f"{b}-{a}" in ot) and RESULT_RE.search(ot[:800])
                     and _markers(title + " " + lead[:300]) == _markers(other[:500])
                     and _body_names(lead) & _body_names(other)):
+                return True
+    # Ίδιο γεγονός, διαφορετικά λόγια (19/12, χρήστης: «όταν το έχουμε ανεβάσει εμείς, να μην ανεβαίνει από το bala24»):
+    # «Πλήγμα με Λιβάι Γκαρσία: Εκτός για 4-5 εβδομάδες» (συντάκτης) = «Χάνει για 4-5 εβδομάδες τον Λιβάι Γκαρσία» (bala24),
+    # «Δούκας για Βοτανικό: …ανέγερση του στεγάστρου» = «Δούκας…: Ξεκινά η τοποθέτηση του στεγάστρου στον Βοτανικό».
+    # Μόνο για τίτλους χωρίς σκορ (οι αγώνες έχουν τον κανόνα του σκορ) και όχι για επαναλαμβανόμενα είδη
+    # («Σαν σήμερα», «Διαθέσιμα τα εισιτήρια», «Τα αποτελέσματα…»). Ουναΐ ×2 (ένα κοινό όνομα μόνο) περνούν ακόμα.
+    if (not score and not _score(t2) and not RECURRING_RE.search(_plain(t1 + " " + t2))):
+        n_common = _names(t1) & _names(t2)
+        w_common = _norm_words(t1) & _norm_words(t2)
+        if len(n_common) >= 2 and len(w_common) >= 3:
+            return True
+        if n_common and len(w_common) >= 3 and body:
+            lead1 = _norm_words(re.sub(r"<[^>]+>", " ", body)[:350])
+            lead2 = _norm_words(doc.get("body", "")[:350])
+            if len(lead1 & lead2) >= 6:
                 return True
     if score:
         opp = _opponent(title)
