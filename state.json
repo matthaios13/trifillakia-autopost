@@ -1420,6 +1420,12 @@
     "seed": "ok"
    }
   },
+  "ft:baVMIn8F": {
+   "at": 1797699215.65811,
+   "claim": "50513388328",
+   "nets": {},
+   "tries": 0
+  },
   "ft:bkb2eN56": {
    "at": 1794151554.7205105,
    "nets": {
@@ -22102,7 +22108,6 @@
    "totalbasket.gr:76682"
   ],
   "done_titles": [
-   "Αίσιο τέλος στην Κωνσταντινούπολη: Ελεύθεροι οι δύο οπαδοί του Παναθηναϊκού",
    "Λαζαράκος και Λουκόπουλος στους Διασυλλογικούς Αγώνες Αεροβόλων Όπλων",
    "Διπλή επιτυχία των αδελφών Μιχαήλ στο Πανελλήνιο Πρωτάθλημα Μοντέρνου Πεντάθλου",
    "Bundesliga: Ισόπαλη η Φράιμπουργκ πριν τον Παναθηναϊκό – Σπουδαίες νίκες για Λεβερκούζεν και Μάιντς",
@@ -22501,7 +22506,8 @@
    "Μπόνγκα μετά το 5/5 στα τρίποντα: «Σταθερότητα, συγκέντρωση και καλή άμυνα»",
    "Αγωνία για τον Γιαμπουσέλε: «Πηγαίνω με το χαμόγελό μου»",
    "Δελημπαλταδάκης: «Οι απαντήσεις θα δοθούν θεσμικά και δικαστικά»",
-   "Πελίστρι για τις φήμες: «Το μυαλό μου είναι στον Παναθηναϊκό»"
+   "Πελίστρι για τις φήμες: «Το μυαλό μου είναι στον Παναθηναϊκό»",
+   "Άρης Κ17 – Παναθηναϊκός Κ17 1-2: Νίκη με ανατροπή για το «τριφύλλι»"
   ],
   "items": [
    {
@@ -22511,7 +22517,6 @@
     "feature": true,
     "guid": "totalbasket.gr:76686",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-delimpaltadakis-oi-apantiseis-tha-dothoyn-thesmika-kai-dikas-20261219-1620.jpg",
-    "imported": 1797698951.6328995,
     "link": "https://totalbasket.gr/delibaltadakis-oi-apantiseis-tha-dothoun-thesmika-kai-dikastika/",
     "source": "totalbasket.gr",
     "subtitle": "Ο υποψήφιος μιλά για «ίσες αποστάσεις» από όλους και υπόσχεται ελληνικό μπάσκετ που θα προχωρήσει από την επόμενη μέρα",
@@ -22532,7 +22537,6 @@
     "feature": false,
     "guid": "totalbasket.gr:76682",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-agonia-gia-ton-giampoysele-pigaino-me-to-chamogelo-moy-20261219-1619.jpg",
-    "imported": 1797698951.6328995,
     "link": "https://totalbasket.gr/agonia-gia-ton-giabousele-pigaino-me-to-chamogelo-mou/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος μεγαλόσωμος περιμένει τα αποτελέσματα των εξετάσεων μετά το ματς στο Μόναχο.",
@@ -23110,7 +23114,6 @@
     "feature": true,
     "guid": "bala24.gr:96507",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-nistroup-dilosis-braiton-livai-2026-12-18.jpg",
-    "imported": 1797698951.6328995,
     "link": "https://bala24.gr/nistroup-o-livai-den-tha-paixei-allo-fetos-ebistevomai-ton-kotsoli/",
     "source": "bala24.gr",
     "subtitle": "Ο Δανός προπονητής δήλωσε ικανοποιημένος από την 13η θέση στη League Phase, ανέφερε ότι ο στόχος της οκτάδας χάθηκε στο φινάλε και ότι ο Γκαρσία δεν θα αγωνιστεί ξανά το 2026.",
