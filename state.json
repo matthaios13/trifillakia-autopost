@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_18.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26130,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_18.jpg?itok=V8Fd_-Fq",
+    "title": "ELABET: Ασπρόμαυρο Bet Builder αντίδρασης στην Τρίπολη και «Ενισχυμένα» combos για Λεβαδειακό και Κηφισιά",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26130/elabet-aspromayro-bet-builder-antidrasis-stin-tripoli-kai"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-dortmundfc-ee99c3.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26129,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-monacho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern-20261218-1119.jpg?itok=ZMUZQfZY",
     "title": "Στο Μόναχο ο Φρανσίσκο για το κρίσιμο ματς με την Μπάγερν",
     "url": "https://www.trifillakia.gr/mpasket/article/26089/sto-monaho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-inter-fc-bb515b.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26088,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-inter-fc-bb515b.jpg?itok=FF5SFs-D",
-    "title": "ELABET: Bet Builder αντίδρασης για την Ίντερ στο Λέτσε",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26088/elabet-bet-builder-antidrasis-gia-tin-inter-sto-letse"
    }
   ],
   "rss_floor": 25103,
@@ -19667,6 +19667,12 @@
     "vb": "6314978261116140187"
    },
    "retry_at": 1797667720.2036278,
+   "tries": 0
+  },
+  "news:26131": {
+   "at": 1797665922.9677978,
+   "claim": "50460548637",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
