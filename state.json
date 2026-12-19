@@ -472,6 +472,46 @@
    "since": 1797627274.236128,
    "team": "basketball"
   },
+  "tb:M3Hgdcig": {
+   "ev": {
+    "away": "Φοίνικας Σύρου",
+    "away_id": "pKEFygs1",
+    "away_score": 0,
+    "comp": "Novibet Volley League",
+    "comp_full": "ΕΛΛΑΔΑ: Novibet Volley League",
+    "comp_logo": "https://static.flashscore.com/res/image/data/dUqcElC7-feIEyNib.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "d0FeiWQ6",
+    "home_score": 3,
+    "id": "M3Hgdcig",
+    "info": "",
+    "periods": [
+     [
+      26,
+      24
+     ],
+     [
+      25,
+      22
+     ],
+     [
+      35,
+      33
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "8zxfYRtn",
+    "start": 1797696000,
+    "status": "3",
+    "tour_id": "8nn94rPb",
+    "tour_path": "/volleyball/greece/volley-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 9",
+   "round": "9η Αγωνιστική",
+   "since": 1797703576.7938476,
+   "team": "volley_m"
+  },
   "tb:baVMIn8F": {
    "ev": {
     "away": "Παναθηναϊκός",
