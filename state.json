@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_2456.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 26149,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_2456.jpg?itok=XrAP-Jbp",
+    "title": "Με 3-0 επί του Φοίνικα συνεχίζει αήττητος ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/volei-andron/article/26149/me-3-0-epi-toy-foinika-synehizei-aittitos-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/954541938_1177941065148449_2263215117308571904_n-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26148,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-ekloges-eok-dorodokia-ypopsifios-sdna-2026-12-18.jpg?itok=gEDWGATq",
     "title": "Εκλογές ΕΟΚ: Κατηγορία για δωροδοκία σε υποψήφιο πρόεδρο, τρέχουν οι εξελίξεις!",
     "url": "https://www.trifillakia.gr/mpasket/article/26104/ekloges-eok-katigoria-gia-dorodokia-se-ypopsifio-proedro-trehoyn-oi-exelixeis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pellistri-paradoxo-agglikes-omades-skorarei-2026-12-18.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26103,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pellistri-paradoxo-agglikes-omades-skorarei-2026-12-18.jpg?itok=VSrc5Z5v",
-    "title": "Το παράδοξο του Πελίστρι: Απέναντι σε αγγλικές ομάδες σκοράρει μόνο αυτός",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26103/to-paradoxo-toy-pelistri-apenanti-se-agglikes-omades-skorarei-mono-aytos"
    }
   ],
   "rss_floor": 25103,
@@ -20034,6 +20034,12 @@
     "vb": "6315162994079430754"
    },
    "retry_at": 1797711763.9873483,
+   "tries": 0
+  },
+  "news:26150": {
+   "at": 1797709966.8425918,
+   "claim": "50531560394",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
