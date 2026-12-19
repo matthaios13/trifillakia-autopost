@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_19.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26131,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_19.jpg?itok=N6B0mpY-",
+    "title": "ELABET: Μπλαουγκράνα Bet Builder με Anytime Σκόρερ Ραφίνια",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26131/elabet-mplaoygkrana-bet-builder-me-anytime-skorer-rafinia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_18.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26130,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-barcelona-fc-e3f518.jpg?itok=ItGZs0Nc",
     "title": "ELABET: Με την πλάτη στον τοίχο η Μπαρτσελόνα έχει δυνατό Bet Builder",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26090/elabet-me-tin-plati-ston-toiho-i-mpartselona-ehei-dynato-bet"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sto-monacho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern-20261218-1119.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26089,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sto-monacho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern-20261218-1119.jpg?itok=ZMUZQfZY",
-    "title": "Στο Μόναχο ο Φρανσίσκο για το κρίσιμο ματς με την Μπάγερν",
-    "url": "https://www.trifillakia.gr/mpasket/article/26089/sto-monaho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern"
    }
   ],
   "rss_floor": 25103,
@@ -23267,15 +23267,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "UzqFgilJflo",
-    "image": "https://i.ytimg.com/vi/UzqFgilJflo/maxresdefault.jpg",
-    "show": "Κοίταξε στα μάτια την Μπράιτον ο ΠΑΟ & τώρα έρχεται ΜΕΤΑΓΡΑΦΙΚΗ ΕΠΙΘΕΣΗ για ενίσχυση",
-    "start": 1797666300,
-    "topic": "Roi Mat Show",
-    "url": "https://www.youtube.com/watch?v=UzqFgilJflo"
-   }
-  ]
+  "upcoming": []
  }
 }
