@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96757.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26137,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96757.jpg?itok=rV1P1GOP",
+    "title": "Παναθηναϊκός: Χάνει για 4-5 εβδομάδες τον Λιβάι Γκαρσία",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26137/panathinaikos-hanei-gia-4-5-evdomades-ton-livai-gkarsia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/livai.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26136,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18_1.jpg?itok=H_Jt_zbf",
     "title": "Δούκας για Βοτανικό: «Την επόμενη εβδομάδα ξεκινά η ανέγερση του στεγάστρου»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26094/doykas-gia-votaniko-tin-epomeni-evdomada-xekina-i-anegersi-toy-stegastroy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18_0.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26093,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-doukas-votanikos-stegastro-anegersi-2026-12-18_0.jpg?itok=bfq26Nc8",
-    "title": "Δούκας για Βοτανικό: «Την επόμενη εβδομάδα ξεκινά η ανέγερση του στεγάστρου»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26093/doykas-gia-votaniko-tin-epomeni-evdomada-xekina-i-anegersi-toy-stegastroy"
    }
   ],
   "rss_floor": 25103,
@@ -19761,6 +19761,12 @@
     "vb": "6315099984044664059"
    },
    "tries": 1
+  },
+  "news:26138": {
+   "at": 1797694944.1239138,
+   "claim": "50506179964",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
