@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26152,
+  "last": 26157,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -427,6 +427,50 @@
    },
    "since": 1797627274.236128,
    "team": "basketball"
+  },
+  "tb:2DorT2wn": {
+   "ev": {
+    "away": "Γλυφάδα",
+    "away_id": "2yd8W1Nf",
+    "away_score": 6,
+    "comp": "Α1",
+    "comp_full": "ΕΛΛΑΔΑ: Α1",
+    "comp_logo": "https://static.flashscore.com/res/image/data/E18keuRp-OvnhoGhE.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "8WFCnEH1",
+    "home_score": 30,
+    "id": "2DorT2wn",
+    "info": "",
+    "periods": [
+     [
+      7,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "round": "",
+    "stage": "1",
+    "stage_id": "bTA0nNto",
+    "start": 1797706800,
+    "status": "3",
+    "tour_id": "hfdcqrn4",
+    "tour_path": "/water-polo/greece/a1/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 13",
+   "round": "13η Αγωνιστική",
+   "since": 1797716381.1022902,
+   "team": "waterpolo"
   },
   "tb:88XGF7im": {
    "ev": {
@@ -20045,7 +20089,8 @@
    "tries": 1
   },
   "news:26150": {
-   "at": 1797713887.5100272,
+   "at": 1797716517.612162,
+   "claim": "50542631384",
    "first": 1797709991.8118088,
    "nets": {
     "fb": "349363601832677_1798344088959022",
@@ -20053,7 +20098,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'A_AmNAc_49Af1tmLmfGn7lJ'}",
     "vb": "6315163110794778683"
    },
-   "retry_at": 1797715687.5100272,
    "tries": 0
   },
   "news:26151": {
@@ -22802,6 +22846,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55597",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/19/ev.jpg",
+    "imported": 1797716381.1022902,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-saint-patrick-highschool/",
     "source": "pao1908.com",
     "subtitle": "Από το Εθνικό Καθολικό Τουρνουά του 1932 μέχρι την τελική τετράδα του Ιλινόι το 2025, η πορεία των αθλητικών ομάδων του σχολείου.",
@@ -22821,6 +22866,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55593",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/19/westfield-shamrocks-v0-asy8iclckicf1.jpg",
+    "imported": 1797716381.1022902,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-westfield-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Το σχολείο ιδρύθηκε το 1904, έλαβε το όνομά του από τους Κουάκερους της περιοχής και το 2016 κατέκτησε το πολιτειακό πρωτάθλημα αμερικανικού ποδοσφαίρου.",
@@ -22839,6 +22885,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55587",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/19/0cf3dfa3-1177-4db6-a5c5-f0a9cba32528-1.jpg",
+    "imported": 1797716381.1022902,
     "link": "https://www.pao1908.com/nea/mia-kataprasini-anametrisi-sto-basketaki/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα μπάσκετ ΑμεΑ του Παναθηναϊκού s επικράτησε του ΠΑΟ ΑμεΑ στο πρωτάθλημα, με τις δύο ομάδες να παρατάσσουν αναλυτικά τους αθλητές και το επιτελείο τους.",
@@ -22857,6 +22904,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55584",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/19/5510914-1.jpg",
+    "imported": 1797716381.1022902,
     "link": "https://www.pao1908.com/nea/dixos-provlimata-apenanti-sti-glyfada/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα πόλο ανδρών είχε 11 διαφορετικούς σκόρερ, με πρώτο τον Κοπελιάδη που σημείωσε έξι τέρματα.",
