@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_9674.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26127,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_9674.jpg?itok=p9zw71xG",
+    "title": "Μπάσκετ με αμαξίδιο: Οι μένουν, οι νέοι και η επιστροφή Φύτρου",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26127/mpasket-me-amaxidio-oi-menoyn-oi-neoi-kai-i-epistrofi-fytroy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-19-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26126,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96546.jpg?itok=fsrI3OPE",
     "title": "Ηρακλής: Με τρεις σημαντικές απουσίες απέναντι στον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/podosfairo/article/26086/iraklis-me-treis-simantikes-apoysies-apenanti-ston-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_8709.jpg",
-    "label": "ΠΟΛΟ",
-    "nid": 26085,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_8709.jpg?itok=CUTnxNW3",
-    "title": "Με τη Χόνβεντ ο Παναθηναϊκός στους «16» του EuroCup",
-    "url": "https://www.trifillakia.gr/polo/article/26085/me-ti-honvent-o-panathinaikos-stoys-16-toy-eurocup"
    }
   ],
   "rss_floor": 25103,
@@ -19634,6 +19634,12 @@
     "vb": "6314977894550467876"
    },
    "tries": 1
+  },
+  "news:26128": {
+   "at": 1797665835.8811994,
+   "claim": "50460548637",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
