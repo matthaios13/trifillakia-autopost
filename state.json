@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/palaimaxoi.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26159,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/palaimaxoi.jpg?itok=nJgqPPY2",
+    "title": "Οι Παλαίμαχοι του Παναθηναϊκού νίκησαν 1-0 τους Παλαίμαχους του Άγιαξ το 2000",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26159/oi-palaimahoi-toy-panathinaikoy-nikisan-1-0-toys-palaimahoys-toy-agiax-to"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-19-at-22.34.26.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26158,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kamperidis-dilosis-bayern-giampoysele-2026-12-19.jpg?itok=QhsrE-np",
     "title": "Καμπερίδης μετά τη νίκη στο Μόναχο: «Το γήπεδο ήταν του Παναθηναϊκού»",
     "url": "https://www.trifillakia.gr/mpasket/article/26114/kamperidis-meta-ti-niki-sto-monaho-to-gipedo-itan-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kritiki-paiktwn-pao-bayern-bonga-fransisko-2026-12-19.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26113,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kritiki-paiktwn-pao-bayern-bonga-fransisko-2026-12-19.jpg?itok=Rn2PtRr1",
-    "title": "Οι βαθμολογίες των παικτών του Παναθηναϊκού στο Μόναχο: Εννιάρια Φρανσίσκο και Μπόνγκα",
-    "url": "https://www.trifillakia.gr/mpasket/article/26113/oi-vathmologies-ton-paikton-toy-panathinaikoy-sto-monaho-enniaria-fransisko"
    }
   ],
   "rss_floor": 25103,
