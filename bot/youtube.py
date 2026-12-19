@@ -54,6 +54,7 @@ def video(vid):
     if r.status_code != 200:
         return None
     page = r.text
+    print("YTDBG", vid, len(page), "live" if '"isLiveNow":true' in page else "-", "consent" if "consent.youtube" in page else "-", "title" if "<title>" in page else "-", flush=True)
     m = re.search(r'"scheduledStartTime":"(\d+)"', page)
     t = re.search(r'<meta name="title" content="([^"]*)"', page) or re.search(r"<title>(.*?) - YouTube</title>", page)
     title = html.unescape(t.group(1)).strip() if t else ""
