@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ev.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26154,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ev.jpg?itok=TVx8QE_l",
+    "title": "Saint Patrick High School του Σικάγο: η παράδοση των Shamrocks",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26154/saint-patrick-high-school-toy-sikago-i-paradosi-ton-shamrocks"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/adsasd.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26152,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ataman-eimai-o-pio-epitychimenos-tis-teleytaias-dekaetias-20261211-0118_0.jpg?itok=_jBGr7s4",
     "title": "Το SAP Garden έγινε ΟΑΚΑ: «Χόρτο μαγικό» με 5.000 πράσινους στο Μόναχο",
     "url": "https://www.trifillakia.gr/mpasket/article/26109/to-sap-garden-egine-oaka-horto-magiko-me-5000-prasinoys-sto-monaho"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-michailovits-den-yponomeysa-pote-ton-omprantovits-20261217-1420_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26108,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-michailovits-den-yponomeysa-pote-ton-omprantovits-20261217-1420_0.jpg?itok=-D7ahhbP",
-    "title": "Ομπράντοβιτς: «Να μοιραστούμε τη μπάλα και να μειώσουμε τα λάθη»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26108/omprantovits-na-moirastoyme-ti-mpala-kai-na-meiosoyme-ta-lathi"
    }
   ],
   "rss_floor": 25103,
@@ -20133,6 +20133,12 @@
     "vb": "6315190802366002273"
    },
    "tries": 1
+  },
+  "news:26155": {
+   "at": 1797716597.1652565,
+   "claim": "50542631384",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
