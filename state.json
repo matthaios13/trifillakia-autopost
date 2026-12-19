@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26143,
+  "last": 26145,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -515,6 +515,50 @@
    "round": "11η Αγωνιστική",
    "since": 1797699203.7362072,
    "team": "basketball_w"
+  },
+  "tb:n9Jny9HD": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "QN7ZELZa",
+    "away_score": 3,
+    "comp": "Βόλεϊ Λιγκ Γυναίκες",
+    "comp_full": "ΕΛΛΑΔΑ: Βόλεϊ Λιγκ Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/EZDtu9kD-0MW90Vjr.png",
+    "home": "Ελπίς Αμπελοκήπων",
+    "home_id": "fwyGvOYF",
+    "home_score": 1,
+    "id": "n9Jny9HD",
+    "info": "",
+    "periods": [
+     [
+      11,
+      25
+     ],
+     [
+      25,
+      23
+     ],
+     [
+      19,
+      25
+     ],
+     [
+      18,
+      25
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "jTxgo5Qi",
+    "start": 1797694200,
+    "status": "3",
+    "tour_id": "29oD32v5",
+    "tour_path": "/volleyball/greece/volley-league-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 11",
+   "round": "11η Αγωνιστική",
+   "since": 1797702072.4379582,
+   "team": "volley_w"
   },
   "tb:nFbJlRAM": {
    "ev": {
@@ -19872,6 +19916,12 @@
    },
    "tries": 1
   },
+  "news:26144": {
+   "at": 1797702208.4114513,
+   "claim": "50518626088",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22595,6 +22645,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:55557",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/19/5509587-1.jpg",
+    "imported": 1797702072.4379582,
     "link": "https://www.pao1908.com/nea/perase-apo-ton-agio-dimitrio/",
     "source": "pao1908.com",
     "subtitle": "Η άμυνα του δεύτερου ημιχρόνου, με μόλις 18 πόντους παθητικό, έδωσε στο τριφύλλι την επικράτηση στον Άγιο Δημήτριο.",
@@ -23194,6 +23245,7 @@
     "feature": true,
     "guid": "bala24.gr:96505",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-pellistri-myalo-moy-einai-ston-panathinaiko-2026-12-18.jpg",
+    "imported": 1797702072.4379582,
     "link": "https://bala24.gr/pelistri-gia-tis-fimes-to-myalo-mou-einai-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Ουρουγουανός εξωτερικός απορρίπτει τα σενάρια για Πενιαρόλ, λέει ότι ήρθε για να γίνει πρωταθλητής και δηλώνει έτοιμος να παίξει και στις δύο πλευρές.",
