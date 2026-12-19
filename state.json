@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-19-at-22.34.26.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26158,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-19-at-22.34.26.jpg?itok=j1mkXtlq",
+    "title": "Τελικοί σε όλες τις κατηγορίες κιλών για την πυγμαχία του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26158/telikoi-se-oles-tis-katigories-kilon-gia-tin-pygmahia-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5510914-1.jpg",
     "label": "ΠΟΛΟ",
     "nid": 26157,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kritiki-paiktwn-pao-bayern-bonga-fransisko-2026-12-19.jpg?itok=Rn2PtRr1",
     "title": "Οι βαθμολογίες των παικτών του Παναθηναϊκού στο Μόναχο: Εννιάρια Φρανσίσκο και Μπόνγκα",
     "url": "https://www.trifillakia.gr/mpasket/article/26113/oi-vathmologies-ton-paikton-toy-panathinaikoy-sto-monaho-enniaria-fransisko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/zeljiko.png",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26112,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/zeljiko.png?itok=eRiawrI6",
-    "title": "Ομπράντοβιτς: «Είμαι πολύ χαρούμενος που έχω τον Μπόνγκα - Παίξαμε επιθετική άμυνα»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26112/omprantovits-eimai-poly-haroymenos-poy-eho-ton-mpongka-paixame-epithetiki"
    }
   ],
   "rss_floor": 25103,
@@ -21310,7 +21310,8 @@
    "tries": 1
   },
   "tb:nFbJlRAM": {
-   "at": 1797718081.5948696,
+   "at": 1797720172.0297806,
+   "claim": "50549116877",
    "first": 1797718081.5948696,
    "nets": {
     "fb": "349363601832677_1798433888950042",
@@ -21318,7 +21319,6 @@
     "ig": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AWE3m_cPCd9U6poBcSfQoPW'}",
     "igs": "18119007050191135"
    },
-   "retry_at": 1797719881.5948696,
    "tries": 0
   },
   "tb:nJtaJoxq": {
