@@ -472,6 +472,50 @@
    "since": 1797627274.236128,
    "team": "basketball"
   },
+  "tb:baVMIn8F": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "plqPE4do",
+    "away_score": 70,
+    "comp": "WBL1 Γυναίκες",
+    "comp_full": "ΕΛΛΑΔΑ: WBL1 Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/SlpLdpW1-2Nr2qbEt.png",
+    "home": "Κρόνος",
+    "home_id": "8Qt5EiIK",
+    "home_score": 49,
+    "id": "baVMIn8F",
+    "info": "",
+    "periods": [
+     [
+      19,
+      20
+     ],
+     [
+      12,
+      24
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      13,
+      14
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "h4wjf39b",
+    "start": 1797692400,
+    "status": "3",
+    "tour_id": "dMKU41qj",
+    "tour_path": "/basketball/greece/wbl1-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 11",
+   "round": "11η Αγωνιστική",
+   "since": 1797699203.7362072,
+   "team": "basketball_w"
+  },
   "tb:nFbJlRAM": {
    "ev": {
     "away": "Μπράιτον",
@@ -21711,7 +21755,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "panathinaikanea.gr:san-simera-2026-12-05",
    "totalbasket.gr:73282",
    "totalbasket.gr:73296",
    "totalbasket.gr:73305",
@@ -22110,7 +22153,8 @@
    "totalbasket.gr:76502",
    "bala24.gr:96507",
    "totalbasket.gr:76686",
-   "totalbasket.gr:76682"
+   "totalbasket.gr:76682",
+   "bala24.gr:96505"
   ],
   "done_titles": [
    "Λαζαράκος και Λουκόπουλος στους Διασυλλογικούς Αγώνες Αεροβόλων Όπλων",
@@ -22522,6 +22566,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76686",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-delimpaltadakis-oi-apantiseis-tha-dothoyn-thesmika-kai-dikas-20261219-1620.jpg",
+    "imported": 1797699203.7362072,
     "link": "https://totalbasket.gr/delibaltadakis-oi-apantiseis-tha-dothoun-thesmika-kai-dikastika/",
     "source": "totalbasket.gr",
     "subtitle": "Ο υποψήφιος μιλά για «ίσες αποστάσεις» από όλους και υπόσχεται ελληνικό μπάσκετ που θα προχωρήσει από την επόμενη μέρα",
@@ -22542,6 +22587,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76682",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-agonia-gia-ton-giampoysele-pigaino-me-to-chamogelo-moy-20261219-1619.jpg",
+    "imported": 1797699203.7362072,
     "link": "https://totalbasket.gr/agonia-gia-ton-giabousele-pigaino-me-to-chamogelo-mou/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος μεγαλόσωμος περιμένει τα αποτελέσματα των εξετάσεων μετά το ματς στο Μόναχο.",
@@ -23119,6 +23165,7 @@
     "feature": true,
     "guid": "bala24.gr:96507",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-nistroup-dilosis-braiton-livai-2026-12-18.jpg",
+    "imported": 1797699203.7362072,
     "link": "https://bala24.gr/nistroup-o-livai-den-tha-paixei-allo-fetos-ebistevomai-ton-kotsoli/",
     "source": "bala24.gr",
     "subtitle": "Ο Δανός προπονητής δήλωσε ικανοποιημένος από την 13η θέση στη League Phase, ανέφερε ότι ο στόχος της οκτάδας χάθηκε στο φινάλε και ότι ο Γκαρσία δεν θα αγωνιστεί ξανά το 2026.",
