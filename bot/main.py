@@ -320,10 +320,33 @@ def standings_rows(ev):
     return next((g for g in groups if any(r["id"] in ids for r in g)), [])
 
 
+def live_tick():
+    """Πρώτο βήμα κάθε εκτέλεσης: ενημερώνει ΑΜΕΣΑ το docs/live.json (το κουτί «Live Τώρα» του site) και το ανεβάζει,
+    χωρίς να περιμένει τις αναρτήσεις/ειδήσεις (που κρατούν 8-12′ και συχνά ακυρώνονται)."""
+    shows = youtube.upcoming()
+    write_live(shows)
+    if not CI:
+        return
+    for _ in range(4):
+        _git("add", "docs/live.json")
+        if _git("diff", "--cached", "--quiet").returncode == 0:
+            return
+        _git("commit", "-q", "-m", "live.json")
+        if _git("push", "-q", "origin", "HEAD:main").returncode == 0:
+            return
+        _git("fetch", "-q", "origin", "main")
+        _git("reset", "-q", "--mixed", "origin/main")
+        time.sleep(2)
+
+
 def run(dry=False):
     st = load_state()
     now = time.time()
     dry = dry or not meta.configured()
+    try:
+        live_tick()
+    except Exception as e:  # noqa: BLE001
+        log("Σφάλμα live_tick", e)
     if dry:
         log("Χωρίς κλειδιά Meta: οι κάρτες γράφονται μόνο στο out/ (δεν αναρτώνται).")
 
