@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ostiko-oidima-sto-gonato-gia-ton-giampoysele-choris-megali-z-20261219-1830.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26150,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ostiko-oidima-sto-gonato-gia-ton-giampoysele-choris-megali-z-20261219-1830.jpg?itok=Iz5CFtkO",
+    "title": "Οστικό οίδημα στο γόνατο για τον Γιαμπουσέλε, χωρίς μεγάλη ζημιά",
+    "url": "https://www.trifillakia.gr/mpasket/article/26150/ostiko-oidima-sto-gonato-gia-ton-giampoysele-horis-megali-zimia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_2456.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26149,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pao-opadoi-sap-garden-bayern-2026-12-18.jpg?itok=q39xVDJ3",
     "title": "«Πρασινίζει» το SAP Garden: Δυναμικό παρών των οπαδών του Παναθηναϊκού στο Μόναχο",
     "url": "https://www.trifillakia.gr/mpasket/article/26105/prasinizei-to-sap-garden-dynamiko-paron-ton-opadon-toy-panathinaikoy-sto"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-ekloges-eok-dorodokia-ypopsifios-sdna-2026-12-18.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26104,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-ekloges-eok-dorodokia-ypopsifios-sdna-2026-12-18.jpg?itok=gEDWGATq",
-    "title": "Εκλογές ΕΟΚ: Κατηγορία για δωροδοκία σε υποψήφιο πρόεδρο, τρέχουν οι εξελίξεις!",
-    "url": "https://www.trifillakia.gr/mpasket/article/26104/ekloges-eok-katigoria-gia-dorodokia-se-ypopsifio-proedro-trehoyn-oi-exelixeis"
    }
   ],
   "rss_floor": 25103,
@@ -20046,6 +20046,12 @@
     "vb": "6315163110794778683"
    },
    "retry_at": 1797711791.8118088,
+   "tries": 0
+  },
+  "news:26151": {
+   "at": 1797709994.8099456,
+   "claim": "50531560394",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
