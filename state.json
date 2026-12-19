@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-dortmundfc-ee99c3.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26129,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-dortmundfc-ee99c3.jpg?itok=TefzH7Vh",
+    "title": "ELABET: Η Ντόρτμουντ έχει «Ενισχυμένο» Bet Builder ποτισμένο με γκολ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26129/elabet-i-ntortmoynt-ehei-enishymeno-bet-builder-potismeno-me"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-juveroma-5e1c0a.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26128,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-inter-fc-bb515b.jpg?itok=FF5SFs-D",
     "title": "ELABET: Bet Builder αντίδρασης για την Ίντερ στο Λέτσε",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26088/elabet-bet-builder-antidrasis-gia-tin-inter-sto-letse"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-baskoniabc-c318f0.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26087,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-baskoniabc-c318f0.jpg?itok=_v8GT5db",
-    "title": "ELABET: Μπασκόνια – Παρί: Ταχύτητα, επιθετική τρέλα και «Ενισχύσεις»",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26087/elabet-mpaskonia-pari-tahytita-epithetiki-trela-kai-enishyseis"
    }
   ],
   "rss_floor": 25103,
@@ -19656,6 +19656,12 @@
     "vb": "6314978144803616175"
    },
    "tries": 1
+  },
+  "news:26130": {
+   "at": 1797665895.5067046,
+   "claim": "50460548637",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
