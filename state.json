@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5509587-1.jpg",
+    "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
+    "nid": 26144,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5509587-1.jpg?itok=vWN0mSeF",
+    "title": "Άνετη νίκη του Παναθηναϊκού επί του Κρόνου με 49-70",
+    "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/26144/aneti-niki-toy-panathinaikoy-epi-toy-kronoy-me-49-70"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-nistroup-dilosis-braiton-livai-2026-12-18.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26143,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sylvain-francisco-pao-bayern-monacho-2026-12-18.jpg?itok=1tekX33q",
     "title": "Στο Μόναχο από χθες ο Φρανσίσκο, έτοιμος για το ματς με την Μπάγερν",
     "url": "https://www.trifillakia.gr/mpasket/article/26099/sto-monaho-apo-hthes-o-fransisko-etoimos-gia-to-mats-me-tin-mpagern"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/tutu_deals_logo_blue_background-1_page-0001-1-e1797600188162.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26098,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/tutu_deals_logo_blue_background-1_page-0001-1-e1797600188162.jpg?itok=MDA0q6Kc",
-    "title": "Νέος χορηγός του Παναθηναϊκού η TUTU DEALS",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26098/neos-horigos-toy-panathinaikoy-i-tutu-deals"
    }
   ],
   "rss_floor": 25103,
@@ -19926,6 +19926,12 @@
     "vb": "6315130631034047709"
    },
    "tries": 1
+  },
+  "news:26145": {
+   "at": 1797702250.8458886,
+   "claim": "50518626088",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
