@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-juveroma-5e1c0a.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26128,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-juveroma-5e1c0a.jpg?itok=DYR3VhHu",
+    "title": "ELABET: Ρόμα – Γιουβέντους με «combo» ισορροπίας στη Ρώμη",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26128/elabet-roma-gioyventoys-me-combo-isorropias-sti-romi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_9674.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26127,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-baskoniabc-c318f0.jpg?itok=_v8GT5db",
     "title": "ELABET: Μπασκόνια – Παρί: Ταχύτητα, επιθετική τρέλα και «Ενισχύσεις»",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26087/elabet-mpaskonia-pari-tahytita-epithetiki-trela-kai-enishyseis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96546.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26086,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96546.jpg?itok=fsrI3OPE",
-    "title": "Ηρακλής: Με τρεις σημαντικές απουσίες απέναντι στον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26086/iraklis-me-treis-simantikes-apoysies-apenanti-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -19645,6 +19645,12 @@
     "vb": "6314978019320051601"
    },
    "tries": 1
+  },
+  "news:26129": {
+   "at": 1797665865.8386557,
+   "claim": "50460548637",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
