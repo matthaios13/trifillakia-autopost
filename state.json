@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26179,
+  "last": 26183,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20482,6 +20482,12 @@
    },
    "tries": 1
   },
+  "news:26180": {
+   "at": 1797788806.9469235,
+   "claim": "50658599355",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23247,6 +23253,7 @@
     "category": "Ποδόσφαιρο Γυναικών",
     "guid": "pao1908.com:55628",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/20/5512614-scaled.jpg",
+    "imported": 1797788723.6600332,
     "link": "https://www.pao1908.com/nea/niki-me-anatropi-ston-volo/",
     "source": "pao1908.com",
     "subtitle": "Το τριφύλλι ισοφάρισε δύο φορές και με σουτ της Νταρζάνου στο 78′ πήρε το προβάδισμα, που κράτησε μέχρι το φινάλε.",
@@ -23267,6 +23274,7 @@
     "feature": false,
     "guid": "totalbasket.gr:76992",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-news-c12378fc04944e3b.jpg",
+    "imported": 1797788723.6600332,
     "link": "https://totalbasket.gr/i-bagern-dielyse-tin-ourago-kai-strefetai-ston-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Έκτη συνεχόμενη νίκη στο γερμανικό πρωτάθλημα για τους Βαυαρούς, με το βλέμμα στο SAP Garden",
@@ -23285,6 +23293,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55621",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/20/bc2218f4-aecc-4bea-a6da-25b04f010203.jpg",
+    "imported": 1797788723.6600332,
     "link": "https://www.pao1908.com/nea/o-panathinaikos-sikose-to-31o-protathlima-stin-pygmaxia/",
     "source": "pao1908.com",
     "subtitle": "Τέσσερα χρυσά μετάλλια στους τελικούς της Κυριακής στον Ωρωπό και για πρώτη φορά στην ιστορία τελικός σε κάθε κατηγορία κιλών στους άνδρες.",
@@ -23305,6 +23314,7 @@
     "feature": true,
     "guid": "totalbasket.gr:76980",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-giampoysele-oi-filoi-mas-elegan-na-kerdisoyme-ton-olympiako-20261220-1619.jpg",
+    "imported": 1797788723.6600332,
     "link": "https://totalbasket.gr/giabousele-oi-filoi-mas-elegan-na-kerdisoume-ton-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Στο βίντεο εμφανίζεται και ο Λεσόρ, με πλάνα από την προετοιμασία έως το φινάλε του ντέρμπι.",
