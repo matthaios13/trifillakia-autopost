@@ -516,6 +516,38 @@
    "since": 1797627274.236128,
    "team": "basketball"
   },
+  "tb:Cj9DBCPM": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "U133kB5D",
+    "away_score": 3,
+    "comp": "Α Κατηγορία Γυναίκες",
+    "comp_full": "ΕΛΛΑΔΑ: Α Κατηγορία Γυναίκες",
+    "comp_logo": "https://static.flashscore.com/res/image/data/23Uj7yU1-GtRBqEeI.png",
+    "home": "Βόλος",
+    "home_id": "OKnkTp6k",
+    "home_score": 2,
+    "id": "Cj9DBCPM",
+    "info": "",
+    "periods": [
+     [
+      1,
+      2
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "QXBBUtBt",
+    "start": 1797771600,
+    "status": "3",
+    "tour_id": "2i9trvQh",
+    "tour_path": "/football/greece/division-a-women/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 10",
+   "round": "10η Αγωνιστική",
+   "since": 1797784241.0663729,
+   "team": "football_w"
+  },
   "tb:M3Hgdcig": {
    "ev": {
     "away": "Φοίνικας Σύρου",
@@ -20664,6 +20696,12 @@
     "igs": "18154478818560034"
    },
    "tries": 1
+  },
+  "tb:Cj9DBCPM": {
+   "at": 1797785099.9132981,
+   "claim": "50650583072",
+   "nets": {},
+   "tries": 0
   },
   "tb:CncRmqpm": {
    "at": 1795021671.8777733,
