@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bc2218f4-aecc-4bea-a6da-25b04f010203.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26182,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bc2218f4-aecc-4bea-a6da-25b04f010203.jpg?itok=TxBk0ONt",
+    "title": "Στο 31ο πρωτάθλημα Ελλάδας ανέβηκε ο Παναθηναϊκός στην πυγμαχία",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26182/sto-31o-protathlima-elladas-anevike-o-panathinaikos-stin-pygmahia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-c12378fc04944e3b.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26181,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/livai.jpg?itok=M7yg6XOT",
     "title": "Πλήγμα με Λιβάι Γκαρσία: Εκτός για τέσσερις έως πέντε εβδομάδες",
     "url": "https://www.trifillakia.gr/podosfairo/article/26136/pligma-me-livai-gkarsia-ektos-gia-tesseris-eos-pente-evdomades"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5508619-scaled.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26135,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5508619-scaled.jpg?itok=nZeNdm0l",
-    "title": "Πρώτη νίκη στο πρωτάθλημα για το μπάσκετ με αμαξίδιο του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26135/proti-niki-sto-protathlima-gia-to-mpasket-me-amaxidio-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -20514,6 +20514,12 @@
     "vb": "6315494143166116752"
    },
    "tries": 1
+  },
+  "news:26183": {
+   "at": 1797788919.5009797,
+   "claim": "50658599355",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
