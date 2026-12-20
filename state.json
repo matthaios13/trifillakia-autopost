@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nistroup-protathlima-stohos-dilosi-2026-12-20.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26185,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-protathlima-stohos-dilosi-2026-12-20.jpg?itok=6rIpL-6X",
+    "title": "Νίστρουπ: «Ξεκάθαρος στόχος το Πρωτάθλημα, θα κάνουμε τα πάντα για να παρουσιαστούμε καλύτεροι»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26185/nistroyp-xekatharos-stohos-to-protathlima-tha-kanoyme-ta-panta-gia-na"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96961.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26184,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-delimpaltadakis-oi-apantiseis-tha-dothoyn-thesmika-kai-dikas-20261219-1620.jpg?itok=c6H49dqc",
     "title": "Δελημπαλταδάκης: «Οι απαντήσεις θα δοθούν θεσμικά και δικαστικά»",
     "url": "https://www.trifillakia.gr/mpasket/article/26140/delimpaltadakis-oi-apantiseis-tha-dothoyn-thesmika-kai-dikastika"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkant-poly-dyskoli-apostoli-i-athina-gia-ti-doxa-leykadas-el-20261219-1500.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26138,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkant-poly-dyskoli-apostoli-i-athina-gia-ti-doxa-leykadas-el-20261219-1500.jpg?itok=tXv2In-2",
-    "title": "Γκαντ: «Πολύ δύσκολη αποστολή η Αθήνα για τη Δόξα Λευκάδας Elabet»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26138/gkant-poly-dyskoli-apostoli-i-athina-gia-ti-doxa-leykadas-elabet"
    }
   ],
   "rss_floor": 25103,
@@ -20549,6 +20549,12 @@
     "vb": "6315513394244603946"
    },
    "retry_at": 1797795305.895769,
+   "tries": 0
+  },
+  "news:26186": {
+   "at": 1797793508.3885128,
+   "claim": "50666636068",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
