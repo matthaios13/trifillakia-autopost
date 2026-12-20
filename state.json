@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96874.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26172,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96874.jpg?itok=g4LF8GVj",
+    "title": "Παναθηναϊκός: Οδηγίες προς τους φιλάθλους για την αναμέτρηση με τον Ηρακλή",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26172/panathinaikos-odigies-pros-toys-filathloys-gia-tin-anametrisi-me-ton-irakli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/alexakis-greece.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26171,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-19-retro.jpg?itok=JPrMQJmn",
     "title": "Σαν σήμερα, 19 Δεκεμβρίου: Παναθηναϊκός – Ντινάμο Μινσκ 4-0 (2024)",
     "url": "https://www.trifillakia.gr/san-simera/article/26126/san-simera-19-dekemvrioy-panathinaikos-ntinamo-minsk-4-0-2024"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-bonga-epithetiki-amyna-2026-12-19.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26124,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-bonga-epithetiki-amyna-2026-12-19.jpg?itok=4W-EEhMZ",
-    "title": "Ομπράντοβιτς: «Είμαι πολύ χαρούμενος που έχω τον Μπόνγκα – Παίξαμε επιθετική άμυνα»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26124/omprantovits-eimai-poly-haroymenos-poy-eho-ton-mpongka-paixame-epithetiki"
    }
   ],
   "rss_floor": 25103,
@@ -20341,6 +20341,12 @@
     "vb": "6315405222258092519"
    },
    "tries": 1
+  },
+  "news:26173": {
+   "at": 1797767718.7931993,
+   "claim": "50620338627",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
