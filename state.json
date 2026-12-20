@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26194,
+  "last": 26196,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20624,7 +20624,8 @@
    "tries": 1
   },
   "news:26184": {
-   "at": 1797804417.93553,
+   "at": 1797806816.9734612,
+   "claim": "50689337210",
    "first": 1797792459.8437822,
    "nets": {
     "fb": "349363601832677_1799403752186389",
@@ -20632,7 +20633,6 @@
     "igs": "18122150377815290",
     "vb": "6315509006750471663"
    },
-   "retry_at": 1797806217.93553,
    "tries": 0
   },
   "news:26185": {
@@ -23538,6 +23538,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77050",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-20261220-2219.jpg",
+    "imported": 1797806701.945761,
     "link": "https://totalbasket.gr/o-panathinaikos-ypoklithike-ston-fasoula-thriamvos-kata-tou-systimatos/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Παναθηναϊκός σημειώνει ότι ο Φασούλας είχε βρεθεί απέναντι στον Λιόλιο και στις δύο προηγούμενες εκλογικές αναμετρήσεις.",
@@ -23557,6 +23558,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55644",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-55644.jpg",
+    "imported": 1797806701.945761,
     "link": "https://www.pao1908.com/deltia-typoy/to-prasino-programma-tis-evdomadas-161/",
     "source": "pao1908.com",
     "subtitle": "Έξι αγώνες σε τρεις ημέρες για τα τμήματα του Παναθηναϊκού, με τον δεύτερο τελικό του Novibet League Cup «Νίκος Σαμαράς» την Τρίτη στο Κλειστό Ρέντη.",
