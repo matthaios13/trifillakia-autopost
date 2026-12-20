@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/952477684_1009289398486944_7801773187027955236_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26168,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/952477684_1009289398486944_7801773187027955236_n.jpg?itok=zfGdc8vA",
+    "title": "Χάλκινο μετάλλιο για την Παυλοπούλου στο Κύπελλο Νεανίδων",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26168/halkino-metallio-gia-tin-paylopoyloy-sto-kypello-neanidon"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-atalantafc-8b0796_0.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26166,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-panathinaikos-stoys-opadoys-toy-vapsate-alli-mia-poli-pras-20261218-2317.jpg?itok=Alt6643t",
     "title": "Ο Παναθηναϊκός στους οπαδούς του: «Βάψατε άλλη μια πόλη πράσινη!»",
     "url": "https://www.trifillakia.gr/mpasket/article/26121/o-panathinaikos-stoys-opadoys-toy-vapsate-alli-mia-poli-prasini"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gkavel-meta-to-monacho-sygcharitiria-ston-panathinaiko-20261218-2319.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26120,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkavel-meta-to-monacho-sygcharitiria-ston-panathinaiko-20261218-2319.jpg?itok=WzBCUhdd",
-    "title": "Γκαβέλ μετά το Μόναχο: «Συγχαρητήρια στον Παναθηναϊκό»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26120/gkavel-meta-to-monaho-sygharitiria-ston-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -20297,6 +20297,12 @@
     "vb": "6315372133172101134"
    },
    "tries": 1
+  },
+  "news:26169": {
+   "at": 1797759830.230455,
+   "claim": "50608775627",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
