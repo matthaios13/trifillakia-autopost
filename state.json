@@ -20690,7 +20690,8 @@
    "tries": 1
   },
   "news:26191": {
-   "at": 1797806866.7170608,
+   "at": 1797808775.5260453,
+   "claim": "50689866561",
    "first": 1797799744.0025113,
    "nets": {
     "fb": "349363601832677_1799495502177214",
@@ -20698,7 +20699,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'Adu977cBgQ5aDdTKgN1L6iT'}",
     "vb": "6315539558613034149"
    },
-   "retry_at": 1797808666.7170608,
    "tries": 0
   },
   "news:26192": {
@@ -23560,7 +23560,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77050",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-20261220-2219.jpg",
-    "imported": 1797806701.945761,
+    "imported": 1797808688.767893,
     "link": "https://totalbasket.gr/o-panathinaikos-ypoklithike-ston-fasoula-thriamvos-kata-tou-systimatos/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Παναθηναϊκός σημειώνει ότι ο Φασούλας είχε βρεθεί απέναντι στον Λιόλιο και στις δύο προηγούμενες εκλογικές αναμετρήσεις.",
@@ -23580,7 +23580,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55644",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-55644.jpg",
-    "imported": 1797806701.945761,
+    "imported": 1797808688.767893,
     "link": "https://www.pao1908.com/deltia-typoy/to-prasino-programma-tis-evdomadas-161/",
     "source": "pao1908.com",
     "subtitle": "Έξι αγώνες σε τρεις ημέρες για τα τμήματα του Παναθηναϊκού, με τον δεύτερο τελικό του Novibet League Cup «Νίκος Σαμαράς» την Τρίτη στο Κλειστό Ρέντη.",
