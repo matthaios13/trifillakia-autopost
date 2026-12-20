@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_20.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26164,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_20.jpg?itok=j2oD_WIF",
+    "title": "ELABET: “Ενωσίτικο” Bet Builder στη Θεσσαλονίκη και «Ενίσχυση» στην Άρσεναλ στο ντέρμπι της Premier",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26164/elabet-enositiko-bet-builder-sti-thessaloniki-kai-enishysi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-panathinaikosfc-cdbfd6.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26163,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-euroleague-panorama-18i-agonistiki-2026-12-19.jpg?itok=1FNh9e8z",
     "title": "Euroleague: Το πανόραμα της 18ης αγωνιστικής μετά τις νίκες Παναθηναϊκού και Ολυμπιακού",
     "url": "https://www.trifillakia.gr/mpasket/article/26118/euroleague-to-panorama-tis-18is-agonistikis-meta-tis-nikes-panathinaikoy-kai"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-grant-dilosi-amyna-pao-bayern-2026-12-19.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26117,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-grant-dilosi-amyna-pao-bayern-2026-12-19.jpg?itok=CCt8rHxP",
-    "title": "Γκραντ: «Όταν παίζουμε όλοι μαζί στην άμυνα, είμαστε πραγματικά ο εαυτός μας»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26117/gkrant-otan-paizoyme-oloi-mazi-stin-amyna-eimaste-pragmatika-o-eaytos-mas"
    }
   ],
   "rss_floor": 25103,
@@ -20230,6 +20230,12 @@
     "vb": "6315343290290903160"
    },
    "tries": 1
+  },
+  "news:26165": {
+   "at": 1797752953.4790516,
+   "claim": "50597578350",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
