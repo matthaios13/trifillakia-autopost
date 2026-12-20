@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-c12378fc04944e3b.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26181,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-c12378fc04944e3b.jpg?itok=IQePAl3s",
+    "title": "Η Μπάγερν «διέλυσε» την ουραγό και στρέφεται στον Ολυμπιακό",
+    "url": "https://www.trifillakia.gr/mpasket/article/26181/i-mpagern-dielyse-tin-oyrago-kai-strefetai-ston-olympiako"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5512614-scaled.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
     "nid": 26180,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5508619-scaled.jpg?itok=nZeNdm0l",
     "title": "Πρώτη νίκη στο πρωτάθλημα για το μπάσκετ με αμαξίδιο του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26135/proti-niki-sto-protathlima-gia-to-mpasket-me-amaxidio-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-to-doro-toy-nan-se-mikro-opado-toy-panathinaikoy-sto-monacho-20261219-0918.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26133,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-to-doro-toy-nan-se-mikro-opado-toy-panathinaikoy-sto-monacho-20261219-0918.jpg?itok=z1r_PJu-",
-    "title": "Το δώρο του Ναν σε μικρό οπαδό του Παναθηναϊκού στο Μόναχο",
-    "url": "https://www.trifillakia.gr/mpasket/article/26133/to-doro-toy-nan-se-mikro-opado-toy-panathinaikoy-sto-monaho"
    }
   ],
   "rss_floor": 25103,
@@ -20503,6 +20503,12 @@
     "vb": "6315493967167644550"
    },
    "tries": 1
+  },
+  "news:26182": {
+   "at": 1797788877.70109,
+   "claim": "50658599355",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
