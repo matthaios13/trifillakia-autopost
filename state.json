@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-20-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 26160,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-20-retro.jpg?itok=z4VWYhl_",
+    "title": "Σαν σήμερα, 20 Δεκεμβρίου: Μονακό – Παναθηναϊκός 90-91 (2023)",
+    "url": "https://www.trifillakia.gr/san-simera/article/26160/san-simera-20-dekemvrioy-monako-panathinaikos-90-91-2023"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/palaimaxoi.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26159,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-bonga-dilosi-stathrotita-sygkentrosi-amyna-2026-12-19.jpg?itok=uERFY0ZX",
     "title": "Μπόνγκα μετά το 5/5 στα τρίποντα: «Σταθερότητα, συγκέντρωση και καλή άμυνα»",
     "url": "https://www.trifillakia.gr/mpasket/article/26115/mpongka-meta-to-55-sta-triponta-statherotita-sygkentrosi-kai-kali-amyna"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kamperidis-dilosis-bayern-giampoysele-2026-12-19.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26114,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-kamperidis-dilosis-bayern-giampoysele-2026-12-19.jpg?itok=QhsrE-np",
-    "title": "Καμπερίδης μετά τη νίκη στο Μόναχο: «Το γήπεδο ήταν του Παναθηναϊκού»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26114/kamperidis-meta-ti-niki-sto-monaho-to-gipedo-itan-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
