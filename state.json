@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-20261220-2219.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26195,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-20261220-2219.jpg?itok=s4LrO98B",
+    "title": "Ο Παναθηναϊκός «υποκλίθηκε» στον Φασούλα: Θρίαμβος κατά του συστήματος",
+    "url": "https://www.trifillakia.gr/mpasket/article/26195/o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-systimatos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-choris-giampoysele-kai-cheis-nteivis-stin-ntoym-20261220-2121.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26194,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ostiko-oidima-sto-gonato-gia-ton-giampoysele-choris-megali-z-20261219-1830.jpg?itok=Iz5CFtkO",
     "title": "Οστικό οίδημα στο γόνατο για τον Γιαμπουσέλε, χωρίς μεγάλη ζημιά",
     "url": "https://www.trifillakia.gr/mpasket/article/26150/ostiko-oidima-sto-gonato-gia-ton-giampoysele-horis-megali-zimia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_2456.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 26149,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_2456.jpg?itok=XrAP-Jbp",
-    "title": "Με 3-0 επί του Φοίνικα συνεχίζει αήττητος ο Παναθηναϊκός",
-    "url": "https://www.trifillakia.gr/volei-andron/article/26149/me-3-0-epi-toy-foinika-synehizei-aittitos-o-panathinaikos"
    }
   ],
   "rss_floor": 25103,
@@ -20749,6 +20749,12 @@
     "vb": "6315569791695048950"
    },
    "retry_at": 1797808752.11122,
+   "tries": 0
+  },
+  "news:26196": {
+   "at": 1797806955.3313804,
+   "claim": "50689337210",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
