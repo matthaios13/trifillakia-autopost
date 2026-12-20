@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96843.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26162,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96843.jpg?itok=aK_Zy5Yl",
+    "title": "Stoiximan Super League: Πού θα δείτε Άρης – ΑΕΚ, Παναθηναϊκός – Ηρακλής, Ολυμπιακός – Παναιτωλικός και τις υπόλοιπες αναμετρήσεις της 15ης αγωνιστικής",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26162/stoiximan-super-league-poy-tha-deite-aris-aek-panathinaikos-iraklis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-20-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26160,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-diaitites-partizan-olympiakos-mozzartsport-2026-12-19.jpg?itok=30cqtCjB",
     "title": "Στη Σερβία γράφουν ότι οι διαιτητές «φρέναραν» την Παρτιζάν στην Αθήνα",
     "url": "https://www.trifillakia.gr/mpasket/article/26116/sti-servia-grafoyn-oti-oi-diaitites-frenaran-tin-partizan-stin-athina"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-bonga-dilosi-stathrotita-sygkentrosi-amyna-2026-12-19.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26115,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-bonga-dilosi-stathrotita-sygkentrosi-amyna-2026-12-19.jpg?itok=uERFY0ZX",
-    "title": "Μπόνγκα μετά το 5/5 στα τρίποντα: «Σταθερότητα, συγκέντρωση και καλή άμυνα»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26115/mpongka-meta-to-55-sta-triponta-statherotita-sygkentrosi-kai-kali-amyna"
    }
   ],
   "rss_floor": 25103,
@@ -20208,6 +20208,12 @@
     "vb": "6315342965348745354"
    },
    "tries": 1
+  },
+  "news:26163": {
+   "at": 1797752876.348861,
+   "claim": "50597578350",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
