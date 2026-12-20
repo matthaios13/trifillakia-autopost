@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-panathinaikosfc-cdbfd6.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26163,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-panathinaikosfc-cdbfd6.jpg?itok=BjZZXYMV",
+    "title": "ELABET: Παναθηναϊκός – Ηρακλής με «Ενισχυμένα» γκολ σε γεμάτο Bet Builder",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26163/elabet-panathinaikos-iraklis-me-enishymena-gkol-se-gemato-bet"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96843.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26162,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-grant-dilosi-amyna-pao-bayern-2026-12-19.jpg?itok=CCt8rHxP",
     "title": "Γκραντ: «Όταν παίζουμε όλοι μαζί στην άμυνα, είμαστε πραγματικά ο εαυτός μας»",
     "url": "https://www.trifillakia.gr/mpasket/article/26117/gkrant-otan-paizoyme-oloi-mazi-stin-amyna-eimaste-pragmatika-o-eaytos-mas"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-diaitites-partizan-olympiakos-mozzartsport-2026-12-19.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26116,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-diaitites-partizan-olympiakos-mozzartsport-2026-12-19.jpg?itok=30cqtCjB",
-    "title": "Στη Σερβία γράφουν ότι οι διαιτητές «φρέναραν» την Παρτιζάν στην Αθήνα",
-    "url": "https://www.trifillakia.gr/mpasket/article/26116/sti-servia-grafoyn-oti-oi-diaitites-frenaran-tin-partizan-stin-athina"
    }
   ],
   "rss_floor": 25103,
@@ -20219,6 +20219,12 @@
     "vb": "6315343132562338723"
    },
    "tries": 1
+  },
+  "news:26164": {
+   "at": 1797752916.290407,
+   "claim": "50597578350",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
