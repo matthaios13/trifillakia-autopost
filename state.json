@@ -20276,7 +20276,8 @@
    "tries": 1
   },
   "news:26166": {
-   "at": 1797758851.5672157,
+   "at": 1797762315.313777,
+   "claim": "50612638229",
    "first": 1797756186.7026043,
    "nets": {
     "fb": "349363601832677_1798872402239524",
@@ -20284,7 +20285,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'AoMhW0VRVt-0W6CFDMCVN_d'}",
     "vb": "6315356866047026397"
    },
-   "retry_at": 1797760651.5672157,
    "tries": 0
   },
   "news:26168": {
@@ -22244,7 +22244,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:73591",
    "pao1908.com:55097",
    "totalbasket.gr:73502",
    "pao1908.com:55103",
@@ -22643,7 +22642,8 @@
    "totalbasket.gr:73555",
    "bala24.gr:93915",
    "bala24.gr:93920",
-   "pao1908.com:55615"
+   "pao1908.com:55615",
+   "pao1908.com:55094"
   ],
   "done_titles": [
    "Γρηγορίου: «Δεν μπορέσαμε να αντιδράσουμε – Ελπίζω ότι κάποιοι από τους τραυματίες θα επιστρέψουν μέσα στην εβδομάδα»",
@@ -23049,14 +23049,14 @@
   ],
   "items": [
    {
-    "added": 1797761370.9241564,
-    "body": "<p>Στην κορυφή του πολύ ισχυρού τουρνουά Sunway Sitges International Chess Festival 2026 στην Ισπανία ανέβηκε ο Δημήτρης Αλεξάκης, σκακιστής του τμήματος σκάκι του Παναθηναϊκού.</p><p>Ο Αλεξάκης κατέκτησε την πρώτη θέση χωρίς να γνωρίσει ήττα, συγκεντρώνοντας 8.5 πόντους σε 9 αγώνες. Στην πορεία του αντιμετώπισε πολύ δυνατούς αντιπάλους.</p><p><em>Πηγή: <a href=\"https://www.pao1908.com/nea/protia-gia-ton-dimitri-aleksaki-stin-ispania/\" target=\"_blank\" rel=\"noopener\">pao1908.com</a></em></p>",
+    "added": 1797762192.7015345,
+    "body": "<p>Στην πρώτη θέση του πολύ ισχυρού τουρνουά Sunway Sitges International Chess Festival 2026 στην Ισπανία ολοκλήρωσε τη διαδρομή του ο Δημήτρης Αλεξάκης, σκακιστής του τμήματος σκακιού του Παναθηναϊκού.</p><p>Ο Αλεξάκης δεν γνώρισε ήττα. Συγκέντρωσε 8.5 πόντους σε 9 αγώνες, έχοντας απέναντί του πολύ δυνατούς αντιπάλους.</p><p><em>Πηγή: <a href=\"https://www.pao1908.com/nea/protia-gia-ton-dimitri-aleksaki-stin-ispania/\" target=\"_blank\" rel=\"noopener\">pao1908.com</a></em></p>",
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55615",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/09/19/Alexakis-greece.jpg",
     "link": "https://www.pao1908.com/nea/protia-gia-ton-dimitri-aleksaki-stin-ispania/",
     "source": "pao1908.com",
-    "subtitle": "Ο σκακιστής του Παναθηναϊκού τερμάτισε αήττητος στην πρώτη θέση με 8.5 πόντους σε 9 αγώνες στην Ισπανία.",
+    "subtitle": "Ο σκακιστής του Παναθηναϊκού τερμάτισε αήττητος στην πρώτη θέση με 8.5 πόντους σε 9 αγώνες.",
     "tags": [
      "Παναθηναϊκός",
      "Σκάκι",
