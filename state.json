@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26159,
+  "last": 26160,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20187,6 +20187,12 @@
    },
    "tries": 1
   },
+  "news:26160": {
+   "at": 1797741774.4978662,
+   "claim": "50581915109",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -22903,6 +22909,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-20",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-20-retro.jpg",
+    "imported": 1797741629.8404982,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-20/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 20 Δεκεμβρίου 2023 ο Παναθηναϊκός νίκησε τη Μονακό με 91-90 εκτός έδρας, για την EuroLeague, 15η αγωνιστική.",
