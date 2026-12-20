@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26171,
+  "last": 26173,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20331,6 +20331,12 @@
    },
    "tries": 1
   },
+  "news:26172": {
+   "at": 1797767688.519744,
+   "claim": "50620338627",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23064,6 +23070,7 @@
     "feature": true,
     "guid": "bala24.gr:96874",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96874.jpg",
+    "imported": 1797766939.3618586,
     "link": "https://bala24.gr/panathinaikos-odigies-pros-tous-filathlous-gia-tin-anametrisi-me-ton-irakli/",
     "source": "bala24.gr",
     "subtitle": "Οδηγίες προς τους φιλάθλους του Παναθηναϊκού που θα βρεθούν στο ΟΑΚΑ για την αναμέτρηση με τον Ηρακλή (20/12) έδωσε η ΠΑΕ Παναθηναϊκός.",
@@ -23082,6 +23089,7 @@
     "feature": true,
     "guid": "bala24.gr:96871",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96871.jpg",
+    "imported": 1797766939.3618586,
     "link": "https://bala24.gr/panathinaikos-iraklis-allagi-tou-v%ce%84-voithou-diaititi/",
     "source": "bala24.gr",
     "subtitle": "Στην αντικατάσταση του β΄ βοηθού διαιτητή της αναμέτρησης Παναθηναϊκός - Ηρακλής προχώρησε η ΚΕΔ. Ο λόγος της αλλαγής.",
