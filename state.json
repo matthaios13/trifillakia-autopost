@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26174,
+  "last": 26177,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20363,6 +20363,12 @@
    },
    "tries": 1
   },
+  "news:26176": {
+   "at": 1797783246.206804,
+   "claim": "50648409983",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23107,6 +23113,7 @@
     "feature": true,
     "guid": "bala24.gr:96914",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96914.jpg",
+    "imported": 1797783165.38227,
     "link": "https://bala24.gr/iraklis-i-endekada-tou-matsari-apenanti-ston-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Βάλτερ Ματσάρι γνωστοποίησε την ενδεκάδα του Ηρακλή για την εκτός έδρας αναμέτρηση με τον Παναθηναϊκό.",
@@ -23126,6 +23133,7 @@
     "feature": true,
     "guid": "bala24.gr:96911",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-nistroup-dilosis-braiton-livai-2026-12-18.jpg",
+    "imported": 1797783165.38227,
     "link": "https://bala24.gr/panathinaikos-me-tettei-kai-ntesers-i-endekada-apenanti-ston-irakli/",
     "source": "bala24.gr",
     "subtitle": "Ο Τζέικομπ Νίστρουπ γνωστοποίησε την ενδεκάδα του Παναθηναϊκού για την αναμέτρηση με τον Ηρακλή στο ΟΑΚΑ.",
