@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5512614-scaled.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ ΓΥΝΑΙΚΩΝ",
+    "nid": 26180,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5512614-scaled.jpg?itok=hiEBXT76",
+    "title": "Ανατροπή και νίκη του Παναθηναϊκού στον Βόλο",
+    "url": "https://www.trifillakia.gr/podosfairo-gynaikon/article/26180/anatropi-kai-niki-toy-panathinaikoy-ston-volo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/teteitrifillkia.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26179,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-to-doro-toy-nan-se-mikro-opado-toy-panathinaikoy-sto-monacho-20261219-0918.jpg?itok=z1r_PJu-",
     "title": "Το δώρο του Ναν σε μικρό οπαδό του Παναθηναϊκού στο Μόναχο",
     "url": "https://www.trifillakia.gr/mpasket/article/26133/to-doro-toy-nan-se-mikro-opado-toy-panathinaikoy-sto-monaho"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_19.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26131,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_19.jpg?itok=N6B0mpY-",
-    "title": "ELABET: Μπλαουγκράνα Bet Builder με Anytime Σκόρερ Ραφίνια",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26131/elabet-mplaoygkrana-bet-builder-me-anytime-skorer-rafinia"
    }
   ],
   "rss_floor": 25103,
@@ -20492,6 +20492,12 @@
     "vb": "6315493825728607102"
    },
    "tries": 1
+  },
+  "news:26181": {
+   "at": 1797788843.2745142,
+   "claim": "50658599355",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
