@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-atalantafc-8b0796_0.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26166,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-atalantafc-8b0796_0.jpg?itok=cxew4qHk",
+    "title": "ELABET: Αταλάντα – Νάπολι με «Ενισχυμένο» ημίχρονo και χαμηλά σκορ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26166/elabet-atalanta-napoli-me-enishymeno-imihrono-kai-hamila-skor"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_21.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26165,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gkavel-meta-to-monacho-sygcharitiria-ston-panathinaiko-20261218-2319.jpg?itok=WzBCUhdd",
     "title": "Γκαβέλ μετά το Μόναχο: «Συγχαρητήρια στον Παναθηναϊκό»",
     "url": "https://www.trifillakia.gr/mpasket/article/26120/gkavel-meta-to-monaho-sygharitiria-ston-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/whatsapp-image-2026-12-18-at-22.49.05.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26119,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/whatsapp-image-2026-12-18-at-22.49.05.jpg?itok=R-gYiMoe",
-    "title": "Τα αποτελέσματα των πυγμάχων του Παναθηναϊκού στο Πανελλήνιο πρωτάθλημα",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26119/ta-apotelesmata-ton-pygmahon-toy-panathinaikoy-sto-panellinio-protathlima"
    }
   ],
   "rss_floor": 25103,
@@ -21985,6 +21985,12 @@
    },
    "tries": 1
   },
+  "yt:jsuVx_1m6XE": {
+   "at": 1797756193.5285618,
+   "claim": "50602594466",
+   "nets": {},
+   "tries": 0
+  },
   "yt:k01iQpt57BA": {
    "at": 1795420378.756696,
    "nets": {
@@ -23902,6 +23908,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "jsuVx_1m6XE",
+    "image": "https://i.ytimg.com/vi/jsuVx_1m6XE/maxresdefault.jpg",
+    "show": "PITCH TALK",
+    "start": 1797757800,
+    "topic": "\"Νιστρουπισμός\", Ηρακλής και μεταγραφές – Τα Up & Down του Eπτάστερου",
+    "url": "https://www.youtube.com/watch?v=jsuVx_1m6XE"
+   }
+  ]
  }
 }
