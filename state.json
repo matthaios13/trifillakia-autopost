@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96977.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26193,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96977.jpg?itok=HPh5YG5F",
+    "title": "Ταμπόρδα: «Ο Παναθηναϊκός κάνει τα πράγματα σωστά – Το χρωστάμε στους φιλάθλους μας»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26193/tamporda-o-panathinaikos-kanei-ta-pragmata-sosta-to-hrostame-stoys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-anetos-panathinaikos-me-86-68-epi-tis-doxas-leykadas-elabet-20261220-1950.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26192,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/954541938_1177941065148449_2263215117308571904_n-1.jpg?itok=TKYhSklS",
     "title": "Πρώτη θέση για τη Θεοδωροπούλου στο Ευρωπαϊκό Κύπελλο κ23",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26148/proti-thesi-gia-ti-theodoropoyloy-sto-eyropaiko-kypello-k23"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96806.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26147,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96806.jpg?itok=loxLb2BL",
-    "title": "Παναθηναϊκός: Νέο πρόστιμο 31.500 ευρώ από την UEFA",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26147/panathinaikos-neo-prostimo-31500-eyro-apo-tin-uefa"
    }
   ],
   "rss_floor": 25103,
@@ -21141,8 +21141,8 @@
    "tries": 1
   },
   "tb:K2PyihFb": {
-   "at": 1797798365.8107128,
-   "claim": "50674024494",
+   "at": 1797799808.593917,
+   "claim": "50677712786",
    "first": 1797796434.602825,
    "nets": {
     "fb": "349363601832677_1799455622181202",
