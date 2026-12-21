@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_22.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26223,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_22.jpg?itok=EvXDwrnk",
+    "title": "Re: Βιβλίο, δελτίο Τύπου",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26223/re-vivlio-deltio-typoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-77325.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26222,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giampoysele-oi-filoi-mas-elegan-na-kerdisoyme-ton-olympiako-20261220-1619_0.jpg?itok=IrrGvXaH",
     "title": "Γιαμπουσέλε: «Οι φίλοι μάς έλεγαν να κερδίσουμε τον Ολυμπιακό»",
     "url": "https://www.trifillakia.gr/mpasket/article/26183/giampoysele-oi-filoi-mas-elegan-na-kerdisoyme-ton-olympiako"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bc2218f4-aecc-4bea-a6da-25b04f010203.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26182,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bc2218f4-aecc-4bea-a6da-25b04f010203.jpg?itok=TxBk0ONt",
-    "title": "Στο 31ο πρωτάθλημα Ελλάδας ανέβηκε ο Παναθηναϊκός στην πυγμαχία",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26182/sto-31o-protathlima-elladas-anevike-o-panathinaikos-stin-pygmahia"
    }
   ],
   "rss_floor": 25103,
@@ -21052,6 +21052,12 @@
     "vb": "6315938229516245046"
    },
    "tries": 1
+  },
+  "news:26224": {
+   "at": 1797894798.0939853,
+   "claim": "50922098373",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
