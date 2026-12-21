@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26197,
+  "last": 26198,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20766,6 +20766,12 @@
    },
    "tries": 1
   },
+  "news:26198": {
+   "at": 1797842777.7846544,
+   "claim": "50762195488",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23565,6 +23571,7 @@
     "feature": false,
     "guid": "bala24.gr:97000",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-97000.jpg",
+    "imported": 1797842677.4764087,
     "link": "https://bala24.gr/womens-football-league-stravopatima-gia-paok-plisiasan-tin-koryfi-panathinaikos-kai-asteras-tripolis/",
     "source": "bala24.gr",
     "subtitle": "Ολοκληρώθηκε η 10η αγωνιστική στη Women’s Football League, με τον Αστέρα Τρίπολης και τον Παναθηναϊκό να μειώνουν την απόσταση από τον πρωτοπόρο ΠΑΟΚ.",
