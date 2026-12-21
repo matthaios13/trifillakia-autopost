@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/trifillakia-kalos-2026-kalyteros-2027.jpg",
+    "label": "BLOG",
+    "nid": 26211,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/trifillakia-kalos-2026-kalyteros-2027.jpg",
+    "title": "Καλός το 2026, καλύτερος το 2027",
+    "url": "https://www.trifillakia.gr/blogs/hgeorgiou/26211/kalos-to-2026-kalyteros-to-2027"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-neos-chorigos-sti-fanela-toy-panathinaikoy-aktor-i-digicar-s-20261221-1319.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26210,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96857.jpg?itok=cbFQUIVx",
     "title": "Αντίνο: «Δε δίστασα ούτε δευτερόλεπτο να έρθω στον Παναθηναϊκό – Μου αρέσει η Αθήνα και ο σύλλογος» (vid)",
     "url": "https://www.trifillakia.gr/podosfairo/article/26169/antino-de-distasa-oyte-deyterolepto-na-ertho-ston-panathinaiko-moy-aresei-i"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/952477684_1009289398486944_7801773187027955236_n.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26168,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/952477684_1009289398486944_7801773187027955236_n.jpg?itok=zfGdc8vA",
-    "title": "Χάλκινο μετάλλιο για την Παυλοπούλου στο Κύπελλο Νεανίδων",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26168/halkino-metallio-gia-tin-paylopoyloy-sto-kypello-neanidon"
    }
   ],
   "rss_floor": 25103,
@@ -20920,6 +20920,12 @@
     "vb": "6315818825223491830"
    },
    "tries": 1
+  },
+  "news:26212": {
+   "at": 1797866329.6763227,
+   "claim": "50831575754",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
