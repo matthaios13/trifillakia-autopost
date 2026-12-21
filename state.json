@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26209,
+  "last": 26210,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20877,7 +20877,8 @@
    "tries": 1
   },
   "news:26208": {
-   "at": 1797859293.0383089,
+   "at": 1797861628.7848716,
+   "claim": "50816017798",
    "first": 1797857232.6678338,
    "nets": {
     "fb": "349363601832677_1800212468772184",
@@ -20885,7 +20886,6 @@
     "igs": "error: {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207042, 'is_transient': False, 'error_user_msg': 'You reached the maximum number of posts that is allowed to be published by Content Publishing API.', 'error_user_title': 'Media publish limit exceeded', 'fbtrace_id': 'A61R09ZEQHG335_JMG-lH-4'}",
     "vb": "6315780683663555008"
    },
-   "retry_at": 1797861093.0383089,
    "tries": 0
   },
   "news:26209": {
@@ -23699,6 +23699,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77206",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-neos-chorigos-sti-fanela-toy-panathinaikoy-aktor-i-digicar-s-20261221-1319.jpg",
+    "imported": 1797861567.507988,
     "link": "https://totalbasket.gr/neos-chorigos-sti-fanela-tou-panathinaikou-aktor-i-digicar-sto-piso-meros/",
     "source": "totalbasket.gr",
     "subtitle": "Η συμφωνία έχει διάρκεια δύο ετών και η DigiCar θα εμφανίζεται στο πίσω μέρος της φανέλας.",
