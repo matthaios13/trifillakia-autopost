@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ticketmaster-tickets-800-x-538px_10.jpg",
+    "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
+    "nid": 26201,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ticketmaster-tickets-800-x-538px_10.jpg?itok=FYSpUh_L",
+    "title": "Σε διάθεση τα εισιτήρια για το Κύπελλο με τον Πανσερραϊκό",
+    "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/26201/se-diathesi-ta-eisitiria-gia-to-kypello-me-ton-panserraiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-petter-nosa-dahl-rapid-vienna-pao-lista-2026-12-21.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26200,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5510914-1.jpg?itok=YTl_x0BL",
     "title": "Άνετη επικράτηση του Παναθηναϊκού επί της ΑΝΟ Γλυφάδας με 30-6",
     "url": "https://www.trifillakia.gr/polo/article/26157/aneti-epikratisi-toy-panathinaikoy-epi-tis-ano-glyfadas-me-30-6"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/0cf3dfa3-1177-4db6-a5c5-f0a9cba32528-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26156,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/0cf3dfa3-1177-4db6-a5c5-f0a9cba32528-1.jpg?itok=E97uUCEf",
-    "title": "Νίκη με 31-53 για τον Παναθηναϊκό ΑμεΑ στην 4η αγωνιστική",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26156/niki-me-31-53-gia-ton-panathinaiko-amea-stin-4i-agonistiki"
    }
   ],
   "rss_floor": 25103,
@@ -20809,6 +20809,12 @@
     "vb": "6315751571639561463"
    },
    "tries": 1
+  },
+  "news:26202": {
+   "at": 1797850294.8567631,
+   "claim": "50784119162",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
