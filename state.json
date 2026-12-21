@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-panthrakikosfc-a66834.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26214,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-panthrakikosfc-a66834.jpg?itok=_QAgS6Q8",
+    "title": "ELABET: Πύργος – Πανθρακικός: Ανάγκη για αντίδραση στους γηπεδούχους",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26214/elabet-pyrgos-panthrakikos-anagki-gia-antidrasi-stoys"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-bilbaofc-25a975.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26213,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96874.jpg?itok=g4LF8GVj",
     "title": "Παναθηναϊκός: Οδηγίες προς τους φιλάθλους για την αναμέτρηση με τον Ηρακλή",
     "url": "https://www.trifillakia.gr/podosfairo/article/26172/panathinaikos-odigies-pros-toys-filathloys-gia-tin-anametrisi-me-ton-irakli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/alexakis-greece.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26171,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/alexakis-greece.jpg?itok=3d9OtQCa",
-    "title": "Νικητής στο διεθνές τουρνουά του Sitges ο Αλεξάκης",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26171/nikitis-sto-diethnes-toyrnoya-toy-sitges-o-alexakis"
    }
   ],
   "rss_floor": 25103,
@@ -20955,6 +20955,12 @@
     "vb": "6315819291382766226"
    },
    "retry_at": 1797868237.4534547,
+   "tries": 0
+  },
+  "news:26215": {
+   "at": 1797866440.8354726,
+   "claim": "50831575754",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
