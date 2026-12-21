@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26204,
+  "last": 26206,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20843,6 +20843,12 @@
    },
    "tries": 1
   },
+  "news:26205": {
+   "at": 1797853570.4853692,
+   "claim": "50793388418",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23641,6 +23647,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55662",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/21/4fabfd27-550c-49df-a359-65d6b8626ef8-1.jpg",
+    "imported": 1797853525.870567,
     "link": "https://www.pao1908.com/nea/tessera-prasina-metallia-sti-nikaia/",
     "source": "pao1908.com",
     "subtitle": "Δύο χρυσά, ένα ασημένιο και ένα χάλκινο κατέκτησαν οι τοξότες του τριφυλλιού στο ολυμπιακό τόξο, με 1-2 στους παμπαίδες Β.",
@@ -23660,6 +23667,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55659",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/21/grsss.jpg",
+    "imported": 1797853525.870567,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1998-koryfaioi-sampanis-kai-vazexa/",
     "source": "pao1908.com",
     "subtitle": "Η ποδοσφαιρική ομάδα του Παναθηναϊκού είχε δύο διακεκριμένους στην ψηφοφορία των αθλητικών συντακτών, με τον Βαζέχα να αναδεικνύεται κορυφαίος ξένος από τον ΠΣΑΠΠ.",
