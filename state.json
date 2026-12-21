@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26196,
+  "last": 26197,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20757,6 +20757,12 @@
    "retry_at": 1797829344.7264025,
    "tries": 0
   },
+  "news:26197": {
+   "at": 1797828440.6989257,
+   "claim": "50730276981",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23556,6 +23562,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-21",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-21-retro.jpg",
+    "imported": 1797828329.8958535,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-21/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 21 Δεκεμβρίου 2008 οι «πράσινοι» πήραν το διπλό με 3-0 κόντρα στον ΟΦΗ, για τη Super League.",
