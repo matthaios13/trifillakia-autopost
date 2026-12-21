@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26222,
+  "last": 26225,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21042,6 +21042,12 @@
    },
    "tries": 1
   },
+  "news:26223": {
+   "at": 1797894758.3728783,
+   "claim": "50922098373",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23840,6 +23846,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:30291",
     "image": "https://www.pao1908.com/wp-content/uploads/2024/12/22/kolokithas.jpg",
+    "imported": 1797894626.8453624,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1966-xalkino-me-mpomper-ton-kolokytha/",
     "source": "pao1908.com",
     "subtitle": "Με 43 πόντους του άσου του Παναθηναϊκού στην έδρα των Βούλγαρων, η Εθνική πήρε το μετάλλιο με 91-90.",
@@ -23858,6 +23865,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55674",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/21/gg.jpg",
+    "imported": 1797894626.8453624,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-san-francisco-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Η πρώτη ιδρύθηκε το 1944 ως ερασιτεχνικός σύλλογος και η δεύτερη το 1977 ως επαγγελματική ομάδα με έδρα το Cow Palace.",
