@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/grsss.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26206,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/grsss.jpg?itok=0daGv-MY",
+    "title": "Σαμπάνης και Βαζέχα στην κορυφή το 1998",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26206/sampanis-kai-vazeha-stin-koryfi-to-1998"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/4fabfd27-550c-49df-a359-65d6b8626ef8-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26205,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-panathinaikosfc-cdbfd6.jpg?itok=BjZZXYMV",
     "title": "ELABET: Παναθηναϊκός – Ηρακλής με «Ενισχυμένα» γκολ σε γεμάτο Bet Builder",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26163/elabet-panathinaikos-iraklis-me-enishymena-gkol-se-gemato-bet"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96843.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26162,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96843.jpg?itok=aK_Zy5Yl",
-    "title": "Stoiximan Super League: Πού θα δείτε Άρης – ΑΕΚ, Παναθηναϊκός – Ηρακλής, Ολυμπιακός – Παναιτωλικός και τις υπόλοιπες αναμετρήσεις της 15ης αγωνιστικής",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26162/stoiximan-super-league-poy-tha-deite-aris-aek-panathinaikos-iraklis"
    }
   ],
   "rss_floor": 25103,
