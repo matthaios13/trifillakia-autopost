@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/4fabfd27-550c-49df-a359-65d6b8626ef8-1.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26205,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/4fabfd27-550c-49df-a359-65d6b8626ef8-1.jpg?itok=pJTU6PY0",
+    "title": "Τέσσερα μετάλλια για την τοξοβολία του Παναθηναϊκού στη Νίκαια",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26205/tessera-metallia-gia-tin-toxovolia-toy-panathinaikoy-sti-nikaia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-giannakopoulos-predator-martyras-2026-12-21.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26204,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96843.jpg?itok=aK_Zy5Yl",
     "title": "Stoiximan Super League: Πού θα δείτε Άρης – ΑΕΚ, Παναθηναϊκός – Ηρακλής, Ολυμπιακός – Παναιτωλικός και τις υπόλοιπες αναμετρήσεις της 15ης αγωνιστικής",
     "url": "https://www.trifillakia.gr/podosfairo/article/26162/stoiximan-super-league-poy-tha-deite-aris-aek-panathinaikos-iraklis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-20-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 26160,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-20-retro.jpg?itok=z4VWYhl_",
-    "title": "Σαν σήμερα, 20 Δεκεμβρίου: Μονακό – Παναθηναϊκός 90-91 (2023)",
-    "url": "https://www.trifillakia.gr/san-simera/article/26160/san-simera-20-dekemvrioy-monako-panathinaikos-90-91-2023"
    }
   ],
   "rss_floor": 25103,
@@ -20853,6 +20853,12 @@
     "vb": "6315765499455138992"
    },
    "tries": 1
+  },
+  "news:26206": {
+   "at": 1797853615.6803172,
+   "claim": "50793388418",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
