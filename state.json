@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26220,
+  "last": 26221,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21020,6 +21020,12 @@
    },
    "tries": 1
   },
+  "news:26221": {
+   "at": 1797883926.604745,
+   "claim": "50888474015",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23818,6 +23824,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55670",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/21/4806487-1.jpg",
+    "imported": 1797883829.5886297,
     "link": "https://www.pao1908.com/nea/spoudaia-tsinopoulou-sto-douvlino-me-rekor-panathinaikou/",
     "source": "pao1908.com",
     "subtitle": "Η βαδίστρια του στίβου τερμάτισε στο 1:38:32, βελτιώνοντας το προσωπικό της ρεκόρ από τον περασμένο Απρίλιο.",
