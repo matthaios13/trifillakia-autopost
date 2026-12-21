@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/kolokithas.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26224,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/kolokithas.jpg?itok=40RrKSzB",
+    "title": "Σαν σήμερα το 1966: Ο Κολοκυθάς χάρισε το χάλκινο στην Εθνική",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26224/san-simera-to-1966-o-kolokythas-harise-to-halkino-stin-ethniki"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_22.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26223,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96961.jpg?itok=jNd7aWkz",
     "title": "Παναθηναϊκός: Αποθέωση για τον Νίστρουπ από τον κόσμο στο ΟΑΚΑ",
     "url": "https://www.trifillakia.gr/podosfairo/article/26184/panathinaikos-apotheosi-gia-ton-nistroyp-apo-ton-kosmo-sto-oaka"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-giampoysele-oi-filoi-mas-elegan-na-kerdisoyme-ton-olympiako-20261220-1619_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26183,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-giampoysele-oi-filoi-mas-elegan-na-kerdisoyme-ton-olympiako-20261220-1619_0.jpg?itok=IrrGvXaH",
-    "title": "Γιαμπουσέλε: «Οι φίλοι μάς έλεγαν να κερδίσουμε τον Ολυμπιακό»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26183/giampoysele-oi-filoi-mas-elegan-na-kerdisoyme-ton-olympiako"
    }
   ],
   "rss_floor": 25103,
@@ -21063,6 +21063,12 @@
     "vb": "6315938393451194110"
    },
    "tries": 1
+  },
+  "news:26225": {
+   "at": 1797894837.5225573,
+   "claim": "50922098373",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
