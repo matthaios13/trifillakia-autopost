@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1200x1200_xmas-offer_3_2-71fcc4.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26212,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1200x1200_xmas-offer_3_2-71fcc4.jpg?itok=O06s60iR",
+    "title": "ELABET: Αυλαία αγωνιστικής στο Λονδίνο με δυνατές «Ενισχύσεις» και Bet Builder στο Τσέλσι – Άστον Βίλα",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26212/elabet-aylaia-agonistikis-sto-londino-me-dynates-enishyseis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/trifillakia-kalos-2026-kalyteros-2027.jpg",
     "label": "BLOG",
     "nid": 26211,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/932634451_2660346537761701_1942023973555254737_n.jpg?itok=iEDX53Ay",
     "title": "Στην 4η θέση ο Καλογρίδης στο πρωτάθλημα ράπιντ Αττικής",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26170/stin-4i-thesi-o-kalogridis-sto-protathlima-rapint-attikis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96857.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26169,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96857.jpg?itok=cbFQUIVx",
-    "title": "Αντίνο: «Δε δίστασα ούτε δευτερόλεπτο να έρθω στον Παναθηναϊκό – Μου αρέσει η Αθήνα και ο σύλλογος» (vid)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26169/antino-de-distasa-oyte-deyterolepto-na-ertho-ston-panathinaiko-moy-aresei-i"
    }
   ],
   "rss_floor": 25103,
@@ -20931,6 +20931,12 @@
     "vb": "6315818979941917123"
    },
    "retry_at": 1797868163.2009375,
+   "tries": 0
+  },
+  "news:26213": {
+   "at": 1797866366.5093994,
+   "claim": "50831575754",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
