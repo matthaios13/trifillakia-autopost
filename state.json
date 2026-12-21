@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gg.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26225,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gg.jpg?itok=rvz67054",
+    "title": "Οι San Francisco Shamrocks, δύο ομάδες χόκεϊ επί πάγου από το Σαν Φρανσίσκο",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26225/oi-san-francisco-shamrocks-dyo-omades-hokei-epi-pagoy-apo-to-san-fransisko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/kolokithas.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26224,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-protathlima-stohos-dilosi-2026-12-20.jpg?itok=6rIpL-6X",
     "title": "Νίστρουπ: «Ξεκάθαρος στόχος το Πρωτάθλημα, θα κάνουμε τα πάντα για να παρουσιαστούμε καλύτεροι»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26185/nistroyp-xekatharos-stohos-to-protathlima-tha-kanoyme-ta-panta-gia-na"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-96961.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26184,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96961.jpg?itok=jNd7aWkz",
-    "title": "Παναθηναϊκός: Αποθέωση για τον Νίστρουπ από τον κόσμο στο ΟΑΚΑ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26184/panathinaikos-apotheosi-gia-ton-nistroyp-apo-ton-kosmo-sto-oaka"
    }
   ],
   "rss_floor": 25103,
