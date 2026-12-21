@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-bilbaofc-25a975.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26213,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-bilbaofc-25a975.jpg?itok=dwvaloUD",
+    "title": "ELABET: Αθλέτικ Μπιλμπάο – Μπέτις με ανδαλουσιανό Bet Builder",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26213/elabet-athletik-mpilmpao-mpetis-me-andaloysiano-bet-builder"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1200x1200_xmas-offer_3_2-71fcc4.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26212,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/alexakis-greece.jpg?itok=3d9OtQCa",
     "title": "Νικητής στο διεθνές τουρνουά του Sitges ο Αλεξάκης",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26171/nikitis-sto-diethnes-toyrnoya-toy-sitges-o-alexakis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/932634451_2660346537761701_1942023973555254737_n.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26170,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/932634451_2660346537761701_1942023973555254737_n.jpg?itok=iEDX53Ay",
-    "title": "Στην 4η θέση ο Καλογρίδης στο πρωτάθλημα ράπιντ Αττικής",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26170/stin-4i-thesi-o-kalogridis-sto-protathlima-rapint-attikis"
    }
   ],
   "rss_floor": 25103,
@@ -20943,6 +20943,12 @@
     "vb": "6315819123948690403"
    },
    "retry_at": 1797868197.5346358,
+   "tries": 0
+  },
+  "news:26214": {
+   "at": 1797866401.3866973,
+   "claim": "50831575754",
+   "nets": {},
    "tries": 0
   },
   "tb:0E6ima3c": {
