@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26206,
+  "last": 26208,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -20865,6 +20865,12 @@
    },
    "tries": 1
   },
+  "news:26207": {
+   "at": 1797857174.984592,
+   "claim": "50803551099",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23663,6 +23669,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55665",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/21/pavlop-436f6.jpg",
+    "imported": 1797857126.72182,
     "link": "https://www.pao1908.com/nea/prasines-epityxies-sto-xeimerino-kypello-kolymvisis-2/",
     "source": "pao1908.com",
     "subtitle": "Το τμήμα κολύμβησης των «πρασίνων» ήταν 4ο στη γενική Open με 220,5 βαθμούς και 4ο στη συνολική βαθμολογία των Νέων με 287.",
@@ -23683,6 +23690,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77195",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-zots-sto-pantheon-sto-hall-of-fame-tis-fiba-o-zeliko-ompra-20261221-1221.jpg",
+    "imported": 1797857126.72182,
     "link": "https://totalbasket.gr/o-zots-sto-pantheon-sto-hall-of-fame-tis-fiba-o-zeliko-obrantovits/",
     "source": "totalbasket.gr",
     "subtitle": "Η τελετή θα γίνει στην Ντόχα, στο πλαίσιο του Παγκοσμίου Κυπέλλου.",
