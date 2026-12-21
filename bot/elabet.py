@@ -41,19 +41,36 @@ def _clean_item(item):
 
 
 def update(log=print):
-    items, ok = [], 0
+    items, failed = [], []
     for url in SOURCES:
+        text = None
+        for _ in range(3):  # από τους runners του GitHub μια πηγή αποτυγχάνει κατά διαστήματα (21/12)
+            try:
+                r = requests.get(url, params={"nc": int(time.time())}, headers={"User-Agent": UA}, timeout=45)
+            except requests.RequestException as e:
+                log(f"ELABET: {url.split('/')[2]} σφάλμα {type(e).__name__}")
+                time.sleep(3)
+                continue
+            if r.status_code == 200 and "<rss" in r.text:
+                text = r.text
+                break
+            log(f"ELABET: {url.split('/')[2]} HTTP {r.status_code}")
+            time.sleep(3)
+        if text is None:
+            failed.append(url.split("/")[2])
+            continue
+        items += re.findall(r"<item>.*?</item>", text, re.S)
+    if failed:
+        # Η πηγή που δεν απάντησε δεν μπλοκάρει πια όλη τη ροή: κρατάμε τα υπάρχοντα άρθρα της από την τρέχουσα ροή.
+        log("ELABET: δεν απάντησε: " + ", ".join(failed) + " - κρατάω τα προηγούμενα άρθρα της")
         try:
-            r = requests.get(url, params={"nc": int(time.time())}, headers={"User-Agent": UA}, timeout=30)
-        except requests.RequestException:
-            continue
-        if r.status_code != 200 or "<rss" not in r.text:
-            continue
-        ok += 1
-        items += re.findall(r"<item>.*?</item>", r.text, re.S)
-    if ok < len(SOURCES):
-        log("ELABET: δεν απάντησαν όλες οι πηγές, η ροή μένει ως έχει")
-        return False
+            with open(FEED, encoding="utf-8") as fh:
+                old_items = re.findall(r"<item>.*?</item>", fh.read(), re.S)
+        except OSError:
+            old_items = []
+        items += [i for i in old_items if any(f in (re.search(r"<link>(.*?)</link>", i) or [None, ""])[1] for f in failed)]
+        if len(failed) == len(SOURCES):
+            return False
 
     def pub(it):
         m = re.search(r"<pubDate>(.*?)</pubDate>", it)
