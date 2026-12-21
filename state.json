@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pavlop-436f6.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26207,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pavlop-436f6.jpg?itok=p1e7vQnT",
+    "title": "Στην τετράδα σε πέντε από έξι βαθμολογίες ο Παναθηναϊκός στο Χειμερινό Κύπελλο",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26207/stin-tetrada-se-pente-apo-exi-vathmologies-o-panathinaikos-sto-heimerino"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/grsss.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26206,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_20.jpg?itok=j2oD_WIF",
     "title": "ELABET: “Ενωσίτικο” Bet Builder στη Θεσσαλονίκη και «Ενίσχυση» στην Άρσεναλ στο ντέρμπι της Premier",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26164/elabet-enositiko-bet-builder-sti-thessaloniki-kai-enishysi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-panathinaikosfc-cdbfd6.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26163,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-panathinaikosfc-cdbfd6.jpg?itok=BjZZXYMV",
-    "title": "ELABET: Παναθηναϊκός – Ηρακλής με «Ενισχυμένα» γκολ σε γεμάτο Bet Builder",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26163/elabet-panathinaikos-iraklis-me-enishymena-gkol-se-gemato-bet"
    }
   ],
   "rss_floor": 25103,
@@ -20875,6 +20875,12 @@
     "vb": "6315780569362392667"
    },
    "tries": 1
+  },
+  "news:26208": {
+   "at": 1797857210.0257325,
+   "claim": "50803551099",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
