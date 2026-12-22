@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26225,
+  "last": 26227,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21075,6 +21075,12 @@
    },
    "tries": 1
   },
+  "news:26226": {
+   "at": 1797906154.4645057,
+   "claim": "50952951362",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23874,6 +23880,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77354",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissot-20261222-0119.jpg",
+    "imported": 1797906062.6751745,
     "link": "https://totalbasket.gr/gouilkins-gia-malkovits-evala-35-pontous-kai-ithele-perissoteri-pasa/",
     "source": "totalbasket.gr",
     "subtitle": "Ποιος Γιαννακόπουλος τον έπεισε να αφήσει το NBA για την Ελλάδα",
@@ -23894,6 +23901,7 @@
     "feature": false,
     "guid": "totalbasket.gr:77352",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-oi-thryloi-enepneysan-ton-lesor-kai-o-goyilkins-ton-entyposi-20261222-0118.jpg",
+    "imported": 1797906062.6751745,
     "link": "https://totalbasket.gr/oi-thryloi-enepnefsan-ton-lesor-kai-o-gouilkins-ton-entyposiase/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος σέντερ θέλει να διηγηθεί στους δικούς του τη γνωριμία με τον Ντομινίκ Γουίλκινς",
