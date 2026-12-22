@@ -35,8 +35,18 @@ def _bmp(text, plain=False):
     return "".join(c if ord(c) <= 0xFFFF else f"&#{ord(c)};" for c in text)
 
 
+def _short_title(t):
+    """Τίτλος ≤ 140 χαρακτήρες: το Drupal δέχεται έως 255 και ένα mail με παράγραφο στο θέμα (22/12, Supercoppa) δεν περνούσε."""
+    t = html.unescape(t)
+    if len(t) <= 140:
+        return html.escape(t, quote=False)
+    m = re.search(r"\s(?:Η|Ο|Το|Οι|Τα|Οι|Ένα|Μια)\s", t[40:])  # νέα πρόταση κολλημένη στον τίτλο
+    cut = t[: 40 + m.start()] if m and 40 + m.start() <= 140 else t[:140].rsplit(" ", 1)[0] + "…"
+    return html.escape(cut.rstrip(" ,.-"), quote=False)
+
+
 def _clean_item(item):
-    item = re.sub(r"<title>(.*?)</title>", lambda m: "<title>" + _bmp(m.group(1), plain=True) + "</title>", item, flags=re.S)
+    item = re.sub(r"<title>(.*?)</title>", lambda m: "<title>" + _bmp(_short_title(m.group(1)), plain=True) + "</title>", item, flags=re.S)
     return _bmp(item)  # στο υπόλοιπο (κείμενο σε CDATA) οι οντότητες μένουν ως HTML και ο browser δείχνει τα emoji
 
 
