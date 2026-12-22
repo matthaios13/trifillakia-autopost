@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/962973614_2661506660979022_3042096586986394119_n.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26231,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/962973614_2661506660979022_3042096586986394119_n.jpg?itok=Mynq1U7l",
+    "title": "Στο βάθρο ο Καλογρίδης στο Ατομικό Μπλιτς Αττικής",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26231/sto-vathro-o-kalogridis-sto-atomiko-mplits-attikis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-super-league-vathmoi-protathlimatos-proistoria-2026-12-22.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26230,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-anetos-panathinaikos-me-86-68-epi-tis-doxas-leykadas-elabet-20261220-1950.jpg?itok=17M5IhFr",
     "title": "Άνετος Παναθηναϊκός με 86-68 επί της Δόξας Λευκάδας Elabet πριν από την Ντουμπάι",
     "url": "https://www.trifillakia.gr/mpasket/article/26192/anetos-panathinaikos-me-86-68-epi-tis-doxas-leykadas-elabet-prin-apo-tin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/35-36shamrockstf.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26191,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/35-36shamrockstf.jpg?itok=6RlLlMaS",
-    "title": "Pittsburgh Shamrocks: η ομάδα χόκεϊ επί πάγου με μία μόνο σεζόν",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26191/pittsburgh-shamrocks-i-omada-hokei-epi-pagoy-me-mia-mono-sezon"
    }
   ],
   "rss_floor": 25103,
@@ -21151,6 +21151,12 @@
     "vb": "6316104873652030009"
    },
    "tries": 1
+  },
+  "news:26232": {
+   "at": 1797934529.0880334,
+   "claim": "51030551436",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
