@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ypoklisi-paskoyal-o-panathinaikos-echei-isos-to-kalytero-ros-20261222-1623.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26249,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ypoklisi-paskoyal-o-panathinaikos-echei-isos-to-kalytero-ros-20261222-1623.jpg?itok=gZb5i9NW",
+    "title": "Υπόκλιση Πασκουάλ: «Ο Παναθηναϊκός έχει ίσως το καλύτερο ρόστερ»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26249/ypoklisi-paskoyal-o-panathinaikos-ehei-isos-to-kalytero-roster"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/dimitris-alexakis-chess.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26247,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-zots-sto-pantheon-sto-hall-of-fame-tis-fiba-o-zeliko-ompra-20261221-1221.jpg?itok=wHO88qKR",
     "title": "Ο «Ζοτς» στο πάνθεον: Στο Hall of Fame της FIBA ο Ζέλικο Ομπράντοβιτς",
     "url": "https://www.trifillakia.gr/mpasket/article/26208/o-zots-sto-pantheon-sto-hall-fame-tis-fiba-o-zeliko-omprantovits"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pavlop-436f6.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26207,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pavlop-436f6.jpg?itok=p1e7vQnT",
-    "title": "Στην τετράδα σε πέντε από έξι βαθμολογίες ο Παναθηναϊκός στο Χειμερινό Κύπελλο",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26207/stin-tetrada-se-pente-apo-exi-vathmologies-o-panathinaikos-sto-heimerino"
    }
   ],
   "rss_floor": 25103,
@@ -21327,6 +21327,12 @@
     "vb": "6316204974704656069"
    },
    "tries": 1
+  },
+  "news:26250": {
+   "at": 1797958395.236356,
+   "claim": "51114657165",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
