@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/league.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26244,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/league.jpg?itok=JZTse9Bo",
+    "title": "Πρώτος στη βαθμολογία της Ultileague ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26244/protos-sti-vathmologia-tis-ultileague-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5899b4e9-e654-46a2-8523-60efc43ac69c-1.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26242,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-giannakopoulos-predator-martyras-2026-12-21.jpg?itok=ZY3bGVhp",
     "title": "Predator: Μάρτυρας και θύμα ο Δημήτρης Γιαννακόπουλος στη δίκη",
     "url": "https://www.trifillakia.gr/mpasket/article/26204/predator-martyras-kai-thyma-o-dimitris-giannakopoylos-sti-diki"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-omprantovits-ntoumpai-dilosis-2026-12-21.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26203,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-omprantovits-ntoumpai-dilosis-2026-12-21.jpg?itok=IJ_Xwt_r",
-    "title": "Ομπράντοβιτς πριν το Ντουμπάι: «Το θετικό είναι ότι επέστρεψε ο Μήτογλου»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26203/omprantovits-prin-to-ntoympai-to-thetiko-einai-oti-epestrepse-o-mitogloy"
    }
   ],
   "rss_floor": 25103,
