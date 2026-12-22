@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26227,
+  "last": 26228,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21097,6 +21097,12 @@
    },
    "tries": 1
   },
+  "news:26228": {
+   "at": 1797916379.8527553,
+   "claim": "50978453750",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -23896,6 +23902,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-22",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-22-retro.jpg",
+    "imported": 1797916287.9301167,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-22/",
     "source": "panathinaikanea.gr",
     "subtitle": "Νίκη με 76-68 για τον Παναθηναϊκό απέναντι στην Αρμάνι Μιλάνο εκτός έδρας, στις 22 Δεκεμβρίου 2023 (EuroLeague, 16η αγωνιστική).",
