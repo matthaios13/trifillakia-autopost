@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panathinaikos-ntoumpai-diaitites-2026-12-22.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26229,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panathinaikos-ntoumpai-diaitites-2026-12-22.jpg?itok=TuDACnwk",
+    "title": "Ντουμπάι BC–Παναθηναϊκός: Οι διαιτητές του αγώνα της EuroLeague",
+    "url": "https://www.trifillakia.gr/mpasket/article/26229/ntoympai-bc-panathinaikos-oi-diaitites-toy-agona-tis-euroleague"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-22-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26228,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-terzis-na-dosoyme-to-100-stin-karditsa-20261220-2019.jpg?itok=7WUGGILe",
     "title": "Τερζής: «Να δώσουμε το 100% στην Καρδίτσα»",
     "url": "https://www.trifillakia.gr/mpasket/article/26190/terzis-na-dosoyme-to-100-stin-karditsa"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mitogloy-eimaste-etoimoi-gia-ta-dyskola-20261220-2020.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26189,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mitogloy-eimaste-etoimoi-gia-ta-dyskola-20261220-2020.jpg?itok=bTUsWiFZ",
-    "title": "Μήτογλου: «Είμαστε έτοιμοι για τα δύσκολα»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26189/mitogloy-eimaste-etoimoi-gia-ta-dyskola"
    }
   ],
   "rss_floor": 25103,
