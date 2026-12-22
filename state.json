@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26241,
+  "last": 26242,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21262,6 +21262,12 @@
    },
    "tries": 1
   },
+  "news:26242": {
+   "at": 1797943381.1950035,
+   "claim": "51059812606",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24060,6 +24066,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55687",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/22/5899b4e9-e654-46a2-8523-60efc43ac69c-1.jpg",
+    "imported": 1797943225.3272588,
     "link": "https://www.pao1908.com/nea/prokrisi-gia-tin-k12-tou-panathinaikou-niki-kai-gia-tous-efivous/",
     "source": "pao1908.com",
     "subtitle": "Η Κ12 νίκησε 6-3 την Elite Academy, οι Έφηβοι s επικράτησαν 5-4 της Αθηνά 90 και οι Νέοι ηττήθηκαν 5-3 από τον Δούκα.",
