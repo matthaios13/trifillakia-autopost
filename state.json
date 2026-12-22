@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5516491-1-1.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 26255,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5516491-1-1.jpg?itok=Dn8wkxn-",
+    "title": "Στον Παναθηναϊκό το τρόπαιο μετά το 1-3 επί του Ολυμπιακού",
+    "url": "https://www.trifillakia.gr/volei-andron/article/26255/ston-panathinaiko-to-tropaio-meta-to-1-3-epi-toy-olympiakoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-super-league-programma-17i-26i-agonistiki-2026-12-22.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26254,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-panthrakikosfc-a66834.jpg?itok=_QAgS6Q8",
     "title": "ELABET: Πύργος – Πανθρακικός: Ανάγκη για αντίδραση στους γηπεδούχους",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26214/elabet-pyrgos-panthrakikos-anagki-gia-antidrasi-stoys"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-bilbaofc-25a975.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26213,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-bilbaofc-25a975.jpg?itok=dwvaloUD",
-    "title": "ELABET: Αθλέτικ Μπιλμπάο – Μπέτις με ανδαλουσιανό Bet Builder",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26213/elabet-athletik-mpilmpao-mpetis-me-andaloysiano-bet-builder"
    }
   ],
   "rss_floor": 25103,
@@ -21448,6 +21448,12 @@
     "vb": "6316250246412993813"
    },
    "tries": 1
+  },
+  "news:26256": {
+   "at": 1797969188.3622425,
+   "claim": "51153816400",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
