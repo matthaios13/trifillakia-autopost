@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aris-bc-f6dd8e.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26234,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aris-bc-f6dd8e.jpg?itok=khHfPPHj",
+    "title": "ELABET: Με «Ενίσχυση» στην 1η περίοδο ο Άρης υποδέχεται τη Ροστόκ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26234/elabet-me-enishysi-stin-1i-periodo-o-aris-ypodehetai-ti-rostok"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/hado.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26233,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-20261220-2219.jpg?itok=s4LrO98B",
     "title": "Ο Παναθηναϊκός «υποκλίθηκε» στον Φασούλα: Θρίαμβος κατά του συστήματος",
     "url": "https://www.trifillakia.gr/mpasket/article/26195/o-panathinaikos-ypoklithike-ston-fasoyla-thriamvos-kata-toy-systimatos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-choris-giampoysele-kai-cheis-nteivis-stin-ntoym-20261220-2121.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26194,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-omprantovits-choris-giampoysele-kai-cheis-nteivis-stin-ntoym-20261220-2121.jpg?itok=3XIzq9ab",
-    "title": "Ομπράντοβιτς: «Χωρίς Γιαμπουσέλε και Χέις-Ντέιβις στην Ντουμπάι»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26194/omprantovits-horis-giampoysele-kai-heis-nteivis-stin-ntoympai"
    }
   ],
   "rss_floor": 25103,
@@ -21184,6 +21184,12 @@
     "vb": "6316119488698298400"
    },
    "tries": 1
+  },
+  "news:26235": {
+   "at": 1797938013.88605,
+   "claim": "51042352212",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
