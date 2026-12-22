@@ -23151,7 +23151,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:74446",
    "bala24.gr:94824",
    "pao1908.com:55245",
    "totalbasket.gr:74458",
@@ -23550,7 +23549,8 @@
    "totalbasket.gr:77415",
    "bala24.gr:97170",
    "totalbasket.gr:77428",
-   "pao1908.com:55685"
+   "pao1908.com:55685",
+   "totalbasket.gr:74447"
   ],
   "done_titles": [
    "Στην 16η και την 32η θέση Σμπόνιας και Παυλόπουλος στη Σπάθη",
@@ -23956,20 +23956,20 @@
   ],
   "items": [
    {
-    "added": 1797937091.2031617,
-    "body": "<p>Με τρεις ομάδες συμμετείχε το τμήμα E-sports του Παναθηναϊκού στο Πανελλήνιο Κύπελλο HADO: μία στην κατηγορία Ενηλίκων και δύο στην κατηγορία Under 16.</p>\n<p>Στους Under 16, οι Panathinaikos Fighters είχαν εξαιρετική πορεία και κατέκτησαν τη δεύτερη θέση. Πολύ καλή εμφάνιση έκαναν και οι Panathinaikos Juniors, που τερμάτισαν τέταρτοι και βρέθηκαν πολύ κοντά στο βάθρο.</p>\n<p>Διάκριση υπήρξε και για την ομάδα Ενηλίκων του «τριφυλλιού», η οποία κατέκτησε την τρίτη θέση. Η συμμετοχή του Παναθηναϊκού στη διοργάνωση περιλάμβανε επίσης το πρωτάθλημα 1v1, όπου αγωνίστηκαν ο Γιάννης Τριφάν και η Μαρία Μπελεχά.</p><p><em>Πηγή: <a href=\"https://www.pao1908.com/nea/dyo-vathra-gia-ton-panathinaiko-sto-panellinio-kypello-hado/\" target=\"_blank\" rel=\"noopener\">pao1908.com</a></em></p>",
+    "added": 1797937274.805263,
+    "body": "<p>Με τρεις ομάδες συμμετείχε το τμήμα E-sports του Παναθηναϊκού στο Πανελλήνιο Κύπελλο HADO: μία στην κατηγορία Ενηλίκων και δύο στην κατηγορία Under 16.</p>\n<p>Στους Under 16, οι Panathinaikos Fighters είχαν εξαιρετική πορεία και κατέκτησαν τη δεύτερη θέση. Οι Panathinaikos Juniors τερμάτισαν τέταρτοι, με πολύ καλή παρουσία, και έμειναν πολύ κοντά στο βάθρο.</p>\n<p>Η ομάδα Ενηλίκων του «τριφυλλιού» κατέκτησε την τρίτη θέση. Το πρόγραμμα της διοργάνωσης για τον Παναθηναϊκό περιλάμβανε επίσης το πρωτάθλημα 1v1, όπου συμμετείχαν ο Γιάννης Τριφάν και η Μαρία Μπελεχά.</p><p><em>Πηγή: <a href=\"https://www.pao1908.com/nea/dyo-vathra-gia-ton-panathinaiko-sto-panellinio-kypello-hado/\" target=\"_blank\" rel=\"noopener\">pao1908.com</a></em></p>",
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55685",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/22/Hado.jpg",
     "link": "https://www.pao1908.com/nea/dyo-vathra-gia-ton-panathinaiko-sto-panellinio-kypello-hado/",
     "source": "pao1908.com",
-    "subtitle": "Οι Panathinaikos Fighters στους Under 16 και η ομάδα Ενηλίκων ανέβηκαν στο βάθρο του Πανελλήνιου Κυπέλλου, ενώ οι Juniors τερμάτισαν τέταρτοι.",
+    "subtitle": "Οι Panathinaikos Fighters στους Under 16 και η ομάδα Ενηλίκων ανέβηκαν στο βάθρο, ενώ οι Panathinaikos Juniors τερμάτισαν τέταρτοι.",
     "tags": [
      "Παναθηναϊκός",
      "E-sports",
      "HADO",
      "Panathinaikos Fighters",
-     "Γιάννης Τριφάν"
+     "Panathinaikos Juniors"
     ],
     "title": "Δεύτερη και τρίτη θέση για το τμήμα E-sports στο Κύπελλο HADO",
     "ts": 1797937214.0
