@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26254,
+  "last": 26257,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21438,6 +21438,12 @@
    },
    "tries": 1
   },
+  "news:26255": {
+   "at": 1797969148.9451585,
+   "claim": "51153816400",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24236,6 +24242,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55706",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/22/5516491-1-1.jpg",
+    "imported": 1797969060.3901377,
     "link": "https://www.pao1908.com/nea/i-koupa-paei-ston-tafo-tou-indou/",
     "source": "pao1908.com",
     "subtitle": "Η απονομή για την ομάδα βόλεϊ ανδρών θα γίνει γύρω στις 22:00 στον Τάφο του Ινδού, στη Λεωφόρο Αλεξάνδρας.",
@@ -24254,6 +24261,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55703",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/22/5516455-1.jpg",
+    "imported": 1797969060.3901377,
     "link": "https://www.pao1908.com/nea/prasini-kyriarxia-kai-koupa-stou-renti/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα βόλεϊ ανδρών του Δημήτρη Ανδρεόπουλου πήρε το τρόπαιο στην έδρα του Ολυμπιακού και έφτασε τους 79 τίτλους στο τμήμα.",
@@ -24831,6 +24839,7 @@
     "feature": true,
     "guid": "bala24.gr:96979",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-96979.jpg",
+    "imported": 1797969060.3901377,
     "link": "https://bala24.gr/panathinaikos-sta-apodytiria-ton-prasinon-o-alafouzos/",
     "source": "bala24.gr",
     "subtitle": "Ο Γιάννης Αλαφούζος βρέθηκε στα αποδυτήρια του Παναθηναϊκού μετά τη νίκη επί του Ηρακλή και συνομίλησε με τους Τζέικομπ Νίστρουπ και Στέφανο Κοτσόλη για την ερχόμενη μεταγραφική περίοδο, εκφράζοντας την ικανοποίησή του για την πορεία των πρασίνων.",
