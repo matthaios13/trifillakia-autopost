@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26247,
+  "last": 26250,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21317,6 +21317,12 @@
    },
    "tries": 1
   },
+  "news:26249": {
+   "at": 1797958357.8310046,
+   "claim": "51114657165",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24116,6 +24122,7 @@
     "feature": false,
     "guid": "totalbasket.gr:77497",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ypoklisi-paskoyal-o-panathinaikos-echei-isos-to-kalytero-ros-20261222-1623.jpg",
+    "imported": 1797958249.093743,
     "link": "https://totalbasket.gr/ypoklisi-paskoual-o-panathinaikos-echei-isos-to-kalytero-roster/",
     "source": "totalbasket.gr",
     "subtitle": "Χωρίς Γιαμπουσέλε και Χέις-Ντέιβις οι «πράσινοι» στην αποστολή για το Ντουμπάι",
@@ -24136,6 +24143,7 @@
     "feature": false,
     "guid": "totalbasket.gr:77495",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathin-20261222-1622.jpg",
+    "imported": 1797958249.093743,
     "link": "https://totalbasket.gr/prepei-na-to-kerdisoume-to-synthima-tou-kontits-gia-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Βόσνιος γκαρντ θέλει η Ντουμπάι να εκμεταλλευτεί την έδρα και τη στήριξη του κοινού της",
