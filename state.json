@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5516455-1.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 26256,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5516455-1.jpg?itok=Vsjm_X-U",
+    "title": "Στον Παναθηναϊκό το πέμπτο Λιγκ Καπ, 3-1 τον Ολυμπιακό",
+    "url": "https://www.trifillakia.gr/volei-andron/article/26256/ston-panathinaiko-to-pempto-ligk-kap-3-1-ton-olympiako"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5516491-1-1.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26255,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1200x1200_xmas-offer_3_2-71fcc4_0.jpg?itok=AUC1kS3c",
     "title": "ELABET: Αστέρας Τρίπολης Β’ – Πανιώνιος: Δοκιμασία με φόντο την άνοδο",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26215/elabet-asteras-tripolis-v-panionios-dokimasia-me-fonto-tin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-panthrakikosfc-a66834.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26214,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-panthrakikosfc-a66834.jpg?itok=_QAgS6Q8",
-    "title": "ELABET: Πύργος – Πανθρακικός: Ανάγκη για αντίδραση στους γηπεδούχους",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26214/elabet-pyrgos-panthrakikos-anagki-gia-antidrasi-stoys"
    }
   ],
   "rss_floor": 25103,
@@ -21459,6 +21459,12 @@
     "vb": "6316250398692498679"
    },
    "tries": 1
+  },
+  "news:26257": {
+   "at": 1797969225.2289875,
+   "claim": "51153816400",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
