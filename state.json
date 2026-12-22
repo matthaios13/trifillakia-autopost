@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dimitris-alexakis-chess.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26247,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dimitris-alexakis-chess.jpg?itok=xZwJ9gsh",
+    "title": "Τέσσερα βραβεία για τον Αλεξάκη στη Βαρκελώνη",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26247/tessera-vraveia-gia-ton-alexaki-sti-varkeloni"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/960103030_18115959674614476_4597579968590574817_n-scaled.jpg",
     "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
     "nid": 26246,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pavlop-436f6.jpg?itok=p1e7vQnT",
     "title": "Στην τετράδα σε πέντε από έξι βαθμολογίες ο Παναθηναϊκός στο Χειμερινό Κύπελλο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26207/stin-tetrada-se-pente-apo-exi-vathmologies-o-panathinaikos-sto-heimerino"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/grsss.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26206,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/grsss.jpg?itok=0daGv-MY",
-    "title": "Σαμπάνης και Βαζέχα στην κορυφή το 1998",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26206/sampanis-kai-vazeha-stin-koryfi-to-1998"
    }
   ],
   "rss_floor": 25103,
