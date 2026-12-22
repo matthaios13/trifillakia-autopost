@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26237,
+  "last": 26238,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21218,6 +21218,12 @@
    },
    "tries": 1
   },
+  "news:26238": {
+   "at": 1797938284.5752513,
+   "claim": "51043336882",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24016,6 +24022,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55685",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/22/Hado.jpg",
+    "imported": 1797938136.8359501,
     "link": "https://www.pao1908.com/nea/dyo-vathra-gia-ton-panathinaiko-sto-panellinio-kypello-hado/",
     "source": "pao1908.com",
     "subtitle": "Οι Panathinaikos Fighters στους Under 16 και η ομάδα Ενηλίκων ανέβηκαν στο βάθρο, ενώ οι Panathinaikos Juniors τερμάτισαν τέταρτοι.",
@@ -24036,6 +24043,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77428",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-thriler-me-mpeikon-prin-apo-ton-panathinaiko-20261222-1018.jpg",
+    "imported": 1797938136.8359501,
     "link": "https://totalbasket.gr/thriler-me-beikon-prin-apo-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ενοχλήσεις στον αστράγαλο κουβαλά ο Αμερικανός από την αναμέτρηση με τη Βιλερμπάν",
@@ -24056,6 +24064,7 @@
     "feature": true,
     "guid": "bala24.gr:97170",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-97170.jpg",
+    "imported": 1797938136.8359501,
     "link": "https://bala24.gr/panathinaikos-ta-ekatommyria-gia-ton-tsernikof-kai-oi-apaitiseis-ton-roson/",
     "source": "bala24.gr",
     "subtitle": "Στη Ρωσία αναφέρονται στις επαφές του Παναθηναϊκού με την Κράσνονταρ για τον Τσερνίκοφ, εστιάζοντας παράλληλα στα αγωνιστικά χαρακτηριστικά του και στο δυναμικό προφίλ του που έχει τραβήξει το ενδιαφέρον των «πρασίνων».",
