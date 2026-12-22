@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissot-20261222-0119.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26226,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissot-20261222-0119.jpg?itok=vCkFWCtJ",
+    "title": "Γουίλκινς για Μάλκοβιτς: «Έβαλα 35 πόντους και ήθελε περισσότερη πάσα»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26226/goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissoteri-pasa"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/gg.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26225,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-ntesers-entyposiaki-ekkinisi-pao-irakleis-2026-12-20.jpg?itok=uKwHHQXH",
     "title": "Ντέσερς: «Είναι μια εντυπωσιακή εκκίνηση για τον Παναθηναϊκό»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26186/ntesers-einai-mia-entyposiaki-ekkinisi-gia-ton-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nistroup-protathlima-stohos-dilosi-2026-12-20.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26185,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-protathlima-stohos-dilosi-2026-12-20.jpg?itok=6rIpL-6X",
-    "title": "Νίστρουπ: «Ξεκάθαρος στόχος το Πρωτάθλημα, θα κάνουμε τα πάντα για να παρουσιαστούμε καλύτεροι»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26185/nistroyp-xekatharos-stohos-to-protathlima-tha-kanoyme-ta-panta-gia-na"
    }
   ],
   "rss_floor": 25103,
@@ -21085,6 +21085,12 @@
     "vb": "6315986016421865123"
    },
    "tries": 1
+  },
+  "news:26227": {
+   "at": 1797906190.7580364,
+   "claim": "50952951362",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
