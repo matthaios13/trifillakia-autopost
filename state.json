@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26246,
+  "last": 26247,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21306,6 +21306,12 @@
    },
    "tries": 1
   },
+  "news:26247": {
+   "at": 1797955115.0639215,
+   "claim": "51102101659",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24104,6 +24110,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55699",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/22/Dimitris-Alexakis-chess.jpg",
+    "imported": 1797955011.2611883,
     "link": "https://www.pao1908.com/nea/sygklonistikos-o-aleksakis-sti-varkeloni/",
     "source": "pao1908.com",
     "subtitle": "Δύο πρώτες και δύο τρίτες θέσεις κατέγραψε ο εκπρόσωπος του Παναθηναϊκού σε ράπιντ, μπούλετ, μπλιτς και Chess960.",
