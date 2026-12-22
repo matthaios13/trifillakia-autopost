@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-xristinakis-apagoreysi-diaitisias-2026-12-22.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26239,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-xristinakis-apagoreysi-diaitisias-2026-12-22.jpg?itok=ylOlMZbT",
+    "title": "Απαγορεύτηκε η διαιτησία στον Χριστινάκη, που σφύριζε τελικούς Ολυμπιακού–Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/mpasket/article/26239/apagoreytike-i-diaitisia-ston-hristinaki-poy-sfyrize-telikoys-olympiakoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-97170.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26238,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-petter-nosa-dahl-rapid-vienna-pao-lista-2026-12-21.jpg?itok=WS4yLCx3",
     "title": "Παναθηναϊκός: Ο Νόσα Νταλ στη λίστα για τα άκρα, αλλά ψάχνουν και κάτι καλύτερο",
     "url": "https://www.trifillakia.gr/podosfairo/article/26200/panathinaikos-o-nosa-ntal-sti-lista-gia-ta-akra-alla-psahnoyn-kai-kati"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-moyntial-empistefitiko-biblio-bozionelos-2026-12-21.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26199,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-moyntial-empistefitiko-biblio-bozionelos-2026-12-21.jpg?itok=Dtp--ha-",
-    "title": "«Μουντιάλ εμπιστευτικό»: Το βιβλίο που αναδεικνύει τις άγνωστες ιστορίες όλων των Μουντιάλ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26199/moyntial-empisteytiko-to-vivlio-poy-anadeiknyei-tis-agnostes-istories-olon"
    }
   ],
   "rss_floor": 25103,
