@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-vathmologia-super-league-15i-agonistiki-2026-12-23.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26277,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-vathmologia-super-league-15i-agonistiki-2026-12-23.jpg?itok=v0Bz8D08",
+    "title": "Super League: Στο +6 ο Παναθηναϊκός μετά το 1-1 του ντέρμπι – Η βαθμολογία",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26277/super-league-sto-6-o-panathinaikos-meta-to-1-1-toy-ntermpi-i-vathmologia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-alafouzos-skai-eurolegka-tileoptika-2026-12-23.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26275,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aris-bc-f6dd8e.jpg?itok=khHfPPHj",
     "title": "ELABET: Με «Ενίσχυση» στην 1η περίοδο ο Άρης υποδέχεται τη Ροστόκ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26234/elabet-me-enishysi-stin-1i-periodo-o-aris-ypodehetai-ti-rostok"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hado.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26233,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hado.jpg?itok=GyJ80CY7",
-    "title": "Δεύτερη και τρίτη θέση για το τμήμα E-sports στο Κύπελλο HADO",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26233/deyteri-kai-triti-thesi-gia-to-tmima-e-sports-sto-kypello-hado"
    }
   ],
   "rss_floor": 25103,
@@ -21981,6 +21981,12 @@
     "vb": "6316627636400698642"
    },
    "tries": 1
+  },
+  "news:26278": {
+   "at": 1798059165.2460968,
+   "claim": "51435056353",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
