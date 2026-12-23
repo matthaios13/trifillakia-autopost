@@ -23646,7 +23646,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "bala24.gr:94810",
    "totalbasket.gr:74456",
    "bala24.gr:94812",
    "pao1908.com:55321",
@@ -24045,7 +24044,8 @@
    "totalbasket.gr:77700",
    "pao1908.com:55722",
    "pao1908.com:55726",
-   "totalbasket.gr:77759"
+   "totalbasket.gr:77759",
+   "bala24.gr:97026"
   ],
   "done_titles": [
    "Αντίπαλο από τη Σλοβενία έχει ο Παναθηναϊκός στη φάση των 32 του EuroCup",
@@ -25054,6 +25054,7 @@
     "feature": true,
     "guid": "bala24.gr:97026",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-petter-nosa-dahl-rapid-vienna-pao-lista-2026-12-21.jpg",
+    "imported": 1798032628.5336697,
     "link": "https://bala24.gr/panathinaikos-o-nosa-ntal-sti-lista-gia-ta-akra-alla-psachnoun-kai-kati-kalytero/",
     "source": "bala24.gr",
     "subtitle": "Ο 23χρονος Νορβηγός εξτρέμ της Ραπίντ Βιέννης έχει 12 γκολ και 7 ασίστ σε 25 εμφανίσεις, αλλά δεν βρίσκεται στις πρώτες επιλογές του Τριφυλλιού.",
