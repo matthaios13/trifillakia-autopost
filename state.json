@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/49935_20250124153223-1_184656.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26263,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/49935_20250124153223-1_184656.jpg?itok=6d6YXsP0",
+    "title": "Ο Δομάζος στην 23η θέση της Χρυσής Μπάλας του 1969",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26263/o-domazos-stin-23i-thesi-tis-hrysis-mpalas-toy-1969"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/gtrfs.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26262,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/4806487-1.jpg?itok=50fk6qjl",
     "title": "Ρεκόρ Παναθηναϊκού για την Τσινοπούλου με 7η θέση στο Δουβλίνο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26221/rekor-panathinaikoy-gia-tin-tsinopoyloy-me-7i-thesi-sto-doyvlino"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-tsiribegia-apologismos-2026-2026-12-21.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26220,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsiribegia-apologismos-2026-2026-12-21.jpg?itok=ym4sLivN",
-    "title": "Τσιριβέγια: «Οι τελευταίοι έξι μήνες ήταν δύσκολοι, δεν έχω αγωνιστεί όσο θα ήθελα»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26220/tsirivegia-oi-teleytaioi-exi-mines-itan-dyskoloi-den-eho-agonistei-oso-tha"
    }
   ],
   "rss_floor": 25103,
@@ -21569,6 +21569,12 @@
     "vb": "6316464425600690919"
    },
    "tries": 1
+  },
+  "news:26264": {
+   "at": 1798020252.621966,
+   "claim": "51304096901",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
