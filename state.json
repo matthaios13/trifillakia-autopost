@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/gtrfs.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26262,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gtrfs.jpg?itok=o1UOe8KV",
+    "title": "Will County Shamrocks: η ομάδα ράγκμπι από το Ιλινόις των ΗΠΑ",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26262/will-county-shamrocks-i-omada-ragkmpi-apo-to-ilinois-ton-ipa"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panathinaikos-marathonios-meta-tis-giortes-2026-12-23.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26261,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsiribegia-apologismos-2026-2026-12-21.jpg?itok=ym4sLivN",
     "title": "Τσιριβέγια: «Οι τελευταίοι έξι μήνες ήταν δύσκολοι, δεν έχω αγωνιστεί όσο θα ήθελα»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26220/tsirivegia-oi-teleytaioi-exi-mines-itan-dyskoloi-den-eho-agonistei-oso-tha"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-97087.jpg",
-    "label": "ΓΗΠΕΔΙΚΟ",
-    "nid": 26219,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-97087.jpg?itok=Ohadv2x0",
-    "title": "Αντωνιάδης: Η συγκλονιστική εξομολόγηση για Δομάζο, τη σύζυγό του και τον Βοτανικό",
-    "url": "https://www.trifillakia.gr/gipediko/article/26219/antoniadis-i-sygklonistiki-exomologisi-gia-domazo-ti-syzygo-toy-kai-ton"
    }
   ],
   "rss_floor": 25103,
@@ -21558,6 +21558,12 @@
     "vb": "6316464255179080773"
    },
    "tries": 1
+  },
+  "news:26263": {
+   "at": 1798020212.644704,
+   "claim": "51304096901",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
