@@ -470,6 +470,48 @@
    "since": 1797801162.5073266,
    "team": "basketball"
   },
+  "mvp:WQUJMt5U": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 70,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Ντουμπάι",
+    "home_id": "b7EUA43e",
+    "home_score": 73,
+    "id": "WQUJMt5U",
+    "info": "",
+    "periods": [
+     [
+      19,
+      17
+     ],
+     [
+      20,
+      17
+     ],
+     [
+      20,
+      20
+     ],
+     [
+      14,
+      16
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1798041600,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "since": 1798049728.3781703,
+   "team": "basketball"
+  },
   "tb:2DorT2wn": {
    "ev": {
     "away": "Γλυφάδα",
@@ -837,6 +879,50 @@
    "round": "14η Αγωνιστική",
    "since": 1798038323.7895985,
    "team": "waterpolo"
+  },
+  "tb:WQUJMt5U": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "bqRyXX9C",
+    "away_score": 70,
+    "comp": "Ευρωλίγκα",
+    "comp_full": "ΕΥΡΩΠΗ: Ευρωλίγκα",
+    "comp_logo": "https://static.flashscore.com/res/image/data/QNKV5cSp-f1XTBdEd.png",
+    "home": "Ντουμπάι",
+    "home_id": "b7EUA43e",
+    "home_score": 73,
+    "id": "WQUJMt5U",
+    "info": "",
+    "periods": [
+     [
+      19,
+      17
+     ],
+     [
+      20,
+      17
+     ],
+     [
+      20,
+      20
+     ],
+     [
+      14,
+      16
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "xMnfgrm4",
+    "start": 1798041600,
+    "status": "3",
+    "tour_id": "YJaj0Opm",
+    "tour_path": "/basketball/europe/euroleague/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 19",
+   "round": "19η Αγωνιστική",
+   "since": 1798049728.3781703,
+   "team": "basketball"
   },
   "tb:baVMIn8F": {
    "ev": {
@@ -4712,6 +4798,12 @@
    "nets": {
     "seed": "ok"
    }
+  },
+  "mvp:WQUJMt5U": {
+   "at": 1798049859.177348,
+   "claim": "51404216416",
+   "nets": {},
+   "tries": 0
   },
   "mvp:WQruIKB4": {
    "at": 1791985793.189812,
