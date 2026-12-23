@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26268,
+  "last": 26269,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21680,6 +21680,12 @@
    },
    "tries": 1
   },
+  "news:26269": {
+   "at": 1798037244.554971,
+   "claim": "51359711303",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24478,6 +24484,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55731",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-55731.jpg",
+    "imported": 1798037127.969277,
     "link": "https://www.pao1908.com/deltia-typoy/o-panathinaikos-tora-sto-kinito-sou-%e2%98%98%ef%b8%8f%f0%9f%93%b2/",
     "source": "pao1908.com",
     "subtitle": "Εισιτήρια, ψηφιακή κάρτα μέλους και προνόμια για όλα τα τμήματα σε μία εφαρμογή για κινητά.",
