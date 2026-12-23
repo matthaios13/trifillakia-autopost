@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26269,
+  "last": 26271,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21746,6 +21746,12 @@
    },
    "tries": 1
   },
+  "news:26270": {
+   "at": 1798040871.1147208,
+   "claim": "51372623399",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24544,6 +24550,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55736",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/23/5494549-1.jpg",
+    "imported": 1798040723.103801,
     "link": "https://www.pao1908.com/nea/ekleise-me-niki-to-2026/",
     "source": "pao1908.com",
     "subtitle": "Οι Χαλυβόπουλος, Παπανικολάου και Καλογερόπουλος σημείωσαν από τέσσερα γκολ, και οι «πράσινοι» είναι δεύτεροι με 36 βαθμούς σε 14 αγώνες.",
@@ -25142,6 +25149,7 @@
     "feature": true,
     "guid": "bala24.gr:97091",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-97091.jpg",
+    "imported": 1798040723.103801,
     "link": "https://bala24.gr/panathinaikos-o-nte-frai-epaize-enan-mina-me-spasmeno-karpo-to-cheirourgeio-kai-i-epistrofi/",
     "source": "bala24.gr",
     "subtitle": "Ο Στέφαν Ντε Φράι αγωνίστηκε για έναν μήνα με σπασμένο καρπό, υποβλήθηκε σε επιτυχημένη επέμβαση και ετοιμάζεται για την επιστροφή του στον Παναθηναϊκό.",
