@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26273,
+  "last": 26275,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21949,6 +21949,12 @@
    },
    "tries": 1
   },
+  "news:26274": {
+   "at": 1798053246.7747085,
+   "claim": "51414331067",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24759,6 +24765,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77807",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-game-E2026-187.jpg",
+    "imported": 1798052787.5149055,
     "link": "https://totalbasket.gr/ntoubai-panathinaikos-73-70-ton-lygisan-ta-lathi-para-tous-22-pontous-tou-nan/",
     "source": "totalbasket.gr",
     "subtitle": "Οι «πράσινοι» υπέπεσαν σε 15 λάθη, παρότι πήραν τη μάχη των ριμπάουντ",
