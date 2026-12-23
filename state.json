@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26266,
+  "last": 26268,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21658,6 +21658,12 @@
    },
    "tries": 1
   },
+  "news:26267": {
+   "at": 1798033644.3912392,
+   "claim": "51347285503",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24457,6 +24463,7 @@
     "feature": false,
     "guid": "totalbasket.gr:77759",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyario-20261223-1318.jpg",
+    "imported": 1798033528.459265,
     "link": "https://totalbasket.gr/stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianouariou/",
     "source": "totalbasket.gr",
     "subtitle": "Έως πέντε εισιτήρια ανά χρήστη, με απαραίτητο το Membership για κάθε κάτοχο",
@@ -24476,6 +24483,7 @@
     "category": "Μπάσκετ Γυναικών",
     "guid": "pao1908.com:55726",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/23/5517473-scaled.jpg",
+    "imported": 1798033528.459265,
     "link": "https://www.pao1908.com/nea/sto-final-4-tou-kypellou-mpasket-gynaikon/",
     "source": "pao1908.com",
     "subtitle": "Με 30 πόντους της Κριμίλη το τριφύλλι επικράτησε του Πανσερραϊκού με 89-63 και θα παίξει στο Final-4 στις 19-21 Μαρτίου.",
