@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26261,
+  "last": 26265,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21548,6 +21548,12 @@
    },
    "tries": 1
   },
+  "news:26262": {
+   "at": 1798020174.2362332,
+   "claim": "51304096901",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24346,6 +24352,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55722",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/23/gtrfs.jpg",
+    "imported": 1798020065.392919,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-will-county-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Το Shamrock Rugby Football Club είναι ο ανδρικός αθλητικός βραχίονας της Irish American Society of County Will, με έδρα το Μανχάταν του Ιλινόις.",
@@ -24365,6 +24372,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55718",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/23/49935_20250124153223-1_184656.jpg",
+    "imported": 1798020065.392919,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1969-o-domazos-ypopsifios-gia-ti-xrysi-mpala/",
     "source": "pao1908.com",
     "subtitle": "Ο παλιός άσος του Παναθηναϊκού μοιράστηκε τη θέση με τους Τζόνστοουν, Λουμπάνσκι και Μπρέμνερ, έχοντας έναν βαθμό.",
@@ -24385,6 +24393,7 @@
     "feature": false,
     "guid": "totalbasket.gr:77700",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko-20261223-0818.jpg",
+    "imported": 1798020065.392919,
     "link": "https://totalbasket.gr/test-koryfis-sto-ntoubai-me-apousies-gia-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Μήτογλου επέστρεψε, ενώ οι γηπεδούχοι περιμένουν μέχρι τελευταία στιγμή τον Μπέικον",
