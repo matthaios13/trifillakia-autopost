@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55731.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26269,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55731.jpg?itok=Qcl7u2_X",
+    "title": "Η εφαρμογή του Παναθηναϊκού διαθέσιμη σε iOS και Android",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26269/i-efarmogi-toy-panathinaikoy-diathesimi-se-ios-kai-android"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5517473-scaled.jpg",
     "label": "ΜΠΑΣΚΕΤ ΓΥΝΑΙΚΩΝ",
     "nid": 26268,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-oi-thryloi-enepneysan-ton-lesor-kai-o-goyilkins-ton-entyposi-20261222-0118.jpg?itok=7gTxec5l",
     "title": "Οι θρύλοι ενέπνευσαν τον Λεσόρ και ο Γουίλκινς τον εντυπωσίασε",
     "url": "https://www.trifillakia.gr/mpasket/article/26227/oi-thryloi-enepneysan-ton-lesor-kai-o-goyilkins-ton-entyposiase"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissot-20261222-0119.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26226,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissot-20261222-0119.jpg?itok=vCkFWCtJ",
-    "title": "Γουίλκινς για Μάλκοβιτς: «Έβαλα 35 πόντους και ήθελε περισσότερη πάσα»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26226/goyilkins-gia-malkovits-evala-35-pontoys-kai-ithele-perissoteri-pasa"
    }
   ],
   "rss_floor": 25103,
