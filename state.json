@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-rogkavopoylos-eichame-to-mats-kai-to-chasame-apo-dika-mas-la-20261223-2220.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26280,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-rogkavopoylos-eichame-to-mats-kai-to-chasame-apo-dika-mas-la-20261223-2220.jpg?itok=O4Uu71Th",
+    "title": "Ρογκαβόπουλος: «Είχαμε το ματς και το χάσαμε από δικά μας λάθη»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26280/rogkavopoylos-eihame-to-mats-kai-to-hasame-apo-dika-mas-lathi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oyokap-gia-olympiako-allaxa-kefalaio-ochi-ta-synaisthimata-m-20261223-2022_0.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26279,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1200x1200_xmas-offer_1_1-c8df77.jpg?itok=ksW6CcmK",
     "title": "ELABET: Ο Ολυμπιακός με «Ενισχυμένους» Φουρνιέ, Τζόουνς στο Μόναχο και 0% γκανιότα στον «εμφύλιο» της Πόλης",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26237/elabet-o-olympiakos-me-enishymenoys-foyrnie-tzooyns-sto-monaho"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aek-bc-ce4a82.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26236,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-bc-ce4a82.jpg?itok=LhaMjnPJ",
-    "title": "ELABET: «Ενισχυμένη» πρόκριση για την ΑΕΚ στο Βέλγιο",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26236/elabet-enishymeni-prokrisi-gia-tin-aek-sto-velgio"
    }
   ],
   "rss_floor": 25103,
@@ -22014,6 +22014,12 @@
     "vb": "6316656981139797333"
    },
    "tries": 1
+  },
+  "news:26281": {
+   "at": 1798066161.7632875,
+   "claim": "51456318995",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
