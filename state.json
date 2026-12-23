@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26279,
+  "last": 26282,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22004,6 +22004,12 @@
    },
    "tries": 1
   },
+  "news:26280": {
+   "at": 1798066114.7841547,
+   "claim": "51456318995",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24836,6 +24842,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77871",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-rogkavopoylos-eichame-to-mats-kai-to-chasame-apo-dika-mas-la-20261223-2220.jpg",
+    "imported": 1798065962.5726397,
     "link": "https://totalbasket.gr/rogkavopoulos-eichame-to-mats-kai-to-chasame-apo-dika-mas-lathi/",
     "source": "totalbasket.gr",
     "subtitle": "Οι επιστροφές των τραυματιών θα δώσουν περισσότερες λύσεις, σύμφωνα με τον παίκτη του «τριφυλλιού»",
@@ -24855,6 +24862,7 @@
     "feature": false,
     "guid": "totalbasket.gr:77861",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-77861.jpg",
+    "imported": 1798065962.5726397,
     "link": "https://totalbasket.gr/i-apostasi-anamesa-stis-filodoxies-kai-tin-pragmatikotita/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Μαρίνος Λάβδας γράφει για την κακή και ασταθή αγωνιστική εικόνα του Παναθηναϊκού και τις παρεμβάσεις που επιβάλλονται να γίνουν.",
@@ -24872,6 +24880,7 @@
     "feature": true,
     "guid": "totalbasket.gr:77860",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-news-standings-2026-12-23.jpg",
+    "imported": 1798065962.5726397,
     "link": "https://totalbasket.gr/i-vathmologia-tis-euroleague-meta-tin-itta-tou-panathinaikou-sto-ntoubai/",
     "source": "totalbasket.gr",
     "subtitle": "Πέντε ομάδες ισοβαθμούν στο 10-9, αλλά μόνο οι τέσσερις είναι σε θέση play-in",
