@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26259,
+  "last": 26260,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -21482,6 +21482,12 @@
    },
    "tries": 1
   },
+  "news:26260": {
+   "at": 1798001234.529387,
+   "claim": "51249774292",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24281,6 +24287,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-23",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-23-retro.jpg",
+    "imported": 1798001125.706344,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-23/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 23 Δεκεμβρίου 2025 οι «πράσινοι» πήραν το διπλό με 92-85 κόντρα στη Ζάλγκιρις, για την EuroLeague, 18η αγωνιστική.",
