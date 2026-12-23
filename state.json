@@ -622,6 +622,50 @@
    "since": 1797787524.2063723,
    "team": "football"
   },
+  "tb:I1kz0rgl": {
+   "ev": {
+    "away": "Πανσερραϊκός",
+    "away_id": "0nRAjN4M",
+    "away_score": 63,
+    "comp": "Κύπελλο Ελλάδος Γυναικών",
+    "comp_full": "ΕΛΛΑΔΑ: Κύπελλο Ελλάδος Γυναικών",
+    "comp_logo": "https://static.flashscore.com/res/image/data/2ZvVpjhD-AwqejwB1.png",
+    "home": "Παναθηναϊκός",
+    "home_id": "plqPE4do",
+    "home_score": 89,
+    "id": "I1kz0rgl",
+    "info": "",
+    "periods": [
+     [
+      26,
+      13
+     ],
+     [
+      28,
+      13
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      21,
+      21
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "6qPdQRkf",
+    "start": 1798023600,
+    "status": "3",
+    "tour_id": "I3XmSaln",
+    "tour_path": "/basketball/greece/greek-cup-women/"
+   },
+   "raw_round": "Προημιτελικά",
+   "round": "Προημιτελικά",
+   "since": 1798030228.2155228,
+   "team": "basketball_w"
+  },
   "tb:K2PyihFb": {
    "ev": {
     "away": "Δόξα Λευκάδας",
