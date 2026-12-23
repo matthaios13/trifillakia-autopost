@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyario-20261223-1318.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26267,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyario-20261223-1318.jpg?itok=sLqaw9lA",
+    "title": "Στην κυκλοφορία τα εισιτήρια για το «αιώνιο» της 3ης Ιανουαρίου",
+    "url": "https://www.trifillakia.gr/mpasket/article/26267/stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyarioy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panathinaikos-votanikos-stegastro-thyra-13-2026-12-23.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26266,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gg.jpg?itok=rvz67054",
     "title": "Οι San Francisco Shamrocks, δύο ομάδες χόκεϊ επί πάγου από το Σαν Φρανσίσκο",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26225/oi-san-francisco-shamrocks-dyo-omades-hokei-epi-pagoy-apo-to-san-fransisko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/kolokithas.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26224,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/kolokithas.jpg?itok=40RrKSzB",
-    "title": "Σαν σήμερα το 1966: Ο Κολοκυθάς χάρισε το χάλκινο στην Εθνική",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26224/san-simera-to-1966-o-kolokythas-harise-to-halkino-stin-ethniki"
    }
   ],
   "rss_floor": 25103,
@@ -21668,6 +21668,12 @@
     "vb": "6316520783789074116"
    },
    "tries": 1
+  },
+  "news:26268": {
+   "at": 1798033690.992695,
+   "claim": "51347285503",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
