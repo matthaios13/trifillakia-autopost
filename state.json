@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko-20261223-0818.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26264,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko-20261223-0818.jpg?itok=lsVPmgUK",
+    "title": "Τεστ κορυφής στο Ντουμπάι με απουσίες για τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/mpasket/article/26264/test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/49935_20250124153223-1_184656.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26263,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-77325.jpg?itok=ucgPNFtz",
     "title": "Παναθηναϊκός: Ρετρό «ματιά» στο ταξίδι για το Ντουμπάι (vid)",
     "url": "https://www.trifillakia.gr/mpasket/article/26222/panathinaikos-retro-matia-sto-taxidi-gia-to-ntoympai-vid"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/4806487-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26221,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/4806487-1.jpg?itok=50fk6qjl",
-    "title": "Ρεκόρ Παναθηναϊκού για την Τσινοπούλου με 7η θέση στο Δουβλίνο",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26221/rekor-panathinaikoy-gia-tin-tsinopoyloy-me-7i-thesi-sto-doyvlino"
    }
   ],
   "rss_floor": 25103,
@@ -21580,6 +21580,12 @@
     "vb": "6316464562688672887"
    },
    "tries": 1
+  },
+  "news:26265": {
+   "at": 1798020285.0646894,
+   "claim": "51304096901",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
