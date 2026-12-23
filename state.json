@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5494549-1.jpg",
+    "label": "ΠΟΛΟ",
+    "nid": 26270,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5494549-1.jpg?itok=COcLvdHD",
+    "title": "Εύκολη επικράτηση του Παναθηναϊκού επί του Ηλυσιακού με 7-25",
+    "url": "https://www.trifillakia.gr/polo/article/26270/eykoli-epikratisi-toy-panathinaikoy-epi-toy-ilysiakoy-me-7-25"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55731.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26269,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-22-retro.jpg?itok=FfKaqchm",
     "title": "Σαν σήμερα, 22 Δεκεμβρίου: Αρμάνι Μιλάνο – Παναθηναϊκός 68-76 (2023)",
     "url": "https://www.trifillakia.gr/san-simera/article/26228/san-simera-22-dekemvrioy-armani-milano-panathinaikos-68-76-2023"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-oi-thryloi-enepneysan-ton-lesor-kai-o-goyilkins-ton-entyposi-20261222-0118.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26227,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-oi-thryloi-enepneysan-ton-lesor-kai-o-goyilkins-ton-entyposi-20261222-0118.jpg?itok=7gTxec5l",
-    "title": "Οι θρύλοι ενέπνευσαν τον Λεσόρ και ο Γουίλκινς τον εντυπωσίασε",
-    "url": "https://www.trifillakia.gr/mpasket/article/26227/oi-thryloi-enepneysan-ton-lesor-kai-o-goyilkins-ton-entyposiase"
    }
   ],
   "rss_floor": 25103,
@@ -21756,6 +21756,12 @@
     "vb": "6316551050818093365"
    },
    "tries": 1
+  },
+  "news:26271": {
+   "at": 1798040905.7653058,
+   "claim": "51372623399",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
