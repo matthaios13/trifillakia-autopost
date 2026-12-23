@@ -22671,6 +22671,12 @@
     "seed": "ok"
    }
   },
+  "tb:U7olMn0m": {
+   "at": 1798057939.4582233,
+   "claim": "51431231582",
+   "nets": {},
+   "tries": 0
+  },
   "tb:UF9rQDIO": {
    "at": 1791985793.189812,
    "nets": {
@@ -23981,7 +23987,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:74678",
    "totalbasket.gr:74689",
    "totalbasket.gr:74664",
    "totalbasket.gr:74470",
@@ -24380,7 +24385,8 @@
    "pao1908.com:55739",
    "totalbasket.gr:77807",
    "bala24.gr:97334",
-   "bala24.gr:97331"
+   "bala24.gr:97331",
+   "totalbasket.gr:77837"
   ],
   "done_titles": [
    "Στο ΑΣΕΑΔ οι προσφυγές του Δημήτρη Γιαννακόπουλου για τις ποινές και το πρόστιμο των 200.000 ευρώ",
