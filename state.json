@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-vagiannidis-sporting-apochorisi-2026-12-24.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26288,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-vagiannidis-sporting-apochorisi-2026-12-24.jpg?itok=0-Wy289k",
+    "title": "Βαγιαννίδης: Απογοητευμένος στη Σπόρτινγκ, πιθανή η αποχώρηση",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26288/vagiannidis-apogoiteymenos-sti-sportingk-pithani-i-apohorisi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-froyk-riekas-panathinaikos-endiaferon-2026-12-24.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26287,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-nea-pyra-panathinaikoy-se-olympiako-na-mpei-telos-ston-katif-20261222-1419.jpg?itok=GmQxr4HR",
     "title": "Νέα πυρά Παναθηναϊκού σε Ολυμπιακό: «Να μπει τέλος στον κατήφορο»",
     "url": "https://www.trifillakia.gr/mpasket/article/26245/nea-pyra-panathinaikoy-se-olympiako-na-mpei-telos-ston-katiforo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/league.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26244,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/league.jpg?itok=JZTse9Bo",
-    "title": "Πρώτος στη βαθμολογία της Ultileague ο Παναθηναϊκός",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26244/protos-sti-vathmologia-tis-ultileague-o-panathinaikos"
    }
   ],
   "rss_floor": 25103,
