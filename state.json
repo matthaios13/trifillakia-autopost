@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-d90f297e097258f7.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26293,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-d90f297e097258f7.jpg?itok=On2qBz50",
+    "title": "Σορτς: «Ήταν μια ανάσα φρέσκου αέρα να βρεθώ στη Βαλένθια»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26293/sorts-itan-mia-anasa-freskoy-aera-na-vretho-sti-valenthia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-nanasi-strasvourgo-2026-12-24.jpg",
     "label": "SHERLOCK GREEN",
     "nid": 26292,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panathinaikos-olympiakos-volei-league-cup-2026-12-22.jpg?itok=oWczd_i5",
     "title": "Ο Παναθηναϊκός κατέκτησε το League Cup βόλεϊ, νίκησε 3-1 τον Ολυμπιακό στον δεύτερο τελικό",
     "url": "https://www.trifillakia.gr/volei-andron/article/26251/o-panathinaikos-katektise-to-league-cup-volei-nikise-3-1-ton-olympiako"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathin-20261222-1622.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26250,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathin-20261222-1622.jpg?itok=Rj6rw2P8",
-    "title": "«Πρέπει να το κερδίσουμε»: Το σύνθημα του Κόντιτς για Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/mpasket/article/26250/prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathinaiko"
    }
   ],
   "rss_floor": 25103,
@@ -22146,6 +22146,12 @@
     "vb": "6316856883605872365"
    },
    "tries": 1
+  },
+  "news:26294": {
+   "at": 1798113821.3495245,
+   "claim": "51580501169",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
