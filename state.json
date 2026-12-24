@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-neo-gipedo-panathinaikou-event-26-ianouariou-2026-12-24.jpg",
+    "label": "ΓΗΠΕΔΙΚΟ",
+    "nid": 26291,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-neo-gipedo-panathinaikou-event-26-ianouariou-2026-12-24.jpg?itok=aNC1-bNe",
+    "title": "Παναθηναϊκός: Στις 26 Ιανουαρίου η μεγάλη βραδιά για το νέο γήπεδο",
+    "url": "https://www.trifillakia.gr/gipediko/article/26291/panathinaikos-stis-26-ianoyarioy-i-megali-vradia-gia-to-neo-gipedo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nistroup-viborg-panathinaikos-2026-12-24.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26290,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ypoklisi-paskoyal-o-panathinaikos-echei-isos-to-kalytero-ros-20261222-1623.jpg?itok=gZb5i9NW",
     "title": "Υπόκλιση Πασκουάλ: «Ο Παναθηναϊκός έχει ίσως το καλύτερο ρόστερ»",
     "url": "https://www.trifillakia.gr/mpasket/article/26249/ypoklisi-paskoyal-o-panathinaikos-ehei-isos-to-kalytero-roster"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dimitris-alexakis-chess.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26247,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dimitris-alexakis-chess.jpg?itok=xZwJ9gsh",
-    "title": "Τέσσερα βραβεία για τον Αλεξάκη στη Βαρκελώνη",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26247/tessera-vraveia-gia-ton-alexaki-sti-varkeloni"
    }
   ],
   "rss_floor": 25103,
