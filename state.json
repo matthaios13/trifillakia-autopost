@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26292,
+  "last": 26295,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22136,6 +22136,12 @@
    },
    "tries": 1
   },
+  "news:26293": {
+   "at": 1798113792.8005817,
+   "claim": "51580501169",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -24968,6 +24974,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78031",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-news-d90f297e097258f7.jpg",
+    "imported": 1798113654.1031206,
     "link": "https://totalbasket.gr/sorts-itan-mia-anasa-freskou-aera-na-vretho-sti-valenthia/",
     "source": "totalbasket.gr",
     "subtitle": "Ο 29χρονος γκαρντ είναι δεύτερος στις ασίστ της διοργάνωσης με 5,5 ανά αγώνα",
@@ -24988,6 +24995,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78014",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ponokefalos-me-gkrei-ston-paok-prin-apo-ton-panathinaiko-20261224-1018.jpg",
+    "imported": 1798113654.1031206,
     "link": "https://totalbasket.gr/ponokefalos-me-gkrei-ston-paok-prin-apo-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Στο Παλατάκι θα παιχτούν και τα δύο επόμενα κρίσιμα ματς του «Δικεφάλου»",
@@ -25007,6 +25015,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55750",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/24/DSC_3783.jpg",
+    "imported": 1798113654.1031206,
     "link": "https://www.pao1908.com/nea/paketo-eisitirion-gia-tous-entos-edras-agones-sto-cev-champions-league/",
     "source": "pao1908.com",
     "subtitle": "Το πακέτο καλύπτει τα παιχνίδια με Μπερλίν, Γαλατάσαραϊ και Λιουμπλιάνα και θα διατίθεται μέχρι την Τετάρτη 6 Ιανουαρίου 2027.",
