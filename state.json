@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-paskoyal-gia-ti-niki-epi-toy-panathinaikoy-emoiaze-me-mats-f-20261224-0119.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26284,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-paskoyal-gia-ti-niki-epi-toy-panathinaikoy-emoiaze-me-mats-f-20261224-0119.jpg?itok=PrxWFW5Q",
+    "title": "Πασκουάλ για τη νίκη επί του Παναθηναϊκού: «Έμοιαζε με ματς Final Four»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26284/paskoyal-gia-ti-niki-epi-toy-panathinaikoy-emoiaze-me-mats-final-four"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-standings-2026-12-23.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26282,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-inter-fc-58504c_1.jpg?itok=uBYcoEEh",
     "title": "ELABET: Το Supercoppa έχει σούπερ Bet Builder για την Ίντερ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26240/elabet-to-supercoppa-ehei-soyper-bet-builder-gia-tin-inter"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-xristinakis-apagoreysi-diaitisias-2026-12-22.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26239,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-xristinakis-apagoreysi-diaitisias-2026-12-22.jpg?itok=ylOlMZbT",
-    "title": "Απαγορεύτηκε η διαιτησία στον Χριστινάκη, που σφύριζε τελικούς Ολυμπιακού–Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket/article/26239/apagoreytike-i-diaitisia-ston-hristinaki-poy-sfyrize-telikoys-olympiakoy"
    }
   ],
   "rss_floor": 25103,
@@ -22047,6 +22047,12 @@
     "vb": "6316703055070115073"
    },
    "tries": 1
+  },
+  "news:26285": {
+   "at": 1798077146.1486268,
+   "claim": "51485902189",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
