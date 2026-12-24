@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-nanasi-strasvourgo-2026-12-24.jpg",
+    "label": "SHERLOCK GREEN",
+    "nid": 26292,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-nanasi-strasvourgo-2026-12-24.jpg?itok=CL4Qvu5I",
+    "title": "Σουηδικό εργαλείο στη λίστα του Κοτσόλη",
+    "url": "https://www.trifillakia.gr/sherlock-green/article/26292/soyidiko-ergaleio-sti-lista-toy-kotsoli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-neo-gipedo-panathinaikou-event-26-ianouariou-2026-12-24.jpg",
     "label": "ΓΗΠΕΔΙΚΟ",
     "nid": 26291,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathin-20261222-1622.jpg?itok=Rj6rw2P8",
     "title": "«Πρέπει να το κερδίσουμε»: Το σύνθημα του Κόντιτς για Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/mpasket/article/26250/prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ypoklisi-paskoyal-o-panathinaikos-echei-isos-to-kalytero-ros-20261222-1623.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26249,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ypoklisi-paskoyal-o-panathinaikos-echei-isos-to-kalytero-ros-20261222-1623.jpg?itok=gZb5i9NW",
-    "title": "Υπόκλιση Πασκουάλ: «Ο Παναθηναϊκός έχει ίσως το καλύτερο ρόστερ»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26249/ypoklisi-paskoyal-o-panathinaikos-ehei-isos-to-kalytero-roster"
    }
   ],
   "rss_floor": 25103,
