@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-froyk-riekas-panathinaikos-endiaferon-2026-12-24.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26287,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-froyk-riekas-panathinaikos-endiaferon-2026-12-24.jpg?itok=KgycuWzD",
+    "title": "Φρουκ: «Ενδιαφέρον από τον Παναθηναϊκό, αλλά όχι επίσημη πρόταση»",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26287/froyk-endiaferon-apo-ton-panathinaiko-alla-ohi-episimi-protasi"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-fmd-pithanotites-titlou-panathinaikos-2026-12-24.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26286,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/league.jpg?itok=JZTse9Bo",
     "title": "Πρώτος στη βαθμολογία της Ultileague ο Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26244/protos-sti-vathmologia-tis-ultileague-o-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5899b4e9-e654-46a2-8523-60efc43ac69c-1.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26242,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5899b4e9-e654-46a2-8523-60efc43ac69c-1.jpg?itok=4t_DVupa",
-    "title": "Στα προημιτελικά του Κυπέλλου η Κ12 του futsal, νίκη και για τους Εφήβους",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26242/sta-proimitelika-toy-kypelloy-i-k12-toy-futsal-niki-kai-gia-toys-efivoys"
    }
   ],
   "rss_floor": 25103,
@@ -22080,6 +22080,12 @@
     "vb": "6316807609553950710"
    },
    "tries": 1
+  },
+  "news:26288": {
+   "at": 1798102074.1393244,
+   "claim": "51548449194",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
