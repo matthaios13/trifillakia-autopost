@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26297,
+  "last": 26298,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22191,6 +22191,12 @@
    },
    "tries": 1
   },
+  "news:26298": {
+   "at": 1798145525.557748,
+   "claim": "51664736938",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25023,6 +25029,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78124",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-78124.jpg",
+    "imported": 1798145426.938543,
     "link": "https://totalbasket.gr/euroleague-to-karfoma-tou-lesor-kai-to-triponto-tou-nan-sto-top-10-tis-agonistikis-vid/",
     "source": "totalbasket.gr",
     "subtitle": "Παρά την ήττα στο Ντουμπάι, οι πράσινοι ξεχώρισαν με δύο φάσεις, ενώ στην κορυφή βρέθηκε το alley-oop του Κολόκο για τον Ερυθρό Αστέρα.",
