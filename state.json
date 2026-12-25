@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26311,
+  "last": 26312,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22334,6 +22334,12 @@
    },
    "tries": 1
   },
+  "news:26312": {
+   "at": 1798243026.510483,
+   "claim": "51867236167",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25183,6 +25189,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78279",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-78279.jpg",
+    "imported": 1798242923.880644,
     "link": "https://totalbasket.gr/panathinaikos-ferrari-skakiera-kai-ropalo-to-secret-santa-ton-prasinon-vid/",
     "source": "totalbasket.gr",
     "subtitle": "Φρανσίσκο, Ναν, Ερνανγκόμεθ, Μπόνγκα και Διαμαντίδης μπήκαν στο γιορτινό παιχνίδι των δώρων, με απαντήσεις από τις πιο γενναιόδωρες μέχρι τις πιο αστείες.",
