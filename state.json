@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26310,
+  "last": 26311,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22323,6 +22323,12 @@
    },
    "tries": 1
   },
+  "news:26311": {
+   "at": 1798221401.4495492,
+   "claim": "51825198556",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25172,6 +25178,7 @@
     "feature": true,
     "guid": "bala24.gr:97645",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-sergi-dominguez-panathinaikos-dinamo-zagreb-2026-12-25.jpg",
+    "imported": 1798221318.6404006,
     "link": "https://bala24.gr/panathinaikos-to-poso-pou-einai-diatetheimenos-na-dosei-gia-ton-ntomingketh/",
     "source": "bala24.gr",
     "subtitle": "Ο 21χρονος στόπερ της Ντιναμό Ζάγκρεμπ βρίσκεται στη λίστα των «πρασίνων» για τον Ιανουάριο, με την ισπανική «Sport» να κάνει λόγο για 7-8 εκατ. ευρώ και ποσοστό 20% για την Μπαρτσελόνα.",
