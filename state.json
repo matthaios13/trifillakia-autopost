@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_22.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26299,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_22.jpg?itok=EvXDwrnk",
+    "title": "ELABET: Αυτά τα Χριστούγεννα, γνώρισε το συναρπαστικό Online & Live Casino περιβάλλον της Elabet",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26299/elabet-ayta-ta-hristoygenna-gnorise-to-synarpastiko-online"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-78124.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26298,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-96979.jpg?itok=YIzhIZri",
     "title": "Παναθηναϊκός: Στα αποδυτήρια των πρασίνων ο Αλαφούζος",
     "url": "https://www.trifillakia.gr/podosfairo/article/26257/panathinaikos-sta-apodytiria-ton-prasinon-o-alafoyzos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5516455-1.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 26256,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5516455-1.jpg?itok=Vsjm_X-U",
-    "title": "Στον Παναθηναϊκό το πέμπτο Λιγκ Καπ, 3-1 τον Ολυμπιακό",
-    "url": "https://www.trifillakia.gr/volei-andron/article/26256/ston-panathinaiko-to-pempto-ligk-kap-3-1-ton-olympiako"
    }
   ],
   "rss_floor": 25103,
@@ -22212,6 +22212,12 @@
     "vb": "6317156172732598528"
    },
    "tries": 1
+  },
+  "news:26300": {
+   "at": 1798185178.3685598,
+   "claim": "51750351693",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
