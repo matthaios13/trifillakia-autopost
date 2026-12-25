@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-votanikos-gipedo-teleftaia-protochronia-2026-12-25.jpg",
+    "label": "ΓΗΠΕΔΙΚΟ",
+    "nid": 26310,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-votanikos-gipedo-teleftaia-protochronia-2026-12-25.jpg?itok=u71zU5IR",
+    "title": "Βοτανικός: Η τελευταία Πρωτοχρονιά του Παναθηναϊκού χωρίς δικό του σπίτι",
+    "url": "https://www.trifillakia.gr/gipediko/article/26310/votanikos-i-teleytaia-protohronia-toy-panathinaikoy-horis-diko-toy-spiti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sergi-dominguez-panathinaikos-dinamo-zagreb-2026-12-25.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26309,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5517473-scaled.jpg?itok=MoWnFILE",
     "title": "Πέρασε στο Final-4 του Κυπέλλου η ομάδα μπάσκετ γυναικών του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket-gynaikon/article/26268/perase-sto-final-4-toy-kypelloy-i-omada-mpasket-gynaikon-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyario-20261223-1318.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26267,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyario-20261223-1318.jpg?itok=sLqaw9lA",
-    "title": "Στην κυκλοφορία τα εισιτήρια για το «αιώνιο» της 3ης Ιανουαρίου",
-    "url": "https://www.trifillakia.gr/mpasket/article/26267/stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyarioy"
    }
   ],
   "rss_floor": 25103,
