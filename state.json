@@ -45,6 +45,14 @@
    {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26305,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg?itok=Fv841dhT",
+    "title": "Ρωσικά ΜΜΕ: Ο Ολυμπιακός μπαίνει στη διεκδίκηση του Τσερνίκοφ μαζί με τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26305/rosika-mme-o-olympiakos-mpainei-sti-diekdikisi-toy-tsernikof-mazi-me-ton"
+   },
+   {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26304,
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg?itok=Fv841dhT",
     "title": "Ρωσικά ΜΜΕ: Ο Ολυμπιακός μπαίνει στη διεκδίκηση του Τσερνίκοφ μαζί με τον Παναθηναϊκό",
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko-20261223-0818.jpg?itok=lsVPmgUK",
     "title": "Τεστ κορυφής στο Ντουμπάι με απουσίες για τον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/mpasket/article/26264/test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/49935_20250124153223-1_184656.jpg",
-    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
-    "nid": 26263,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/49935_20250124153223-1_184656.jpg?itok=6d6YXsP0",
-    "title": "Ο Δομάζος στην 23η θέση της Χρυσής Μπάλας του 1969",
-    "url": "https://www.trifillakia.gr/erasitehnis/article/26263/o-domazos-stin-23i-thesi-tis-hrysis-mpalas-toy-1969"
    }
   ],
   "rss_floor": 25103,
@@ -24081,6 +24081,12 @@
    },
    "tries": 1
   },
+  "yt:jqgUx3DD4-8": {
+   "at": 1798193583.3679733,
+   "claim": "51768258100",
+   "nets": {},
+   "tries": 0
+  },
   "yt:jsuVx_1m6XE": {
    "at": 1797756215.2799227,
    "first": 1797756215.2799227,
@@ -26057,6 +26063,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "jqgUx3DD4-8",
+    "image": "https://i.ytimg.com/vi/jqgUx3DD4-8/sddefault.jpg",
+    "show": "Καλά ΝΙΣΤΡΟΥΓΕΝΝΑ στην ΚΟΡΥΦΗ με ΜΕΤΑΓΡΑΦΙΚΑ δώρα - Προβληματική εικόνα στο μπάσκετ",
+    "start": 1798196400,
+    "topic": "Roi Mat Show",
+    "url": "https://www.youtube.com/watch?v=jqgUx3DD4-8"
+   }
+  ]
  }
 }
