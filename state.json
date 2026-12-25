@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-lakers_nba-ca4530.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26301,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-lakers_nba-ca4530.jpg?itok=SsLVk_7Y",
+    "title": "ELABET: Λέικερς –76ερς με χάντικαπ έδρας",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26301/elabet-leikers-76ers-me-hantikap-edras"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_23.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26300,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-23-retro.jpg?itok=vF1M1dKU",
     "title": "Σαν σήμερα, 23 Δεκεμβρίου: Ζάλγκιρις – Παναθηναϊκός 85-92 (2025)",
     "url": "https://www.trifillakia.gr/san-simera/article/26260/san-simera-23-dekemvrioy-zalgkiris-panathinaikos-85-92-2025"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5516686-1.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 26259,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5516686-1.jpg?itok=7-VzCDyr",
-    "title": "Οι δηλώσεις των πρωταγωνιστών του βόλεϊ ανδρών μετά το τρόπαιο στον Ρέντη",
-    "url": "https://www.trifillakia.gr/volei-andron/article/26259/oi-diloseis-ton-protagoniston-toy-volei-andron-meta-to-tropaio-ston-renti"
    }
   ],
   "rss_floor": 25103,
@@ -22234,6 +22234,12 @@
     "vb": "6317156417173362601"
    },
    "tries": 1
+  },
+  "news:26302": {
+   "at": 1798185236.399747,
+   "claim": "51750351693",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
