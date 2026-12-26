@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-panathinaikos-paok-apousies-2026-12-26.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26326,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panathinaikos-paok-apousies-2026-12-26.jpg?itok=hiF6xqTW",
+    "title": "Χωρίς Γιαμπουσέλε και Χέις-Ντέιβις στο ντέρμπι κορυφής με τον ΠΑΟΚ",
+    "url": "https://www.trifillakia.gr/mpasket/article/26326/horis-giampoysele-kai-heis-nteivis-sto-ntermpi-koryfis-me-ton-paok"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-trinkieri-gia-panathinaiko-apo-tis-koryfaies-omades-tis-eyro-20261226-1418.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26325,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-paskoyal-gia-ti-niki-epi-toy-panathinaikoy-emoiaze-me-mats-f-20261224-0119.jpg?itok=PrxWFW5Q",
     "title": "Πασκουάλ για τη νίκη επί του Παναθηναϊκού: «Έμοιαζε με ματς Final Four»",
     "url": "https://www.trifillakia.gr/mpasket/article/26284/paskoyal-gia-ti-niki-epi-toy-panathinaikoy-emoiaze-me-mats-final-four"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-standings-2026-12-23.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26282,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-standings-2026-12-23.jpg?itok=e7-XFcrp",
-    "title": "Η βαθμολογία της EuroLeague μετά την ήττα του Παναθηναϊκού στο Ντουμπάι",
-    "url": "https://www.trifillakia.gr/mpasket/article/26282/i-vathmologia-tis-euroleague-meta-tin-itta-toy-panathinaikoy-sto-ntoympai"
    }
   ],
   "rss_floor": 25103,
