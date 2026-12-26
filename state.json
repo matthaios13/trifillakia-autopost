@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-brightonfc-3b294a_0.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26315,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-brightonfc-3b294a_0.jpg?itok=nQEnvCw-",
+    "title": "ELABET: Η Μπράιτον έχει «combo» απόδρασης από το Λονδίνο",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26315/elabet-i-mpraiton-ehei-combo-apodrasis-apo-to-londino"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-astonvillafc-cf9d6d.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26314,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5518221-1.jpg?itok=V5fZ1ALy",
     "title": "Ήττα με 3-0 από την ΑΕΚ για το βόλεϊ γυναικών του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/volei-gynaikon/article/26273/itta-me-3-0-apo-tin-aek-gia-to-volei-gynaikon-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-youtuber-toy-amaroysioy-poy-akoyse-apo-ton-omprantovits-po-20261223-1621.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26272,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-youtuber-toy-amaroysioy-poy-akoyse-apo-ton-omprantovits-po-20261223-1621.jpg?itok=U52JqT6O",
-    "title": "Ο YouTuber του Αμαρουσίου που άκουσε από τον Ομπράντοβιτς «ποιος είσαι εσύ;»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26272/o-youtuber-toy-amaroysioy-poy-akoyse-apo-ton-omprantovits-poios-eisai-esy"
    }
   ],
   "rss_floor": 25103,
@@ -22377,6 +22377,12 @@
     "vb": "6317523999956140335"
    },
    "tries": 1
+  },
+  "news:26316": {
+   "at": 1798272874.7446442,
+   "claim": "51919901851",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
