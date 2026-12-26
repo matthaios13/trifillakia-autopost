@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-astonvillafc-cf9d6d.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26314,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-astonvillafc-cf9d6d.jpg?itok=ElpzouGo",
+    "title": "ELABET: Boxing Day με Άστον Βίλα – Λιντς και «boost» στην ισορροπία",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26314/elabet-boxing-day-me-aston-vila-lints-kai-boost-stin-isorropia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-26-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26313,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-youtuber-toy-amaroysioy-poy-akoyse-apo-ton-omprantovits-po-20261223-1621.jpg?itok=U52JqT6O",
     "title": "Ο YouTuber του Αμαρουσίου που άκουσε από τον Ομπράντοβιτς «ποιος είσαι εσύ;»",
     "url": "https://www.trifillakia.gr/mpasket/article/26272/o-youtuber-toy-amaroysioy-poy-akoyse-apo-ton-omprantovits-poios-eisai-esy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-97091.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26271,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-97091.jpg?itok=jDRjVdqK",
-    "title": "Παναθηναϊκός: Ο Ντε Φράι έπαιζε έναν μήνα με σπασμένο καρπό – Το χειρουργείο και η επιστροφή",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26271/panathinaikos-o-nte-frai-epaize-enan-mina-me-spasmeno-karpo-to-heiroyrgeio"
    }
   ],
   "rss_floor": 25103,
@@ -22366,6 +22366,12 @@
     "vb": "6317523845496805491"
    },
    "tries": 1
+  },
+  "news:26315": {
+   "at": 1798272837.7754357,
+   "claim": "51919901851",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
