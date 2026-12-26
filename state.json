@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26322,
+  "last": 26325,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22455,6 +22455,12 @@
    },
    "tries": 1
   },
+  "news:26325": {
+   "at": 1798297335.2925034,
+   "claim": "51964876527",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25304,6 +25310,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78350",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/gbl-news-4a0561d79971ac6c.jpg",
+    "imported": 1798297233.5387337,
     "link": "https://totalbasket.gr/dipli-apoleia-gia-ton-paok-sto-nterbi-me-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Νάρθηκα στον δεξί καρπό φορά ο Μπαζίνας, που θα επανεξεταστεί εντός δεκαημέρου",
@@ -25324,6 +25331,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78348",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-trinkieri-gia-panathinaiko-apo-tis-koryfaies-omades-tis-eyro-20261226-1418.jpg",
+    "imported": 1798297233.5387337,
     "link": "https://totalbasket.gr/trinkieri-gia-panathinaiko-apo-tis-koryfaies-omades-tis-evropis/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ιταλός θέλει η ώθηση από τις εξέδρες να διοχετευτεί έξυπνα και στις δύο πλευρές του παρκέ",
@@ -25604,6 +25612,7 @@
     "feature": false,
     "guid": "bala24.gr:97368",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-fmd-pithanotites-titlou-panathinaikos-2026-12-24.jpg",
+    "imported": 1798297233.5387337,
     "link": "https://bala24.gr/fmd-sto-64-oi-pithanotites-titlou-gia-ton-panathinaiko-meta-to-1-1-olybiakou-aek/",
     "source": "bala24.gr",
     "subtitle": "Το μαθηματικό μοντέλο βλέπει τον Παναθηναϊκό φαβορί και για τη διάκριση στην πρώτη διάδα, με τον Ολυμπιακό στο 24% και την ΑΕΚ στο 11% για τον τίτλο.",
