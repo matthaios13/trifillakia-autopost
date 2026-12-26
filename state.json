@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26321,
+  "last": 26322,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22444,6 +22444,12 @@
    },
    "tries": 1
   },
+  "news:26322": {
+   "at": 1798290115.9550087,
+   "claim": "51951242142",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25293,6 +25299,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78333",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-prova-me-diplo-gia-ti-fenermpachtse-en-opsei-panathinaikoy-20261226-1218.jpg",
+    "imported": 1798290034.376562,
     "link": "https://totalbasket.gr/prova-me-diplo-gia-ti-fenerbachtse-en-opsei-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Με 11 διαθέσιμους παίκτες ο Γιασικεβίτσιους, η ομάδα του παραμένει δεύτερη στην Τουρκία",
