@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26312,
+  "last": 26313,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22345,6 +22345,12 @@
    },
    "tries": 1
   },
+  "news:26313": {
+   "at": 1798261639.6773548,
+   "claim": "51900574924",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25194,6 +25200,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-26",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-26-retro.jpg",
+    "imported": 1798261554.768019,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-26/",
     "source": "panathinaikanea.gr",
     "subtitle": "Ήττα με 87-75 για τον Παναθηναϊκό εντός έδρας απέναντι στη Ρεάλ Μαδρίτης, στις 26 Δεκεμβρίου 2019 (EuroLeague, 16η αγωνιστική).",
