@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26328,
+  "last": 26329,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22499,6 +22499,12 @@
    },
    "tries": 1
   },
+  "news:26329": {
+   "at": 1798311743.5973454,
+   "claim": "51993729731",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25348,6 +25354,7 @@
     "feature": true,
     "guid": "bala24.gr:97837",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-97837.jpg",
+    "imported": 1798311636.4985719,
     "link": "https://bala24.gr/panathinaikos-neo-vinteo-apo-tin-exelixi-ton-ergasion-sto-gipedo-tou-votanikou-vid/",
     "source": "bala24.gr",
     "subtitle": "Ο Παναθηναϊκός δημοσίευσε νέο βίντεο με την πρόοδο των εργασιών στο γήπεδο του Βοτανικού, που αναμένεται να είναι έτοιμο το φθινόπωρο του 2027.",
