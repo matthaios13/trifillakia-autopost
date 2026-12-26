@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-2-b5fb70.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26316,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-post-carousel_1080x1350_xmas-offer3_2-2-b5fb70.jpg?itok=GnajVxkY",
+    "title": "ELABET: Έβερτον – Σάντερλαντ με σούπερ «combo» σκοραρίσματος",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26316/elabet-everton-santerlant-me-soyper-combo-skorarismatos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-brightonfc-3b294a_0.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26315,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-game-e2026-187.jpg?itok=MySECsxx",
     "title": "Ντουμπάι – Παναθηναϊκός 73-70: Τον λύγισαν τα λάθη παρά τους 22 πόντους του Ναν",
     "url": "https://www.trifillakia.gr/mpasket/article/26274/ntoympai-panathinaikos-73-70-ton-lygisan-ta-lathi-para-toys-22-pontoys-toy-nan"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/5518221-1.jpg",
-    "label": "ΒΟΛΕΪ ΓΥΝΑΙΚΩΝ",
-    "nid": 26273,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/5518221-1.jpg?itok=V5fZ1ALy",
-    "title": "Ήττα με 3-0 από την ΑΕΚ για το βόλεϊ γυναικών του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/volei-gynaikon/article/26273/itta-me-3-0-apo-tin-aek-gia-to-volei-gynaikon-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -22388,6 +22388,12 @@
     "vb": "6317524164087644510"
    },
    "tries": 1
+  },
+  "news:26317": {
+   "at": 1798272913.9578485,
+   "claim": "51919901851",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
