@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-arsenalfc-46fcec.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26335,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-arsenalfc-46fcec.jpg?itok=DgAOia7m",
+    "title": "ELABET: Η Άρσεναλ έχει «combo» σε γκολ και… χαμόγελα",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26335/elabet-i-arsenal-ehei-combo-se-gkol-kai-hamogela"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-coventryfc-a8c331.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26334,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-d90f297e097258f7.jpg?itok=On2qBz50",
     "title": "Σορτς: «Ήταν μια ανάσα φρέσκου αέρα να βρεθώ στη Βαλένθια»",
     "url": "https://www.trifillakia.gr/mpasket/article/26293/sorts-itan-mia-anasa-freskoy-aera-na-vretho-sti-valenthia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-nanasi-strasvourgo-2026-12-24.jpg",
-    "label": "SHERLOCK GREEN",
-    "nid": 26292,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-nanasi-strasvourgo-2026-12-24.jpg?itok=CL4Qvu5I",
-    "title": "Σουηδικό εργαλείο στη λίστα του Κοτσόλη",
-    "url": "https://www.trifillakia.gr/sherlock-green/article/26292/soyidiko-ergaleio-sti-lista-toy-kotsoli"
    }
   ],
   "rss_floor": 25103,
@@ -22586,6 +22586,12 @@
     "vb": "6317883947944929838"
    },
    "tries": 1
+  },
+  "news:26336": {
+   "at": 1798358692.6995206,
+   "claim": "52078422467",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
