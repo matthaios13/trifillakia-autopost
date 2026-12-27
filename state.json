@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26337,
+  "last": 26338,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22609,6 +22609,12 @@
    },
    "tries": 1
   },
+  "news:26338": {
+   "at": 1798362118.6365051,
+   "claim": "52084941485",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25475,6 +25481,7 @@
     "feature": true,
     "guid": "bala24.gr:97927",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-97927.jpg",
+    "imported": 1798362034.9228144,
     "link": "https://bala24.gr/panathinaikos-synechizetai-to-sirial-me-ton-frouk/",
     "source": "bala24.gr",
     "subtitle": "Ομάδες από τα πέντε κορυφαία πρωταθλήματα της Ευρώπης έχουν εκδηλώσει ενδιαφέρον για την απόκτηση του Τόνι Φρουκ, σύμφωνα με κροατικά μέσα.",
