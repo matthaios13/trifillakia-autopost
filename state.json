@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26357,
+  "last": 26358,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22871,6 +22871,12 @@
    },
    "tries": 1
   },
+  "news:26358": {
+   "at": 1798412872.3229122,
+   "claim": "52185485425",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25764,6 +25770,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55785",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/pao1908-com-55785.jpg",
+    "imported": 1798412741.4954996,
     "link": "https://www.pao1908.com/deltia-typoy/to-prasino-programma-tis-evdomadas-162/",
     "source": "pao1908.com",
     "subtitle": "Μπάσκετ κοριτσιών στο τουρνουά της Πάτρας, βόλεϊ, επιτραπέζια αντισφαίριση, μπάσκετ γυναικών και futsal έχουν αγώνες στην εβδομάδα.",
