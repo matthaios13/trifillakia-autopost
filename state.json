@@ -24456,6 +24456,12 @@
     "igs": "18099310730443611"
    },
    "tries": 1
+  },
+  "yt:wQFgLo0SJMQ": {
+   "at": 1798361223.6848297,
+   "claim": "52083316402",
+   "nets": {},
+   "tries": 0
   }
  },
  "seeded": [
@@ -24647,7 +24653,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:74827",
    "totalbasket.gr:74814",
    "totalbasket.gr:74869",
    "totalbasket.gr:74867",
@@ -25046,7 +25051,8 @@
    "totalbasket.gr:78348",
    "bala24.gr:97837",
    "panathinaikanea.gr:san-simera-2026-12-27",
-   "totalbasket.gr:78506"
+   "totalbasket.gr:78506",
+   "bala24.gr:97927"
   ],
   "done_titles": [
    "Σαν σήμερα, 12 Δεκεμβρίου: Νιού Σέιντς – Παναθηναϊκός 0-2 (2024)",
@@ -26405,6 +26411,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "wQFgLo0SJMQ",
+    "image": "https://i.ytimg.com/vi/wQFgLo0SJMQ/maxresdefault.jpg",
+    "show": "PITCH TALK",
+    "start": 1798362900,
+    "topic": "Μεταγραφικός \"οργασμός\" Όλα για το πρωτάθλημα – Δύσκολη εβδομάδα για τον Επτάστερο",
+    "url": "https://www.youtube.com/watch?v=wQFgLo0SJMQ"
+   }
+  ]
  }
 }
