@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao1908-com-55785.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26358,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao1908-com-55785.jpg?itok=LLAO0Yx-",
+    "title": "Αγωνιστικό πρόγραμμα των τμημάτων του Παναθηναϊκού από 28 Δεκεμβρίου έως 3 Ιανουαρίου",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26358/agonistiko-programma-ton-tmimaton-toy-panathinaikoy-apo-28-dekemvrioy-eos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-asprilla-girona-panathinaikos-2026-12-27.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26357,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-sergi-dominguez-panathinaikos-dinamo-zagreb-2026-12-25.jpg?itok=VqRSi-47",
     "title": "Παναθηναϊκός: Το ποσό που είναι διατεθειμένος να δώσει για τον Ντομίνγκεθ",
     "url": "https://www.trifillakia.gr/podosfairo/article/26311/panathinaikos-to-poso-poy-einai-diatetheimenos-na-dosei-gia-ton-ntomingketh"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-votanikos-gipedo-teleftaia-protochronia-2026-12-25.jpg",
-    "label": "ΓΗΠΕΔΙΚΟ",
-    "nid": 26310,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-votanikos-gipedo-teleftaia-protochronia-2026-12-25.jpg?itok=u71zU5IR",
-    "title": "Βοτανικός: Η τελευταία Πρωτοχρονιά του Παναθηναϊκού χωρίς δικό του σπίτι",
-    "url": "https://www.trifillakia.gr/gipediko/article/26310/votanikos-i-teleytaia-protohronia-toy-panathinaikoy-horis-diko-toy-spiti"
    }
   ],
   "rss_floor": 25103,
