@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-hayes-davis-giampousele-ektos-fenerbahce-2026-12-27.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26352,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-hayes-davis-giampousele-ektos-fenerbahce-2026-12-27.jpg?itok=Hi14BAKn",
+    "title": "Παναθηναϊκός: Χωρίς Γιαμπουσέλε και Χέις-Ντέιβις στην Πόλη",
+    "url": "https://www.trifillakia.gr/mpasket/article/26352/panathinaikos-horis-giampoysele-kai-heis-nteivis-stin-poli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-me-ton-nan-eimaste-alli-omada-20261227-1823.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26351,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg?itok=Fv841dhT",
     "title": "Ρωσικά ΜΜΕ: Ο Ολυμπιακός μπαίνει στη διεκδίκηση του Τσερνίκοφ μαζί με τον Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/podosfairo/article/26305/rosika-mme-o-olympiakos-mpainei-sti-diekdikisi-toy-tsernikof-mazi-me-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26304,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg?itok=Fv841dhT",
-    "title": "Ρωσικά ΜΜΕ: Ο Ολυμπιακός μπαίνει στη διεκδίκηση του Τσερνίκοφ μαζί με τον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26304/rosika-mme-o-olympiakos-mpainei-sti-diekdikisi-toy-tsernikof-mazi-me-ton"
    }
   ],
   "rss_floor": 25103,
@@ -22826,6 +22826,12 @@
     "vb": "6318067313579131224"
    },
    "tries": 1
+  },
+  "news:26353": {
+   "at": 1798402411.1126735,
+   "claim": "52164776048",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
