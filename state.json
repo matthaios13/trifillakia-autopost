@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-paok-panathinaikos-12i-gbl-2026-12-27.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26332,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-paok-panathinaikos-12i-gbl-2026-12-27.jpg?itok=NbPH52tv",
+    "title": "ΠΑΟΚ – Παναθηναϊκός: Μάχη κορυφής στο κατάμεστο «Παλατάκι»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26332/paok-panathinaikos-mahi-koryfis-sto-katamesto-palataki"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-27-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26331,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-viborg-panathinaikos-2026-12-24.jpg?itok=pwFyJxuX",
     "title": "Νίστρουπ: «Η Βίμποργκ ήταν το σημαντικότερο κεφάλαιο για την εξέλιξή μου»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26290/nistroyp-i-vimporgk-itan-to-simantikotero-kefalaio-gia-tin-exelixi-moy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-atserbi-panathinaikos-protasi-2026-12-24.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26289,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-atserbi-panathinaikos-protasi-2026-12-24.jpg?itok=CoclsWSA",
-    "title": "Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26289/atsermpi-eiha-protasi-apo-ton-panathinaiko-to-skeftika-deka-meres"
    }
   ],
   "rss_floor": 25103,
