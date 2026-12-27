@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26332,
+  "last": 26337,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22554,6 +22554,12 @@
    },
    "tries": 1
   },
+  "news:26333": {
+   "at": 1798358593.1945994,
+   "claim": "52078422467",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25403,6 +25409,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78506",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-gbl-12i-agonistiki-2026-12-27.jpg",
+    "imported": 1798358438.4263804,
     "link": "https://totalbasket.gr/stoiximan-gbl-nterbi-koryfis-sto-palataki-kai-pliris-drasi-sti-12i-agonistiki/",
     "source": "totalbasket.gr",
     "subtitle": "Ο πρωτοπόρος Παναθηναϊκός AKTOR (10-1), χωρίς τους Χέιζ-Ντέιβις και Γιαμπουσέλε, αντιμετωπίζει στις 17:30 τον ΠΑΟΚ (9-2) που δεν έχει χάσει φέτος εντός έδρας στο πρωτάθλημα.",
