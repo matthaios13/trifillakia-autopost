@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26356,
+  "last": 26357,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22860,6 +22860,12 @@
    },
    "tries": 1
   },
+  "news:26357": {
+   "at": 1798409223.8742282,
+   "claim": "52178462728",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25754,6 +25760,7 @@
     "feature": true,
     "guid": "bala24.gr:98017",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-asprilla-girona-panathinaikos-2026-12-27.jpg",
+    "imported": 1798409125.2380793,
     "link": "https://bala24.gr/panathinaikos-sto-proskinio-o-asprigia-tis-chirona/",
     "source": "bala24.gr",
     "subtitle": "Σύμφωνα με το «elgoldigital.com», οι «πράσινοι» διαπραγματεύονται με τη Χιρόνα για τον 23χρονο Κολομβιανό εξτρέμ, που ζήτησε να φύγει τον Ιανουάριο και κοστολογείται περίπου στα 12 εκατ. ευρώ.",
@@ -26031,6 +26038,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78391",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-choris-giampoysele-kai-cheiz-nteivis-stin-pylaia-o-panathina-20261226-1720.jpg",
+    "imported": 1798409125.2380793,
     "link": "https://totalbasket.gr/choris-giabousele-kai-cheiz-nteivis-stin-pylaia-o-panathinaikos/",
     "source": "totalbasket.gr",
     "subtitle": "Εκτός εξάδας ξένων για το ματς της Πυλαίας έμειναν ο Μουσταφά Φαλ και ο Τζέριαν Γκραντ",
