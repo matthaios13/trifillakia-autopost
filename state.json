@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ektos-eaytoy-o-trinkieri-apovlithike-kai-xesikose-tin-kerkid-20261227-1824.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26350,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ektos-eaytoy-o-trinkieri-apovlithike-kai-xesikose-tin-kerkid-20261227-1824.jpg?itok=dRDmMhRP",
+    "title": "Εκτός εαυτού ο Τρινκιέρι, αποβλήθηκε και ξεσήκωσε την κερκίδα",
+    "url": "https://www.trifillakia.gr/mpasket/article/26350/ektos-eaytoy-o-trinkieri-apovlithike-kai-xesikose-tin-kerkida"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-nan-stathike-stin-enotita-ena-simantiko-vima-20261227-1824.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26349,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-giagkousits-mpilits-panathinaikos-2026-12-25.jpg?itok=EF1XF5Az",
     "title": "Ο Μπίλιτς ξεχώρισε τον Γιάγκουσιτς του Παναθηναϊκού: «Μου αρέσει ίσως περισσότερο απ’ όλους»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26303/o-mpilits-xehorise-ton-giagkoysits-toy-panathinaikoy-moy-aresei-isos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-celtics_nba-ca54ba.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26302,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-celtics_nba-ca54ba.jpg?itok=anz4-7No",
-    "title": "ELABET: Νιου Γιορκ Νικς – Σαν Αντόνιο Σπερς: Χριστούγεννα με άρωμα τελικών NBA!",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26302/elabet-nioy-giork-niks-san-antonio-spers-hristoygenna-me-aroma"
    }
   ],
   "rss_floor": 25103,
@@ -22804,6 +22804,12 @@
     "vb": "6318050373280203208"
    },
    "tries": 1
+  },
+  "news:26351": {
+   "at": 1798398371.914919,
+   "claim": "52156329878",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
