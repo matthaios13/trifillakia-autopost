@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-27-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 26331,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-27-retro.jpg?itok=wNdckeLS",
+    "title": "Σαν σήμερα, 27 Δεκεμβρίου: Μπάγερν – Παναθηναϊκός 69-80 (2024)",
+    "url": "https://www.trifillakia.gr/san-simera/article/26331/san-simera-27-dekemvrioy-mpagern-panathinaikos-69-80-2024"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-kotsolis-aristeros-ekstrem-2026-12-26.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26330,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-atserbi-panathinaikos-protasi-2026-12-24.jpg?itok=CoclsWSA",
     "title": "Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26289/atsermpi-eiha-protasi-apo-ton-panathinaiko-to-skeftika-deka-meres"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-vagiannidis-sporting-apochorisi-2026-12-24.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26288,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-vagiannidis-sporting-apochorisi-2026-12-24.jpg?itok=0-Wy289k",
-    "title": "Βαγιαννίδης: Απογοητευμένος στη Σπόρτινγκ, πιθανή η αποχώρηση",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26288/vagiannidis-apogoiteymenos-sti-sportingk-pithani-i-apohorisi"
    }
   ],
   "rss_floor": 25103,
