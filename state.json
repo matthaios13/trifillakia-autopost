@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-nan-stathike-stin-enotita-ena-simantiko-vima-20261227-1824.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26349,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-nan-stathike-stin-enotita-ena-simantiko-vima-20261227-1824.jpg?itok=50j70xEF",
+    "title": "Ο Ναν στάθηκε στην ενότητα: «Ένα σημαντικό βήμα»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26349/o-nan-stathike-stin-enotita-ena-simantiko-vima"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-78594.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26348,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-celtics_nba-ca54ba.jpg?itok=anz4-7No",
     "title": "ELABET: Νιου Γιορκ Νικς – Σαν Αντόνιο Σπερς: Χριστούγεννα με άρωμα τελικών NBA!",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26302/elabet-nioy-giork-niks-san-antonio-spers-hristoygenna-me-aroma"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-lakers_nba-ca4530.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26301,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-lakers_nba-ca4530.jpg?itok=SsLVk_7Y",
-    "title": "ELABET: Λέικερς –76ερς με χάντικαπ έδρας",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26301/elabet-leikers-76ers-me-hantikap-edras"
    }
   ],
   "rss_floor": 25103,
@@ -22793,6 +22793,12 @@
     "vb": "6318050235098962165"
    },
    "tries": 1
+  },
+  "news:26350": {
+   "at": 1798398339.2620313,
+   "claim": "52156329878",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
