@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-coventryfc-a8c331.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26334,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-coventryfc-a8c331.jpg?itok=kTu_VCA-",
+    "title": "ELABET: Ραντεβού Κόβεντρι – Τσέλσι με το βλέμμα στα γκολ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26334/elabet-rantevoy-koventri-tselsi-me-to-vlemma-sta-gkol"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gbl-12i-agonistiki-2026-12-27.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26333,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-nanasi-strasvourgo-2026-12-24.jpg?itok=CL4Qvu5I",
     "title": "Σουηδικό εργαλείο στη λίστα του Κοτσόλη",
     "url": "https://www.trifillakia.gr/sherlock-green/article/26292/soyidiko-ergaleio-sti-lista-toy-kotsoli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-neo-gipedo-panathinaikou-event-26-ianouariou-2026-12-24.jpg",
-    "label": "ΓΗΠΕΔΙΚΟ",
-    "nid": 26291,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-neo-gipedo-panathinaikou-event-26-ianouariou-2026-12-24.jpg?itok=aNC1-bNe",
-    "title": "Παναθηναϊκός: Στις 26 Ιανουαρίου η μεγάλη βραδιά για το νέο γήπεδο",
-    "url": "https://www.trifillakia.gr/gipediko/article/26291/panathinaikos-stis-26-ianoyarioy-i-megali-vradia-gia-to-neo-gipedo"
    }
   ],
   "rss_floor": 25103,
@@ -22575,6 +22575,12 @@
     "vb": "6317883815115585041"
    },
    "tries": 1
+  },
+  "news:26335": {
+   "at": 1798358660.953091,
+   "claim": "52078422467",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
