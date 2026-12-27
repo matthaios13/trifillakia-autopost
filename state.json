@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-97927.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26338,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-97927.jpg?itok=7rKWoAJ1",
+    "title": "Παναθηναϊκός: Συνεχίζεται το σίριαλ με τον Φρουκ",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26338/panathinaikos-synehizetai-to-sirial-me-ton-froyk"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-aek-bc-280cb3.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26337,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kayti-edra-gia-ton-panathinaiko-exafanistikan-ta-eisitiria-s-20261224-1321.jpg?itok=orc0BLx1",
     "title": "Καυτή έδρα για τον Παναθηναϊκό: Εξαφανίστηκαν τα εισιτήρια στην Πόλη",
     "url": "https://www.trifillakia.gr/mpasket/article/26296/kayti-edra-gia-ton-panathinaiko-exafanistikan-ta-eisitiria-stin-poli"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/dsc_3783.jpg",
-    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
-    "nid": 26295,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/dsc_3783.jpg?itok=BDxHiF1u",
-    "title": "Διαθέσιμο πακέτο εισιτηρίων για τα εντός έδρας του Παναθηναϊκού στο CEV Champions League",
-    "url": "https://www.trifillakia.gr/volei-andron/article/26295/diathesimo-paketo-eisitirion-gia-ta-entos-edras-toy-panathinaikoy-sto-cev"
    }
   ],
   "rss_floor": 25103,
