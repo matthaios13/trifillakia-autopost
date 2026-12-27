@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali-20261227-1919.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26353,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali-20261227-1919.jpg?itok=tBnHCQ2B",
+    "title": "Μενέτι: «Ο εκνευρισμός είναι κακή συντροφιά, το κίνητρο καλή»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26353/meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-hayes-davis-giampousele-ektos-fenerbahce-2026-12-27.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26352,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-omprantovits-panathinaikos-christougenna-2026-12-25.jpg?itok=EwnqofXe",
     "title": "Το ξεχωριστό βίντεο και οι χριστουγεννιάτικες ευχές του Ομπράντοβιτς και των παικτών του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket/article/26306/to-xehoristo-vinteo-kai-oi-hristoygenniatikes-eyhes-toy-omprantovits-kai-ton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26305,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-tsernikof-panathinaikos-olympiakos-2026-12-25.jpg?itok=Fv841dhT",
-    "title": "Ρωσικά ΜΜΕ: Ο Ολυμπιακός μπαίνει στη διεκδίκηση του Τσερνίκοφ μαζί με τον Παναθηναϊκό",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26305/rosika-mme-o-olympiakos-mpainei-sti-diekdikisi-toy-tsernikof-mazi-me-ton"
    }
   ],
   "rss_floor": 25103,
@@ -22837,6 +22837,12 @@
     "vb": "6318067473951334823"
    },
    "tries": 1
+  },
+  "news:26354": {
+   "at": 1798402449.488873,
+   "claim": "52164776048",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
