@@ -702,6 +702,13 @@ def manual(mid):
         return
     prev = st["posts"].get(key, {})
     nets = dict(prev.get("nets", {}))
+    only = os.path.join(base, "only.txt")  # προαιρετικά: μόνο αυτά τα δίκτυα (fb ig fbs igs)
+    if os.path.exists(only):
+        with open(only, encoding="utf-8") as fh:
+            wanted = fh.read().split()
+        for n in ("fb", "ig", "fbs", "igs"):
+            if n not in wanted:
+                nets.setdefault(n, "skip")
     nets.update(meta.publish(os.path.join(base, "post.jpg"), os.path.join(base, "story.jpg"), caption, done=nets))
     now_t = time.time()
     failed = [v for v in nets.values() if str(v).startswith("error")]
