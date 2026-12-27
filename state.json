@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26351,
+  "last": 26354,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22816,6 +22816,12 @@
    },
    "tries": 1
   },
+  "news:26352": {
+   "at": 1798402368.3279686,
+   "claim": "52164776048",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25710,6 +25716,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78623",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali-20261227-1919.jpg",
+    "imported": 1798402258.8050344,
     "link": "https://totalbasket.gr/meneti-o-eknevrismos-einai-kaki-syntrofia-to-kinitro-kali/",
     "source": "totalbasket.gr",
     "subtitle": "Ο συνεργάτης του Τρινκιέρι αρνήθηκε να σχολιάσει τη διαιτησία του ντέρμπι",
@@ -25730,6 +25737,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78605",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-78605.jpg",
+    "imported": 1798402258.8050344,
     "link": "https://totalbasket.gr/tsiaras-deite-ta-dyo-teleftaia-lepta-i-antidrasi-tou-paok-gia-ti-diaitisia/",
     "source": "totalbasket.gr",
     "subtitle": "Ο general manager του Δικεφάλου μίλησε για «καινούργια εποχή» στο ελληνικό μπάσκετ και έστειλε μήνυμα ότι «όποιος δεν το έχει καταλάβει, θα το καταλάβει αργά ή γρήγορα».",
@@ -26165,6 +26173,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78111",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-panathinaikos-obradovic-telekom-center-2026-12-24.jpg",
+    "imported": 1798402258.8050344,
     "link": "https://totalbasket.gr/o-panathinaikos-pige-apo-to-aerodromio-sto-telekom-center-gia-dyo-ores-analysis-meta-tin-itta-sto-ntoubai/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ομπράντοβιτς έμεινε απογοητευμένος από τη μέτρια εμφάνιση και την έκτη ήττα στην Ευρωλίγκα, με την ομάδα να κάνει ανάλυση βίντεο και αποθεραπεία πριν το ντέρμπι με τον ΠΑΟΚ.",
