@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gbl-12i-agonistiki-2026-12-27.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26333,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gbl-12i-agonistiki-2026-12-27.jpg?itok=I5zXr7P3",
+    "title": "Stoiximan GBL: Ντέρμπι κορυφής στο «Παλατάκι» και πλήρης δράση στη 12η αγωνιστική",
+    "url": "https://www.trifillakia.gr/mpasket/article/26333/stoiximan-gbl-ntermpi-koryfis-sto-palataki-kai-pliris-drasi-sti-12i-agonistiki"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-paok-panathinaikos-12i-gbl-2026-12-27.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26332,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-neo-gipedo-panathinaikou-event-26-ianouariou-2026-12-24.jpg?itok=aNC1-bNe",
     "title": "Παναθηναϊκός: Στις 26 Ιανουαρίου η μεγάλη βραδιά για το νέο γήπεδο",
     "url": "https://www.trifillakia.gr/gipediko/article/26291/panathinaikos-stis-26-ianoyarioy-i-megali-vradia-gia-to-neo-gipedo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-nistroup-viborg-panathinaikos-2026-12-24.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26290,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-nistroup-viborg-panathinaikos-2026-12-24.jpg?itok=pwFyJxuX",
-    "title": "Νίστρουπ: «Η Βίμποργκ ήταν το σημαντικότερο κεφάλαιο για την εξέλιξή μου»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26290/nistroyp-i-vimporgk-itan-to-simantikotero-kefalaio-gia-tin-exelixi-moy"
    }
   ],
   "rss_floor": 25103,
@@ -22564,6 +22564,12 @@
     "vb": "6317883687297759281"
    },
    "tries": 1
+  },
+  "news:26334": {
+   "at": 1798358630.4826796,
+   "claim": "52078422467",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
