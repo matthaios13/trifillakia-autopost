@@ -43,6 +43,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-choris-fransisko-o-panathinaikos-vaftisma-charalampidi-ston-20261227-1619.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26342,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-choris-fransisko-o-panathinaikos-vaftisma-charalampidi-ston-20261227-1619.jpg?itok=gNkGCmnD",
+    "title": "Χωρίς Φρανσίσκο ο Παναθηναϊκός, «βάφτισμα» Χαραλαμπίδη στον ΠΑΟΚ",
+    "url": "https://www.trifillakia.gr/mpasket/article/26342/horis-fransisko-o-panathinaikos-vaftisma-haralampidi-ston-paok"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-97927.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26338,
@@ -353,14 +361,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-panathinaikos-obradovic-telekom-center-2026-12-24.jpg?itok=F2pFu1gT",
     "title": "Ο Παναθηναϊκός πήγε από το αεροδρόμιο στο «Telekom Center» για δύο ώρες ανάλυσης μετά την ήττα στο Ντουμπάι",
     "url": "https://www.trifillakia.gr/mpasket/article/26297/o-panathinaikos-pige-apo-to-aerodromio-sto-telekom-center-gia-dyo-ores"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-kayti-edra-gia-ton-panathinaiko-exafanistikan-ta-eisitiria-s-20261224-1321.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26296,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kayti-edra-gia-ton-panathinaiko-exafanistikan-ta-eisitiria-s-20261224-1321.jpg?itok=orc0BLx1",
-    "title": "Καυτή έδρα για τον Παναθηναϊκό: Εξαφανίστηκαν τα εισιτήρια στην Πόλη",
-    "url": "https://www.trifillakia.gr/mpasket/article/26296/kayti-edra-gia-ton-panathinaiko-exafanistikan-ta-eisitiria-stin-poli"
    }
   ],
   "rss_floor": 25103,
@@ -22641,6 +22641,12 @@
     "vb": "6318020507029999408"
    },
    "tries": 1
+  },
+  "news:26343": {
+   "at": 1798391251.1162229,
+   "claim": "52142223917",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
