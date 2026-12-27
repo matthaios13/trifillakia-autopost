@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26330,
+  "last": 26331,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22521,6 +22521,12 @@
    },
    "tries": 1
   },
+  "news:26331": {
+   "at": 1798347709.3217566,
+   "claim": "52059975822",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25370,6 +25376,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-27",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-27-retro.jpg",
+    "imported": 1798347633.4553769,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-27/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 27 Δεκεμβρίου 2024 οι «πράσινοι» πήραν το διπλό με 80-69 κόντρα στην Μπάγερν, για την EuroLeague, 18η αγωνιστική.",
