@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/generic_anakoinoseis_1600x720_11.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 26370,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/generic_anakoinoseis_1600x720_11.jpg?itok=3dQQjN6q",
+    "title": "Μέχρι την Πέμπτη οι αιτήσεις διαπίστευσης για το ματς στη Γλυφάδα",
+    "url": "https://www.trifillakia.gr/volei-andron/article/26370/mehri-tin-pempti-oi-aitiseis-diapisteysis-gia-to-mats-sti-glyfada"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-98044.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26369,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-atserbi-panathinaikos-protasi-2026-12-24.jpg?itok=3BD3rpMn",
     "title": "Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26320/atsermpi-eiha-protasi-apo-ton-panathinaiko-to-skeftika-deka-meres"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-nistroup-viborg-panathinaikos-2026-12-24.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26319,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-nistroup-viborg-panathinaikos-2026-12-24.jpg?itok=iYeDsPaC",
-    "title": "Νίστρουπ: «Η Βίμποργκ ήταν το σημαντικότερο κεφάλαιο για την εξέλιξή μου»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26319/nistroyp-i-vimporgk-itan-to-simantikotero-kefalaio-gia-tin-exelixi-moy"
    }
   ],
   "rss_floor": 25103,
@@ -22982,6 +22982,12 @@
     "vb": "6318322606078793843"
    },
    "tries": 1
+  },
+  "news:26371": {
+   "at": 1798463278.0284142,
+   "claim": "52300969262",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
