@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-antexe-sto-palataki-kai-emeine-monos-stin-koryfi-o-panathina-20261227-2319.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26377,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-antexe-sto-palataki-kai-emeine-monos-stin-koryfi-o-panathina-20261227-2319.jpg?itok=bpexaUt7",
+    "title": "Άντεξε στο Παλατάκι και έμεινε μόνος στην κορυφή ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/mpasket/article/26377/antexe-sto-palataki-kai-emeine-monos-stin-koryfi-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/ticketmaster-tickets-800-x-538px_11.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26376,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-97837.jpg?itok=OecwBDI5",
     "title": "Παναθηναϊκός: Νέο βίντεο από την εξέλιξη των εργασιών στο γήπεδο του Βοτανικού (vid)",
     "url": "https://www.trifillakia.gr/gipediko/article/26329/panathinaikos-neo-vinteo-apo-tin-exelixi-ton-ergasion-sto-gipedo-toy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-alafouzos-euroleague-dikaiomata-2026-12-26.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26328,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-alafouzos-euroleague-dikaiomata-2026-12-26.jpg?itok=uPN9clYY",
-    "title": "Ισπανοί για Αλαφούζο: «Η μεγαλύτερη εμπορική συμφωνία στην ιστορία της Euroleague»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26328/ispanoi-gia-alafoyzo-i-megalyteri-emporiki-symfonia-stin-istoria-tis"
    }
   ],
   "rss_floor": 25103,
