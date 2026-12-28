@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/65-wide-copy.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26371,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/65-wide-copy.jpg?itok=dbJNdvvF",
+    "title": "Ρεκόρ με 65 τίτλους σε όλα τα αθλήματα για τον Παναθηναϊκό το 2026",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26371/rekor-me-65-titloys-se-ola-ta-athlimata-gia-ton-panathinaiko-to-2026"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/generic_anakoinoseis_1600x720_11.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26370,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-froyk-riekas-panathinaikos-endiaferon-2026-12-24.jpg?itok=1MOJ0-hI",
     "title": "Φρουκ: «Ενδιαφέρον από τον Παναθηναϊκό, αλλά όχι επίσημη πρόταση»",
     "url": "https://www.trifillakia.gr/podosfairo/article/26321/froyk-endiaferon-apo-ton-panathinaiko-alla-ohi-episimi-protasi"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-atserbi-panathinaikos-protasi-2026-12-24.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26320,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-atserbi-panathinaikos-protasi-2026-12-24.jpg?itok=3BD3rpMn",
-    "title": "Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26320/atsermpi-eiha-protasi-apo-ton-panathinaiko-to-skeftika-deka-meres"
    }
   ],
   "rss_floor": 25103,
@@ -22993,6 +22993,12 @@
     "vb": "6318322735095584901"
    },
    "tries": 1
+  },
+  "news:26372": {
+   "at": 1798463307.7756243,
+   "claim": "52300969262",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
