@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26379,
+  "last": 26387,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23082,6 +23082,12 @@
    },
    "tries": 1
   },
+  "news:26380": {
+   "at": 1798474054.1311028,
+   "claim": "52332711386",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25976,6 +25982,7 @@
     "feature": false,
     "guid": "bala24.gr:98086",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-al-taamari-moussa-2026-12-28-1.jpg",
+    "imported": 1798473925.3997166,
     "link": "https://bala24.gr/al-tamari-xana-sto-stochastro-tou-olybiakou-ton-exetazei-kai-o-panathinaikos/",
     "source": "bala24.gr",
     "subtitle": "Ο 29χρονος εξτρέμ της Ρεν, με συμβόλαιο έως το 2028 και περιορισμένο χρόνο συμμετοχής, βλέπει θετικά μια αποχώρηση τον Ιανουάριο, με ενδιαφέρον να μην αποκλείεται και από τη Μέση Ανατολή.",
@@ -25996,6 +26003,7 @@
     "feature": true,
     "guid": "bala24.gr:98081",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-wendel-zenit-2026-12-28.jpg",
+    "imported": 1798473925.3997166,
     "link": "https://bala24.gr/panathinaikos-ton-gouentel-tis-zenit-fernei-sto-kadro-dimosievma/",
     "source": "bala24.gr",
     "subtitle": "Ο 29χρονος Βραζιλιάνος αμυντικός χαφ δεν είναι βασικός στη Ζενίτ και έχει συμβόλαιο έως το 2029, με αξία 12 εκατ. ευρώ, ενώ το δημοσίευμα μιλά για πολύ δύσκολη υπόθεση.",
@@ -26015,6 +26023,7 @@
     "feature": true,
     "guid": "bala24.gr:98079",
     "image": "https://bala24.gr/wp-content/uploads/2026/03/Sanches-.jpeg",
+    "imported": 1798473925.3997166,
     "link": "https://bala24.gr/renato-santses-stin-ourougouai-gia-ti-nasional-o-proin-tou-panathinaikou/",
     "source": "bala24.gr",
     "subtitle": "Ο Πορτογάλος μέσος, που αγωνίστηκε δανεικός στους «πράσινους», βρίσκεται στην τελική ευθεία για τη μετακίνησή του στην Νασιονάλ, μετά από αναζήτηση ομάδας από το καλοκαίρι.",
@@ -26033,6 +26042,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78803",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-trinkieri-gia-tin-apovoli-o-diaititis-itan-piso-apo-tesseris-20261228-1520.jpg",
+    "imported": 1798473925.3997166,
     "link": "https://totalbasket.gr/trinkieri-gia-tin-apovoli-o-diaititis-itan-piso-apo-tesseris-paiktes/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Ιταλός κατέβηκε στα αποδυτήρια του Παναθηναϊκού και πλέον στρέφεται στην Μπαχτσεσεχίρ για το EuroCup",
