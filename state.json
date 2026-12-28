@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26363,
+  "last": 26364,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22939,6 +22939,12 @@
    },
    "tries": 1
   },
+  "news:26364": {
+   "at": 1798448820.2703831,
+   "claim": "52262463084",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25833,6 +25839,7 @@
     "feature": true,
     "guid": "bala24.gr:98028",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-pateras-nikolas-synentefxi-2026-12-28.jpg",
+    "imported": 1798448724.2893841,
     "link": "https://bala24.gr/nikolas-pateras-echo-dosei-ti-symvouli-mou-ston-alafouzo-giati-den-pigainei-sto-gipedo-video/",
     "source": "bala24.gr",
     "subtitle": "Ο πρώην πρόεδρος του Παναθηναϊκού εξήγησε στη Ναυτεμπορική TV ότι απέχει από το γήπεδο για να μην δημιουργήσει πρόβλημα στον Αλαφούζο και επειδή εκνευρίζεται με τους φανατικούς γιους του.",
