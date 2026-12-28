@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26359,
+  "last": 26360,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -384,7 +384,7 @@
    "25403": 1795961731.3246772,
    "25501": 1796217631.175935,
    "25793": 1797004642.8143969,
-   "26359": 1798434034.6349394
+   "26359": 1798434322.162967
   }
  },
  "pending": {
@@ -22884,6 +22884,12 @@
    },
    "tries": 1
   },
+  "news:26360": {
+   "at": 1798434408.997301,
+   "claim": "52228805671",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25778,6 +25784,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-28",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-28-retro.jpg",
+    "imported": 1798434322.162967,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-28/",
     "source": "panathinaikanea.gr",
     "subtitle": "Ο Άγιαξ αρνήθηκε να παίξει και το τριφύλλι εκπροσώπησε την Ευρώπη απέναντι στη Νασιονάλ της Ουρουγουάης.",
