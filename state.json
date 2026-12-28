@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26373,
+  "last": 26377,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23016,6 +23016,12 @@
    },
    "tries": 1
   },
+  "news:26374": {
+   "at": 1798466846.1102293,
+   "claim": "52311145989",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25501,7 +25507,6 @@
    "totalbasket.gr:78787"
   ],
   "done_titles": [
-   "Elkhart Shamrocks: η ημιεπαγγελματική ομάδα αμερικανικού ποδοσφαίρου από την Ιντιάνα",
    "Το 1998 στην Πάτρα: πρωταθλητές οι πυγμάχοι του Παναθηναϊκού",
    "Οι New Haven Shamrocks και η θρυλική ομάδα μπάσκετ του Μιζούρι",
    "Σαν σήμερα το 1998: Πρωταθλητές στην Πάτρα οι πυγμάχοι του Παναθηναϊκού",
@@ -25900,7 +25905,8 @@
    "Άντεξε στο Παλατάκι και έμεινε μόνος στην κορυφή ο Παναθηναϊκός",
    "Διαθέσιμα τα εισιτήρια για το παιχνίδι με την Κηφισιά",
    "Παναθηναϊκός: MVP για τον Δεκέμβριο ο Κίνγκς Κάνγκουα",
-   "Τι γράφει ο παρατηρητής για το φάουλ στον Σλούκα και την αποβολή Τρινκιέρι"
+   "Τι γράφει ο παρατηρητής για το φάουλ στον Σλούκα και την αποβολή Τρινκιέρι",
+   "«Αξίζαμε τη νίκη»: Ικανοποιημένος ο Ομπράντοβιτς από τον χαρακτήρα του Παναθηναϊκού"
   ],
   "items": [
    {
@@ -25910,6 +25916,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78787",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ti-grafei-o-paratiritis-gia-to-faoyl-ston-sloyka-kai-tin-apo-20261228-1319.jpg",
+    "imported": 1798466725.1886342,
     "link": "https://totalbasket.gr/ti-grafei-o-paratiritis-gia-to-faoul-ston-slouka-kai-tin-apovoli-trinkieri/",
     "source": "totalbasket.gr",
     "subtitle": "Το ερώτημα που μένει ανοιχτό αφορά τον διαιτητή Μάνο Τσολάκο και μια τεχνική ποινή που δεν σφύριξε",
@@ -25930,6 +25937,7 @@
     "feature": true,
     "guid": "bala24.gr:98052",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-98052.jpg",
+    "imported": 1798466725.1886342,
     "link": "https://bala24.gr/panathinaikos-mvp-gia-ton-dekemvrio-o-kingks-kangkoua/",
     "source": "bala24.gr",
     "subtitle": "Ο Κινγκς Κάνγκουα αναδείχθηκε MVP του Παναθηναϊκού για τον Δεκέμβριο, μετά τις εξαιρετικές εμφανίσεις του με πέντε γκολ και έξι ασίστ.",
@@ -25947,6 +25955,7 @@
     "category": "Βολεϊ Ανδρών",
     "guid": "pao1908.com:55812",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/04/20/Ticketmaster-Tickets-800-X-538px.jpg",
+    "imported": 1798466725.1886342,
     "link": "https://www.pao1908.com/nea/ta-eisitiria-me-kifisia-gia-ti-novibet-volley-league/",
     "source": "pao1908.com",
     "subtitle": "Το ματς της Novibet Volley League θα διεξαχθεί την Κυριακή 3 Ιανουαρίου στις 17:00, στο κλειστό του Μετς.",
@@ -26158,6 +26167,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78676",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-antexe-sto-palataki-kai-emeine-monos-stin-koryfi-o-panathina-20261227-2319.jpg",
+    "imported": 1798466725.1886342,
     "link": "https://totalbasket.gr/antexe-sto-palataki-kai-emeine-monos-stin-koryfi-o-panathinaikos/",
     "source": "totalbasket.gr",
     "subtitle": "Οι «πράσινοι» έφτασαν ως το +16 και δεν βρέθηκαν ποτέ πίσω στο σκορ",
@@ -26268,6 +26278,25 @@
     ],
     "title": "ΠΑΟΚ – Παναθηναϊκός: Ένταση μετά τη λήξη στο παιχνιδιού – Συνθήματα κατά Φασούλα",
     "ts": 1798396490.0
+   },
+   {
+    "added": 1798466725.1886342,
+    "body": "<p class=\"wp-block-paragraph\">Με λόγια επιβράβευσης για τους παίκτες του μίλησε ο <strong>Ζέλικο Ομπράντοβιτς</strong> μετά τη νίκη του Παναθηναϊκού. Ο προπονητής των «πρασίνων», σε δηλώσεις του στον Sport Fm Tv, ξεχώρισε την αντοχή που έδειξε η ομάδα του μέχρι το τέλος, αλλά και την ισορροπία της στις δύο πλευρές του παρκέ.</p>\n<blockquote class=\"wp-block-quote\">\n<p>«Νιώθω περήφανος για τους παίκτες μου. Δείξαμε χαρακτήρα, παλέψαμε ως το τέλος και πιστεύω αξίζαμε τη νίκη. Παίξαμε καλή άμυνα και έξυπνα στην επίθεση»</p>\n</blockquote>\n<p class=\"wp-block-paragraph\">Ο έμπειρος τεχνικός έδωσε ιδιαίτερη αξία στο αποτέλεσμα, θυμίζοντας παράλληλα ότι οι διακυμάνσεις είναι μέρος του αθλήματος. «Υπάρχουν τα πάνω &#8211; κάτω στο μπάσκετ, πολύ σημαντική νίκη σε μια ωραία ατμόσφαιρα, γιατί εδώ καταλαβαίνουν το μπάσκετ», ανέφερε.</p>\n<p class=\"wp-block-paragraph\">Ο Ομπράντοβιτς δεν παρέλειψε να σταθεί και στη δουλειά του <strong>Αντρέα Τρινκιέρι</strong>: «Συγχαρητήρια στον Αντρέα Τρινκιέρι για την ομάδα που έχει φτιάξει και προσπαθούν να είναι στην κορυφή σε όλες τις διοργανώσεις».</p>\n",
+    "category": "Μπασκετ",
+    "feature": true,
+    "guid": "totalbasket.gr:78592",
+    "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-axizame-ti-niki-ikanopoiimenos-o-omprantovits-apo-ton-charak-20261227-1826.jpg",
+    "link": "https://totalbasket.gr/axizame-ti-niki-ikanopoiimenos-o-obrantovits-apo-ton-charaktira-tou-panathinaikou/",
+    "source": "totalbasket.gr",
+    "subtitle": "Ο κόουτς των «πρασίνων» εξήρε και την ατμόσφαιρα, λέγοντας ότι εκεί καταλαβαίνουν το μπάσκετ",
+    "tags": [
+     "Euroleague",
+     "Αντρέα Τρινκιέρι",
+     "Ζέλικο Ομπράντοβιτς",
+     "Παναθηναϊκός"
+    ],
+    "title": "«Αξίζαμε τη νίκη»: Ικανοποιημένος ο Ομπράντοβιτς από τον χαρακτήρα του Παναθηναϊκού",
+    "ts": 1798396025.0
    },
    {
     "added": 1798396133.7917566,
@@ -26468,27 +26497,6 @@
     ],
     "title": "Παναθηναϊκός: Νέο βίντεο από την εξέλιξη των εργασιών στο γήπεδο του Βοτανικού (vid)",
     "ts": 1798308231.0
-   },
-   {
-    "added": 1798398147.3806975,
-    "body": "<p class=\"wp-block-paragraph\">Με σημαντικές απουσίες θα παραταχθεί ο Παναθηναϊκός AKTOR στο ντέρμπι κορυφής με τον ΠΑΟΚ, το οποίο διεξάγεται αύριο (27/12) στην Πυλαία για τη 12η αγωνιστική της Stoiximan GBL. <strong>Ο Γκέρσον Γιαμπουσέλε και ο Νάιτζελ Χέιζ-Ντέιβις</strong> μένουν και πάλι εκτός, μετά το παιχνίδι με την Ντουμπάι.</p>\n<p class=\"wp-block-paragraph\">Στους διαθέσιμους του Ζέλικο Ομπράντοβιτς δεν θα βρίσκεται ούτε ο <strong>Λευτέρης Μαντζούκας</strong>.</p>\n<p class=\"wp-block-paragraph\">Όσον αφορά τους ξένους, την εξάδα των «πρασίνων» συνθέτουν οι Σιλβέν Φρανσίσκο, Μπράνκου Μπαντιό, Ίζακ Μπόνγκα, Κέντρικ Ναν, Χουάντσο Ερνανγκόμεθ και Ματίας Λεσόρ. Εκτός λίστας για την αναμέτρηση με τον «δικέφαλο του Βορρά» έμειναν ο Μουσταφά Φαλ και ο Τζέριαν Γκραντ.</p>\n",
-    "category": "Μπασκετ",
-    "feature": true,
-    "guid": "totalbasket.gr:78391",
-    "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-choris-giampoysele-kai-cheiz-nteivis-stin-pylaia-o-panathina-20261226-1720.jpg",
-    "imported": 1798409125.2380793,
-    "link": "https://totalbasket.gr/choris-giabousele-kai-cheiz-nteivis-stin-pylaia-o-panathinaikos/",
-    "source": "totalbasket.gr",
-    "subtitle": "Εκτός εξάδας ξένων για το ματς της Πυλαίας έμειναν ο Μουσταφά Φαλ και ο Τζέριαν Γκραντ",
-    "tags": [
-     "Euroleague",
-     "stoiximan gbl",
-     "Γκερσόν Γιαμπουσέλε",
-     "Ζέλικο Ομπράντοβιτς",
-     "Λευτέρης Μαντζούκας"
-    ],
-    "title": "Χωρίς Γιαμπουσέλε και Χέιζ-Ντέιβις στην Πυλαία ο Παναθηναϊκός",
-    "ts": 1798305656.0
    },
    {
     "added": 1798446921.6624978,
