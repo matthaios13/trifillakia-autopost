@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26389,
+  "last": 26391,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23192,6 +23192,12 @@
    },
    "tries": 1
   },
+  "news:26390": {
+   "at": 1798484889.1858263,
+   "claim": "52364669966",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26103,6 +26109,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78833",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy-20261228-1819.jpg",
+    "imported": 1798484722.0248044,
     "link": "https://totalbasket.gr/o-giasikevitsious-ypoklinetai-sto-talento-tou-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Ο τεχνικός της Φενέρμπαχτσε προειδοποίησε και για τους παίκτες ρόλων των «πρασίνων»",
@@ -26122,6 +26129,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78831",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-ponokefalos-gia-giasikevitsioys-prin-ton-panathinaiko-me-tri-20261228-1818.jpg",
+    "imported": 1798484722.0248044,
     "link": "https://totalbasket.gr/ponokefalos-gia-giasikevitsious-prin-ton-panathinaiko-me-tria-erotimatika/",
     "source": "totalbasket.gr",
     "subtitle": "Σίγουρα εκτός για τους Τούρκους ο Νίκολο Μέλι",
