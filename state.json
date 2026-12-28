@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-me-aytoys-toys-diaitites-o-panathinaikos-stin-poli-20261228-1219.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26372,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-me-aytoys-toys-diaitites-o-panathinaikos-stin-poli-20261228-1219.jpg?itok=6Na33TjH",
+    "title": "Με αυτούς τους διαιτητές ο Παναθηναϊκός στην Πόλη",
+    "url": "https://www.trifillakia.gr/mpasket/article/26372/me-aytoys-toys-diaitites-o-panathinaikos-stin-poli"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/65-wide-copy.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26371,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-prova-me-diplo-gia-ti-fenermpachtse-en-opsei-panathinaikoy-20261226-1218.jpg?itok=lrBNrAPQ",
     "title": "Πρόβα με «διπλό» για τη Φενέρμπαχτσε εν όψει Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/mpasket/article/26322/prova-me-diplo-gia-ti-fenermpahtse-en-opsei-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-froyk-riekas-panathinaikos-endiaferon-2026-12-24.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26321,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-froyk-riekas-panathinaikos-endiaferon-2026-12-24.jpg?itok=1MOJ0-hI",
-    "title": "Φρουκ: «Ενδιαφέρον από τον Παναθηναϊκό, αλλά όχι επίσημη πρόταση»",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26321/froyk-endiaferon-apo-ton-panathinaiko-alla-ohi-episimi-protasi"
    }
   ],
   "rss_floor": 25103,
@@ -23004,6 +23004,12 @@
     "vb": "6318322851243727312"
    },
    "tries": 1
+  },
+  "news:26373": {
+   "at": 1798463335.957012,
+   "claim": "52300969262",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
