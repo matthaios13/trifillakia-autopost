@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26395,
+  "last": 26397,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23236,6 +23236,12 @@
    },
    "tries": 1
   },
+  "news:26396": {
+   "at": 1798499522.0322833,
+   "claim": "52405714865",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26164,6 +26170,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78898",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/totalbasket-gr-78898.jpg",
+    "imported": 1798499424.476657,
     "link": "https://totalbasket.gr/panathinaikos-to-deftero-meros-tou-secret-santame-gkolf-antistres-balaki-kai-skouter-vid/",
     "source": "totalbasket.gr",
     "subtitle": "Οι πράσινοι συνεχίζουν το γιορτινό παιχνίδι των δώρων, με τον Λεσόρ να «σκέφτεται» το άγχος του Καμπερίδη και τον Γιαμπουσέλε να κρατά μυστικό το δώρο για τον Μαντζούκα.",
@@ -26180,6 +26187,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78896",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/franciscopao3142.jpg",
+    "imported": 1798499424.476657,
     "link": "https://totalbasket.gr/fransisko-stin-athina-gia-prosopiko-zitima-anoichto-to-endechomeno-na-paixei-me-ti-fenerbachtse/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος γκαρντ δεν ακολούθησε την αποστολή για προσωπικό ζήτημα, με τη συμμετοχή του να εξαρτάται από τη συζήτηση με τον Ζέλικο Ομπράντοβιτς.",
