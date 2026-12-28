@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/sanches-.jpeg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26382,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/sanches-.jpeg?itok=6a2qtJWC",
+    "title": "Ρενάτο Σάντσες: Στην Ουρουγουάη για τη Νασιονάλ ο πρώην του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26382/renato-santses-stin-oyroygoyai-gia-ti-nasional-o-proin-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-wendel-zenit-2026-12-28.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26381,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-coventryfc-a8c331.jpg?itok=kTu_VCA-",
     "title": "ELABET: Ραντεβού Κόβεντρι – Τσέλσι με το βλέμμα στα γκολ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26334/elabet-rantevoy-koventri-tselsi-me-to-vlemma-sta-gkol"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gbl-12i-agonistiki-2026-12-27.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26333,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gbl-12i-agonistiki-2026-12-27.jpg?itok=I5zXr7P3",
-    "title": "Stoiximan GBL: Ντέρμπι κορυφής στο «Παλατάκι» και πλήρης δράση στη 12η αγωνιστική",
-    "url": "https://www.trifillakia.gr/mpasket/article/26333/stoiximan-gbl-ntermpi-koryfis-sto-palataki-kai-pliris-drasi-sti-12i-agonistiki"
    }
   ],
   "rss_floor": 25103,
@@ -23114,6 +23114,12 @@
     "vb": "6318368221722679318"
    },
    "tries": 1
+  },
+  "news:26383": {
+   "at": 1798474153.3220549,
+   "claim": "52332711386",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
