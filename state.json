@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy-20261228-1819.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26390,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy-20261228-1819.jpg?itok=57TPv0ga",
+    "title": "Ο Γιασικεβίτσιους «υποκλίνεται» στο ταλέντο του Παναθηναϊκού",
+    "url": "https://www.trifillakia.gr/mpasket/article/26390/o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-obradovic-fenerbahce-dilosi-2026-12-28.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26389,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/zotspaok.jpg?itok=yp21QP89",
     "title": "Ομπράντοβιτς: «Δείξαμε χαρακτήρα, αξίζαμε τη νίκη»",
     "url": "https://www.trifillakia.gr/mpasket/article/26347/omprantovits-deixame-haraktira-axizame-ti-niki"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/paokpaooo.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26344,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/paokpaooo.jpg?itok=ju7QFSZX",
-    "title": "ΠΑΟΚ - Παναθηναϊκός 75-76: Διπλό-θρίλερ και μόνο πρώτο το «τριφύλλι»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26344/paok-panathinaikos-75-76-diplo-thriler-kai-mono-proto-to-trifylli"
    }
   ],
   "rss_floor": 25103,
@@ -23202,6 +23202,12 @@
     "vb": "6318413448677260490"
    },
    "tries": 1
+  },
+  "news:26391": {
+   "at": 1798484938.2139244,
+   "claim": "52364669966",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
