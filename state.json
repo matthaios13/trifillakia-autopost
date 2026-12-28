@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26391,
+  "last": 26392,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23214,6 +23214,12 @@
    },
    "tries": 1
   },
+  "news:26392": {
+   "at": 1798488443.3354883,
+   "claim": "52375106251",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26142,6 +26148,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78863",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-lesor-prin-ti-fener-na-eimaste-oso-pio-epithetikoi-ginetai-20261228-1920.jpg",
+    "imported": 1798488324.5582595,
     "link": "https://totalbasket.gr/lesor-prin-ti-fener-na-eimaste-oso-pio-epithetikoi-ginetai/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος σέντερ προειδοποιεί για το καλό scouting του Γιασικεβίτσιους",
