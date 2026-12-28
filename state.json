@@ -25065,6 +25065,12 @@
    },
    "tries": 1
   },
+  "yt:jT0e6EMkwCg": {
+   "at": 1798485138.6680324,
+   "claim": "52365572021",
+   "nets": {},
+   "tries": 0
+  },
   "yt:jqgUx3DD4-8": {
    "at": 1798193608.054787,
    "first": 1798193608.054787,
@@ -27088,6 +27094,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "jT0e6EMkwCg",
+    "image": "https://i.ytimg.com/vi/jT0e6EMkwCg/sddefault.jpg",
+    "show": "Αυτός είναι ο Φρέντι Εμπεμπά που θέλει ο Παναθηναϊκός",
+    "start": 1798485300,
+    "topic": "Αριθμοί και αγωνιστικό προφίλ",
+    "url": "https://www.youtube.com/watch?v=jT0e6EMkwCg"
+   }
+  ]
  }
 }
