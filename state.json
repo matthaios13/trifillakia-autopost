@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26377,
+  "last": 26378,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23060,6 +23060,12 @@
    },
    "tries": 1
   },
+  "news:26378": {
+   "at": 1798470497.6809528,
+   "claim": "52321844019",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26324,6 +26330,7 @@
     "feature": true,
     "guid": "totalbasket.gr:78592",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-axizame-ti-niki-ikanopoiimenos-o-omprantovits-apo-ton-charak-20261227-1826.jpg",
+    "imported": 1798470358.4241602,
     "link": "https://totalbasket.gr/axizame-ti-niki-ikanopoiimenos-o-obrantovits-apo-ton-charaktira-tou-panathinaikou/",
     "source": "totalbasket.gr",
     "subtitle": "Ο κόουτς των «πρασίνων» εξήρε και την ατμόσφαιρα, λέγοντας ότι εκεί καταλαβαίνουν το μπάσκετ",
