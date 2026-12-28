@@ -25154,6 +25154,17 @@
  "shows": {
   "items": [
    {
+    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/jT0e6EMkwCg\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Αριθμοί και αγωνιστικό προφίλ</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=jT0e6EMkwCg\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
+    "category": "PODCAST",
+    "format": "fa-play-circle-o",
+    "guid": "yt-show:jT0e6EMkwCg",
+    "image": "https://i.ytimg.com/vi/jT0e6EMkwCg/sddefault.jpg",
+    "link": "https://www.youtube.com/watch?v=jT0e6EMkwCg",
+    "source": "YouTube",
+    "title": "Αυτός είναι ο Φρέντι Εμπεμπά που θέλει ο Παναθηναϊκός | Αριθμοί και αγωνιστικό προφίλ",
+    "ts": 1798485004.0
+   },
+   {
     "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/F5_fHe1NO7g\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Μια ανάσα από τον ΕΞΤΡΕΜ ο ΠΑΝΑΘΗΝΑΪΚΟΣ – Όλο το παρασκήνιο των ΜΕΤΑΓΡΑΦΩΝ!</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=F5_fHe1NO7g\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
     "category": "PODCAST",
     "format": "fa-play-circle-o",
@@ -25306,17 +25317,6 @@
     "source": "YouTube",
     "title": "PAO INSIDE | Σάρωσε ο ΠΑΝΑΘΗΝΑΪΚΟΣ τον Ατρόμητο - Έβγαλε αντίδραση και παραμένει ΠΡΩΤΟΣ!",
     "ts": 1795975128.0
-   },
-   {
-    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/Q43E0_a7p9c\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Mε απουσίες στο Περιστέρι, ενίσχυση ζητά η ομάδα του Νίστρουπ -Ανεβαίνει ο 7στερος!</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=Q43E0_a7p9c\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
-    "category": "PODCAST",
-    "format": "fa-play-circle-o",
-    "guid": "yt-show:Q43E0_a7p9c",
-    "image": "https://i.ytimg.com/vi/Q43E0_a7p9c/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=Q43E0_a7p9c",
-    "source": "YouTube",
-    "title": "PITCH TALK | Mε απουσίες στο Περιστέρι, ενίσχυση ζητά η ομάδα του Νίστρουπ -Ανεβαίνει ο 7στερος!",
-    "ts": 1795943705.0
    }
   ]
  },
@@ -27105,15 +27105,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "jT0e6EMkwCg",
-    "image": "https://i.ytimg.com/vi/jT0e6EMkwCg/sddefault.jpg",
-    "show": "Αυτός είναι ο Φρέντι Εμπεμπά που θέλει ο Παναθηναϊκός",
-    "start": 1798485300,
-    "topic": "Αριθμοί και αγωνιστικό προφίλ",
-    "url": "https://www.youtube.com/watch?v=jT0e6EMkwCg"
-   }
-  ]
+  "upcoming": []
  }
 }
