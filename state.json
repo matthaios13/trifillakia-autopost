@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_24.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26385,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_24.jpg?itok=DpspDtk3",
+    "title": "ELABET: Οι Καβαλίερς παίζουν με σούπερ «Ενισχυμένο» Μίτσελ στη Βοστώνη",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26385/elabet-oi-kavaliers-paizoyn-me-soyper-enishymeno-mitsel-sti"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-trinkieri-gia-tin-apovoli-o-diaititis-itan-piso-apo-tesseris-20261228-1520.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26384,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-aek-bc-280cb3.jpg?itok=6EjSSHLB",
     "title": "ELABET: Η ΑΕΚ έχει ανάσες στην Πάτρα στο φινάλε του 2026",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26337/elabet-i-aek-ehei-anases-stin-patra-sto-finale-toy-2026"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-crystalpalacefc-748d8c.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26336,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-crystalpalacefc-748d8c.jpg?itok=CN5WUivL",
-    "title": "ELABET: Κρίσταλ Πάλας – Άρσεναλ με καπνισμένες κάννες στο Λονδίνο",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26336/elabet-kristal-palas-arsenal-me-kapnismenes-kannes-sto-londino"
    }
   ],
   "rss_floor": 25103,
@@ -23147,6 +23147,12 @@
     "vb": "6318368597637175514"
    },
    "tries": 1
+  },
+  "news:26386": {
+   "at": 1798474242.9768212,
+   "claim": "52332711386",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
