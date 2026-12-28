@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/ticketmaster-tickets-800-x-538px_11.jpg",
+    "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
+    "nid": 26376,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/ticketmaster-tickets-800-x-538px_11.jpg?itok=6Xa9mGnv",
+    "title": "Διαθέσιμα τα εισιτήρια για το παιχνίδι με την Κηφισιά",
+    "url": "https://www.trifillakia.gr/volei-andron/article/26376/diathesima-ta-eisitiria-gia-to-paihnidi-me-tin-kifisia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-98052.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26375,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-alafouzos-euroleague-dikaiomata-2026-12-26.jpg?itok=uPN9clYY",
     "title": "Ισπανοί για Αλαφούζο: «Η μεγαλύτερη εμπορική συμφωνία στην ιστορία της Euroleague»",
     "url": "https://www.trifillakia.gr/mpasket/article/26328/ispanoi-gia-alafoyzo-i-megalyteri-emporiki-symfonia-stin-istoria-tis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-frendrup-tzenoa-2026-12-26.jpg",
-    "label": "SHERLOCK GREEN",
-    "nid": 26327,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-sherlock-green-frendrup-tzenoa-2026-12-26.jpg?itok=x56Fh2zq",
-    "title": "Παικταράς στη λίστα Κοτσόλη, αλλά ακριβός",
-    "url": "https://www.trifillakia.gr/sherlock-green/article/26327/paiktaras-sti-lista-kotsoli-alla-akrivos"
    }
   ],
   "rss_floor": 25103,
@@ -23048,6 +23048,12 @@
     "vb": "6318338070955792391"
    },
    "tries": 1
+  },
+  "news:26377": {
+   "at": 1798466965.0245676,
+   "claim": "52311145989",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
