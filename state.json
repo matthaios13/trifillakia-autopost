@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26364,
+  "last": 26368,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -22950,6 +22950,12 @@
    },
    "tries": 1
   },
+  "news:26368": {
+   "at": 1798459665.859274,
+   "claim": "52291186619",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25843,6 +25849,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55798",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/28/PODILASIA.jpg",
+    "imported": 1798459523.8159437,
     "link": "https://www.pao1908.com/deltia-typoy/podilatiko-tmima-panathinaikou-a-o-apologismos-2026/",
     "source": "pao1908.com",
     "subtitle": "Το τμήμα ευχαριστεί δημόσια τους υποστηρικτές του και αναφέρει ότι για πρώτη φορά εδώ και πολλά χρόνια κανένας αθλητής δεν ζήτησε να αποχωρήσει.",
