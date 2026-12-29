@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/georgatos.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26406,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/georgatos.jpg?itok=nNoXzoY2",
+    "title": "Γεωργάτος: Το 1996 παραλίγο στον Παναθηναϊκό, οι ιστορίες με Ρονάλντο και Βιέρι",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26406/georgatos-to-1996-paraligo-ston-panathinaiko-oi-istories-me-ronalnto-kai"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-paok-bc-2926f4.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26405,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-98007.jpg?itok=pu8XaECp",
     "title": "Παναθηναϊκός: Το αγωνιστικό αποτύπωμα του 2026, η ταυτότητα που χτίζεται και οι προκλήσεις που έρχονται",
     "url": "https://www.trifillakia.gr/podosfairo/article/26361/panathinaikos-to-agonistiko-apotypoma-toy-2026-i-taytotita-poy-htizetai-kai"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-28-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 26360,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-28-retro.jpg?itok=lyKV-zQV",
-    "title": "Σαν σήμερα, 28 Δεκεμβρίου: 1971: Ο Παναθηναϊκός στο Διηπειρωτικό Κύπελλο (1971)",
-    "url": "https://www.trifillakia.gr/san-simera/article/26360/san-simera-28-dekemvrioy-1971-o-panathinaikos-sto-diipeirotiko-kypello-1971"
    }
   ],
   "rss_floor": 25103,
@@ -23356,6 +23356,12 @@
     "vb": "6318656189676506702"
    },
    "tries": 1
+  },
+  "news:26407": {
+   "at": 1798542809.7973068,
+   "claim": "52507907685",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
