@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-paron-o-fransisko-stin-poli-ektos-12adas-o-larkin-20261229-1720.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26418,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-paron-o-fransisko-stin-poli-ektos-12adas-o-larkin-20261229-1720.jpg?itok=nOrDulTB",
+    "title": "Παρών ο Φρανσίσκο στην Πόλη, εκτός 12άδας ο Λάρκιν",
+    "url": "https://www.trifillakia.gr/mpasket/article/26418/paron-o-fransisko-stin-poli-ektos-12adas-o-larkin"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-giannakopoulos-aichmi-diaitites-2026-12-29.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26417,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-98052.jpg?itok=IdZNB7-7",
     "title": "Παναθηναϊκός: MVP για τον Δεκέμβριο ο Κίνγκς Κάνγκουα",
     "url": "https://www.trifillakia.gr/podosfairo/article/26375/panathinaikos-mvp-gia-ton-dekemvrio-o-kingks-kangkoya"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-ti-grafei-o-paratiritis-gia-to-faoyl-ston-sloyka-kai-tin-apo-20261228-1319.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26374,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ti-grafei-o-paratiritis-gia-to-faoyl-ston-sloyka-kai-tin-apo-20261228-1319.jpg?itok=Z4Ose7yB",
-    "title": "Τι γράφει ο παρατηρητής για το φάουλ στον Σλούκα και την αποβολή Τρινκιέρι",
-    "url": "https://www.trifillakia.gr/mpasket/article/26374/ti-grafei-o-paratiritis-gia-to-faoyl-ston-sloyka-kai-tin-apovoli-trinkieri"
    }
   ],
   "rss_floor": 25103,
@@ -23477,6 +23477,12 @@
     "vb": "6318763164188713803"
    },
    "tries": 1
+  },
+  "news:26419": {
+   "at": 1798568315.8948681,
+   "claim": "52583496394",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
