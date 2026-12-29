@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26421,
+  "last": 26423,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23522,6 +23522,12 @@
    },
    "tries": 1
   },
+  "news:26423": {
+   "at": 1798575499.610309,
+   "claim": "52604842277",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26450,6 +26456,7 @@
     "feature": true,
     "guid": "bala24.gr:98300",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-98300.jpg",
+    "imported": 1798575373.4708729,
     "link": "https://bala24.gr/syzitiseis-me-louka-regkiardo-o-panathinaikos-leei-dimosievma-apo-tin-arnentini/",
     "source": "bala24.gr",
     "subtitle": "Σύμφωνα με δημοσίευμα από την Αργεντινή, o Παναθηναϊκός έχει ξεκινήσει επαφές για την απόκτηση του 20χρονου Αργεντινού αμυντικού μέσου Λούκα Ρεγκιάρδο, ο οποίος ανήκει στη Νιούελς Ολντ Μπόις.",
