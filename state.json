@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/pao_intercontinental.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26400,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/pao_intercontinental.jpg?itok=YPkPjKoD",
+    "title": "Σαν σήμερα στο Μοντεβιδέο: Ήττα με 1-2 από τη Νασιονάλ το 1971",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26400/san-simera-sto-montevideo-itta-me-1-2-apo-ti-nasional-to-1971"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-29-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26399,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-asprilla-girona-panathinaikos-2026-12-27.jpg?itok=HN1s_aQT",
     "title": "Παναθηναϊκός: Διαπραγματεύσεις με τη Χιρόνα για Ασπρίγια γράφουν στην Ισπανία",
     "url": "https://www.trifillakia.gr/podosfairo/article/26356/panathinaikos-diapragmateyseis-me-ti-hirona-gia-asprigia-grafoyn-stin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-78605.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26354,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-78605.jpg?itok=6XsR5Mxo",
-    "title": "Τσιάρας: «Δείτε τα δύο τελευταία λεπτά» – Η αντίδραση του ΠΑΟΚ για τη διαιτησία",
-    "url": "https://www.trifillakia.gr/mpasket/article/26354/tsiaras-deite-ta-dyo-teleytaia-lepta-i-antidrasi-toy-paok-gia-ti-diaitisia"
    }
   ],
   "rss_floor": 25103,
