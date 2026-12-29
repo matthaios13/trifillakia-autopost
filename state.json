@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-tottenhamfc-6fcf4c_0.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26409,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-tottenhamfc-6fcf4c_0.jpg?itok=HPzOXiBy",
+    "title": "ELABET: Τότεναμ – Μπράιτον: Bet Builder με δυναμικό Κωστούλα",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26409/elabet-totenam-mpraiton-bet-builder-me-dynamiko-kostoyla"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_26.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26408,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-pateras-nikolas-synentefxi-2026-12-28.jpg?itok=VyWnIq1t",
     "title": "Νικόλας Πατέρας: «Έχω δώσει τη συμβουλή μου στον Αλαφούζο» – Γιατί δεν πηγαίνει στο γήπεδο (video)",
     "url": "https://www.trifillakia.gr/podosfairo/article/26364/nikolas-pateras-eho-dosei-ti-symvoyli-moy-ston-alafoyzo-giati-den-pigainei"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pateras-nikolas-synentefxi-2026-12-28.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26363,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pateras-nikolas-synentefxi-2026-12-28.jpg?itok=IltzMovp",
-    "title": "Πατέρας: «Στρωμένη ομάδα ο Παναθηναϊκός, ευελπιστώ ότι θα δούμε το πρωτάθλημα» (video)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26363/pateras-stromeni-omada-o-panathinaikos-eyelpisto-oti-tha-doyme-to"
    }
   ],
   "rss_floor": 25103,
@@ -23389,6 +23389,12 @@
     "vb": "6318656570338954993"
    },
    "tries": 1
+  },
+  "news:26410": {
+   "at": 1798542900.4323056,
+   "claim": "52507907685",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
