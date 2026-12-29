@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-me-tetoio-talento-oi-90-pontoi-prepei-na-vgainoyn-aneta-20261229-2222.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26430,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-me-tetoio-talento-oi-90-pontoi-prepei-na-vgainoyn-aneta-20261229-2222.jpg?itok=TJmVrYUN",
+    "title": "«Με τέτοιο ταλέντο οι 90 πόντοι πρέπει να βγαίνουν άνετα»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26430/me-tetoio-talento-oi-90-pontoi-prepei-na-vgainoyn-aneta"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-mpalntgoyin-kratisame-chamila-toys-koryfaioys-skorer-20261229-2122.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26429,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-bragafc-a41627.jpg?itok=-7IPvqE4",
     "title": "ELABET: Η Μπράγκα έχει «boost» σε ημίχρονα κόντρα στη Μαρίτιμο",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26386/elabet-i-mpragka-ehei-boost-se-imihrona-kontra-sti-maritimo"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_24.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26385,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_24.jpg?itok=DpspDtk3",
-    "title": "ELABET: Οι Καβαλίερς παίζουν με σούπερ «Ενισχυμένο» Μίτσελ στη Βοστώνη",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26385/elabet-oi-kavaliers-paizoyn-me-soyper-enishymeno-mitsel-sti"
    }
   ],
   "rss_floor": 25103,
@@ -23609,6 +23609,12 @@
     "vb": "6318838354510286288"
    },
    "tries": 1
+  },
+  "news:26431": {
+   "at": 1798586241.512827,
+   "claim": "52634894707",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
