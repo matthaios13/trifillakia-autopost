@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26424,
+  "last": 26428,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23544,6 +23544,12 @@
    },
    "tries": 1
   },
+  "news:26425": {
+   "at": 1798578729.1989539,
+   "claim": "52614480165",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26472,6 +26478,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79087",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-omprantovits-meiname-zontanoi-alla-i-epithesi-prodose-ton-pa-20261229-2021.jpg",
+    "imported": 1798578628.456772,
     "link": "https://totalbasket.gr/obrantovits-meiname-zontanoi-alla-i-epithesi-prodose-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο κόουτς του «τριφυλλιού» ανέφερε ότι η ενέργεια της Φενέρ δεν αιφνιδίασε την ομάδα του",
@@ -26491,6 +26498,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79085",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-klaimpern-kratise-mono-ti-niki-simasia-echei-oti-kerdisame-20261229-2020.jpg",
+    "imported": 1798578628.456772,
     "link": "https://totalbasket.gr/o-klaibern-kratise-mono-ti-niki-simasia-echei-oti-kerdisame/",
     "source": "totalbasket.gr",
     "subtitle": "Ο φόργουορντ θέλει η ομάδα του να κρατήσει τον ίδιο δρόμο και μέσα στη νέα χρονιά",
@@ -26511,6 +26519,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79083",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoyme-st-20261229-2019.jpg",
+    "imported": 1798578628.456772,
     "link": "https://totalbasket.gr/saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoume-stis-allages/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Λιθουανός στάθηκε και στα άστοχα σουτ της ομάδας του στο πρώτο ημίχρονο",
@@ -26530,6 +26539,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79078",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-game-E2026-193.jpg",
+    "imported": 1798578628.456772,
     "link": "https://totalbasket.gr/fenerbachtse-panathinaikos-76-72-plirose-to-deftero-dekalepto-ton-7-ponton/",
     "source": "totalbasket.gr",
     "subtitle": "Οι «πράσινοι» είχαν 7/30 τρίποντα και έχασαν τη μάχη των ριμπάουντ με 36-31",
