@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26429,
+  "last": 26431,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23599,6 +23599,12 @@
    },
    "tries": 1
   },
+  "news:26430": {
+   "at": 1798586208.9367895,
+   "claim": "52634894707",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26527,6 +26533,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79147",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-me-tetoio-talento-oi-90-pontoi-prepei-na-vgainoyn-aneta-20261229-2222.jpg",
+    "imported": 1798586124.4048052,
     "link": "https://totalbasket.gr/me-tetoio-talento-oi-90-pontoi-prepei-na-vgainoun-aneta/",
     "source": "totalbasket.gr",
     "subtitle": "Οι επτά πόντοι της δεύτερης περιόδου και τα χαμένα match ball που στοίχισαν στην Πόλη",
@@ -26547,6 +26554,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79141",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/el-news-standings-2026-12-29.jpg",
+    "imported": 1798586124.4048052,
     "link": "https://totalbasket.gr/i-vathmologia-tis-euroleague-meta-tin-itta-tou-panathinaikou-stin-poli/",
     "source": "totalbasket.gr",
     "subtitle": "Το Ντουμπάι έφτασε τις 14 νίκες και ισοβαθμεί σε ρεκόρ με τη Βαλένθια",
