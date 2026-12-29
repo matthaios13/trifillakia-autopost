@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26404,
+  "last": 26410,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23335,6 +23335,12 @@
    },
    "tries": 1
   },
+  "news:26405": {
+   "at": 1798542745.39984,
+   "claim": "52507907685",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26263,6 +26269,7 @@
     "feature": true,
     "guid": "bala24.gr:98217",
     "image": "https://bala24.gr/wp-content/uploads/2025/12/georgatos.jpg",
+    "imported": 1798542629.9495616,
     "link": "https://bala24.gr/georgatos-to-1996-paraligo-ston-panathinaiko-oi-istories-me-ronalnto-kai-vieri/",
     "source": "bala24.gr",
     "subtitle": "Ο παλαίμαχος αριστερός μπακ θυμήθηκε στη «Gazzetta dello Sport» τη συνάντηση με τον πρόεδρο των «πρασίνων» και την τελική υπογραφή στον Ολυμπιακό, αλλά και τα χρόνια του στην Ίντερ.",
@@ -26283,6 +26290,7 @@
     "feature": true,
     "guid": "bala24.gr:98203",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-okoli-caleb-panathinaikos-2026-12-29.jpg",
+    "imported": 1798542629.9495616,
     "link": "https://bala24.gr/panathinaikos-sto-kadro-o-okoli-tis-lester-gia-tin-amyna/",
     "source": "bala24.gr",
     "subtitle": "Σύμφωνα με τον Λούκα Τσερκιόνε, οι «πράσινοι» έκαναν πρώτη κρούση για δάνειο με οψιόν αγοράς 7-8 εκατ. ευρώ, με την Πάρμα και την Τζένοα να ενδιαφέρονται επίσης.",
