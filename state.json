@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26411,
+  "last": 26412,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23412,6 +23412,12 @@
    },
    "tries": 1
   },
+  "news:26412": {
+   "at": 1798549929.3543377,
+   "claim": "52527635302",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26339,6 +26345,7 @@
     "category": "Πόλο",
     "guid": "pao1908.com:55825",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/29/5321730-1.jpg",
+    "imported": 1798549825.722381,
     "link": "https://www.pao1908.com/nea/to-programma-tou-panathinaikou-sti-waterpolo-league-2-gynaikon/",
     "source": "pao1908.com",
     "subtitle": "Η ομάδα πόλο γυναικών ξεκινά στις 30 Ιανουαρίου 2027 με αντίπαλο τον ΑΟ Καστέλλας, ενώ η τελική φάση θα γίνει 7-9 Μαΐου 2027.",
@@ -26359,6 +26366,7 @@
     "feature": false,
     "guid": "bala24.gr:98249",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-98249.jpg",
+    "imported": 1798549825.722381,
     "link": "https://bala24.gr/ofi-chanei-aitor-apenanti-se-levadeiako-kai-panathinaiko/",
     "source": "bala24.gr",
     "subtitle": "Ο Ισπανός μεσοεπιθετικός τιμωρήθηκε με αποκλεισμό δύο αγωνιστικών, με την απόφαση να είναι εφέσιμη.",
