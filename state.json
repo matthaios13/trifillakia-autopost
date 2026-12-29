@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-paok-bc-2926f4.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26405,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-paok-bc-2926f4.jpg?itok=KXt9plmk",
+    "title": "ELABET: ΠΑΟΚ με υψηλό σκορ για κορυφή κόντρα στην Μπαχτσεσεχίρ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26405/elabet-paok-me-ypsilo-skor-gia-koryfi-kontra-stin-mpahtsesehir"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-okoli-caleb-panathinaikos-2026-12-29.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26404,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-28-retro.jpg?itok=lyKV-zQV",
     "title": "Σαν σήμερα, 28 Δεκεμβρίου: 1971: Ο Παναθηναϊκός στο Διηπειρωτικό Κύπελλο (1971)",
     "url": "https://www.trifillakia.gr/san-simera/article/26360/san-simera-28-dekemvrioy-1971-o-panathinaikos-sto-diipeirotiko-kypello-1971"
-   },
-   {
-    "image": "",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26359,
-    "thumb": "",
-    "title": "Δύο ηχηρές απουσίες για τον Παναθηναϊκό κόντρα στη Φενέρ",
-    "url": "https://www.trifillakia.gr/mpasket/article/26359/dyo-ihires-apoysies-gia-ton-panathinaiko-kontra-sti-fener"
    }
   ],
   "rss_floor": 25103,
@@ -23345,6 +23345,12 @@
     "vb": "6318656059941785068"
    },
    "tries": 1
+  },
+  "news:26406": {
+   "at": 1798542779.0111716,
+   "claim": "52507907685",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
