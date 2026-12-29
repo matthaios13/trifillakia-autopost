@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26398,
+  "last": 26399,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23269,6 +23269,12 @@
    },
    "tries": 1
   },
+  "news:26399": {
+   "at": 1798521112.8994637,
+   "claim": "52454301408",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26197,6 +26203,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2026-12-29",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2026-12-29-retro.jpg",
+    "imported": 1798521026.641292,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2026-12-29/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 29 Δεκεμβρίου 2004 οι «πράσινοι» επικράτησαν με 2-1 κόντρα στον ΠΑΟΚ εντός έδρας, για την Α΄ Εθνική.",
