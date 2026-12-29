@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26397,
+  "last": 26398,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23258,6 +23258,12 @@
    },
    "tries": 1
   },
+  "news:26398": {
+   "at": 1798503163.7829597,
+   "claim": "52414543913",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26186,6 +26192,7 @@
     "feature": false,
     "guid": "totalbasket.gr:78921",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-i-ntoympai-vgainei-mprosta-stin-koyrsa-gia-ton-ntiara-20261223-1519.jpg",
+    "imported": 1798503064.48964,
     "link": "https://totalbasket.gr/ochi-tis-virtous-ston-panathinaiko-gia-ntiara/",
     "source": "totalbasket.gr",
     "subtitle": "Ποιοι παίκτες μπορούν ακόμη να ενταχθούν σε ομάδες της EuroLeague και μέχρι πότε",
