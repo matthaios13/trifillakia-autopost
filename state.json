@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-29-retro.jpg",
+    "label": "ΣΑΝ ΣΗΜΕΡΑ",
+    "nid": 26399,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-29-retro.jpg?itok=yHj51xQZ",
+    "title": "Σαν σήμερα, 29 Δεκεμβρίου: Παναθηναϊκός – ΠΑΟΚ 2-1 (2004)",
+    "url": "https://www.trifillakia.gr/san-simera/article/26399/san-simera-29-dekemvrioy-panathinaikos-paok-2-1-2004"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-i-ntoympai-vgainei-mprosta-stin-koyrsa-gia-ton-ntiara-20261223-1519.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26398,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-78605.jpg?itok=6XsR5Mxo",
     "title": "Τσιάρας: «Δείτε τα δύο τελευταία λεπτά» – Η αντίδραση του ΠΑΟΚ για τη διαιτησία",
     "url": "https://www.trifillakia.gr/mpasket/article/26354/tsiaras-deite-ta-dyo-teleytaia-lepta-i-antidrasi-toy-paok-gia-ti-diaitisia"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali-20261227-1919.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26353,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali-20261227-1919.jpg?itok=tBnHCQ2B",
-    "title": "Μενέτι: «Ο εκνευρισμός είναι κακή συντροφιά, το κίνητρο καλή»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26353/meneti-o-ekneyrismos-einai-kaki-syntrofia-to-kinitro-kali"
    }
   ],
   "rss_floor": 25103,
