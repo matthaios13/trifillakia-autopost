@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-okoli-caleb-panathinaikos-2026-12-29.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26407,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-okoli-caleb-panathinaikos-2026-12-29.jpg?itok=dMy-LUhf",
+    "title": "Παναθηναϊκός: Στο κάδρο ο Οκόλι της Λέστερ για την άμυνα",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26407/panathinaikos-sto-kadro-o-okoli-tis-lester-gia-tin-amyna"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/georgatos.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26406,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-mpempa-charleroi-panathinaikos-2026-12-28.jpg?itok=kca18Ht5",
     "title": "Παναθηναϊκός: Πρόταση για τον Φρέντι Μπεμπά της Σαρλερουά λένε στο Βέλγιο (video)",
     "url": "https://www.trifillakia.gr/podosfairo/article/26362/panathinaikos-protasi-gia-ton-frenti-mpempa-tis-sarleroya-lene-sto-velgio"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-98007.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26361,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-98007.jpg?itok=pu8XaECp",
-    "title": "Παναθηναϊκός: Το αγωνιστικό αποτύπωμα του 2026, η ταυτότητα που χτίζεται και οι προκλήσεις που έρχονται",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26361/panathinaikos-to-agonistiko-apotypoma-toy-2026-i-taytotita-poy-htizetai-kai"
    }
   ],
   "rss_floor": 25103,
@@ -23367,6 +23367,12 @@
     "vb": "6318656316071857700"
    },
    "tries": 1
+  },
+  "news:26408": {
+   "at": 1798542839.8934114,
+   "claim": "52507907685",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
