@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-klaimpern-kratise-mono-ti-niki-simasia-echei-oti-kerdisame-20261229-2020.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26426,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-klaimpern-kratise-mono-ti-niki-simasia-echei-oti-kerdisame-20261229-2020.jpg?itok=clTD2YyE",
+    "title": "Ο Κλάιμπερν κράτησε μόνο τη νίκη: «Σημασία έχει ότι κερδίσαμε»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26426/o-klaimpern-kratise-mono-ti-niki-simasia-ehei-oti-kerdisame"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-omprantovits-meiname-zontanoi-alla-i-epithesi-prodose-ton-pa-20261229-2021.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26425,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/sanches-.jpeg?itok=6a2qtJWC",
     "title": "Ρενάτο Σάντσες: Στην Ουρουγουάη για τη Νασιονάλ ο πρώην του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/podosfairo/article/26382/renato-santses-stin-oyroygoyai-gia-ti-nasional-o-proin-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-wendel-zenit-2026-12-28.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26381,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-wendel-zenit-2026-12-28.jpg?itok=bcbtw7_A",
-    "title": "Παναθηναϊκός: Τον Γουέντελ της Ζενίτ φέρνει στο κάδρο δημοσίευμα",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26381/panathinaikos-ton-goyentel-tis-zenit-fernei-sto-kadro-dimosieyma"
    }
   ],
   "rss_floor": 25103,
@@ -23565,6 +23565,12 @@
     "vb": "6318807169487457871"
    },
    "tries": 1
+  },
+  "news:26427": {
+   "at": 1798578806.9985538,
+   "claim": "52614480165",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
