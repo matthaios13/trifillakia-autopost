@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26415,
+  "last": 26416,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23445,6 +23445,12 @@
    },
    "tries": 1
   },
+  "news:26416": {
+   "at": 1798561024.751836,
+   "claim": "52561409208",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26373,6 +26379,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79026",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-kalaitzakis-i-orexi-mas-de-stamata-edo-20261223-1620.jpg",
+    "imported": 1798560925.2782683,
     "link": "https://totalbasket.gr/euroleague-poioi-leipoun-kai-poioi-amfivalloun-sta-pente-mats-tis-tritis/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Τζάρεντ Μπάτλερ μπορεί να κάνει ντεμπούτο με τη Χάποελ στο ντέρμπι του Τελ Αβίβ",
