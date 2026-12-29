@@ -44,6 +44,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_26.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26408,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_26.jpg?itok=viSw_r0v",
+    "title": "ELABET: Με 0% γκανιότα ο Παναθηναϊκός στη Φενέρ και δυνατό Bet Builder στη Μαδρίτη",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26408/elabet-me-0-gkaniota-o-panathinaikos-sti-fener-kai-dynato-bet"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-okoli-caleb-panathinaikos-2026-12-29.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26407,
@@ -354,14 +362,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pateras-nikolas-synentefxi-2026-12-28.jpg?itok=IltzMovp",
     "title": "Πατέρας: «Στρωμένη ομάδα ο Παναθηναϊκός, ευελπιστώ ότι θα δούμε το πρωτάθλημα» (video)",
     "url": "https://www.trifillakia.gr/podosfairo/article/26363/pateras-stromeni-omada-o-panathinaikos-eyelpisto-oti-tha-doyme-to"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-mpempa-charleroi-panathinaikos-2026-12-28.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26362,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-mpempa-charleroi-panathinaikos-2026-12-28.jpg?itok=kca18Ht5",
-    "title": "Παναθηναϊκός: Πρόταση για τον Φρέντι Μπεμπά της Σαρλερουά λένε στο Βέλγιο (video)",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26362/panathinaikos-protasi-gia-ton-frenti-mpempa-tis-sarleroya-lene-sto-velgio"
    }
   ],
   "rss_floor": 25103,
@@ -23378,6 +23378,12 @@
     "vb": "6318656442467208709"
    },
    "tries": 1
+  },
+  "news:26409": {
+   "at": 1798542870.6133046,
+   "claim": "52507907685",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
