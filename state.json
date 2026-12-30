@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26453,
+  "last": 26454,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23920,6 +23920,12 @@
    },
    "tries": 1
   },
+  "news:26454": {
+   "at": 1798669940.883064,
+   "claim": "52853413158",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26848,6 +26854,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79354",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-giannakopoylos-o-omprantovits-kai-i-galini-mesa-sti-foyrto-20261230-2131.jpg",
+    "imported": 1798669857.2808216,
     "link": "https://totalbasket.gr/o-giannakopoulos-o-obrantovits-kai-i-galini-mesa-sti-fourtouna-tou-2026/",
     "source": "totalbasket.gr",
     "subtitle": "Οι ευχές του για το 2027 δεν περιορίστηκαν μόνο στους φίλους του",
