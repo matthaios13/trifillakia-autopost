@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26448,
+  "last": 26449,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23810,6 +23810,12 @@
    },
    "tries": 1
   },
+  "news:26449": {
+   "at": 1798651007.227,
+   "claim": "52800260884",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26738,6 +26744,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79288",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-gnostoi-oi-diaitites-toy-ntermpi-aionion-20261230-1619.jpg",
+    "imported": 1798650925.4409964,
     "link": "https://totalbasket.gr/gnostoi-oi-diaitites-tou-nterbi-aionion/",
     "source": "totalbasket.gr",
     "subtitle": "Στις 21:00 το τζάμπολ στο Telekom Center Athens για τη 13η αγωνιστική",
