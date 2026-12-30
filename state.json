@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26439,
+  "last": 26446,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23711,6 +23711,12 @@
    },
    "tries": 1
   },
+  "news:26440": {
+   "at": 1798640310.363619,
+   "claim": "52767781662",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25828,7 +25834,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:75323",
    "pao1908.com:55406",
    "pao1908.com:55410",
    "bala24.gr:95729",
@@ -26227,7 +26232,8 @@
    "panathinaikanea.gr:san-simera-2026-12-30",
    "pao1908.com:55828",
    "pao1908.com:55833",
-   "bala24.gr:98447"
+   "bala24.gr:98447",
+   "bala24.gr:98457"
   ],
   "done_titles": [
    "Η ιστορία της TSV 1892 Heiligenrode από τη Γερμανία",
@@ -26639,6 +26645,7 @@
     "feature": true,
     "guid": "bala24.gr:98457",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-pantelidis-proponisi-2026-12-30.jpg",
+    "imported": 1798640129.414309,
     "link": "https://bala24.gr/panathinaikos-se-meros-tou-programmatos-o-pantelidis/",
     "source": "bala24.gr",
     "subtitle": "Ο νεαρός μέσος συμμετείχε σε κομμάτι της προπόνησης της Τετάρτης (30/12) για πρώτη φορά μετά τον τραυματισμό του, με τους «πράσινους» να επιστρέφουν στο «Γ. Καλαφάτης».",
@@ -26657,6 +26664,7 @@
     "feature": true,
     "guid": "bala24.gr:98447",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-98447.jpg",
+    "imported": 1798640129.414309,
     "link": "https://bala24.gr/panathinaikos-den-yparchei-endiaferon-gia-ton-koulieraki-o-rolos-tou-stoper-pou-anazitoun-oi-prasinoi/",
     "source": "bala24.gr",
     "subtitle": "Διαψεύδονται τα σενάρια για πρόταση του Παναθηναϊκού στη Ρόμα για τον Κωνσταντίνο Κουλιεράκη.",
