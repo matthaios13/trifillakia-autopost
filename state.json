@@ -710,6 +710,50 @@
    "since": 1797787524.2063723,
    "team": "football"
   },
+  "tb:G43nk11N": {
+   "ev": {
+    "away": "Παναθηναϊκός",
+    "away_id": "d0FeiWQ6",
+    "away_score": 3,
+    "comp": "Novibet Volley League",
+    "comp_full": "ΕΛΛΑΔΑ: Novibet Volley League",
+    "comp_logo": "https://static.flashscore.com/res/image/data/dUqcElC7-feIEyNib.png",
+    "home": "ΟΦΗ",
+    "home_id": "WKH8o7LM",
+    "home_score": 1,
+    "id": "G43nk11N",
+    "info": "",
+    "periods": [
+     [
+      25,
+      20
+     ],
+     [
+      13,
+      25
+     ],
+     [
+      18,
+      25
+     ],
+     [
+      23,
+      25
+     ]
+    ],
+    "round": "",
+    "stage": "3",
+    "stage_id": "8zxfYRtn",
+    "start": 1798642800,
+    "status": "3",
+    "tour_id": "8nn94rPb",
+    "tour_path": "/volleyball/greece/volley-league/"
+   },
+   "raw_round": "Αγωνιστική ημέρα: 10",
+   "round": "10η Αγωνιστική",
+   "since": 1798651227.6129642,
+   "team": "volley_m"
+  },
   "tb:I1kz0rgl": {
    "ev": {
     "away": "Πανσερραϊκός",
