@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-grande-league_site_23_12-34a8d7.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26436,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-grande-league_site_23_12-34a8d7.jpg?itok=t8rsfzMA",
+    "title": "Ομάρ Ελ Καντουρί στο Fox Prime: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα» | Grande League Interviews",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26436/omar-el-kantoyri-sto-fox-prime-o-paok-toy-ntampl-itan"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-30-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26435,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-ponokefalos-gia-giasikevitsioys-prin-ton-panathinaiko-me-tri-20261228-1818.jpg?itok=Dk5SDB2u",
     "title": "Πονοκέφαλος για Γιασικεβίτσιους πριν τον Παναθηναϊκό με τρία ερωτηματικά",
     "url": "https://www.trifillakia.gr/mpasket/article/26391/ponokefalos-gia-giasikevitsioys-prin-ton-panathinaiko-me-tria-erotimatika"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy-20261228-1819.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26390,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy-20261228-1819.jpg?itok=57TPv0ga",
-    "title": "Ο Γιασικεβίτσιους «υποκλίνεται» στο ταλέντο του Παναθηναϊκού",
-    "url": "https://www.trifillakia.gr/mpasket/article/26390/o-giasikevitsioys-ypoklinetai-sto-talento-toy-panathinaikoy"
    }
   ],
   "rss_floor": 25103,
@@ -23677,6 +23677,12 @@
     "vb": "6319019685016793947"
    },
    "tries": 1
+  },
+  "news:26437": {
+   "at": 1798629474.044503,
+   "claim": "52738434231",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
