@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-koulierakis-2026-12-30.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26440,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-koulierakis-2026-12-30.jpg?itok=6av6dbyQ",
+    "title": "Κουλιεράκης: Εκτός λίστας – Τι στόπερ ψάχνει ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26440/koylierakis-ektos-listas-ti-stoper-psahnei-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pantelidis-proponisi-2026-12-30.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26439,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/franciscopao3142_0.jpg?itok=38VLDhKI",
     "title": "Φρανσίσκο: Στην Αθήνα για προσωπικό ζήτημα – Ανοιχτό το ενδεχόμενο να παίξει με τη Φενέρμπαχτσε",
     "url": "https://www.trifillakia.gr/mpasket/article/26397/fransisko-stin-athina-gia-prosopiko-zitima-anoihto-to-endehomeno-na-paixei-me"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-gr-78898.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26396,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-gr-78898.jpg?itok=YUwJmVua",
-    "title": "Παναθηναϊκός: Το δεύτερο μέρος του «Secret Santa»με γκολφ, αντιστρές μπαλάκι και σκούτερ (vid)",
-    "url": "https://www.trifillakia.gr/mpasket/article/26396/panathinaikos-to-deytero-meros-toy-secret-santame-gkolf-antistres-mpalaki-kai"
    }
   ],
   "rss_floor": 25103,
@@ -23721,6 +23721,12 @@
     "vb": "6319065274419755275"
    },
    "tries": 1
+  },
+  "news:26441": {
+   "at": 1798640343.854454,
+   "claim": "52767781662",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
