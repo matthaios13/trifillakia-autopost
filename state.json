@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-i-euroleague-xanachtypa-ton-panathinaiko-me-to-soyt-toy-mpal-20261230-1518.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26447,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-i-euroleague-xanachtypa-ton-panathinaiko-me-to-soyt-toy-mpal-20261230-1518.jpg?itok=GrP22T3P",
+    "title": "Η EuroLeague ξαναχτυπά τον Παναθηναϊκό με το σουτ του Μπάλντγουιν",
+    "url": "https://www.trifillakia.gr/mpasket/article/26447/i-euroleague-xanahtypa-ton-panathinaiko-me-to-soyt-toy-mpalntgoyin"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-98447.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26446,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-paok-bc-2926f4.jpg?itok=KXt9plmk",
     "title": "ELABET: ΠΑΟΚ με υψηλό σκορ για κορυφή κόντρα στην Μπαχτσεσεχίρ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26405/elabet-paok-me-ypsilo-skor-gia-koryfi-kontra-stin-mpahtsesehir"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-okoli-caleb-panathinaikos-2026-12-29.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26404,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-okoli-caleb-panathinaikos-2026-12-29.jpg?itok=qtT7VCUh",
-    "title": "Στο ραντάρ του Παναθηναϊκού ο Οκόλι της Λέστερ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26404/sto-rantar-toy-panathinaikoy-o-okoli-tis-lester"
    }
   ],
   "rss_floor": 25103,
@@ -23798,6 +23798,12 @@
     "vb": "6319099397456855481"
    },
    "tries": 1
+  },
+  "news:26448": {
+   "at": 1798648479.4692829,
+   "claim": "52792140887",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
