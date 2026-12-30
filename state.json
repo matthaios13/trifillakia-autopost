@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/hyfr.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26451,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/hyfr.jpg?itok=_EcwpXmP",
+    "title": "Shamrocks: η ιρλανδική κληρονομιά του Ιλινόις στον αθλητισμό",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26451/shamrocks-i-irlandiki-klironomia-toy-ilinois-ston-athlitismo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/5523093-scaled.jpg",
     "label": "ΒΟΛΕΪ ΑΝΔΡΩΝ",
     "nid": 26450,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-tottenhamfc-6fcf4c_0.jpg?itok=HPzOXiBy",
     "title": "ELABET: Τότεναμ – Μπράιτον: Bet Builder με δυναμικό Κωστούλα",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26409/elabet-totenam-mpraiton-bet-builder-me-dynamiko-kostoyla"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_26.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26408,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_26.jpg?itok=viSw_r0v",
-    "title": "ELABET: Με 0% γκανιότα ο Παναθηναϊκός στη Φενέρ και δυνατό Bet Builder στη Μαδρίτη",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26408/elabet-me-0-gkaniota-o-panathinaikos-sti-fener-kai-dynato-bet"
    }
   ],
   "rss_floor": 25103,
@@ -23897,6 +23897,12 @@
     "vb": "6319170629186473495"
    },
    "tries": 1
+  },
+  "news:26452": {
+   "at": 1798665461.907655,
+   "claim": "52841432439",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
