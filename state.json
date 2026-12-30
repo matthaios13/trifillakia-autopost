@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-sengkelia-gia-panathinaiko-kai-olympiako-as-poyme-kai-oi-dyo-20261230-2020.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26452,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-sengkelia-gia-panathinaiko-kai-olympiako-as-poyme-kai-oi-dyo-20261230-2020.jpg?itok=qQid6gQm",
+    "title": "Σενγκέλια για Παναθηναϊκό και Ολυμπιακό: «Ας πούμε και οι δύο»",
+    "url": "https://www.trifillakia.gr/mpasket/article/26452/sengkelia-gia-panathinaiko-kai-olympiako-poyme-kai-oi-dyo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/hyfr.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26451,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_27.jpg?itok=4bvLn6mS",
     "title": "ELABET: Χαλ – Λιντς με Bet Builder για τις Τίγρεις",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26410/elabet-hal-lints-me-bet-builder-gia-tis-tigreis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-tottenhamfc-6fcf4c_0.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26409,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-tottenhamfc-6fcf4c_0.jpg?itok=HPzOXiBy",
-    "title": "ELABET: Τότεναμ – Μπράιτον: Bet Builder με δυναμικό Κωστούλα",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26409/elabet-totenam-mpraiton-bet-builder-me-dynamiko-kostoyla"
    }
   ],
   "rss_floor": 25103,
@@ -23908,6 +23908,12 @@
     "vb": "6319170764159176329"
    },
    "tries": 1
+  },
+  "news:26453": {
+   "at": 1798665493.7360628,
+   "claim": "52841432439",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
