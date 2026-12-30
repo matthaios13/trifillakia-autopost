@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26437,
+  "last": 26438,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23689,6 +23689,12 @@
    },
    "tries": 1
   },
+  "news:26438": {
+   "at": 1798636651.7572103,
+   "claim": "52757656589",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26616,6 +26622,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55833",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/30/pao-academies.jpg",
+    "imported": 1798636531.419501,
     "link": "https://www.pao1908.com/nea/pente-nikes-se-eksi-agones-gia-tis-akadimies-tou-panathinaikou-stin-patra/",
     "source": "pao1908.com",
     "subtitle": "Οι νεανίδες πέτυχαν τρία στα τρία, ενώ οι κορασίδες έκαναν δύο νίκες και γνώρισαν μία ήττα από τον Ιπποκράτη Κω.",
