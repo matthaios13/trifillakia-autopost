@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26450,
+  "last": 26453,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23887,6 +23887,12 @@
    },
    "tries": 1
   },
+  "news:26451": {
+   "at": 1798665423.461131,
+   "claim": "52841432439",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26814,6 +26820,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:55847",
     "image": "https://www.pao1908.com/wp-content/uploads/2026/12/30/hyfr.jpg",
+    "imported": 1798665325.9363656,
     "link": "https://www.pao1908.com/deltia-typoy/panathinaikos-kai-ilinois-shamrocks-ipa/",
     "source": "pao1908.com",
     "subtitle": "Από το χόκεϊ επί πάγου του 1930 ως το σημερινό λακρός, το όνομα Shamrocks συνδέεται με ομάδες του Ιλινόις και του Σικάγο.",
@@ -26834,6 +26841,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79325",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-sengkelia-gia-panathinaiko-kai-olympiako-as-poyme-kai-oi-dyo-20261230-2020.jpg",
+    "imported": 1798665325.9363656,
     "link": "https://totalbasket.gr/sengkelia-gia-panathinaiko-kai-olybiako-as-poume-kai-oi-dyo/",
     "source": "totalbasket.gr",
     "subtitle": "Σε μία από τις περιπτώσεις, το συμβόλαιο που είχε σε ισχύ στάθηκε εμπόδιο για τη μεταγραφή",
@@ -26853,6 +26861,7 @@
     "category": "Ερασιτεχνης",
     "guid": "pao1908.com:30477",
     "image": "https://www.pao1908.com/wp-content/uploads/2024/12/30/XrAr_karagiorgos_4.jpg",
+    "imported": 1798665325.9363656,
     "link": "https://www.pao1908.com/deltia-typoy/san-simera-to-1977-megalo-rekor-apo-ari-karageorgo/",
     "source": "pao1908.com",
     "subtitle": "Σαν σήμερα το 1977 ο βαδιστής του τμήματος στίβου έγραψε νέο πανελλήνιο ρεκόρ με χρόνο 43.38.8.",
