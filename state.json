@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-pantelidis-proponisi-2026-12-30.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26445,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-pantelidis-proponisi-2026-12-30.jpg?itok=A1NTx0rv",
+    "title": "Παναθηναϊκός: Σε μέρος του προγράμματος ο Παντελίδης",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26445/panathinaikos-se-meros-toy-programmatos-o-pantelidis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_29.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26444,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/gtre.jpg?itok=DIXOzeqV",
     "title": "Το Shamrock Running Club της Μασαχουσέτης στο πλευρό του Παναθηναϊκού",
     "url": "https://www.trifillakia.gr/erasitehnis/article/26402/to-shamrock-running-club-tis-masahoysetis-sto-pleyro-toy-panathinaikoy"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-pandev-goran-ledesma-2026-12-29.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26401,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-pandev-goran-ledesma-2026-12-29.jpg?itok=DGf0VIIk",
-    "title": "Λεντέσμα: Στο επιτελείο του Πάντεφ στη Βόρεια Μακεδονία",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26401/lentesma-sto-epiteleio-toy-pantef-sti-voreia-makedonia"
    }
   ],
   "rss_floor": 25103,
@@ -23776,6 +23776,12 @@
     "vb": "6319065905878994389"
    },
    "tries": 1
+  },
+  "news:26446": {
+   "at": 1798640494.9161127,
+   "claim": "52767781662",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
