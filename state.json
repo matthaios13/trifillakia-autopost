@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_28.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26441,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_28.jpg?itok=eP4hHa7p",
+    "title": "ELABET: Bet Builder με πολλά γκολ στο Μαν. Γιουνάιτεντ – Σάντερλαντ",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26441/elabet-bet-builder-me-polla-gkol-sto-man-gioynaitent"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-koulierakis-2026-12-30.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26440,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-i-ntoympai-vgainei-mprosta-stin-koyrsa-gia-ton-ntiara-20261223-1519.jpg?itok=e_YjNF7s",
     "title": "«Όχι» της Βίρτους στον Παναθηναϊκό για Ντιαρά",
     "url": "https://www.trifillakia.gr/mpasket/article/26398/ohi-tis-virtoys-ston-panathinaiko-gia-ntiara"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/franciscopao3142_0.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26397,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/franciscopao3142_0.jpg?itok=38VLDhKI",
-    "title": "Φρανσίσκο: Στην Αθήνα για προσωπικό ζήτημα – Ανοιχτό το ενδεχόμενο να παίξει με τη Φενέρμπαχτσε",
-    "url": "https://www.trifillakia.gr/mpasket/article/26397/fransisko-stin-athina-gia-prosopiko-zitima-anoihto-to-endehomeno-na-paixei-me"
    }
   ],
   "rss_floor": 25103,
@@ -23732,6 +23732,12 @@
     "vb": "6319065404396970831"
    },
    "tries": 1
+  },
+  "news:26442": {
+   "at": 1798640375.4397998,
+   "claim": "52767781662",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
