@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26431,
+  "last": 26433,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23621,6 +23621,12 @@
    },
    "tries": 1
   },
+  "news:26433": {
+   "at": 1798589526.2047913,
+   "claim": "52643261206",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26549,6 +26555,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79157",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-saras-zots-kai-diamantidis-i-poli-thymise-palio-panathinaiko-20261229-2321.jpg",
+    "imported": 1798589428.679469,
     "link": "https://totalbasket.gr/saras-zots-kai-diamantidis-i-poli-thymise-palio-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Το τελευταίο σφύριγμα έφερε την αντιπαλότητα σε δεύτερη μοίρα",
