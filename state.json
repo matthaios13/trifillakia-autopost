@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26455,
+  "last": 26456,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -23942,6 +23942,12 @@
    },
    "tries": 1
   },
+  "news:26456": {
+   "at": 1798712269.2852724,
+   "claim": "52946278479",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -25899,6 +25905,17 @@
  "shows": {
   "items": [
    {
+    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/K4jwSOKedqE\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Roi Mat Show</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=K4jwSOKedqE\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
+    "category": "PODCAST",
+    "format": "fa-play-circle-o",
+    "guid": "yt-show:K4jwSOKedqE",
+    "image": "https://i.ytimg.com/vi/K4jwSOKedqE/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=K4jwSOKedqE",
+    "source": "YouTube",
+    "title": "Η ΕΚΠΛΗΞΗ με τον 2ο ΕΞΤΡΕΜ & η θέση-έκπληξη για ΈΞΤΡΑ μεταγραφή στον Παναθηναϊκό | Roi Mat Show",
+    "ts": 1798707603.0
+   },
+   {
     "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/jT0e6EMkwCg\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Αριθμοί και αγωνιστικό προφίλ</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=jT0e6EMkwCg\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
     "category": "PODCAST",
     "format": "fa-play-circle-o",
@@ -26051,17 +26068,6 @@
     "source": "YouTube",
     "title": "ROI MAT SHOW | Η 4αρα που ΤΡΟΜΑΞΕ, το περίεργο ΝΤΕΡΜΠΙ κυπέλλου & ο ΑΡΗΣ | Ανοικτές Γραμμές",
     "ts": 1796133369.0
-   },
-   {
-    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/MxeUpgrZb7g\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Σάρωσε ο ΠΑΝΑΘΗΝΑΪΚΟΣ τον Ατρόμητο - Έβγαλε αντίδραση και παραμένει ΠΡΩΤΟΣ!</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=MxeUpgrZb7g\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
-    "category": "PODCAST",
-    "format": "fa-play-circle-o",
-    "guid": "yt-show:MxeUpgrZb7g",
-    "image": "https://i.ytimg.com/vi/MxeUpgrZb7g/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=MxeUpgrZb7g",
-    "source": "YouTube",
-    "title": "PAO INSIDE | Σάρωσε ο ΠΑΝΑΘΗΝΑΪΚΟΣ τον Ατρόμητο - Έβγαλε αντίδραση και παραμένει ΠΡΩΤΟΣ!",
-    "ts": 1795975128.0
    }
   ]
  },
@@ -26887,6 +26893,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79454",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-siskaoyskas-anoigei-ta-chartia-toy-gia-to-diazygio-me-ton-20261231-0921.jpg",
+    "imported": 1798712169.8821688,
     "link": "https://totalbasket.gr/o-siskaouskas-anoigei-ta-chartia-tou-gia-to-diazygio-me-ton-panathinaiko/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Λιθουανός εξηγεί γιατί εκείνη τη σεζόν στην ΤΣΣΚΑ δεν ήταν ο εαυτός του",
