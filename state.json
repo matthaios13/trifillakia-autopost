@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-kings-f6423b.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26459,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-kings-f6423b.jpg?itok=vBmlMSOB",
+    "title": "ELABET: Στο Κινγκς – Νετς έχει «Ενισχυμένο» Double Double",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26459/elabet-sto-kingks-nets-ehei-enishymeno-double-double"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/702-wide-copy.jpg",
     "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
     "nid": 26458,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-giannakopoulos-aichmi-diaitites-2026-12-29.jpg?itok=1G41DjYL",
     "title": "Γιαννακόπουλος: «Μήπως να πάω κι εγώ στην Α2;»",
     "url": "https://www.trifillakia.gr/mpasket/article/26417/giannakopoylos-mipos-na-pao-ki-ego-stin-a2"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-kalaitzakis-i-orexi-mas-de-stamata-edo-20261223-1620.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26416,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kalaitzakis-i-orexi-mas-de-stamata-edo-20261223-1620.jpg?itok=tVzHYpX1",
-    "title": "EuroLeague: Ποιοι λείπουν και ποιοι αμφιβάλλουν στα πέντε ματς της Τρίτης",
-    "url": "https://www.trifillakia.gr/mpasket/article/26416/euroleague-poioi-leipoyn-kai-poioi-amfivalloyn-sta-pente-mats-tis-tritis"
    }
   ],
   "rss_floor": 25103,
@@ -23974,6 +23974,12 @@
     "vb": "6319417433421368933"
    },
    "tries": 1
+  },
+  "news:26460": {
+   "at": 1798724304.8675382,
+   "claim": "52974110294",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
