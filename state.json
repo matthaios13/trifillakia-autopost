@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26462,
+  "last": 26463,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24008,6 +24008,12 @@
    },
    "tries": 1
   },
+  "news:26463": {
+   "at": 1798726941.219561,
+   "claim": "52980608891",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26953,6 +26959,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79482",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-o-fransisko-ekane-tin-eychi-toy-euroleague-me-ton-panathinai-20261231-1319.jpg",
+    "imported": 1798726826.3149896,
     "link": "https://totalbasket.gr/o-fransisko-ekane-tin-efchi-tou-euroleague-me-ton-panathinaiko-to-2027/",
     "source": "totalbasket.gr",
     "subtitle": "Ο Γάλλος γκαρντ προανήγγειλε και μια μεγάλη έκπληξη για τις επόμενες ημέρες",
