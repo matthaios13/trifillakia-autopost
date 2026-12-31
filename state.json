@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/702-wide-copy.jpg",
+    "label": "ΕΡΑΣΙΤΕΧΝΗΣ",
+    "nid": 26458,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/702-wide-copy.jpg?itok=YyhvFU0H",
+    "title": "Στην κορυφή των πολυαθλητικών σωματείων με 125 μετάλλια ο Παναθηναϊκός",
+    "url": "https://www.trifillakia.gr/erasitehnis/article/26458/stin-koryfi-ton-polyathlitikon-somateion-me-125-metallia-o-panathinaikos"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-siskaoyskas-anoigei-ta-chartia-toy-gia-to-diazygio-me-ton-20261231-0921.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26456,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-kalaitzakis-i-orexi-mas-de-stamata-edo-20261223-1620.jpg?itok=tVzHYpX1",
     "title": "EuroLeague: Ποιοι λείπουν και ποιοι αμφιβάλλουν στα πέντε ματς της Τρίτης",
     "url": "https://www.trifillakia.gr/mpasket/article/26416/euroleague-poioi-leipoyn-kai-poioi-amfivalloyn-sta-pente-mats-tis-tritis"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-oaka-deav-apofasi-2026-12-29.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26415,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-oaka-deav-apofasi-2026-12-29.jpg?itok=fw0N0j1h",
-    "title": "Απαλλάχθηκε ο Παναθηναϊκός, πρόστιμο 20.000 ευρώ στον Ηρακλή από τη ΔΕΑΒ",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26415/apallahthike-o-panathinaikos-prostimo-20000-eyro-ston-irakli-apo-ti-deav"
    }
   ],
   "rss_floor": 25103,
@@ -23963,6 +23963,12 @@
     "vb": "6319417270375484722"
    },
    "tries": 1
+  },
+  "news:26459": {
+   "at": 1798724265.678322,
+   "claim": "52974110294",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
