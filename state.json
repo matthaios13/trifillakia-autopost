@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-lakers-d16f44.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26460,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-lakers-d16f44.jpg?itok=XdkRb4N_",
+    "title": "ELABET: Πέλικανς –Λέικερς: Ο Ντόντσιτς συνεχίζει σε mode MVP",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26460/elabet-pelikans-leikers-o-ntontsits-synehizei-se-mode-mvp"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-kings-f6423b.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26459,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-paron-o-fransisko-stin-poli-ektos-12adas-o-larkin-20261229-1720.jpg?itok=nOrDulTB",
     "title": "Παρών ο Φρανσίσκο στην Πόλη, εκτός 12άδας ο Λάρκιν",
     "url": "https://www.trifillakia.gr/mpasket/article/26418/paron-o-fransisko-stin-poli-ektos-12adas-o-larkin"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-giannakopoulos-aichmi-diaitites-2026-12-29.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26417,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-giannakopoulos-aichmi-diaitites-2026-12-29.jpg?itok=1G41DjYL",
-    "title": "Γιαννακόπουλος: «Μήπως να πάω κι εγώ στην Α2;»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26417/giannakopoylos-mipos-na-pao-ki-ego-stin-a2"
    }
   ],
   "rss_floor": 25103,
@@ -23985,6 +23985,12 @@
     "vb": "6319417593810849057"
    },
    "tries": 1
+  },
+  "news:26461": {
+   "at": 1798724343.011598,
+   "claim": "52974110294",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
