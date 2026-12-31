@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26465,
+  "last": 26466,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24041,6 +24041,12 @@
    },
    "tries": 1
   },
+  "news:26466": {
+   "at": 1798741342.0529547,
+   "claim": "53015909489",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26986,6 +26992,7 @@
     "feature": true,
     "guid": "totalbasket.gr:79564",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-eycharistoyme-me-18-031-logoys-apo-ton-panathinaiko-ston-kos-20261231-1718.jpg",
+    "imported": 1798741247.8925571,
     "link": "https://totalbasket.gr/efcharistoume-me-18-031-logous-apo-ton-panathinaiko-ston-kosmo-tou/",
     "source": "totalbasket.gr",
     "subtitle": "Οι «πράσινοι» μιλούν για την καλύτερη ατμόσφαιρα στην Ευρώπη",
