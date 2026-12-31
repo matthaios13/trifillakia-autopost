@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_30.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26461,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_30.jpg?itok=tC6SrvGN",
+    "title": "ELABET: Θάντερ –Χιτ: Ο Γιάννης θέλει να κλείσει το 2026 με μία μεγάλη εμφάνιση!",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26461/elabet-thanter-hit-o-giannis-thelei-na-kleisei-to-2026-me-mia"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-lakers-d16f44.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26460,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpartzokas-prepei-na-idroseis-gia-na-kerdiseis-20261229-1420.jpg?itok=9E7A3Ib5",
     "title": "Ολυμπιακός για Παναθηναϊκό: Δύο νέες καταγγελίες με στόχο Μπαρτζώκα και ΚΑΕ",
     "url": "https://www.trifillakia.gr/mpasket/article/26419/olympiakos-gia-panathinaiko-dyo-nees-kataggelies-me-stoho-mpartzoka-kai-kae"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-paron-o-fransisko-stin-poli-ektos-12adas-o-larkin-20261229-1720.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26418,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-paron-o-fransisko-stin-poli-ektos-12adas-o-larkin-20261229-1720.jpg?itok=nOrDulTB",
-    "title": "Παρών ο Φρανσίσκο στην Πόλη, εκτός 12άδας ο Λάρκιν",
-    "url": "https://www.trifillakia.gr/mpasket/article/26418/paron-o-fransisko-stin-poli-ektos-12adas-o-larkin"
    }
   ],
   "rss_floor": 25103,
@@ -23996,6 +23996,12 @@
     "vb": "6319417735972588926"
    },
    "tries": 1
+  },
+  "news:26462": {
+   "at": 1798724376.79007,
+   "claim": "52974110294",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
