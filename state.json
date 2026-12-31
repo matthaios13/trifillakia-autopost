@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26466,
+  "last": 26467,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24052,6 +24052,12 @@
    },
    "tries": 1
   },
+  "news:26467": {
+   "at": 1798752108.131576,
+   "claim": "53040119971",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26997,6 +27003,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79581",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/12/totalbasket-varys-o-logariasmos-gia-ton-paok-kampanes-45-000-eyro-20261231-2018.jpg",
+    "imported": 1798752021.389102,
     "link": "https://totalbasket.gr/varys-o-logariasmos-gia-ton-paok-kabanes-45-000-evro/",
     "source": "totalbasket.gr",
     "subtitle": "Τα 15.000 ευρώ από το συνολικό ποσό αφορούν τη συμπεριφορά φιλάθλων στις court side θέσεις",
