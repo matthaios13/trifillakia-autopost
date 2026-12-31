@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-siskaoyskas-anoigei-ta-chartia-toy-gia-to-diazygio-me-ton-20261231-0921.jpg",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26456,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-siskaoyskas-anoigei-ta-chartia-toy-gia-to-diazygio-me-ton-20261231-0921.jpg?itok=WZU6r5Hs",
+    "title": "Ο Σισκάουσκας ανοίγει τα χαρτιά του για το «διαζύγιο» με τον Παναθηναϊκό",
+    "url": "https://www.trifillakia.gr/mpasket/article/26456/o-siskaoyskas-anoigei-ta-hartia-toy-gia-to-diazygio-me-ton-panathinaiko"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-sherlock-green-empempa-2026-12-31.jpg",
     "label": "SHERLOCK GREEN",
     "nid": 26455,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-oaka-deav-apofasi-2026-12-29.jpg?itok=fw0N0j1h",
     "title": "Απαλλάχθηκε ο Παναθηναϊκός, πρόστιμο 20.000 ευρώ στον Ηρακλή από τη ΔΕΑΒ",
     "url": "https://www.trifillakia.gr/podosfairo/article/26415/apallahthike-o-panathinaikos-prostimo-20000-eyro-ston-irakli-apo-ti-deav"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-eftase-stin-poli-o-fransisko-apofaseis-tis-teleytaias-stigmi-20261229-1319.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26414,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-eftase-stin-poli-o-fransisko-apofaseis-tis-teleytaias-stigmi-20261229-1319.jpg?itok=Gz-ajxgD",
-    "title": "Έφτασε στην Πόλη ο Φρανσίσκο, αποφάσεις της τελευταίας στιγμής",
-    "url": "https://www.trifillakia.gr/mpasket/article/26414/eftase-stin-poli-o-fransisko-apofaseis-tis-teleytaias-stigmis"
    }
   ],
   "rss_floor": 25103,
@@ -27894,15 +27894,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "K4jwSOKedqE",
-    "image": "https://i.ytimg.com/vi/K4jwSOKedqE/maxresdefault.jpg",
-    "show": "Η ΕΚΠΛΗΞΗ με τον 2ο ΕΞΤΡΕΜ & η θέση-έκπληξη για ΈΞΤΡΑ μεταγραφή στον Παναθηναϊκό",
-    "start": 1798711200,
-    "topic": "Roi Mat Show",
-    "url": "https://www.youtube.com/watch?v=K4jwSOKedqE"
-   }
-  ]
+  "upcoming": []
  }
 }
