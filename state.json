@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-alafouzos-flouri-2027-01-01.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26473,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-alafouzos-flouri-2027-01-01.jpg?itok=nTMTPLe2",
+    "title": "Ο Αλαφούζος κέρδισε το φλουρί – Μπαίνει με το δεξί το 2027",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26473/o-alafoyzos-kerdise-to-floyri-mpainei-me-to-dexi-to-2027"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/votanikos1.jpg",
     "label": "ΓΗΠΕΔΙΚΟ",
     "nid": 26472,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-saras-zots-kai-diamantidis-i-poli-thymise-palio-panathinaiko-20261229-2321.jpg?itok=pZwfPOnO",
     "title": "Σάρας, Ζοτς και Διαμαντίδης: Η Πόλη θύμισε παλιό Παναθηναϊκό",
     "url": "https://www.trifillakia.gr/mpasket/article/26433/saras-zots-kai-diamantidis-i-poli-thymise-palio-panathinaiko"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-news-standings-2026-12-29.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26431,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-news-standings-2026-12-29.jpg?itok=_HQdnA_z",
-    "title": "Η βαθμολογία της EuroLeague μετά την ήττα του Παναθηναϊκού στην Πόλη",
-    "url": "https://www.trifillakia.gr/mpasket/article/26431/i-vathmologia-tis-euroleague-meta-tin-itta-toy-panathinaikoy-stin-poli"
    }
   ],
   "rss_floor": 25103,
@@ -24128,6 +24128,12 @@
     "vb": "6319774689583334473"
    },
    "tries": 1
+  },
+  "news:26474": {
+   "at": 1798809480.9660017,
+   "claim": "53143640109",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
