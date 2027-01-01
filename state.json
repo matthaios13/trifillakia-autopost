@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_33.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26470,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_33.jpg?itok=RnbpBt_G",
+    "title": "ELABET: Γουίζαρντς – Σπερς με τα βλέμματα στον τρομερό Γουεμπανιαμά",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26470/elabet-goyizarnts-spers-me-ta-vlemmata-ston-tromero"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-leedsfc-6b1ad8.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26469,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-mpalntgoyin-kratisame-chamila-toys-koryfaioys-skorer-20261229-2122.jpg?itok=vjRW2yMj",
     "title": "Μπάλντγουιν: «Κρατήσαμε χαμηλά τους κορυφαίους σκόρερ»",
     "url": "https://www.trifillakia.gr/mpasket/article/26429/mpalntgoyin-kratisame-hamila-toys-koryfaioys-skorer"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/el-game-e2026-193.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26428,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-game-e2026-193.jpg?itok=naBubCF7",
-    "title": "Φενέρμπαχτσε – Παναθηναϊκός 76-72: Πλήρωσε το δεύτερο δεκάλεπτο των 7 πόντων",
-    "url": "https://www.trifillakia.gr/mpasket/article/26428/fenermpahtse-panathinaikos-76-72-plirose-to-deytero-dekalepto-ton-7-ponton"
    }
   ],
   "rss_floor": 25103,
@@ -24095,6 +24095,12 @@
     "vb": "6319685558847841256"
    },
    "tries": 1
+  },
+  "news:26471": {
+   "at": 1798788230.6489756,
+   "claim": "53106109725",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
