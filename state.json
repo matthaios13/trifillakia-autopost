@@ -46,6 +46,14 @@
   },
   "recent": [
    {
+    "image": "",
+    "label": "ΜΠΑΣΚΕΤ",
+    "nid": 26480,
+    "thumb": "",
+    "title": "Ο Ομπράντοβιτς έβαλε τάξη και η φωτογραφία του Παναθηναϊκού βγήκε",
+    "url": "https://www.trifillakia.gr/mpasket/article/26480/o-omprantovits-evale-taxi-kai-i-fotografia-toy-panathinaikoy-vgike"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-mpempa-charleroi-panathinaikos-2026-12-28-860x484-1.jpg",
     "label": "ΠΟΔΟΣΦΑΙΡΟ",
     "nid": 26479,
@@ -356,14 +364,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-koulierakis-2026-12-30.jpg?itok=6av6dbyQ",
     "title": "Κουλιεράκης: Εκτός λίστας – Τι στόπερ ψάχνει ο Παναθηναϊκός",
     "url": "https://www.trifillakia.gr/podosfairo/article/26440/koylierakis-ektos-listas-ti-stoper-psahnei-o-panathinaikos"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-pantelidis-proponisi-2026-12-30.jpg",
-    "label": "ΠΟΔΟΣΦΑΙΡΟ",
-    "nid": 26439,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/trifillakia-pantelidis-proponisi-2026-12-30.jpg?itok=D9wUKs8O",
-    "title": "Καλά νέα με Παντελίδη: Μπήκε στις προπονήσεις",
-    "url": "https://www.trifillakia.gr/podosfairo/article/26439/kala-nea-me-pantelidi-mpike-stis-proponiseis"
    }
   ],
   "rss_floor": 25103,
