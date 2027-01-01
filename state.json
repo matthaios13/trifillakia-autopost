@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_32.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26468,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_32.jpg?itok=B_i99jsr",
+    "title": "ELABET: Αυτή την Πρωτοχρονιά, γνώρισε το συναρπαστικό Online & Live Casino περιβάλλον της Elabet",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26468/elabet-ayti-tin-protohronia-gnorise-to-synarpastiko-online"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-varys-o-logariasmos-gia-ton-paok-kampanes-45-000-eyro-20261231-2018.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26467,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoyme-st-20261229-2019.jpg?itok=KlAFZgbB",
     "title": "Σάρας μετά τον Παναθηναϊκό: «Σαν να μην ξέραμε να παίζουμε στις αλλαγές»",
     "url": "https://www.trifillakia.gr/mpasket/article/26427/saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoyme-stis-allages"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-o-klaimpern-kratise-mono-ti-niki-simasia-echei-oti-kerdisame-20261229-2020.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26426,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-o-klaimpern-kratise-mono-ti-niki-simasia-echei-oti-kerdisame-20261229-2020.jpg?itok=clTD2YyE",
-    "title": "Ο Κλάιμπερν κράτησε μόνο τη νίκη: «Σημασία έχει ότι κερδίσαμε»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26426/o-klaimpern-kratise-mono-ti-niki-simasia-ehei-oti-kerdisame"
    }
   ],
   "rss_floor": 25103,
@@ -24073,6 +24073,12 @@
     "vb": "6319685239990363026"
    },
    "tries": 1
+  },
+  "news:26469": {
+   "at": 1798788154.9509678,
+   "claim": "53106109725",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
