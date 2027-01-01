@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-leedsfc-6b1ad8.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26469,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-leedsfc-6b1ad8.jpg?itok=DXEzRepc",
+    "title": "ELABET: Λιντς – Έβερτον: Bet Builder με όνειρα Champions League",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26469/elabet-lints-everton-bet-builder-me-oneira-champions-league"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_32.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26468,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/el-game-e2026-193.jpg?itok=naBubCF7",
     "title": "Φενέρμπαχτσε – Παναθηναϊκός 76-72: Πλήρωσε το δεύτερο δεκάλεπτο των 7 πόντων",
     "url": "https://www.trifillakia.gr/mpasket/article/26428/fenermpahtse-panathinaikos-76-72-plirose-to-deytero-dekalepto-ton-7-ponton"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/totalbasket-saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoyme-st-20261229-2019.jpg",
-    "label": "ΜΠΑΣΚΕΤ",
-    "nid": 26427,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/totalbasket-saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoyme-st-20261229-2019.jpg?itok=KlAFZgbB",
-    "title": "Σάρας μετά τον Παναθηναϊκό: «Σαν να μην ξέραμε να παίζουμε στις αλλαγές»",
-    "url": "https://www.trifillakia.gr/mpasket/article/26427/saras-meta-ton-panathinaiko-san-na-min-xerame-na-paizoyme-stis-allages"
    }
   ],
   "rss_floor": 25103,
@@ -24084,6 +24084,12 @@
     "vb": "6319685359477695430"
    },
    "tries": 1
+  },
+  "news:26470": {
+   "at": 1798788183.0964816,
+   "claim": "53106109725",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
