@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26475,
+  "last": 26477,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24151,6 +24151,12 @@
    },
    "tries": 1
   },
+  "news:26476": {
+   "at": 1798820814.3952017,
+   "claim": "53165626087",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -27096,6 +27102,7 @@
     "feature": true,
     "guid": "bala24.gr:98709",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/bala24-gr-98709.jpg",
+    "imported": 1798820718.2850175,
     "link": "https://bala24.gr/sto-metagrafiko-stochastro-panathinaikou-kai-paok-o-pobo/",
     "source": "bala24.gr",
     "subtitle": "Ο Ισπανός μεσοεπιθετικός της Κηφισιάς φέρεται να απασχολεί τις δύο ελληνικές ομάδες, ενώ ενδιαφέρον υπάρχει και από το εξωτερικό.",
@@ -27114,6 +27121,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79704",
     "image": "https://totalbasket.gr/wp-content/uploads/2027/01/totalbasket-veli-koytloyai-se-fransisko-dikio-o-omprantovits-poy-antedra-20270101-1520.jpg",
+    "imported": 1798820718.2850175,
     "link": "https://totalbasket.gr/veli-koutlouai-se-fransisko-dikio-o-obrantovits-pou-antedrase/",
     "source": "totalbasket.gr",
     "subtitle": "Κατά τον Τούρκο, μία ώρα ατομικής δουλειάς την ημέρα θα είχε κρατήσει τον Γάλλο σε φόρμα",
