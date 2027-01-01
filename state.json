@@ -45,6 +45,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/bala24-gr-98709.jpg",
+    "label": "ΠΟΔΟΣΦΑΙΡΟ",
+    "nid": 26476,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/bala24-gr-98709.jpg?itok=6TUCx2pD",
+    "title": "Στο μεταγραφικό στόχαστρο Παναθηναϊκού και ΠΑΟΚ ο Πόμπο",
+    "url": "https://www.trifillakia.gr/podosfairo/article/26476/sto-metagrafiko-stohastro-panathinaikoy-kai-paok-o-pompo"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/trifillakia-francisco-koutlouay-2027-01-01.jpg",
     "label": "ΜΠΑΣΚΕΤ",
     "nid": 26475,
@@ -355,14 +363,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-grande-league_site_23_12-34a8d7.jpg?itok=t8rsfzMA",
     "title": "Ομάρ Ελ Καντουρί στο Fox Prime: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα» | Grande League Interviews",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26436/omar-el-kantoyri-sto-fox-prime-o-paok-toy-ntampl-itan"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2026-12-30-retro.jpg",
-    "label": "ΣΑΝ ΣΗΜΕΡΑ",
-    "nid": 26435,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/panathinaikanea-gr-san-simera-2026-12-30-retro.jpg?itok=9w4igl53",
-    "title": "Σαν σήμερα, 30 Δεκεμβρίου: Παναθηναϊκός – Μακάμπι Τελ Αβίβ 83-76 (2014)",
-    "url": "https://www.trifillakia.gr/san-simera/article/26435/san-simera-30-dekemvrioy-panathinaikos-makampi-tel-aviv-83-76-2014"
    }
   ],
   "rss_floor": 25103,
@@ -24161,6 +24161,12 @@
     "vb": "6319822355740610238"
    },
    "tries": 1
+  },
+  "news:26477": {
+   "at": 1798820846.2499025,
+   "claim": "53165626087",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
