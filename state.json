@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26478,
+  "last": 26479,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24184,6 +24184,12 @@
    },
    "tries": 1
   },
+  "news:26479": {
+   "at": 1798838796.3424494,
+   "claim": "53201952497",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -27129,6 +27135,7 @@
     "feature": true,
     "guid": "bala24.gr:98764",
     "image": "https://bala24.gr/wp-content/uploads/2026/12/bala24-mpempa-charleroi-panathinaikos-2026-12-28-860x484-1.jpg",
+    "imported": 1798838715.9640338,
     "link": "https://bala24.gr/ebeba-symfonia-panathinaikou-sarleroua-ti-apomenei/",
     "source": "bala24.gr",
     "subtitle": "Σύμφωνα με το Sudinfo, το τίμημα ανέρχεται στα 6 εκατ. ευρώ συν 1 εκατ. μπόνους και αναμένεται η έγκριση του 24χρονου Κονγκολέζου εξτρέμ.",
