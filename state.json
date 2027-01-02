@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26488,
+  "last": 26489,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24285,6 +24285,12 @@
    },
    "tries": 1
   },
+  "news:26489": {
+   "at": 1798896392.5172834,
+   "claim": "53303547210",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -26436,7 +26442,6 @@
    "totalbasket.gr:65040"
   ],
   "done": [
-   "totalbasket.gr:75549",
    "bala24.gr:95987",
    "pao1908.com:55425",
    "pao1908.com:55431",
@@ -26835,7 +26840,8 @@
    "totalbasket.gr:79728",
    "panathinaikanea.gr:san-simera-2027-01-02",
    "bala24.gr:98786",
-   "bala24.gr:98275"
+   "bala24.gr:98275",
+   "totalbasket.gr:79895"
   ],
   "done_titles": [
    "Ο Φρανσίσκο έκρινε το ματς: Ο Παναθηναϊκός νίκησε 100-93 τον Ηρακλή στο T-Center",
@@ -27247,6 +27253,7 @@
     "feature": false,
     "guid": "totalbasket.gr:79895",
     "image": "https://totalbasket.gr/wp-content/uploads/2026/06/zelikoooo.jpg",
+    "imported": 1798896317.5341256,
     "link": "https://totalbasket.gr/nterbi-aionion-poioi-xenoi-tha-paixoun-gia-ton-panathinaiko-kontra-ston-olybiako/",
     "source": "totalbasket.gr",
     "subtitle": "Στο πρώτο ντέρμπι «αιωνίων» του 2027, οι πράσινοι ψάχνουν την ιδανική εξάδα ξένων, με τους Μπάντιο και Ερνανγκόμεθ σε ετοιμότητα.",
