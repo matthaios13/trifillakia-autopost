@@ -46,6 +46,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-arsenalfc-bf22ad.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26483,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-arsenalfc-bf22ad.jpg?itok=u8kp9bMW",
+    "title": "ELABET: Bet Builder κορυφής στο Άρσεναλ – Ίπσουιτς",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26483/elabet-bet-builder-koryfis-sto-arsenal-ipsoyits"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-astonvillafc-37fe58.jpg",
     "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
     "nid": 26482,
@@ -356,14 +364,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-liverpoolfc-1d6c8c.jpg?itok=QGjY1szx",
     "title": "ELABET: 0% γκανιότα και μάχη τετράδας στο Άστον Βίλα – Λίβερπουλ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26443/elabet-0-gkaniota-kai-mahi-tetradas-sto-aston-vila-liverpoyl"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-newcastlefc-6b61ab.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26442,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-newcastlefc-6b61ab.jpg?itok=OvL-Oxpo",
-    "title": "ELABET: 0% γκανιότα και επιθετικές «Ενισχύσεις» στο Νιούκαστλ – Νότιγχαμ Φόρεστ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26442/elabet-0-gkaniota-kai-epithetikes-enishyseis-sto-nioykastl"
    }
   ],
   "rss_floor": 25103,
@@ -24240,6 +24240,12 @@
     "vb": "6320050312694320884"
    },
    "tries": 1
+  },
+  "news:26484": {
+   "at": 1798875195.1646094,
+   "claim": "53266435849",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
