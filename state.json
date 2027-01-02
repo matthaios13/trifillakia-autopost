@@ -1,6 +1,6 @@
 {
  "news": {
-  "last": 26480,
+  "last": 26481,
   "noimg": {
    "24485": 1792757835.8166077,
    "24549": 1793052318.889579,
@@ -24208,6 +24208,12 @@
    },
    "tries": 1
   },
+  "news:26481": {
+   "at": 1798863996.1281197,
+   "claim": "53247901607",
+   "nets": {},
+   "tries": 0
+  },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
    "nets": {
@@ -27153,6 +27159,7 @@
     "feature": false,
     "guid": "panathinaikanea.gr:san-simera-2027-01-02",
     "image": "https://matthaios13.github.io/trifillakia-autopost/img/panathinaikanea-gr-san-simera-2027-01-02-retro.jpg",
+    "imported": 1798863916.839248,
     "link": "https://panathinaikanea.gr/san-simera/san-simera-2027-01-02/",
     "source": "panathinaikanea.gr",
     "subtitle": "Στις 2 Ιανουαρίου 2026 ο Παναθηναϊκός ηττήθηκε με 87-82 από τον Ολυμπιακό εντός έδρας, για την EuroLeague, 19η αγωνιστική.",
