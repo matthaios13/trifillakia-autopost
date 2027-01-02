@@ -26129,6 +26129,12 @@
    },
    "tries": 1
   },
+  "yt:gswjeqi4OOw": {
+   "at": 1798876951.1130338,
+   "claim": "53269399823",
+   "nets": {},
+   "tries": 0
+  },
   "yt:jLpnmPnnfcw": {
    "at": 1793974992.2214773,
    "nets": {
@@ -28195,6 +28201,15 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "gswjeqi4OOw",
+    "image": "https://i.ytimg.com/vi/gswjeqi4OOw/maxresdefault.jpg",
+    "show": "ΝΕΑ εξέλιξη με ΕΜΠΕΜΠΑ - Κρίσιμες ώρες για την μεταγραφή του στον Παναθηναϊκό",
+    "start": 1798877700,
+    "topic": "Roi Mat Show",
+    "url": "https://www.youtube.com/watch?v=gswjeqi4OOw"
+   }
+  ]
  }
 }
