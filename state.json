@@ -46,6 +46,14 @@
   },
   "recent": [
    {
+    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-astonvillafc-37fe58.jpg",
+    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
+    "nid": 26482,
+    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-astonvillafc-37fe58.jpg?itok=RCnYloJa",
+    "title": "ELABET: Μπόρνμουθ – Άστον Βίλα με Bet Builder απόδρασης",
+    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26482/elabet-mpornmoyth-aston-vila-me-bet-builder-apodrasis"
+   },
+   {
     "image": "https://www.trifillakia.gr/sites/default/files/field/image/panathinaikanea-gr-san-simera-2027-01-02-retro.jpg",
     "label": "ΣΑΝ ΣΗΜΕΡΑ",
     "nid": 26481,
@@ -356,14 +364,6 @@
     "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-newcastlefc-6b61ab.jpg?itok=OvL-Oxpo",
     "title": "ELABET: 0% γκανιότα και επιθετικές «Ενισχύσεις» στο Νιούκαστλ – Νότιγχαμ Φόρεστ",
     "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26442/elabet-0-gkaniota-kai-epithetikes-enishyseis-sto-nioykastl"
-   },
-   {
-    "image": "https://www.trifillakia.gr/sites/default/files/field/image/elabet-ela-94453f_28.jpg",
-    "label": "ΠΡΟΓΝΩΣΤΙΚΑ",
-    "nid": 26441,
-    "thumb": "https://www.trifillakia.gr/sites/default/files/styles/large/public/field/image/elabet-ela-94453f_28.jpg?itok=eP4hHa7p",
-    "title": "ELABET: Bet Builder με πολλά γκολ στο Μαν. Γιουνάιτεντ – Σάντερλαντ",
-    "url": "https://www.trifillakia.gr/prognostika-stoihimatos/article/26441/elabet-bet-builder-me-polla-gkol-sto-man-gioynaitent"
    }
   ],
   "rss_floor": 25103,
@@ -24229,6 +24229,12 @@
     "vb": "6320050180921872029"
    },
    "tries": 1
+  },
+  "news:26483": {
+   "at": 1798875163.564651,
+   "claim": "53266435849",
+   "nets": {},
+   "tries": 0
   },
   "tb:0E6ima3c": {
    "at": 1791985793.189812,
