@@ -26237,6 +26237,17 @@
  "shows": {
   "items": [
    {
+    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/gswjeqi4OOw\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Roi Mat Show</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=gswjeqi4OOw\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
+    "category": "PODCAST",
+    "format": "fa-play-circle-o",
+    "guid": "yt-show:gswjeqi4OOw",
+    "image": "https://i.ytimg.com/vi/gswjeqi4OOw/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=gswjeqi4OOw",
+    "source": "YouTube",
+    "title": "ΝΕΑ εξέλιξη με ΕΜΠΕΜΠΑ - Κρίσιμες ώρες για την μεταγραφή του στον Παναθηναϊκό | Roi Mat Show",
+    "ts": 1798875904.0
+   },
+   {
     "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/K4jwSOKedqE\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Roi Mat Show</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=K4jwSOKedqE\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
     "category": "PODCAST",
     "format": "fa-play-circle-o",
@@ -26389,17 +26400,6 @@
     "source": "YouTube",
     "title": "ROI MAT SHOW | Η ΑΜΥΝΑ έφερε τη νίκη στην Πόλη & ο «Τελικός» με Άρη | Ανοικτές Γραμμές",
     "ts": 1796420768.0
-   },
-   {
-    "body": "<p><iframe width=\"100%\" height=\"400\" src=\"https://www.youtube.com/embed/LvpB5vb3rno\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></p><p>Η 4αρα που ΤΡΟΜΑΞΕ, το περίεργο ΝΤΕΡΜΠΙ κυπέλλου &amp; ο ΑΡΗΣ – Ανοικτές Γραμμές</p><p>Δείτε ολόκληρη την εκπομπή στο κανάλι μας στο YouTube: <a href=\"https://www.youtube.com/watch?v=LvpB5vb3rno\" target=\"_blank\">https://www.youtube.com/@trifillakia_gr</a></p>",
-    "category": "PODCAST",
-    "format": "fa-play-circle-o",
-    "guid": "yt-show:LvpB5vb3rno",
-    "image": "https://i.ytimg.com/vi/LvpB5vb3rno/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=LvpB5vb3rno",
-    "source": "YouTube",
-    "title": "ROI MAT SHOW | Η 4αρα που ΤΡΟΜΑΞΕ, το περίεργο ΝΤΕΡΜΠΙ κυπέλλου & ο ΑΡΗΣ | Ανοικτές Γραμμές",
-    "ts": 1796133369.0
    }
   ]
  },
@@ -28212,15 +28212,6 @@
   "xml_done": []
  },
  "yt": {
-  "upcoming": [
-   {
-    "id": "gswjeqi4OOw",
-    "image": "https://i.ytimg.com/vi/gswjeqi4OOw/maxresdefault.jpg",
-    "show": "ΝΕΑ εξέλιξη με ΕΜΠΕΜΠΑ - Κρίσιμες ώρες για την μεταγραφή του στον Παναθηναϊκό",
-    "start": 1798877700,
-    "topic": "Roi Mat Show",
-    "url": "https://www.youtube.com/watch?v=gswjeqi4OOw"
-   }
-  ]
+  "upcoming": []
  }
 }
